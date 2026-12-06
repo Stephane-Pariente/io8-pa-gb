@@ -1,0 +1,4 @@
+@gb_rushden|52.1|-0.8|gb|Rushden
+The Green Dragon|h|||College Street 4|NN10 8DZ||1lg|1lm|o
+The Old House|h|||Market Square 5|NN10 8BP||1la|1lh|o
+Travelodge Wellingborough Rushden|h|||A45 Nene Valley Way|NN10 6AN||1jb|1bj|o

@@ -1,0 +1,6 @@
+@gb_fovant|50.9|-2.2|gb|Fovant
+Honeysuckle Homestead|h|||Catherine Ford Road|SP3 5HA||1di|1mt|o
+Lancer's House|h|||A30|SP3 5NL||151|1av|o
+Mulberry Cottage|mh|||Brook Street|SP3 5JB||16u|1m1|o
+The Royal Oak|mh||||SP3 5PA||13t|157|o
+Hôtel (nom non renseigné)|h||||||1ec|1fi|mo

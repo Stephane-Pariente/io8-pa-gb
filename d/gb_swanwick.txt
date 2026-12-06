@@ -1,0 +1,6 @@
+@gb_swanwick|50.7|-1.5|gb|Swanwick
+Compass Point B&B|mh||||||180|1fq|o
+Heather Gables|mh|4|||||1k5|1h0|o
+Kimberley B&B|mh||||||1gg|1bn|o
+Norman House B&B|mh||||||1f7|1kh|o
+Norman House Bed and Breakfast|mh|||Swanwick Lane 280|SO31 7GT||1f7|1kh|o

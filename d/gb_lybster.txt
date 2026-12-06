@@ -1,0 +1,6 @@
+@gb_lybster|58.2|-3.5|gb|Lybster
+The Bayview Hotel|h|||Russell Street|KW3 6AG||s3|1n6|o
+The Brown Trout|h||||||23f|1j5|o
+The Commercial Hotel|h|||Main Street|KW3 6AE||sh|1nt|o
+The Portland Hotel|h||||KW3 6BS||u5|1ne|o
+Chalet (nom non renseigné)|ch|||Norland Road|||uw|1nl|mo

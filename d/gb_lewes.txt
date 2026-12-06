@@ -1,0 +1,11 @@
+@gb_lewes|50.7|-0.2|gb|Lewes
+Berkeley House|mh||||||1cc|1n4|o
+Mill Laine Barns|mh||||||1hj|1fj|o
+Pelham House|h|||St Andrews Lane|BN7 1UW||1bv|1m8|o
+Premier Inn Lewes|h||||||1c7|1np|o
+The Shelleys|h|||High Street 135-136|BN7 1XS||1bw|1kn|o
+Trevor House|mh|||High Street 110|BN7 1XY||1bs|1kt|o
+YHA South Downs|ah|||Itford Farm Lane|BN8 6JS||10i|1sx|o
+Chalet (nom non renseigné)|ch||||||1dl|1g9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||187|1vw|mo
+Priory Close|ap||||||1b6|1mz|mo

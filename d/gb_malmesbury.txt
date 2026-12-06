@@ -1,0 +1,9 @@
+@gb_malmesbury|51.4|-2.3|gb|Malmesbury
+Marsh Farm House|mh||||||1ho|1ms|o
+The Kings Arms Hotel|h|||High Street|SN16 9AA||1et|1k5|o
+The Old Bell|h||||||1fe|1js|o
+Whatley Manor|h|||B4040|SN16 0RB||1f2|15u|o
+Chalet (nom non renseigné)|ch||||||19s|1tj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hq|1mw|mo
+The Carthouse|ch||||||1bp|1w9|mo
+The Stables at The Rookery|ch|||Burton Hill|SN16 0EL||1cw|1kq|mo

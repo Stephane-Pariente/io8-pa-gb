@@ -1,0 +1,25 @@
+@gb_sudbury|51.9|0.3|gb|Sudbury
+Brett Farm Bed & Breakfast|mh||||CO10 9PG||1lf|3vq|o
+Bull Hotel|mh|||Hall Street|CO10 9JG||1dw|38n|o
+Clay Hall House Bed and Breakfast|mh|||Clay Hall Lane|CO10 0AQ||1as|3mm|o
+Denmark House B & B|mh|||Hall Street|CO10 9JD||1dh|383|o
+George and Dragon Hotel|h|||Hall Street|CO10 9JA||1cu|37u|o
+Hill Lodge Hotel|h|||Newton Road 8|CO10 2RL||12h|3d6|o
+Hillview Studio|h|||Clarence Road 58|CO10 1NJ||14c|3bx|o
+Jasmine Cottage B&B|mh|||Lavenham Road|CO10 0RN||16y|3nt|o
+Mill House Bed & Breakfast|mh|||Cross Street 101|CO10 2DT||129|39l|o
+Ship Stores Bed & Breakfast|mh|||Callis Street 22|CO10 8PX||1ec|26a|o
+Stanstead Hall B & B|mh|||Buxhall Road|IP7 7NY||1wm|4kf|o
+The Angel Hotel|h|||Market Place|CO10 9QZ||1m6|3u1|o
+The Bell|h|||Market Hill 12|CO10 8NN||1dm|26a|o
+The Black Lion Hotel|h|||Church Walk|CO10 9DN||1fp|38v|o
+The Crown Inn|mh|||Hall Street|CO10 9JL||1dn|384|o
+The Great House|h|||Market Place|CO10 9QZ||1m4|3u3|o
+The Mill|mh|||Hall Street|CO10 9DY||1ea|38v|o
+The Mill Hotel|h|||Walnut Tree Lane|CO10 1BD||12j|39s|o
+The Old Rectory Country House|mh|||Rectory Road|CO10 0TL||188|3rn|o
+The Swan Hotel|h|||High Street|CO10 9QA||1lp|3ts|o
+Travelodge|h||||||1be|13w|o
+Woodlands Hotel and Restaurant|h||||||1d5|1a8|o
+Maison d'hôtes (nom non renseigné)|mh||||||1m5|3eq|mo
+The Market Keepers Cottage|ch|||Market Place|CO10 9QZ||1m2|3u0|mo

@@ -1,0 +1,17 @@
+@gb_nairn|57.4|-4.0|gb|Nairn
+Altonsyde House|mh|3||Inverness Road|||1dt|sy|o
+Aurora Hotel|h|||Academy Street 2|IV12 4RJ||1f6|z5|o
+Braeval Hotel|h||||||1g1|zz|o
+Brighton House|mh|||Grant Street 7|IV12 4NN||1g7|10l|o
+Cawdor House|mh|||Cawdor Street 7|IV12 4QD||1eo|zm|o
+Clubhouse Hotel|h|||Seabank Road 45|IV12 4EY||1fr|wi|o
+Duchally House|mh||||||1er|z8|o
+Fairhaven B&B|mh||||||1fz|10p|o
+Golfview Hotel|h|||Seabank Road 63|IV12 4HD||1g7|v4|o
+Newton Hotel|h|||Inverness Road|IV12 4RX||1f7|w2|o
+North End|mh|||Waverley Road 18|IV12 4RQ||1ew|yd|o
+Sunny Brae Bed and Breakfast|h|||Marine Road IV12 4EA|||1g0|zk|o
+The Invernairne|mh||||||1ga|wt|o
+Waverley Hotel|h|||High Street 4|IV12 4BJ||1f0|zy|o
+West End Hotel|h||||||1g0|wc|o
+Westerlea Hotel|h|||Inverness Road|IV12 4SD||1e9|xj|o

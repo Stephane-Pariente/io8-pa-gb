@@ -1,0 +1,4 @@
+@gb_milfordhaven|51.6|-5.2|gb|Milford Haven
+Tŷ Milford Waterfront|h||100|Nelson Quay|SA73 3AA||v9|189|o
+Heart of Oak|mh|||Lower Hill Street 29|SA73 3LR||uv|17p|o
+Chalet (nom non renseigné)|ch||||||176|18c|mo

@@ -1,0 +1,8 @@
+@gb_yelverton|50.3|-4.3|gb|Yelverton
+Barnabas House|mh|||Harrowbeer Lane|PL20 6DY||1hn|1nc|o
+Moorland Links Hotel|h||||PL20 6DA||1bf|1is|o
+The Cider House|mh||||||1eh|1a1|o
+The Rosemont|mh||||||1hj|1nh|o
+Tor Royal B&B|mh||||||1v0|2hs|o
+Bachelor's Hall|ch||6||PL20 6SL||1w5|2i4|mo
+Lopwell Barn|ch||||||19o|15h|mo

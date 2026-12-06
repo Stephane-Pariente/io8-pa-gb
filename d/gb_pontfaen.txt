@@ -1,0 +1,4 @@
+@gb_pontfaen|51.8|-5.0|gb|Pontfaen
+Gellifawr Country House Hotel|h||7||SA65 9TX||1cm|1da|o
+Auberge de jeunesse (nom non renseigné)|ah||11||SA65 9UA||1ea|174|mo
+Hermitage|ch||1||SA65 9UA||1ec|173|mo

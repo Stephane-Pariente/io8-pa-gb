@@ -1,0 +1,74 @@
+@gb_sheffield|53.1|-1.8|gb|Sheffield
+DoubleTree by Hilton Sheffield City|h||155|Bramall Lane|S2 4SU||22v|2j9|o
+Hampton by Hilton|h|3|142|West Bar Green 12|S1 2DA||278|2j4|o
+DoubleTree by Hilton Hotel Sheffield Park|h|4|131|Chesterfield Road South|S8 8BW||1q6|2j9|o
+Staindrop Lodge Hotel|h|3|37|Lane End|S35 3UH||2uj|2im|o
+Whitley Hall Hotel|h||32|Elliot Lane|S35 8NR||2p4|2gd|o
+Wortley Cottage Guest House|mh||3|Park Avenue|S35 7DR||30e|20y|o
+Alara Bed & Breakfast|mh|||Penistone Road 981-987|S6 2DH||2e4|2bu|o
+Aston Hall Hotel|h|3||Worksop Road|S26 2EE||20n|3vt|o
+Barnfield House|mh||||||2dv|1wd|o
+Best Western Sheffield City|h|||Blonk Street|S1 2AU||27b|2m3|o
+Brocco On The Park|h|||Brocco Bank 92|S11 8RS||22i|2aq|o
+Broomhead Bed and Breakfast|mh|||Mortimer Road|S36 4ZA||2sm|19w|o
+Coniston Guest House|mh|||Beechwood Road 90|S6 4LQ||2cb|298|o
+Crowne Plaza Royal Victoria Sheffield|h|||Victoria Station Road|S4 7YE||27t|2mk|o
+Cubley Hall Hotel|h|||Mortimer Road|S36 9DF||378|1ax|o
+Days Inn|h||||S26 7XR||1nc|403|o
+Earl Marshall Guest House|mh|||Grimesthorpe Road 949|S4 8ES||2cz|2sc|o
+Finkle Green Bed & Breakfast|mh||||||2zi|206|o
+Halifax Hall|h|||Endcliffe Vale Road|S10 3ER||23f|29r|o
+Holiday Inn Express Sheffield City Centre|h||||S1 2AB||27i|2mb|o
+Hotel Mercure Sheffield Kenwood Hall & Spa|h|5||Kenwood Road|S7 1NQ||21a|2e6|o
+Ibis|h|||Shude Hill 21|S1 2AR||26r|2ln|o
+Ibis Budget|h|||Attercliffe Common 298|S9 2AG||2bp|2x1|o
+Ibis Budget|h|||Saint Mary's Gate 10A|S1 4LR||242|2hk|o
+Jonas Hotel|h|||Endcliffe Vale Road|S10 3ER||23h|29p|o
+KSpace Serviced Apartments|h||||||25v|2gn|o
+Leonardo Hotels|h|||Eyre Street 119|S1 4QW||24u|2jn|o
+Leopold Hotel|h|||Leopold Street 2|S1 2GZ||26b|2j7|o
+Loadbrook Cottages|mh|||Beeton Green|S6 6GT||29u|1ld|o
+Lyndene|mh|||Ward Street 30|S36 6EP||39g|1ba|o
+Millbrook Bed And Breakfast|mh|||Millhouse Lane|S36 9NU||39r|zn|o
+Miller & Carter Sheffield by Innkeeper's Collection|h|||Surrey Street 55|S1 2LG||25y|2k3|o
+Mosborough Hall Hotel|h|3||High Street|S20 5EA||1pk|3f5|o
+Novotel Sheffield Centre|h|||Arundel Gate 50|S1 2PR||25l|2kb|o
+Premier Inn|h|||Attercliffe Common|S9 2LU||2br|2wq|o
+Premier Inn|h|||Sheffield Road|S9 2YL||2e4|319|o
+Premier Inn Sheffield City Centre (Angel Street)|h|||Angel Street 18|S3 8LN||26z|2kn|o
+Premier Inn Sheffield City Centre (St Mary's Gate)|h|||Young Street 7|S1 4UP||241|2hx|o
+Premier Inn Sheffield/Barnsley|h||||||2zm|2cc|o
+Quarry House|mh||||||27r|21t|o
+Queen Stay|h||||||272|2jq|o
+Radisson Blu Sheffield|h|||Pinstone Street 30|S1 2HN||25r|2jf|o
+Ravencar Farm Bed & Breakfast|mh||||||1lg|38c|o
+Russell Scott Backpackers Hostel|ah||||||28t|2e8|o
+Sandman Signature Sheffield|h|||Furnival Road 2|S4 7YA||278|2mk|o
+Sitwell Arms|h||||||1jd|3l6|o
+Smallshaw Farm Cottages & Spa|mh||||S36 9NH||3c9|up|o
+The Blacksmiths Arms|mh|||Manchester Road|S36 9NQ||3a3|zm|o
+The Briary Hotel|h|||Moncrieffe Road 12|S7 1HR||20f|2f3|o
+The Dalbury & Palmer|h|||Wostenholm Road 38-40|S7 1LL||21t|2gk|o
+The Garrison Hotel|h|||Penistone Road 635|S6 2GB||2bv|2d8|o
+The Glastonbury Guest House|mh|||Abbeyfield Road 116-118|S4 7AY||2bd|2lt|o
+The Heavenly Nights Guest House|mh|||Minna Road 11|S3 9AZ||2aq|2kv|o
+The Martins Guest House|mh|||Fulwood Road 397|S10 3GE||22u|243|o
+The Psalter|h|||Psalter Lane 178-180|S11 8US||21l|2ay|o
+The Red Lion Inn|h|||Sheffield Road|S26 1DJ||206|472|o
+The Rutland Hotel|h|||Glossop Road 452|S10 2PY||24x|2ce|o
+Three Cranes Boutique Hotel|h|||Queen Street 74-78|S1 2DW||272|2k1|o
+Travelodge|h|||Barrow Road 299|S9 1JQ||2gk|2zh|o
+Travelodge|h|||Broad Street West 1|S1 2BQ||26u|2lu|o
+Travelodge Sheffield Richmond|h|||Prince of Wales Road 340|S2 1FF||246|2z5|o
+Westfield Barn (Whirlow Hall Farm Trust)|ah||||||1xs|222|o
+Wilson Carlile|h|||Cavendish Street 50|S3 7RZ||25h|2gk|o
+Wortley Hall|h|||The Avenue|S35 7DB||30q|22s|o
+easyHotel Sheffield City Centre|h|||High Street 57-65|S1 2GD||26q|2l1|o
+voco|h|||Norfolk Street 119|S1 2JE||25s|2k3|o
+Aitken House|ch|||Manchester Road 267|S36 9NP||3aa|117|mo
+Chalet (nom non renseigné)|ch||||||2ei|1sz|mo
+Flaskend Cottage|ch||||S6 6LA||2i0|1ia|mo
+Hollins Wood Bothy|ch||||||33n|27b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Walkley Street 61|S6 3RF||291|2cf|mo
+Ranmoor Serviced Apartments|ap||||||25s|2fa|mo
+Sycamore Suites|ap|||St Peter's Close 4-6|S1 2EN||26v|2k0|mo

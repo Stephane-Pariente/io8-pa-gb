@@ -1,0 +1,3 @@
+@gb_newbridge|55.8|-3.5|gb|Newbridge
+Norton House Hotel|h||||EH28 8LX||10v|w7|o
+Travelodge|h||||EH28 8PP||12h|tq|o

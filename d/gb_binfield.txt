@@ -1,0 +1,4 @@
+@gb_binfield|51.3|-0.9|gb|Binfield
+Fines Bayliwick Hotel|h|||London Road|RG42 4AB||xi|we|o
+Travelodge|h|||London Road|RG42 4AA||x4|vr|o
+White Gates Hotel|h|||St Marks Road|RG42 4AT||yt|va|o

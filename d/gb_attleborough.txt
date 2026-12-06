@@ -1,0 +1,6 @@
+@gb_attleborough|52.3|0.8|gb|Attleborough
+Breckland Lodge|h|||London Road|NR17 1AY||1in|1en|o
+Hill House Farm Bed & Breakfast|mh|||Deopham Road|NR17 1AQ||1v0|1gf|o
+Sherbourne House Hotel|h|||Norwich Road 8|NR17 2JX||1p2|1pr|o
+The Mulberry Tree|h|||Station Road|NR17 2AS||1o4|1p4|o
+Decoy Farm Barns|ch||||||1st|1x7|mo

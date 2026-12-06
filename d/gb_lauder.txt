@@ -1,0 +1,7 @@
+@gb_lauder|55.6|-3.0|gb|Lauder
+Black Bull Hotel|h|4||Market Place 13-15|TD2 6SR||x8|1xx|o
+Lauderdale Hotel|h|2||Edinburgh Road 1|TD2 6TW||xu|1wi|o
+Lornebank Homestay Bed and Breakfast|mh|||East High Street 10|TD2 6SU||wz|1yj|o
+The Lodge, Carfraemill|h||||TD2 6RA||1bo|1no|o
+The Tower Hotel|h|||Main Street 3|TD2 6PN||1bw|1ii|o
+Oxton Luxury Apartments|ap|||Station Road|TD2 6PW||1bw|1io|mo

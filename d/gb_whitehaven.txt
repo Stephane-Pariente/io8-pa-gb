@@ -1,0 +1,6 @@
+@gb_whitehaven|54.4|-3.7|gb|Whitehaven
+Chase Hotel|h|||Back Corkickle|CA28 8AA||13d|xm|o
+Reed Guest House|mh||||||14l|um|o
+The Edge Hotel|h|||West Strand|CA28 7LY||15l|su|o
+Waverley Hotel|h|||Tangier Street|CA28 7UX||15m|v5|o
+Whitehaven Self Catering Apartments|ap||||||14x|us|mo

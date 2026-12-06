@@ -1,0 +1,5 @@
+@gb_spennymoor|54.6|-1.8|gb|Spennymoor
+Thomas Wright House Hotel|h|||High Street|DL16 7PF||rz|147|o
+Hall Farm Cottage|ch|||Wear Road|DL16 7PS||st|14e|mo
+No. 1 Old Hall Cottage|ch|||Wear Road|DL16 7PS||sv|149|mo
+Willington Hall Cottage|ch||||||uh|xl|mo

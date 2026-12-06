@@ -1,0 +1,187 @@
+@gb_llandudno|53.1|-4.0|gb|Llandudno
+The Rosedene|mh||10|Arvon Avenue 10|LL30 2DY||1qn|1a5|o
+The Lilly|h||7|West Parade|LL30 2BD||1p2|17i|o
+Adcote House|mh|||Deganwy Avenue 10|LL30 2YB||1q0|1a5|o
+Agar House|mh|||St David's Road 17|LL30 2UL||1pa|1ai|o
+Albany House|h|||Craig Y Don Parade 5|LL30 1BG||1pn|1gq|o
+Alexandra Hotel|h||||||1q0|1c4|o
+Alice Court|mh|||Gloddaeth Street 23|LL30 2DF||1q4|19p|o
+All Seasons Hotel|h||||||1rf|1aw|o
+Ambassador Hotel|h|||St George's Place|LL30 2NR||1qj|1bf|o
+Anglesey House|mh|||Church Walks 21|LL30 2HG||1r2|19q|o
+Annan Hotel|h|||Abbey Road 1|LL30 2EA||1qq|19v|o
+Arvon House|mh|||Arvon Avenue 18|LL30 2DY||1qq|1a2|o
+Ascot House|mh|||Carmen Sylva Road 4|LL30 1LZ||1pg|1hb|o
+Ashdale Guest House|mh|||Saint David's Road 3|LL30 2UL||1pl|1a4|o
+Ashfields|mh|||Deganwy Avenue 32|LL30 2YB||1q6|19x|o
+Ashlawn House|mh|||Trinity Avenue 16|LL30 2SJ||1p8|1ay|o
+Astonwood Hotel|mh|||Chapel Street 16|LL30 2SY||1qb|1ad|o
+Audley Guest House|mh|||Arvon Avenue 6|LL30 2DY||1qm|1a7|o
+Bay Court Hotel|h|||North Parade 18|LL30 2LP||1r4|1ar|o
+Beach Cove Guest House|mh|||Church Walks 8|LL30 2HD||1r5|1ah|o
+Beach House|mh|||Church Walks 82|LL30 2HD||1r9|1ap|o
+Beachside|h|||South Parade 12|LL30 2LN||1qp|1az|o
+Bella Vista|h|||Church Walks 83|LL30 2HD||1r9|1ar|o
+Belmont Hotel|h|||North Parade 21|LL30 2LP||1r9|1at|o
+Between the Bays|mh|||Gloddaeth Avenue|LL30 2DN||1py|18x|o
+Bodeuron Guest House|mh|||Saint Mary's Road 5|LL30 2UB||1pr|1ap|o
+Bodnant Guest House|mh|||Saint Mary's Road 39|LL30 2UE||1pe|1b4|o
+Bodysgallen Hall & Spa|h|||Pentywyn Road|LL30 1RS||1io|1it|o
+Breeze|h||||||1r5|1ak|o
+Brigstock Guest House|mh|||St David's Place 2|LL30 2UG||1pa|1al|o
+Britannia Hotel|h|||Craig Y Don Parade 15|LL30 1BG||1pn|1h2|o
+Broadway Hotel|h|||Mostyn Broadway|LL30 1YL||1pr|1cy|o
+Bromwell Court Hotel|h|||Craig Y Don Parade 6|LL30 1BG||1pn|1gr|o
+Bron Orme Hotel|h|||Church Walks 54|LL30 2HL||1qv|197|o
+Bryn Derwen Guest House|h|||Abbey Road 34|LL30 2EE||1qf|199|o
+Bryn Rosa Guest House|mh|||Abbey Road 16|LL30 2EA||1qo|19k|o
+Bryn-Y-Mor Hotel|h|||North Parade 25|LL30 2LP||1rc|1b0|o
+Burleigh House|mh|||Church Walks 74|LL30 2HD||1r8|1ah|o
+Cae Mor Hotel|h|||Penrhyn Crescent 6|LL30 1BA||1pq|1ef|o
+Can Y Bae Hotel|h|||Mostyn Crescent 10|LL30 1AR||1pw|1de|o
+Capri Guest House|mh|||Church Walks 70|LL30 2HG||1r7|1a6|o
+Cedar Lodge|mh|||Deganwy Avenue 7|LL30 2YB||1q1|1ac|o
+Central Hotel|h|||Mostyn Crescent 11-12|LL30 1AR||1pw|1dg|o
+Chatsworth House Hotel|h|||Gloddaeth Crescent|LL30 2XS||1q4|1cb|o
+Chelsea Hotel|h|||Church Walks 67|LL30 2HG||1r7|19z|o
+Chilterns|mh|||Deganwy Avenue 19|LL30 2YB||1q4|1a8|o
+Christleton House|mh|||Llewelyn Avenue 15|LL30 2ER||1qu|1a4|o
+Cleave Court Guest House|mh|||St Seiriol's Road 1|LL30 2YY||1p4|1ah|o
+Cliffbury Guest House|mh|||St David's Road 34|LL30 2UH||1p4|1aj|o
+Clifton Villa Guest House|mh|||Chapel Street 28|LL30 2SY||1qa|1an|o
+Clontarf Hotel|h|||Great Ormes Road 2|LL30 2AR||1pm|16z|o
+Cornerways House|mh|||St David's Place 1|LL30 2UG||1p8|1ap|o
+County Hotel|h|||East Parade|LL30 1BD||1pn|1gc|o
+Craig-Ard Hotel|h|||Arvon Avenue 3|LL30 2DY||1qj|1a2|o
+Craiglands House|mh|||Carmen Sylva Road 7|LL30 1LZ||1ph|1h5|o
+Crickleigh House|mh|||Lloyd Street 39|LL30 2YG||1pq|1ab|o
+Daishs Somerset Hotel|h|||St Georges Crescent|LL30 2LF||1qc|1bv|o
+Dunoon Hotel|h|||Gloddaeth Street|LL30 2DW||1qe|19y|o
+Elm Tree Hotel|h|||North Parade 24|LL30 2LP||1rb|1ay|o
+Elsinore Hotel|h|||St Georges Crescent|LL30 2LF||1qf|1bq|o
+Empire Hotel|h|||Church Walks 73|LL30 2HE||1r8|1ab|o
+Epperstone Hotel|h|||Abbey Road 15|LL30 2EE||1qb|19b|o
+Escape Boutique B&B|mh|||Church Walks 48|LL30 2HL||1qn|18v|o
+Esplanade|h|||Glan y Mor Parade|LL30 2LL||1ql|1bc|o
+Evans Hotel|h|||Charlton Street|LL30 2AA||1pi|1cf|o
+Fairhaven Hotel|h|||Craig Y Don Parade 3|LL30 1BG||1pn|1go|o
+Fenton's Llandudno Bay Hotel|h|||East Parade|LL30 1BE||1pn|1g4|o
+Flockton Villa|mh|||Gloddaeth Street 25|LL30 2DF||1q4|19o|o
+Four Oaks Hotel|h|||Penrhyn Crescent|LL30 1AY||1pr|1ea|o
+Four Saints Brig y Don Hotel|h|||Gloddaeth Crescent|LL30 2XS||1q1|1cp|o
+Glan Y Mor Hotel|h|||Craig Y Don Parade 2|LL30 1BG||1pn|1gn|o
+Glascoed Guest House|mh|||Chapel Street 5|LL30 2SY||1q6|1al|o
+Glenthorne Hotel|h|||York Road 2|LL30 2EF||1qb|19h|o
+Grafton B & B|mh|||Craig Y Don Parade 13|LL30 1BG||1pn|1h1|o
+Granby House|mh|||Deganwy Avenue 9|LL30 2YB||1q2|1ab|o
+Grand Hotel|h|||North Parade|LL30 2LR||1rf|1bh|o
+Hafan y Môr Guest House|mh|||Chapel Street 8|LL30 2SY||1q8|1aj|o
+Harringtons at Fourteen|mh|||Chapel Street 14|LL30 2SY||1qa|1af|o
+Hatfield House Hotel|mh|||Saint David's Road 12|LL30 2UL||1pf|1a3|o
+Haversham House|h|||Arvon Avenue 15|LL30 2DY||1qo|19x|o
+Headlands Hotel|h|||Hill Terrace 10|LL30 2LS||1rj|1b2|o
+Hen Dy|mh|||North Parade 10|LL30 2LP||1qx|1at|o
+Hendre House|mh||||||1r4|1ag|o
+Holcombe House|mh|||Abbey Road 4|LL30 2EA||1qt|19r|o
+Hydro Hotel|h|||Nevill Crescent|LL30 1AS||1ps|1e0|o
+Imperial Hotel|h|||Vaughan Street|LL30 1AP||1q0|1cv|o
+Iris Hotel|h|||Gloddaeth Crescent|LL30 2XT||1q1|1cs|o
+Karden House|h|||Charlton Street 16|LL30 2AA||1pl|1c4|o
+Kenmore Guest House|mh|||Trinity Avenue 28|LL30 2SJ||1p4|1as|o
+Kensington Hotel|h|||Nevill Crescent 6-8|LL30 1AT||1pu|1dt|o
+Lakelands Guest House|mh|||Lloyd Street 36|LL30 2YG||1pv|1a9|o
+Lansdowne Hotel|h|||Abbey Road 13|LL30 2EE||1qe|19f|o
+Lauriston Court Hotel|h|||North Parade 11-13|LL30 2LP||1qy|1at|o
+Links Hotel|h|||Conway Road 73|LL30 1PN||1oa|1ea|o
+Llandudno Hostel, Llys Madoc|ah|||Charlton Street 14|LL30 2AA||1pl|1c5|o
+Loretto Centre|ah|||Abbey Road|LL30 2EL||1pv|17h|o
+Lymehurst Bed and Breakfast|mh|||St Andrew's Place 5|LL30 2YR||1po|19j|o
+Lynton House|mh|||Church Walks 79-80|LL30 2HD||1r8|1am|o
+Marine Hotel|h|||Mostyn Crescent|LL30 1AN||1pz|1d3|o
+Marlborough Hotel|h|||South Parade|LL30 2LN||1qr|1b1|o
+Mayfair Guest House|mh|||Deganwy Avenue 11|LL30 2YB||1q2|1ab|o
+Merrion Hotel|h|3||Glan y Mor Parade|LL30 2LN||1qp|1b7|o
+Merrydale Guest House|mh|||Chapel Street 6|LL30 2SY||1q7|1ak|o
+Messina Hotel|h||||||1rg|1b0|o
+Milverton Hotel|h|||North Parade 3|LL30 2LP||1qs|1as|o
+Min-y-don Hotel|h|||North Parade 20|LL30 2LP||1r6|1at|o
+Montclare Hotel|h|||North Parade 4|LL30 2LP||1qt|1at|o
+Moorfield Hotel|mh|||Chapel Street 15|LL30 2SY||1qb|1ae|o
+Morlea Guest House|mh|||Deganwy Avenue 13|LL30 2YB||1q3|1aa|o
+Moss Bank Guest House|mh|||Victoria Avenue|LL30 1DQ||1ph|1gq|o
+Mostyn House|mh|||Church Walks 75|LL30 2HD||1r8|1ai|o
+New Loretta Hotel|h|||Deganwy Avenue|LL30 2YB||1q2|1a1|o
+No 6 Church Walks|mh|||Church Walks 6|LL30 2HD||1r5|1aj|o
+No. 9|mh|||Chapel Street 9|LL30 2SY||1q8|1ai|o
+Oak Alyn|mh|||Deganwy Avenue 2|LL30 2YB||1pw|1ab|o
+Orme Lodge|mh||||||1r1|1au|o
+Osborne House|h|||North Parade 17|LL30 2LP||1r3|1as|o
+Pebble House|h|||Craig Y Don Parade 7|LL30 1BG||1pn|1gt|o
+Plas Gorwelion|mh|||West Parade|LL30 2BB||1pb|17a|o
+Plas Llwyd|mh|||Lloyd Street 36|LL30 2YG||1pr|1ac|o
+Premier Inn Llandudno North|h||||||1pw|1ng|o
+Premier Inn Llandudno Town Centre|h|||Vaughan Street|LL30 1AG||1pn|1cx|o
+Promenad|h|||Mostyn Crescent 9|LL30 1AR||1px|1dd|o
+Rambler Guest House|mh|||Deganwy Avenue 15|LL30 2YB||1q3|1a9|o
+Risboro Hotel|h|||Clement Avenue|LL30 2ED||1qg|19t|o
+Riviera Guest House|mh|||Arvon Avenue 13|LL30 2DY||1qn|19y|o
+Roomours Hotel|h|||Church Walks 36|LL30 2HN||1q9|18o|o
+Rosaire Private Hotel|mh|||Saint Seiriols Road 2|LL30 2YY||1p6|1ad|o
+Rose Tor Hotel|h|||Upper Mostyn Street 120--124|LL30 2SW||1r1|1ab|o
+Seaclyffe Hotel|h|||Church Walks 11-12|LL30 2HG||1r3|1a2|o
+Sefton Court|mh|||Church Walks 49|LL30 2HL||1qp|18x|o
+Senarth Guest House|mh|||Deganwy Avenue 8|LL30 2YB||1pz|1a6|o
+Shelbourne Hotel|h|||Mostyn Crescent 13|LL30 1AR||1pw|1di|o
+Sherwood Hotel|h|||Craig Y Don Parade 4|LL30 1BG||1pn|1gp|o
+Shore to Shore|mh|||Deganwy Avenue 25|LL30 2YB||1q6|1a7|o
+Southbourne Guest House|mh|||Saint David's Road 6|LL30 2UL||1ph|1a0|o
+St George's Hotel|h|4||The Promenade|LL30 2LG||1qf|1bl|o
+St Kilda Hotel|h|||Gloddaeth Crescent|LL30 2XS||1q3|1ch|o
+St Tudno|h|||North Parade 14|LL30 2LP||1r0|1as|o
+St. Davids Hotel|mh|||Chapel Street 11|LL30 2SY||1q9|1ah|o
+Stella Guest House|mh|||Church Walks 64|LL30 2HG||1r6|19s|o
+Stoneleigh Guest House|mh|||Saint David's Road 10|LL30 2UL||1pf|1a2|o
+Sunnybank Guest House|mh|||Deganwy Avenue 23|LL30 2YB||1q5|1a7|o
+Sunnycroft Hotel|h|||Claremont Road 2|LL30 2UF||1pf|1ac|o
+Swn Y Mor Hotel|h|||Nevill Crescent 5|LL30 1AT||1pu|1dq|o
+The Baytree Hotel|h|||North Parade 6-9|LL30 2LP||1qv|1au|o
+The Branstone|mh|||Llewelyn Avenue|LL30 2ER||1qu|1a5|o
+The Carmen|mh|||Carmen Sylva Road 4a|LL30 1LZ||1pf|1hb|o
+The Clovelly|h|||South Parade 13|LL30 2LN||1qp|1ay|o
+The Cumberland|h|||North Parade|LL30 2LP||1qt|1at|o
+The Del-Mar|mh|||Deganwy Avenue 12|LL30 2YB||1q0|1a4|o
+The Hilary Guest House|mh|||Saint David's Road 32|LL30 2UL||1p7|1ae|o
+The Kendrick|h|||Craig Y Don Parade 13|LL30 1BG||1pn|1h0|o
+The Lighthouse|mh|||Marine Drive|LL30 2XD||1vb|10g|o
+The Llandudno Hotel|h|||Church Walks 10|LL30 2HG||1r4|1a4|o
+The Manor Hotel|h|||Craig Y Don Parade 1|LL30 1BG||1pn|1gl|o
+The New Alexandra Hotel|h|||Clonmel Street 11|LL30 2LE||1q0|1c4|o
+The Oasis Hotel|h|||Nevill Crescent 4|LL30 1AT||1pu|1dp|o
+The Queens Hotel|h|||St Georges Crescent|LL30 2LE||1q7|1c2|o
+The Stratford House|h|||Craig Y Don Parade 8|LL30 1BG||1pn|1gu|o
+The View|h|||North Parade 26|LL30 2LP||1rd|1b2|o
+The Wildings Hotel|h|3||North Parade 14|LL30 2LP||1r0|1au|o
+The Wilton|h|||South Parade 14|LL30 2LN||1qp|1ax|o
+Tilstone Guest House|mh|||Carmen Sylva Road 15|LL30 1EQ||1pa|1h7|o
+Travelodge The Clarence Hotel|h|||Gloddaeth Street 16|LL30 2DP||1qk|1ab|o
+Trevlyn|mh||||||1pa|1ba|o
+Trevone|h|||St Georges Crescent|LL30 2LF||1qd|1bq|o
+Trinity Lodge|mh||||||1pd|1bj|o
+Ty Carthen Bed & Breakfast|mh|||Abbey Road 12|LL30 2EA||1qq|19n|o
+Tynedale Hotel|h|||Gloddaeth Crescent|LL30 2XS||1q1|1cl|o
+Vine House|mh|||Church Walks 23|LL30 2HG||1r1|19p|o
+Warwick House|h|||Church Walks 54|LL30 2HL||1qy|19a|o
+Wedgewood Hotel|mh|||Deganwy Avenue 6|LL30 2YB||1py|1a7|o
+Westbourne Guest House|mh|||Arvon Avenue 8|LL30 2DY||1qm|1a6|o
+White Court|h|||North Parade 2|LL30 2LP||1qr|1ar|o
+White Heather Hotel|h|||St George's Place|LL30 2NR||1qg|1bb|o
+White House Hotel|h|||St Georges Crescent|LL30 2LF||1qa|1bz|o
+Whitefriars Hotel|h|||Abbey Road 10|LL30 2EA||1qr|19o|o
+Winchmore Hotel|h|||Mostyn Crescent 7-8|LL30 1AR||1px|1db|o
+Belle Vue House|ap|||North Parade 23|LL30 2LP||1rb|1ax|mo
+Chalet (nom non renseigné)|ch|||Lloyd Street 38|LL30 2YG||1pu|1a8|mo
+Cornerhouse Holiday Apartments|ap||||||1qo|1aj|mo
+Mulberry House|ap|||Arvon Avenue 14|LL30 2DY||1qo|1a3|mo
+Newlyn|ap|||Church Walks 76|LL30 2HD||1r8|1aj|mo
+Shamrock|ap|||Deganwy Avenue 5|||1q1|1ad|mo
+Welsh Cosy Apartments|ap||||||1qo|1a4|mo

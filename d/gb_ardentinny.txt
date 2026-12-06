@@ -1,0 +1,10 @@
+@gb_ardentinny|55.9|-5.2|gb|Ardentinny
+Anchor Inn|h|||Main Road|G84 0AH||1dj|2vd|o
+Culzean House|h|4|||PA23 8TT||181|24a|o
+Loch Eck Country Lodges|mh||||||12a|1of|o
+The Ardentinny|h||||||146|292|o
+The Coylet Inn|h||||||16t|1o3|o
+The Heron|h||||||14f|28q|o
+Whistlefield Hotel|h||||||1ih|1ns|o
+Chalet (nom non renseigné)|ch||||||1i0|1ng|mo
+Corrie Massan|ch||||||14m|14v|mo

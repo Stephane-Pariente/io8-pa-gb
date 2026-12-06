@@ -1,0 +1,13 @@
+@gb_wick|58.2|-3.3|gb|Wick
+Belhaven Bed & Breakfast|mh||2|Port Dunbar|KW1 4JJ||1vl|1po|o
+Ackergil Tower|h||||||24i|1ge|o
+Bayview Bed & Breakfast|mh|||Port Dunbar 14|KW1 4JJ||1vj|1pk|o
+Caithness Inn|h|||High Street 101|||1ve|1ma|o
+Mackays Hotel|h|||Ebenezer Place 1|KW1 5ED||1uy|1l9|o
+Nethercliffe Hotel|h|||Louisburgh Street|KW1 4NS||1vq|1lo|o
+Norseman Hotel|h|||Riverside|KW1 4NL||1vi|1l6|o
+Old School House (Airbnb)|mh||||||1fg|1be|o
+Queens Hotel|h|||Francis Street 16|KW1 5PZ||1u6|1l4|o
+Seaview Bed & Breakfast|mh|||Scalesburn 14|||1vg|1om|o
+Chalet (nom non renseigné)|ch||||||2ka|1fw|mo
+Hôtel (nom non renseigné)|h||||||1uw|1lb|mo

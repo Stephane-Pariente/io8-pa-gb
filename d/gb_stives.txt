@@ -1,0 +1,44 @@
+@gb_stives|50.0|-5.7|gb|St Ives
+Dolphin Hotel|h|3|67|London Road|PE27 5EP||hx6|17e5|o
+Pike and Eel Hotel|h||8|Overcote Lane|PE27 4TW||hxc|17xq|o
+Oystercatcher Bed & Breakfast|mh||4|St Ives Road|TR26 2SF||1hs|1t6|o
+Over Bed & Breakfast|mh||2||||hvg|1842|o
+Beachside Guest House|mh||||||1nt|1ow|o
+Bramble Corner|mh||||||i52|1821|o
+Carbis Bay Hotel|h||||TR26 2NP||1j3|1sv|o
+Cohort Hostel|ah||||||1mp|1og|o
+Downlong Cottage B&B|mh||||||1ny|1q1|o
+Golden Lion Hotel|h|||Market Hill|PE27 5AL||hxb|17ez|o
+HF Holidays Chy Morvah|h|||Bishops Road|TR26 2DB||1m3|1oy|o
+Harbour View House|h|||8|TR26 2BH||1mn|1pd|o
+Howards Hotel|h||||||1hx|1so|o
+Lanyons House|h||||||1m7|1ot|o
+Lordryans|mh|||Ventnor Terrace 2|||1n1|1nf|o
+Ocean Hights B&B|mh||||||1hw|1sq|o
+Olivers Lodge Hotel & Restaurant|h||||||hy2|17gg|o
+Palma Guest House|mh||||||1na|1oq|o
+Pedn Olva|h||||||1mk|1pu|o
+Penlee Bed and Breakfast|mh||||||1ho|1tk|o
+Plen an Dinas|h||||||1kp|1pb|o
+Poldhu Guest House|mh||||||1no|1p2|o
+Riverview Hotel|h||||||i5y|188p|o
+Slepe Hall Hotel|h||||||hyx|17e3|o
+St Ives Bay Hotel|h|||The Terrace|TR26 2BP||1m2|1ph|o
+St Ives Harbour Hotel|h|||The Terrace|TR26 2BN||1lq|1pm|o
+The Anchorage B&B|mh||||||1np|1p2|o
+The Atlantic|h|||St Ives Road|TR26 2SB||1hv|1ss|o
+The Cobbles|mh||||||1nz|1p9|o
+The Countryman|h||||TR26 3JQ||1fj|1mg|o
+The Garrack Hotel|h|3|||TR26 3AA||1n8|1lg|o
+The Grey Mullet B&B|mh||||||1np|1p4|o
+The Mustard Tree|mh||||||1hy|1t2|o
+The Old Ferry Boat|h|||Holywell Front|PE27 4TG||hvq|17qi|o
+The Old Vicarage|h|||Parc-an-Creet|TR26 2ES||1lw|1kw|o
+The Western Hotel|h|||Gabriel Street|TR26 2LU||1mn|1on|o
+Tregenna Castle Hotel|h||||TR26 2DE||1ku|1pk|o
+Tregeraint House|mh||||TR26 3DB||1ff|zh|o
+Treloyhan Manor|h|||Trelyon Avenue|TR26 2AL||1kp|1r9|o
+Woodland Cottages|h||||||1kt|1p5|o
+Boskednan Farm|ap|||Newmill|TR20 8XX||17e|wj|mo
+Hôtel (nom non renseigné)|h||||||1ks|1pf|mo
+Morwenstow Apartments|ap||||||1lc|1r0|mo

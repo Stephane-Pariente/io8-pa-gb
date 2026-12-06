@@ -1,0 +1,30 @@
+@gb_lymington|50.6|-1.8|gb|Lymington
+South Lawn Hotel|h||26|Lymington Road|SO41 0RF||11i|1mc|o
+Albertine B&B|mh|||Waterford Lane 47a|SO41 3PT||16m|21g|o
+Amberwood B&B|mh|||Milford Road 91|SO41 8DN||152|1uy|o
+Auplands|mh|||Southampton Road 22|SO41 9GG||182|1xp|o
+Bashley House B&B|mh||||||1el|12z|o
+Britannia House|mh|||Station Street|SO41 3BA||18m|20u|o
+Burleigh B&B|mh|||Sway Road|SO41 6FR||1c3|1cn|o
+Danewood Bed & Breakfast|mh||||||1bq|18y|o
+Durlston House|mh|||Gosport Street|SO41 9EG||194|206|o
+Gablehurst B&B|mh||||||155|1v2|o
+Haven Hurst House B&B|mh||||||14z|1u7|o
+Hunters Croft|mh||||||1c5|1dm|o
+Leyland Country House|mh||||||1a4|20t|o
+Macdonald Elmers Court Hotel & Resort|h|4||South Baddesley Road|SO41 5ZB||17v|24f|o
+Meadows Cottage B&B|mh||||||1dx|1ii|o
+Passford Farm Traditional Bed and Breakfast|mh||||||1by|1wp|o
+Premier Inn Hordle|h||||||18u|1dq|o
+Rudders of Lymington|mh|||Milford Road 62|SO41 8DU||15b|1uy|o
+Stanwell House Hotel|h|||High Street 14,15|SO41 9AA||182|20h|o
+The Bay Trees|h||||||ys|1m0|o
+The Beach House|h|||Park Lane|SO41 0PT||yd|1kg|o
+The Old Hardware Store|mh||||||1fm|1h1|o
+The Rowans B&B|mh|||Southampton Road 76|SO41 9GZ||19i|1x8|o
+The Sway Manor|h||||||1f2|1hd|o
+Bench Cottage|ch|||Lodge Road|SO41 8HH||17n|1ti|mo
+Garden Bench|ch|||Lodge Road|SO41 8HH||17k|1tl|mo
+Little Bench|ch|||Lodge Road|SO41 8HH||17m|1th|mo
+Our Bench - New Forest Accessible Accommodation|ch|||Lodge Road|SO41 8HH||17l|1tj|mo
+Shorefield Country Park|ch||||||114|1fn|mo

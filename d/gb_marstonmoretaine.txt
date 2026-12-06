@@ -1,0 +1,5 @@
+@gb_marstonmoretaine|51.9|-0.7|gb|Marston Moretaine
+Moreteyne Manor|h||||||18r|14w|o
+Travelodge|h|||Beancroft Road|MK43 0QP||19v|14d|o
+Twin Lodge Bed & Breakfast|mh|||Lower Shelton Road 177|MK43 0LP||1cx|15y|o
+Willowmead B & B|mh|||Beancroft Road 48|MK43 0PZ||19u|153|o

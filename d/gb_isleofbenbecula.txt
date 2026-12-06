@@ -1,0 +1,10 @@
+@gb_isleofbenbecula|57.3|-7.5|gb|Isle of Benbecula
+Borve Guest House|mh|4|4|5a|HS7 5PP||zv|xm|o
+Ostail Bhaile nan Cailleach|ah|5|4||HS7 5LU||17d|sl|o
+Ceann Na Pairc|mh||||HS7 5LU||17e|tx|o
+Dark Island Hotel|h||||HS7 5PJ||yh|12b|o
+Hebrides House|mh||||||yg|199|o
+Hestimul Bed and Breakfast|mh|||21|HS7 5PJ||y9|14f|o
+Orcardia Bed and Breakfast|mh|||23|HS7 5PJ||y1|15s|o
+The Isle of Benbecula House Hotel|h||||HS7 5PG||vn|19l|o
+Lionacleit Self Catering|ap||||||y6|19g|mo

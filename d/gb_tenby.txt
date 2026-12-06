@@ -1,0 +1,52 @@
+@gb_tenby|51.5|-4.9|gb|Tenby
+Begelly Arms Inn|h||7|New Road|SA68 0YF||1s3|1ch|o
+Ashby House|mh|||Victoria Street 24|SA70 7DY||1b1|1ix|o
+Atlantic Hotel|h|||Esplanade|SA70 7DU||1ay|1jf|o
+Beachcomber B&B|mh|||Deer Park Greenhill Road 12|SA70 7LE||1c7|1ih|o
+Billycan|h|||Lower Frog Street|SA70 7HS||1bi|1jm|o
+Clarence House Hotel|h|||The Esplanade|SA70 7DU||1b0|1jj|o
+Cliffe Norton Hotel|h||||||1cc|1iw|o
+Coach Guest House|mh|||Deer Park Greenhill Road 11|SA70 7LE||1c6|1ii|o
+Giltar Hotel|h|||Esplanade 9|SA70 7DU||1ax|1j9|o
+Glenthorne Guest House|mh|||Deer Park Greenhill Road 9|SA70 7LE||1c6|1ik|o
+Gumfreston Guest House|h||||||1b9|1iu|o
+Harbourlight Guest House|mh|3||High Street 2|SA69 9EJ||1mx|1ji|o
+Heywood Spa Hotel|h|||Heywood Lane|SA70 8DA||1ck|1ea|o
+Lindholme Guest House|mh||||||1b0|1iy|o
+Marlborough Guest House|h||||||1b7|1iv|o
+Mellieha Guest House|mh||||||1sq|1t6|o
+New Overlander Inn|mh||||SA70 7PS||180|1d7|o
+No. 1 The Esplanade|mh||||||1b5|1jq|o
+OYO Timothy's|h||||||1bi|1ja|o
+Park Hotel|h|||North Cliffe|SA70 8AT||1dv|1j3|o
+Penally Abbey Hotel|h||||SA70 7PX||18n|1d2|o
+Penally Manor House Hotel|h||||||18q|1cq|o
+Premier Inn|h||||||1c5|1j1|o
+Sandy Hill Guesthouse|mh||||||1jm|1g1|o
+Sea Breezes|mh||||||1cf|1it|o
+Sleepy Puffin Guest House|mh|||Deer Park Greenhill Road 14|SA70 7LE||1c7|1if|o
+Southcliffe Guest House|mh||||||1b5|1iy|o
+St Brides Spa Hotel|h|||St Bride's Hill|SA69 9NH||1m0|1k3|o
+St. Oswald's Guest House|mh|||Picton Terrace|SA70 7DR||1b1|1j8|o
+Strathmore Hotel|h|||Victoria Street 23|SA70 7DY||1b2|1ix|o
+Sunnybank Guest House|mh|||Harding Street|SA70 7LL||1c2|1i1|o
+Taormina Guest House|mh|||Victoria Street 31|SA70 7DY||1b4|1iz|o
+Tenby House Hotel|h|||Tudor Square|SA70 7AJ||1bl|1k1|o
+The Belgrave Hotel|h|||The Esplanade|SA70 7DU||1ax|1j5|o
+The Croyland Bed & Breakfast|mh|||Deer Park Greenhill Road 10|SA70 7LE||1c6|1ij|o
+The Farnham Hotel|h||||||1b7|1iu|o
+The Gower Hotel|h|||Milford Street|SA69 9EL||1mp|1jb|o
+The Hildebrand|mh|||Victoria Street 29|SA70 7DY||1b5|1iy|o
+The Imperial|h||||||1b7|1js|o
+The Panorama Hotel|h||||||1b2|1jm|o
+The Royal Lion Hotel|h|||High Street 1-2|SA70 7EX||1c3|1j6|o
+The Townhouse|mh|||Victoria Street 26|SA70 7DY||1b0|1iy|o
+Appartement touristique (nom non renseigné)|ap||||||1bf|1hv|mo
+Carnock Apartments|ap||||||1b2|1jl|mo
+Chalet (nom non renseigné)|ch||||||1h8|14e|mo
+Chestnuts Apartments|ap||||||1b3|1jh|mo
+Clam Cottage|ap||||||1sp|1sw|mo
+Glentworth Holiday Apartments|ap|||South Cliff Street|||1b9|1j3|mo
+Lockinbar Holiday Apartments|ap||||||1b8|1j2|mo
+Myrtle Park|ch||||||1on|159|mo
+The Coach House|ap||||||1cn|1h8|mo

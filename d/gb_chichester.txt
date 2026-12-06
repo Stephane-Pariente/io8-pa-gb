@@ -1,0 +1,33 @@
+@gb_chichester|50.6|-1.0|gb|Chichester
+Moonlight Cottage|mh||4||GU29 0HN||2p8|1wx|o
+The Witterings Two Bedroom Studio Bed and Breakfast|mh||2|Stockbridge Road 96|PO19 8QP||1qm|1n3|o
+Chilgrove Farm|mh|||Old West Dean Road|PO18 9HU||2hp|1g2|o
+Crouchers Hotel|h|||Birdham Road|PO20 7EH||1ml|1iq|o
+East Walls Hotel|h|||East Row 3|PO19 1PD||1u0|1qh|o
+Finisterre|mh|||Albert Road 9|PO19 3JE||1tv|1ig|o
+Horse & Groom|mh||||PO18 9AX||216|19n|o
+Hunters Lodge|mh|||Midhurst Road|PO18 0DA||23z|1ms|o
+LA B And B|mh|||Fishbourne Road East 9|PO19 3HS||1tg|1jx|o
+Millstream Hotel|h|||Bosham Lane|PO18 8HL||1sb|13j|o
+Oving Lodge|mh|||Church Lane|PO20 2DG||1ty|25j|o
+Premier Inn|h|||Terminus Road|PO19 8EL||1rj|1ni|o
+Riggers Cottage|mh||||||1rt|14j|o
+Saddlers B And B|mh|||Common Road|PO18 9LG||231|12u|o
+South Street Apartments|mh|||South Street 5-6|PO19 1EH||1tm|1p9|o
+The Beach House|mh|||Rookwood Road 77|PO20 8LT||1en|tz|o
+The Brufords|mh|||The Street 66|PO18 0EE||206|27p|o
+The Coastyard|mh|||Chichester Road|PO20 0LX||127|1n1|o
+The Cottage|mh|||Westhampnett Road 22B|PO19 7HW||1v8|1uf|o
+The Goodwood Hotel|h|4|||PO18 0QB||22c|21z|o
+The Old School Bed And Breakfast|mh|||Stane Street|PO18 0NX||1x4|1yc|o
+The Old Store Guest House|mh||||PO18 0QL||21n|27y|o
+The Ship Hotel|h|||North Street 57|PO19 1NH||1ui|1pm|o
+The Vestry Hotel|h||||||1sx|1p3|o
+Travelodge|h|||Chapel Street 34|PO19 1DL||1tw|1p1|o
+Willow House Bed And Breakfast|mh|||Piggery Hall Lane|PO20 8PZ||1ff|119|o
+Woodstock House Hotel|h||||||2e4|20s|o
+Chichester Lake Lodge|ap|||Vinnetrow Rd|PO20 1QH||1qa|1um|mo
+High Tide|ap||||||182|14h|mo
+Paul’s Apartment|ap|||South Pallant 14|PO19 1SU||1t4|1pj|mo
+Summersdale Snug|ap|||Plainwood Close 58|||1z7|1nu|mo
+The Clock House|ch|||St. Martin's Square|PO19 1NT||1u4|1ps|mo

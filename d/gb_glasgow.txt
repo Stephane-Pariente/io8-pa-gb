@@ -1,0 +1,158 @@
+@gb_glasgow|55.6|-4.8|gb|Glasgow
+The Social Hub Glasgow|h||494|Candleriggs Square 15|G1 1TQ||1zm|49e|o
+Leonardo Hotel Glasgow|h||321|Jamaica Street 80|G1 4QG||1zc|46m|o
+Hilton Glasgow|h|4|319|William Street 1|G3 8HT||20m|43l|o
+DoubleTree by Hilton Hotel Glasgow Central|h|4|300|Cambridge Street 36|G2 3HN||21w|46a|o
+Moxy Glasgow SEC|h||230|Finnieston Street 130|G3 8HB||205|3zz|o
+Courtyard by Marriott Glasgow SEC|h||216|Stobcross Road 16|G3 8GS||204|3zn|o
+Sandman Signature Glasgow Hotel|h||179|West George Street 375|G2 4LW||215|443|o
+Hilton Garden Inn Glasgow City Centre|h|4|164|Finnieston Street 1|G3 8HN||1zo|3zn|o
+DoubleTree by Hilton Glasgow Westerwood Spa & Golf Resort|h|4|148|St Andrews Drive 1|G68 0EW||2u9|6bt|o
+Argyle Glasgow Hotel|h||141|Washington Street 27|G3 8AZ||1zw|43s|o
+ibis Styles Glasgow Centre West|h||137|Waterloo Street 116|G2 7DN||20i|44r|o
+Ibis Styles Glasgow Centre George Square|h|3|101|Miller Street 74|G1 1DT||202|48l|o
+Hampton by Hilton Glasgow Central|h|3|88|West Campbell Street 140|G2 4TZ||21d|45x|o
+Native Glasgow|h||64|St Vincent Place 14|G1 2EU||20j|484|o
+Rennie Mackintosh Station Hotel|h||41|Union Street 59|G1 3RB||202|46t|o
+15Glasgow Boutique B&B|mh|||Woodside Place 15|G3 7QL||225|41y|o
+1883 Guesthouse|mh||||||1v4|42n|o
+ABode Glasgow|h|||Bath Street 129|G2 2SZ||21c|461|o
+AC Hotel|h|||George Street 266|||20n|49g|o
+Acorn Hotel|h|||Elderslie Street 140|G3 7AW||224|41i|o
+Alba Lodge Guest House|mh||||||223|446|o
+Alexander Thomson Hotel|h|||Argyle Street 320|G2 8LY||1zx|45k|o
+Ambassador Hotel|h|||Kelvin Drive 7|G20 8QG||25u|3ys|o
+Aparthotel Adagio Glasgow Central|h|||Dixon Street 5|G1 4AL||1z7|473|o
+Apex City of Glasgow|h|||Bath Street 110|G2 2EN||21e|46f|o
+Argyle Western Hotel|h|||Buckingham Terrace 6|G12 8EB||24z|3yo|o
+Argyll Hotel|h|||Sauchiehall Street 973|G3 7TQ||21w|3yn|o
+Artto Hotel|h|||Hope Street 37-39|G2 6AE||202|466|o
+Auchinlea B&B|mh||||||1yo|5li|o
+Belhaven Hotel|h|||Belhaven Terrace 15|G12 0TG||25t|3vm|o
+Ben Lomond Bunkhouse|ah||||||4b8|18b|o
+Ben Lomond Cottage|mh||||||4bg|183|o
+Best Foot Forward|mh|||Dougalston Gardens South 1|G62 6HS||2m2|3s4|o
+Best Western|h|||Sauchiehall Street 927-931|G3 7TQ||21t|3yx|o
+Best Western Eglinton Arms|h|||Gilmour Street 59|G76 0LG||12z|429|o
+Boclair House Hotel|h|||Milngavie Road 100|G61 2TQ||2ge|3p2|o
+Bothwell Bridge Hotel|h|||Main Street 89|G71 8EU||1kl|5mo|o
+Britannia Inn|h|||Elmbank Gardens 10|||21l|439|o
+Burnside Hotel|h|||East Kilbride Road|G73 5EA||1o2|4n8|o
+Busby Hotel|h|||Field Road 1|G76 8RX||1e8|44i|o
+Carlton George|h|4||West George Street 46|G2 1BP||20t|47y|o
+Cathedral House Hotel|h|||Cathedral Square 28-32|G4 0XA||20r|4cy|o
+Charing Cross Guest House|mh|||Renfrew Street 310|G3 6UW||227|43c|o
+Chez Nous|mh|||Hillhead Street 31|G12 8PX||24c|3yg|o
+CitizenM Hotel|h|||Renfrew Street 60|G2 3BW||21r|46y|o
+Claremont House|mh|||Broompark Circus 2|G31 2JF||20w|4g3|o
+Clayton Hotel|h|||Clyde Street 266|G1 4JH||1z7|472|o
+Clyde Hostel|ah|||Berkeley Street 65|G3 7DX||21n|41v|o
+Coille Mhor Cottage|mh||||||46e|1cv|o
+Crowne Plaza Hotel|h|||Congress Road 1|G3 8QT||206|3xq|o
+Crutherland House Hotel|h|||Strathaven Road|G75 0QJ||12t|51k|o
+Culcreuch Castle Hotel|h||||||3ka|4i1|o
+Dakota|h|||West Regent Street 179|G2 4DP||21b|44n|o
+Devoncove Hotel|h|||Sauchiehall Street 931|G3 7TQ||21u|3yu|o
+Fraser Suites|h|||Albion Street 19|G1 1LH||1zh|4a5|o
+Fullarton Park Hotel|h||||||1vd|4w9|o
+Garfield House Hotel|h|||Cumbernauld Road|G33 6HW||2a1|54b|o
+Glasgow House|h|||Bank Street 3|G12 8JQ||24g|3zs|o
+Glasgow Marriott Hotel|h|4||Argyle Street 500|G3 8RR||209|43l|o
+Glasgow Urban Hotel|h|||Paisley Road West 485|G51 1RG||1xh|3tu|o
+Glasgow Youth Hostel|ah|||Park Terrace 7/8|G3 6BY||22p|406|o
+Glazert Country House Hotel|h|||Milton Road 25|G66 7DJ||2us|4nn|o
+Grasshopper Hotel|h|||Union Street 87|G1 3TA||207|46t|o
+Holiday Inn|h||||||1br|4f9|o
+Holiday Inn Express|h|||Stockwell Street 122|G1 4LW||1yt|48n|o
+Holiday Inn Express|h|||West Nile Street 165|G1 2RL||21s|47n|o
+Hot Tub Hostel|ah|||Berkeley Street 62|||21o|41y|o
+Hotel Albion|h|||North Woodside Road 405|G20 6NN||24e|416|o
+Hotel Indigo|h|||Waterloo Street 75|G2 7BW||20d|454|o
+Ibis Budget|h|||Springfield Quay 2A|G5 8NP||1yk|41m|o
+Ibis Glasgow City Centre|h|||West Regent Street 220|||21f|44b|o
+Ivory Hotel|h|||Camphill Avenue 2–4|G41 3AY||1ri|426|o
+Kelvin Hotel|mh|||Buckingham Terrace 15|G12 8EB||252|3yd|o
+Kelvingrove Hotel|h|||Sauchiehall Street 944|G3 7TH||21x|3yu|o
+Kimpton Blythswood Square Hotel|h|5||Blythswood Square 11|G2 4AD||216|45h|o
+Kincaid House Hotel|h||||||2rh|4wm|o
+Leonardo Inn Hotel Glasgow West End|h|||Shelley Road 4|G12 0ZD||271|3rr|o
+Lorne Hotel|h|||Sauchiehall Street 923|G3 7TQ||21r|3z2|o
+Maldron Hotel Glasgow City|h|4||Renfrew Street 50|G2 3BW||21r|477|o
+Malmaison|h|||West George Street 278|G2 4LL||217|44o|o
+McLays Guest House|mh|||Renfrew Street 272|G3 6TT||225|43o|o
+Merchant City Inn|h|||Virginia Street 52|G1 1TY||1zv|48v|o
+Mercure Hotel|h|||Ingram Street 197|G1 1DQ||207|48s|o
+Millennium Hotel Glasgow|h|||George Square 40|G2 1DS||20q|48m|o
+Motel One Glasgow|h|||Oswald Street 78-82|G1 4PL||1zq|466|o
+Moxy Glasgow Merchant City|h|||High Street 210|G4 0QW||206|4bs|o
+Newton Hotel|h|||Bath Street 248|G2 4JW||21n|44b|o
+Novotel|h|||Pitt Street 181|G2 4DT||21g|44j|o
+Number 10 Hotel|h||||||1s4|46j|o
+One Devonshire Gardens|h|||5|G12 0UX||26g|3to|o
+Onslow Bed & Breakfast|mh|3||Onslow Drive 2|G31 2LX||20n|4gq|o
+Orchard Park Hotel|h|||Park Road 2|G46 7PH||1k6|3w4|o
+Park Inn|h|||West George Street 141|G2 2JJ||20u|46v|o
+Pipers Tryst Hotel|h|||McPhater Street 30|G4 0HW||227|471|o
+Point A|h|||Bath Street 80|G2 2EN||21c|46u|o
+Premier Inn|h|||Calderpark 2|G71 7SA||1tr|5bq|o
+Premier Inn|h||||||29o|55m|o
+Premier Inn|h|||Howard Street 24|G1 4AZ||1zd|472|o
+Premier Inn|h|||Westhorn Drive 30|G32 8YX||1tl|4uw|o
+Premier Inn|h||||G75 8LW||19e|4l0|o
+Premier Inn|h||||G74 3XB||1do|4x5|o
+Premier Inn|h|||Ballater Street 80|G5 0TW||1xn|48p|o
+Premier Inn|h||||G51 1DZ||1zm|3xx|o
+Premier Inn - Buchanan Galleries|h|||West Nile Street 141|G1 2RN||21i|47l|o
+Premier Inn - Newton Mearns|h|||Greenlaw Way 3|G77 6EF||1fa|3hg|o
+Premier Inn Bearsden|h|||Milngavie Road 279|G61 3DQ||2jz|3py|o
+Premier Inn Braehead|h|||Row Avenue 2|G51 4SY||21u|3ez|o
+Premier Inn Glasgow City Centre (George Square) hotel|h|||George Street 187|G1 1YU||20g|4a4|o
+Premier Inn Milngavie|h||||||2l2|3ql|o
+Queens Park Hotel|h||||||1t2|434|o
+Radisson Blu Hotel, Glasgow|h|||Argyle Street 301|G2 8DP||1zt|45w|o
+Radisson Red|h|||Tunnel Street 25|G3 8HL||1zs|3zr|o
+Redhurst Hotel|h|||Eastwoodmains Road 27|G46 6QE||1ig|3x0|o
+Redstones Hotel|h||||||1qo|5i5|o
+Rennie Mackintosh Art School Hotel|h||||||223|44c|o
+Revolver|h|||Virginia Street 62|G1 1TX||1zz|48v|o
+Rowardennan Hotel|h||||||48l|182|o
+Rowardennan Lodge Youth Hostel|ah||||G63 0AR||4b0|17h|o
+SYHA Glasgow Metro Youth Hostel|ah|||Buccleuch Street 89|G3 6QT||22d|44m|o
+Safestay Glasgow Hostel|ah|||Elmbank Street 27|G2 4PB||21c|43n|o
+Sandyford Lodge|mh|||Royal Crescent 21|G3 7SL||21u|3zl|o
+Sherbrooke Castle Hotel|h|||Sherbrooke Avenue 11|G41 4PG||1vk|3vp|o
+Smith's Hotel|h|||Sauchiehall Street 963|G3 7TQ||21w|3yq|o
+St Enoch Hotel|h||||||1zb|47c|o
+Stay Metro ApartHotel|h|||Oswald Street 15|G1 4PD||1zh|461|o
+Tartan Lodge|ah|||Alexandra Parade 235|G31 3AW||21o|4fi|o
+The Broadcroft Hotel|h|||David Donnelly Place 3|G66 1DD||2mh|4yx|o
+The Brunswick|h||||||1zy|49o|o
+The Clyde Hotel|h|||Argyle Street 377|G2 8LR||1zw|44u|o
+The Corries|mh||||||47r|10s|o
+The Heritage Hotel|h|3||Alfred Terrace 4/5|G12 8RF||24u|3yk|o
+The Inn on Loch Lomond|h||||||47a|11k|o
+The Old School House|ah||||||221|44m|o
+The Sandyford Hotel|h|||Sauchiehall Street 904|G3 7TF||21s|3za|o
+The Torrance Hotel|h|||Main Street 135|G74 4LN||1an|4t5|o
+The Victorian House Hotel|h|||Renfrew Street 214|G3 6TX||222|44g|o
+The Willow Guest House|mh||||||223|449|o
+The Z Hotel|h|||North Frederick Street 36|G1 2BS||20q|496|o
+Travelodge|h|||Paisley Road 271|G5 8RA||1y8|42m|o
+Travelodge Glasgow Central|h|||Hill Street 5-11|G3 6RP||220|45v|o
+Travelodge Glasgow Govan|h|||Linthouse Drive 16|G51 4RZ||21o|3lf|o
+Travelodge Glasgow Queen Street|h|||Queen Street 78|G1 3DN||202|488|o
+VCity ApartHotel, Glasgow|h|||Oswald Street 27|G1 4PE||1zk|461|o
+Village Glasgow|h|||Festival Gate 7|G51 1DB||1z7|3xu|o
+Voco Grand Central Hotel|h|||Gordon Street 99|G1 3SF||207|46i|o
+Wallace of Campsie House|ah|||East Campbell Street|||1z4|4ch|o
+YOTEL Glasgow|h|||Argyle Street 260|G2 8QW||1zw|463|o
+easyHotel|h|||Hill Street 1|G3 6RN||220|460|o
+go2 Glasgow Cumbernauld|h|||Auchenkilns Roundabout|G68 9AW||2nb|61f|o
+Hôtel (nom non renseigné)|h|4|97|Grosvenor Terrace 1-9|G12 0TA||257|3xd|mo
+Abodus Student Living - St. James|ap|||St James Road 110|G4 0PS||21c|4be|mo
+Hôtel (nom non renseigné)|h||||||1f2|56u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||255|3y5|mo
+Queen Margaret Residence|ap|||Bellshaugh Court|G12 0PR||270|3vp|mo
+The Lomond|ap|||Station Road 20|G62 8AB||2my|3qb|mo
+The Nevis|ap|||Station Road 20|G62 8AB||2my|3qb|mo
+West Highland Way Rooms|ap|||Station Road 26|G62 8AB||2my|3qd|mo

@@ -1,0 +1,129 @@
+@gb_coleford|51.6|-2.8|gb|Coleford
+Angel Hotel|h|||Market Place|GL16 8AE||1hu|1es|o
+Bells Hotel|h|||Lords Hill|GL16 8BE||1ha|1gi|o
+Braceland Bunkhouse|ah||||||1oi|180|o
+Kings Head Hotel|h||||||1hw|1f3|o
+Lambsquay House Hotel|h||||||1d6|1gt|o
+The Rock B&B|mh|||Hillersland The Rock B&B|GL16 7NY||1qv|1bi|o
+The White House|mh|||South Road 2|GL16 7BH||1im|1jx|o
+Tudor Farmhouse Hotel|h|||High Street|GL16 8JS||1b7|1dv|o
+Cabin 1|ch||||||1n1|1b0|mo
+Cabin 10|ch||||||1mr|1b6|mo
+Cabin 100|ch||||||1mp|1ce|mo
+Cabin 101|ch||||||1mr|1cb|mo
+Cabin 102|ch||||||1mu|1ce|mo
+Cabin 103|ch||||||1mw|1ce|mo
+Cabin 104|ch||||||1my|1ce|mo
+Cabin 105|ch||||||1mz|1cb|mo
+Cabin 106|ch||||||1n0|1c9|mo
+Cabin 107|ch||||||1n0|1c4|mo
+Cabin 108|ch||||||1my|1c3|mo
+Cabin 109|ch||||||1ms|1c9|mo
+Cabin 11|ch||||||1mq|1b8|mo
+Cabin 110|ch||||||1mt|1c6|mo
+Cabin 111|ch||||||1mu|1c3|mo
+Cabin 112|ch||||||1mv|1c0|mo
+Cabin 113|ch||||||1mo|1c2|mo
+Cabin 114|ch||||||1mq|1c0|mo
+Cabin 115|ch||||||1mr|1bx|mo
+Cabin 116|ch||||||1mu|1bt|mo
+Cabin 117|ch||||||1mw|1bq|mo
+Cabin 118|ch||||||1mx|1bx|mo
+Cabin 119|ch||||||1n0|1bv|mo
+Cabin 12|ch||||||1mt|1ba|mo
+Cabin 120|ch||||||1my|1bn|mo
+Cabin 121|ch||||||1n1|1bt|mo
+Cabin 14|ch||||||1mp|1bb|mo
+Cabin 15|ch||||||1mn|1be|mo
+Cabin 16|ch||||||1ml|1bm|mo
+Cabin 17|ch||||||1mi|1bl|mo
+Cabin 18|ch||||||1mk|1be|mo
+Cabin 19|ch||||||1mg|1bh|mo
+Cabin 2|ch||||||1my|1az|mo
+Cabin 20|ch||||||1mj|1bc|mo
+Cabin 21|ch||||||1mf|1be|mo
+Cabin 22|ch||||||1me|1bb|mo
+Cabin 23|ch||||||1mf|1b7|mo
+Cabin 24|ch||||||1mg|1b4|mo
+Cabin 25|ch||||||1mg|1b1|mo
+Cabin 26|ch||||||1mk|1b8|mo
+Cabin 27|ch||||||1ml|1b5|mo
+Cabin 28|ch||||||1mm|1b2|mo
+Cabin 29|ch||||||1mi|1az|mo
+Cabin 3|ch||||||1mw|1av|mo
+Cabin 30|ch||||||1mi|1ax|mo
+Cabin 31|ch||||||1mo|1ay|mo
+Cabin 32|ch||||||1mj|1au|mo
+Cabin 33|ch||||||1ml|1as|mo
+Cabin 34|ch||||||1mo|1aw|mo
+Cabin 35|ch||||||1mp|1as|mo
+Cabin 36|ch||||||1ml|1ap|mo
+Cabin 37|ch||||||1ml|1am|mo
+Cabin 38|ch||||||1mq|1aq|mo
+Cabin 39|ch||||||1mn|1ai|mo
+Cabin 4|ch||||||1mx|1b0|mo
+Cabin 40|ch||||||1mo|1ag|mo
+Cabin 41|ch||||||1mr|1ag|mo
+Cabin 42|ch||||||1mq|1an|mo
+Cabin 43|ch||||||1mu|1aj|mo
+Cabin 44|ch||||||1ms|1ap|mo
+Cabin 45|ch||||||1mv|1al|mo
+Cabin 46|ch||||||1mt|1as|mo
+Cabin 47|ch||||||1mw|1an|mo
+Cabin 48|ch||||||1n0|1ar|mo
+Cabin 49|ch||||||1my|1ah|mo
+Cabin 5|ch||||||1mu|1aw|mo
+Cabin 50|ch||||||1n1|1af|mo
+Cabin 51|ch||||||1my|1ae|mo
+Cabin 52|ch||||||1my|1aa|mo
+Cabin 53|ch||||||1mz|1a7|mo
+Cabin 54|ch||||||1n2|1aa|mo
+Cabin 55|ch||||||1n3|1a8|mo
+Cabin 56|ch||||||1n0|1a4|mo
+Cabin 57|ch||||||1n4|1a6|mo
+Cabin 58|ch||||||1n1|1a1|mo
+Cabin 59|ch||||||1n3|1a0|mo
+Cabin 6|ch||||||1ms|1az|mo
+Cabin 60|ch||||||1n6|1a4|mo
+Cabin 61|ch||||||1n6|19x|mo
+Cabin 62|ch||||||1n2|1an|mo
+Cabin 63|ch||||||1n2|1ak|mo
+Cabin 64|ch||||||1n6|1am|mo
+Cabin 65|ch||||||1n3|1ah|mo
+Cabin 66|ch||||||1n7|1ai|mo
+Cabin 67|ch||||||1n4|1ad|mo
+Cabin 68|ch||||||1n5|1ab|mo
+Cabin 69|ch||||||1n9|1ad|mo
+Cabin 7|ch||||||1mv|1b2|mo
+Cabin 70|ch||||||1n7|1a9|mo
+Cabin 72|ch||||||1na|1ab|mo
+Cabin 73|ch||||||1nb|1a8|mo
+Cabin 74|ch||||||1n9|1a5|mo
+Cabin 75|ch||||||1na|1a2|mo
+Cabin 76|ch||||||1nc|1a1|mo
+Cabin 77|ch||||||1nd|1a1|mo
+Cabin 78|ch||||||1n9|1bl|mo
+Cabin 79|ch||||||1n8|1bf|mo
+Cabin 8|ch||||||1mr|1b3|mo
+Cabin 80|ch||||||1n6|1bg|mo
+Cabin 81|ch||||||1n4|1bh|mo
+Cabin 82|ch|||Cabin 82|||1n2|1bi|mo
+Cabin 83|ch|||Cabin 83|||1n0|1bi|mo
+Cabin 84|ch||||||1my|1bh|mo
+Cabin 85|ch||||||1mw|1bi|mo
+Cabin 86|ch||||||1mu|1bj|mo
+Cabin 88|ch||||||1mp|1bp|mo
+Cabin 89|ch||||||1ms|1bu|mo
+Cabin 9|ch||||||1mu|1b7|mo
+Cabin 90|ch||||||1mo|1br|mo
+Cabin 91|ch||||||1mm|1bt|mo
+Cabin 92|ch||||||1ml|1bw|mo
+Cabin 93|ch||||||1ml|1by|mo
+Cabin 94|ch||||||1mk|1c4|mo
+Cabin 95|ch||||||1mj|1c9|mo
+Cabin 96|ch||||||1mm|1c6|mo
+Cabin 97|ch||||||1mk|1cc|mo
+Cabin 98|ch||||||1mk|1cg|mo
+Cabin 99|ch||||||1mn|1cc|mo
+Chalet (nom non renseigné)|ch||||||1mr|1bn|mo
+The Dome Garden - Eco Lodge Site|ch||||||1l5|1kz|mo

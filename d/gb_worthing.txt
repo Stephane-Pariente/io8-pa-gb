@@ -1,0 +1,17 @@
+@gb_worthing|50.7|-0.6|gb|Worthing
+Chatsworth Hotel|h|||The Steyne 13-23|BN11 3DU||us|1sk|o
+Endurance B & B|mh|||St. Aubins Road 9|BN12 5HA||t8|17v|o
+Findon Rest|h||||BN14 0UQ||1af|1hv|o
+Manor Guest House|mh|||Broadwater Road 100|BN14 8AN||yi|1r4|o
+Marine View Guest House|h|||Marine Parade 111|BN11 3QG||u5|1pa|o
+Merton Guest House|mh||||||yd|1r4|o
+Premier Inn|h|||Marine Parade 127|BN11 3FN||u2|1om|o
+Queens Lodge|mh||||BN11 3LX||u6|1p7|o
+The Burlington|h|||Marine Parade|BN11 3QL||u1|1oi|o
+The Highdown|h|||Highdown Rise 31|BN12 6FB||yy|17p|o
+The Railway Hotel|h|||Railway Approach|BN11 1UR||ws|1qd|o
+The Windsor Hotel|h||||||vo|1w8|o
+Travelodge Worthing|h|||Marine Parade 86-95|BN11 3QD||u9|1pz|o
+Tudor Lodge|mh||||||wj|1q5|o
+Winchelsea|mh|||Winchelsea Gardens 1-3|BN11 5ET||tq|1k5|o
+Wolsey Hotel|h||||||vg|1wb|o

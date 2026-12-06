@@ -1,0 +1,6 @@
+@gb_gainsborough|53.2|-0.9|gb|Gainsborough
+Travelodge|h||56|North Street 1A|DN21 2HP||1jl|z0|o
+Black Swan Guest House|mh||||||zn|18d|o
+Eastbourne House|h||||||1hp|zd|o
+Grange Cottage Bed & Breakfast|mh|||Grange Lane 7|DN21 5LB||15u|1oc|o
+The Gainsborough Hotel|h|||Lord Street 49|DN21 2DD||1jj|yf|o

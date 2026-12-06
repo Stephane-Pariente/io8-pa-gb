@@ -1,0 +1,16 @@
+@gb_gretna|54.8|-3.2|gb|Gretna
+Barrasgate House B&B|mh||||DG16 5HU||1jk|1b9|o
+Bojangles Guest House|mh|||Annan Road 103|DG16 5DN||1ia|12k|o
+Gates Hotel|h||||||1ho|13q|o
+Gordon House B&B|mh|||Central Avenue 168|DG16 5AF||1il|116|o
+Gretna Chase Hotel|h||||DG16 5JB||1hj|150|o
+Heather Pots B&B|mh|||Glasgow Road 8|DG16 5DT||1iv|12r|o
+Hunters Lodge Hotel|h|||Annan Road|DG16 5DL||1ib|11v|o
+Maple Tree Guest House|mh|||Annan Road 101|DG16 5DN||1ia|12j|o
+Solway Lodge Hotel|h|||Annan Road 97-99|DG16 5DN||1ia|12e|o
+Sulwath House B&B|mh|||Central Avenue|DG16 5AF||1ih|115|o
+Surrone Guest House|mh|||Annan Road|DG16 5DL||1if|11z|o
+The Gables Hotel|h|||Annan Road 1|DG16 5DQ||1ig|zd|o
+Hôtel (nom non renseigné)|h||||||1ia|12e|mo
+Hôtel (nom non renseigné)|h||||||1ih|zg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ia|12k|mo

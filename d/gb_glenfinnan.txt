@@ -1,0 +1,7 @@
+@gb_glenfinnan|56.7|-5.6|gb|Glenfinnan
+Craigag Lodge Glenfinnan|mh||4||||19a|1h1|o
+Glenfinnan House Hotel|h|||Glenfinnan Pier Road|PH37 4LT||1b4|173|o
+The Prince's House Hotel|h||||PH37 4LT||1c4|14t|o
+The Sleeping Car|ah||||||1bv|15r|o
+Back Track Bothies|ch||||||1bk|15i|mo
+The School House|ch||||||1bt|184|mo

@@ -1,0 +1,30 @@
+@gb_poole|50.5|-2.2|gb|Poole
+white house bed and breakfast|mh||4|Dorchester Road 31a|||1ud|1ag|o
+Arndale Court Hotel|h|||Wimborne Road|BH15 2BY||1pt|1ph|o
+Café Guest House 34|mh||||||1ny|1ny|o
+Cranborne House|mh|||Shaftesbury Road 45|BH15 2LU||1pz|1pl|o
+Crown Hotel|h|||Market Street 23|BH15 1NB||1ni|1n0|o
+Harbour Heights Hotel|h|||Haven Road 73|BH13 7LW||1jb|22w|o
+Holiday Inn Express Poole|h|||Walking Field Lane|BH15 1RZ||1o2|1qd|o
+Hotel du Vin|h|||Thames Street 5-11|BH15 1JN||1n4|1mc|o
+House|h|||Alexandra Road 73|BH14 9EW||1ra|21t|o
+Premier Inn|h|||Sterte Avenue West|BH15 2BD||1qm|1ly|o
+Premier Inn Poole North|h|||Technology Road|BH17 7DA||1vy|1kz|o
+Quayside|mh||||||1n2|1mt|o
+Salterns Hotel|h||||||1lg|1xq|o
+Sandbanks Hotel|h|4||Banks Road 15|BH13 7PS||1i2|22u|o
+Seacourt Guest House|mh|||Blandford Road|BH15 4AZ||1o4|1he|o
+South Rising Guest House|mh|||Parkstone Road 86|BH15 2QE||1pk|1t1|o
+The Antelope|h||||||1n5|1mr|o
+The Burleigh|mh|||Wimborne Road 76|BH15 2BZ||1q3|1pp|o
+The Greenhouse Christian Centre|h|||Burton Road 17|BH13 6DT||1p2|28c|o
+The Haven Hotel|h|4||Banks Road 161|BH13 7QJ||1ev|1y9|o
+The Mariners|mh|||Sandbanks Road 26|||1ph|1v9|o
+The Old Townhouse|mh|||High Street 7|||1n2|1ms|o
+The Ox|h|||Commercial Road 81|BH14 0JB||1q2|1wd|o
+Towngate Guest House|mh|||Wimborne Road 58|BH15 2BY||1ps|1ph|o
+Travelodge|h|||Lifeboat Quay|||1or|1nq|o
+Travelodge Poole North|h||||BH17 0LA||1v9|1nh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1qo|2au|mo
+Maison d'hôtes (nom non renseigné)|mh|||Blandford Road 444|||1r3|1es|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wimborne Road 91|BH15 2BP||1pv|1pa|mo

@@ -1,0 +1,17 @@
+@gb_maidstone|51.1|0.3|gb|Maidstone
+Aylesbury Guest House|mh||||||1cf|1ms|o
+Days Inn|h||||||1aa|2f6|o
+Grange Moor Hotel|h||||||1b1|1l1|o
+Grange Park Hotel|h||||||1aw|1l9|o
+Mercure Maidstone Great Danes|h|||Ashford Road|ME17 1RE||17y|2g0|o
+Orida|h|||Bearsted Road|ME14 5AA||1fj|1wg|o
+Premier Inn|h||||||1g0|1gw|o
+Premier Inn|h||||ME14 3AS||1ii|1lp|o
+Premier Inn Maidstone Town Centre|h||||||1bo|1nf|o
+Roslin Villa|mh||||ME16 8BS||1av|1la|o
+Stone Court Hotel|h||||ME15 6LX||1bo|1qf|o
+The Retreat|mh||||||1ci|1mm|o
+The Village Maidstone|h||||ME14 3AQ||1id|1mo|o
+Travelodge Maidstone Central Hotel|h|||Saint Peter's Street|||1bz|1o6|o
+Hôtel (nom non renseigné)|h||||||17u|2fz|mo
+Hôtel (nom non renseigné)|h||||||1bm|1ij|mo

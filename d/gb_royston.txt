@@ -1,0 +1,16 @@
+@gb_royston|51.8|-0.2|gb|Royston
+Banyers House|h|||Melbourn Street 16|SG8 7BZ||1x0|1dg|o
+Buckland Bury Farm|mh||||||1fc|1cd|o
+Cambridge Motel|mo||||||2cx|1uw|o
+Hall Farm|mh|||Hall Lane 110|SG8 8SH||1qq|25s|o
+Magnolia House|mh||||||1yu|1eo|o
+The Chalk Hare|h|||Melbourn Street 16|SG8 7BZ||1wz|1dg|o
+The Coach House Hotel|h|||Newmarket Road|SG8 7PN||224|1y8|o
+The Cricketers|mh||||||1c1|2qx|o
+The Old Bull|h|||High Street 56|SG8 9AW||1wd|1d6|o
+The Sheene Mill|h|||Station Road 39|SG8 6DX||279|1n5|o
+Warren Guest House|mh||||||1w7|1dp|o
+Chalet (nom non renseigné)|ch||||CB11 4SH||1d1|2fd|mo
+Hôtel (nom non renseigné)|h||||||1c1|2qz|mo
+Langley Farm Cottages|ch||||||1hp|25u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||27f|1nd|mo

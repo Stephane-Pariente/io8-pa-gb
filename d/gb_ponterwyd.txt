@@ -1,0 +1,12 @@
+@gb_ponterwyd|52.2|-4.1|gb|Ponterwyd
+George Borrow Hotel|h||||SY23 3AD||1ly|1z5|o
+The Hafod Hotel|h|3|||SY23 3JL||1d6|1x5|o
+Cambrian Mountains View Nature Retreat|ch||||||1pn|1xa|mo
+Chalet (nom non renseigné)|ch||||SY23 4QX||1ca|1sa|mo
+Chalet (nom non renseigné)|ch|||Hafod Estate|SY25 6DP||11q|23t|mo
+Esgair Wen|ch||||||19x|2vz|mo
+Pendre Luxury Pods|ch||||||1aq|157|mo
+Pengwernydd Farm|ch||||||14y|1rk|mo
+The Kites Nest|ch||||||111|1x6|mo
+Ty Barcud|ch||||||17l|17c|mo
+Tyn-Ryd-Retreat|ch||||||1ca|1s4|mo

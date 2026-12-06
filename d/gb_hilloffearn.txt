@@ -1,0 +1,9 @@
+@gb_hilloffearn|57.6|-4.2|gb|Hill-of-Fearn
+Fearn Hotel|h|||Main Road|IV20 1TJ||1cb|1tm|o
+Shore|h||||||176|284|o
+Tarrel House|mh||||||1kr|2p0|o
+The Old Schoolhouse|mh||||||191|172|o
+Chalet (nom non renseigné)|ch||||||1ui|2vc|mo
+Grieve's Cottage|ch||||||1up|31q|mo
+Sheaf Dale|ch||||||1un|31n|mo
+The Paddock|ch||||||1uo|31o|mo

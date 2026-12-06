@@ -1,0 +1,6 @@
+@gb_lockerbie|55.0|-3.6|gb|Lockerbie
+Bishopcleugh Guest House|mh||||||14a|1xy|o
+Days Inn Lockerbie Annandale Water|h||||DG11 1HD||1p8|1gk|o
+Dryfesdale House|h||||DG11 2SF||12k|1sb|o
+Kings Arms Hotel|h|||High Street 29|DG11 2JL||xy|1vr|o
+The Crown Hotel|h|||High Street 95|DG11 2DA||xh|1vr|o

@@ -1,0 +1,6 @@
+@gb_rosedaleeast|54.2|-1.1|gb|Rosedale East
+Shepherds Hut|mh||||YO18 8RL||1fb|1b0|o
+The Orange Tree Relaxation Centre|mh||||YO18 8RH||1b7|1g0|o
+Ann's Cottage|ch||||||1b8|1fs|mo
+Hill Farm Holiday Cottages|ch||||YO18 8RH||1b3|1fc|mo
+The Old Smithy|ch||||YO18 8RH||1b7|1fr|mo

@@ -1,0 +1,9 @@
+@gb_uxbridge|51.4|-0.7|gb|Uxbridge
+Brunel Lodge Guest House|mh||14|The Greenway 70|UB8 2PL||123|1q5|o
+Denham Grove|h|||Tilehouse Lane|UB9 5DG||1iw|1gq|o
+Premier Inn|h|||Riverside Way|UB8 2YF||13k|1m9|o
+Premier Inn Uxbridge Town Centre|h|||Baker's Road|UB8 1SS||14u|1pl|o
+The Red Lion Hotel|h|||Royal Lane|UB8 3QP||11f|1u8|o
+Travelodge|h|||Bennetsfield Road 1|UB11 1AA||va|1yw|o
+West London YMCA|ah||||||13n|1qx|o
+Hôtel (nom non renseigné)|h||||||141|1n2|mo

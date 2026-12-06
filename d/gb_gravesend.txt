@@ -1,0 +1,9 @@
+@gb_gravesend|51.3|0.2|gb|Gravesend
+Best Western|h|||Hever Court Road|DA12 5UQ||us|1dn|o
+Briars Court B & B|mh|||Windmill Street 90|DA12 1LH||119|1ay|o
+Jessamine House|mh|||London Road 4|DA11 9JE||13e|12m|o
+Overcliffe Hotel|h|||The Overcliffe 15/16|DA11 0EJ||13i|18r|o
+Premier Inn Gravesend Central|h|||Wrotham Road|DA11 7LF||10n|19c|o
+Sunnyside Guest House|mh|||Sunnyside, Windmill Street 3|DA12 1LG||11b|1b7|o
+Travelodge|h|4||Coldharbour Road|DA11 8AB||wy|17t|o
+Auberge de jeunesse (nom non renseigné)|ah||||||11w|175|mo

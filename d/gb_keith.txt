@@ -1,0 +1,4 @@
+@gb_keith|57.4|-3.1|gb|Keith
+Institute Executive Apartments|mh|||Mid Street 140|AB55 5BJ||137|15m|o
+Royal Hotel|h|||Church Road|AB55 5BR||13s|15e|o
+Ugie House Hotel|h|||Church Road|AB55 5BR||13r|151|o

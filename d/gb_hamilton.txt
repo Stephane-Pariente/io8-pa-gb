@@ -1,0 +1,9 @@
+@gb_hamilton|55.6|-4.2|gb|Hamilton
+Hampton by Hilton Hamilton Park|h|3|118|Bothwell Road|ML3 0DW||1gi|15h|o
+Avonbridge Hotel|h|4||Carlisle Road|ML3 7DB||1bs|1bu|o
+Days Inn|h||||ML3 6JW||1fz|19t|o
+Holiday Inn Express|h|||Keith Street|ML3 7BL||1d0|1b0|o
+Premier Inn|h|||Townhead Street 29-31|ML3 7BQ||1cr|1aj|o
+The Clydesdale Hotel|h||||||1dy|159|o
+The Villa Hotel|h||||||1dk|13j|o
+Hôtel (nom non renseigné)|h||||||1au|1g8|mo

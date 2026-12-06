@@ -1,0 +1,19 @@
+@gb_tamworth|52.4|-1.9|gb|Tamworth
+Belmont|mh||||||1uo|1l9|o
+Chapel House Hotel|h||||||1dl|2qh|o
+Drayton Manor Park Hotel|h||||B78 3TJ||1m2|1f7|o
+Gungate Hotel|h||||||1ut|1l9|o
+Hipsley Farm Cottages|mh||||||1b0|23v|o
+Holiday Inn Express|h|||Riverdrive|B79 7ND||1rh|1lg|o
+Marston Farm|h||||||180|1gy|o
+Premier Inn - Tamworth Central|h|||Bonehill Road|B78 3HQ||1rn|1j2|o
+Premier Inn - Tamworth South|h|||Watling Street|B77 5PN||1kt|1xs|o
+The Castle Hotel|h|||Lady Bank|B79 7NB||1sp|1kc|o
+The Colin Grazier Hotel & UBar|h|||Church Street 21-22|B79 7BX||1t0|1kw|o
+The Globe Inn|h|||Lower Gungate|B79 7AT||1ti|1lb|o
+The Peel Aldergate|h|||Aldergate 13-14|B79 7DL||1tg|1km|o
+The Red Lion|h||||||1d6|2q4|o
+The Tamworth Arms|h|||Lichfield Street 71|B79 7QL||1t2|1ih|o
+Travelodge|h|||Green Lane|B77 5PS||1lt|1zy|o
+Travelodge Tamworth Central|h|||Bolebridge Street|B79 7PB||1sf|1mv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ng|1kt|mo

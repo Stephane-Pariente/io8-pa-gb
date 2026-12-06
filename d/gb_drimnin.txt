@@ -1,0 +1,6 @@
+@gb_drimnin|56.4|-6.1|gb|Drimnin
+Arle Lodge|mh||||||194|up|o
+Drimnin Estate|mh|||Drimnin Estate|PA80 5XZ||1q0|ur|o
+The Ardnamurchan Bunkhouse|ah||||||26g|1hg|o
+Carna Cottage|ch||||||20h|1qo|mo
+Carna House|ch||||||209|1po|mo

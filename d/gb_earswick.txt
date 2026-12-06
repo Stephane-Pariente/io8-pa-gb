@@ -1,0 +1,3 @@
+@gb_earswick|53.9|-1.2|gb|Earswick
+Barwick|mh|||Moor Lane|YO32 9LL||vx|16s|o
+The Lodge|mh|||Strensall Road 302|YO32 9SW||vs|15q|o

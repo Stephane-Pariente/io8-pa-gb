@@ -1,0 +1,14 @@
+@gb_oakham|52.4|-0.9|gb|Oakham
+Barnsdale Hall Hotel|h|||Barnsdale|LE15 8AB||23r|1t2|o
+Barnsdale Lodge|h|||The Avenue|LE15 8AH||247|1ve|o
+Best Western Normanton Park Hotel|h|||Normanton Park Road|LE15 8RP||1wp|266|o
+Gable Cottage Bed and Breakfast|mh|||Ratts Lane 3|LE15 8QW||1xs|zq|o
+Hambleton Hall|h|||Ketton Road|LE15 8TH||1zi|1se|o
+Kirkee House|mh||||||21o|19j|o
+Lakeside|mh||||||22u|1t0|o
+Lyddington Bed & Breakfast|mh|||Main Street 54|LE15 9LT||1aj|1g6|o
+Redwings Lodge|h|||Glaston Road|LE15 9DL||1hw|1yu|o
+The Falcon Hotel|h|||High Street East 7|LE15 9PY||1g9|1dd|o
+The George Inn|h|||Market Place 1-3|LE15 6DT||22z|1c2|o
+The Lake Isle Hotel & Restaurant|h|||High Street East 16|LE15 9PZ||1g8|1dm|o
+Wisteria Hotel|h|||Catmos Street 4|LE15 6HW||22j|1ce|o

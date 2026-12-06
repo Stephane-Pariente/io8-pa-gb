@@ -1,0 +1,43 @@
+@gb_isleofnorthuist|57.3|-7.7|gb|Isle of North Uist
+Langass Lodge|h||12||HS6 5HA||21u|36d|o
+Temple View Hotel|h||10||HS6 5EJ||1q3|2z7|o
+Hamersay House|h|4|8||||2cp|45f|o
+Bonnie View|mh||4||HS6 5EJ||1r1|2ye|o
+Berneray Hostel|ah|2|3||||37y|47r|o
+Boreray Cottage|mh||3||||2ro|3hh|o
+John's Bunkhouse|ah||3||||34l|3y3|o
+Seal View B&B|mh||2|Backhill 16|HS6 5BD||38c|42a|o
+Kettle Cottage|mh||1||||2h9|1ft|o
+The Ships Wheel|mh||1||HS6 5EN||1ss|2y1|o
+Bagh Alluin|mh||||HS6 5HG||1ue|2io|o
+Cnoc nan Uan|mh||||HS6 5DE||2eu|1l1|o
+Creagan Na Mara|mh||||||2gh|3uu|o
+Lochmaddy Hotel|h||||HS6 5AA||2as|468|o
+Redburn House|mh||||HS6 5AA||2bq|452|o
+Rushlee House|mh|4|||HS6 5AE||2cl|44i|o
+Struan House|mh||||HS6 5BX||2ml|2iu|o
+The Old Courthouse|mh||||||2cg|45c|o
+The Rowan Tree|mh||||||2ob|2nj|o
+The Tractor Shed - Camping Pods and Bunkhouse|ah||||HS6 5DZ||268|201|o
+bunkhouse|ah||||||1o3|37b|o
+Baymore House|ap||3||||1fy|3pd|mo
+Parkhill Self Catering|ap||3||||1tv|2xp|mo
+Glendale Self Catering|ap||1||||1ee|3tb|mo
+Airigh mhic Ruairidh|ch||||||2n0|273|mo
+An Taigh Fiodh|ap||||||1fs|3ph|mo
+Appartement touristique (nom non renseigné)|ap||||||36z|3y1|mo
+Appartement touristique (nom non renseigné)|ap||||||280|1pq|mo
+Beacon Light|ch||||||1xm|3k0|mo
+Chalet (nom non renseigné)|ch||||||26a|205|mo
+Chalet (nom non renseigné)|ch||||||1dn|3r3|mo
+Clachan Lodge|ap||||||2tn|3l9|mo
+Cursty's Cottage|ch||||||1de|343|mo
+Kersavagh Self Catering|ap||||||2bb|45g|mo
+Maison d'hôtes (nom non renseigné)|mh||||||237|2cj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2qr|2to|mo
+Maison d'hôtes (nom non renseigné)|mh||||||35z|413|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ty|3ml|mo
+Monty's Cottage|ch|||Griminish|||2qi|1wu|mo
+Taigh Dobhrain|ch||||||1xn|3q4|mo
+Taigh Mari|ap||||||1j9|3de|mo
+Tigharry Schoolhouse Self Catering|ap||||||2fw|1k7|mo

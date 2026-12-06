@@ -1,0 +1,13 @@
+@gb_patterdale|54.4|-3.1|gb|Patterdale
+Old Water View|mh||6||CA11 0NW||111|1ax|o
+Brotherfield Cottage|mh||||||uc|1e2|o
+Crookabeck B&B|mh|||Crookabeck 2|CA11 0NP||10m|1c8|o
+Crookey Cottage B&B|mh|||Crookabeck 1|CA11 0NP||10n|1c8|o
+Deepdale Hall B&B|mh||||CA11 0NR||x0|19s|o
+Greenbank Farm Bed and Breakfast|mh||||CA11 0NR||ye|1an|o
+Langton Adventure Centre|mh||||||ut|1e6|o
+Noran Bank Farm House B&B|mh||||CA11 0NR||zk|1av|o
+Patterdale Hotel|h||||CA11 0NN||11e|19o|o
+Patterdale Youth Hostel|ah||||CA11 0NW||10u|1b5|o
+Wordsworth|mh||||||11q|1bk|o
+Crook a Beck Barn|ch|||Crookabeck|CA11 0NP||10m|1c6|mo

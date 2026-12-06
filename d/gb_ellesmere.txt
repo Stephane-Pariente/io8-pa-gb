@@ -1,0 +1,22 @@
+@gb_ellesmere|52.8|-3.0|gb|Ellesmere
+Ellesmere Hotel|h|||High Street|SY12 0ES||tt|tr|o
+The Black Lion Hotel|h|||Scotland Street|SY12 0EG||tr|tb|o
+Beech|ch||||||12l|t7|mo
+Birch|ch||||||12s|sy|mo
+Bluebell|ch||||||12p|tp|mo
+Cedar|ch||||||12x|t6|mo
+Chalet (nom non renseigné)|ch||||||sq|wr|mo
+Chalet (nom non renseigné)|ch||||||s1|y0|mo
+Elm|ch||||||12i|ta|mo
+Foxglove|ch||||||12x|tn|mo
+Hawthorn|ch||||||12n|t5|mo
+Honeysuckle|ch||||||12z|to|mo
+Meadowsweet|ch||||||130|tp|mo
+Oak|ch||||||12m|tb|mo
+Orchid|ch||||||12r|tp|mo
+Primrose|ch||||||12r|tr|mo
+Redwood|ch||||||12u|t0|mo
+Rowan & Maple|ch||||||12p|tc|mo
+Snowdrop|ch||||||12s|tu|mo
+Sycamore|ch||||||12j|t7|mo
+Willow|ch||||||12w|t2|mo

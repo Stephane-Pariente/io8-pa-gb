@@ -1,0 +1,4 @@
+@gb_dorking|51.0|-0.5|gb|Dorking
+Wotton House|h||127|Guildford Road|RH5 6HS||1mn|sz|o
+Blackbrook House|mh||||||1lm|1gr|o
+Henman Bunkhouse|ah||||RH5 6JZ||1ig|zm|o

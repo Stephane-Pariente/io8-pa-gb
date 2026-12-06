@@ -1,0 +1,8 @@
+@gb_honiton|50.6|-3.4|gb|Honiton
+Deer Park Hotel|h||||EX14 3PG||1i0|1a5|o
+Lakeview Manor|h||||||20d|1hp|o
+Monkton Court|mh||||||1pm|1wa|o
+Premier Inn|h||||||1ie|1hw|o
+The Honiton Inn|mh||||EX14 3PJ||1ls|1bi|o
+The Pig|h||||||1cc|1ev|o
+Wessington Farm|mh||||EX14 3NU||1mc|1e8|o

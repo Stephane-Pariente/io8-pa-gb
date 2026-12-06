@@ -1,0 +1,7 @@
+@gb_selby|53.6|-1.2|gb|Selby
+Foresters Arms|mh||||||um|1e2|o
+Sallow Tree House|mh|||Leeds Road 10|YO8 4HX||1ej|xj|o
+The George Inn|h|||Market Place|YO8 4NS||1f7|10j|o
+The Wishing Well|h|||Oakney Wood Road|YO8 8LZ||1a4|11f|o
+Waterfront Hotel|h|||Ousegate 36|YO8 4NH||1fd|11b|o
+Rusholme Grange Holiday Cottage|ch||||YO8 8PW||10f|20y|mo

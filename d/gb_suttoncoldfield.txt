@@ -1,0 +1,14 @@
+@gb_suttoncoldfield|52.4|-2.0|gb|Sutton Coldfield
+Birmingham North Moor Hall Hotel|h|4|||||1es|1gb|o
+Birmingham Streetly Travelodge|h|||Chester Road North|B73 6SP||19x|xm|o
+Fairlawns Hotel & Spa|h||||||1kf|sm|o
+Kings Arms|mh|||Coleshill Road|B75 7AA||191|1ec|o
+Moxhull Hall|h||||||192|1ui|o
+New Hall Hotel|h|||Walmley Road|B76 1QX||168|1hv|o
+Premier Inn|h||||||1br|1iy|o
+Ramada Birmingham Sutton Coldfield|h|||Penns Lane|B76 1LH||121|1he|o
+Royal Hotel|h|||High Street 27|B72 1UD||1a9|1d0|o
+Standbridge Hotel|h|||Birmingham Road 138|B72 1LY||161|1c8|o
+The Belfry|h||||||16x|21z|o
+Travelodge|h|||Boldmere Road|B73 5UP||155|18f|o
+Westfield Court Hotel|h|||Birmingham Road|B72 1DJ||13e|1cc|o

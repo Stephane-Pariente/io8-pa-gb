@@ -1,0 +1,10 @@
+@gb_porttalbot|51.4|-4.0|gb|Port Talbot
+Best Western Aberafan Beach Hotel|h||||||1hq|1ff|o
+Blanco's Hotel|h|||Green Park Street|SA12 6NT||1i4|1my|o
+Bryn Bettws Lodge|ah||||||1wd|24m|o
+Grand Hotel|h|||Station Road 16|SA13 1JB||1he|1p5|o
+Premier Inn|h||||||1np|1hj|o
+Ymca|ah||||||1gs|1px|o
+depot rd|mh|||Depot Road|SA12 9DF||1o0|1v5|o
+Skyline Isaf|ch|||Matthew Street 7|SA13 3BD||25s|2vz|mo
+Ty Skyline House|ch|||Matthew Street 9|SA13 3BD||25r|2w0|mo

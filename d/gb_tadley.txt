@@ -1,0 +1,5 @@
+@gb_tadley|51.2|-1.3|gb|Tadley
+Hawthorns B&B|mh|||Main Road 10|RG26 3NL||13l|1b0|o
+Tadley Bed And Breakfast|mh|||Sheridan Crescent 55|RG26 5HQ||176|125|o
+The Broomsquire Hotel|h||||||17o|198|o
+The George & Dragon Country Pub & Hotel|h||||RG26 5ST||yr|uo|o

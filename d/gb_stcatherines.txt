@@ -1,0 +1,3 @@
+@gb_stcatherines|56.1|-5.2|gb|St Catherines
+Cairndow Stagecoach Inn|h||||||17c|20x|o
+Thistle House Guest House|mh|||Cairndow|PA25 8AZ||x3|193|o

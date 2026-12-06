@@ -1,0 +1,5 @@
+@gb_strathcarron|57.3|-5.6|gb|Strathcarron
+Gerry's Hostel|ah||||IV54 8YU||1gx|2ic|o
+Strathcarron Hotel|h||||IV54 8YR||y2|1be|o
+Coulin Farmhouse|ch||||||1ua|27v|mo
+Torran Cottage|ch||||||1v9|2a4|mo

@@ -1,0 +1,9 @@
+@gb_troon|55.4|-4.8|gb|Troon
+Marine & Lawn Troon|h|5|89|Crosbie Road 8|KA10 6HE||10l|160|o
+Highghrove House Hotel|h||||KA10 7HL||16w|1ek|o
+Lochgreen House Hotel & Restaurant|h||||KA10 7EN||10d|1av|o
+Piersland House Hotel|h|||Craigend Road 15|KA10 6HD||118|16j|o
+South Beach Hotel|h|||South Beach 73|KA10 6EG||12k|148|o
+The Anchorage Hotel|h|||Templehill 149|KA10 6BQ||142|109|o
+Maison d'hôtes (nom non renseigné)|mh||||||11f|15e|mo
+The Bank by Coorie Doon Stays|ap||||||140|11p|mo

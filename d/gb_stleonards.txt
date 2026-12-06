@@ -1,0 +1,3 @@
+@gb_stleonards|50.7|0.4|gb|St Leonards
+The Highlands Inn|h|3||Boscobel Road 1|TN38 0LU||169|15c|o
+Caple Apartments|ap|||Albany Road 2B|TN38 0LN||179|15z|mo

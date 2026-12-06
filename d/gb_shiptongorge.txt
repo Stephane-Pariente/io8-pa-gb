@@ -1,0 +1,3 @@
+@gb_shiptongorge|50.6|-2.9|gb|Shipton Gorge
+Hooke Court|h|||Higher Street Lane|DT8 3NX||1jw|1ss|o
+Honeypot Cottage|ch|||Shipton Road|DT6 4LT||xt|1f9|mo

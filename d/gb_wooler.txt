@@ -1,0 +1,15 @@
+@gb_wooler|55.4|-2.2|gb|Wooler
+Akeld Manor Cottages|h||||||18k|10g|o
+East Horton Farmhouse|mh||||NE71 6EZ||1br|1w1|o
+Firwood Country Bed & Breakfast|mh||||NE71 6RD||yj|1dz|o
+Millyard House|mh|||South Road 12|NE71 6NL||14t|1gc|o
+No 1 Hotel|h|||High Street 1|NE71 6LD||14k|1fb|o
+Noble Lands|mh||||||14p|1ff|o
+St. Cuthbert's Retreat|mh||||||14o|1f7|o
+Tankerville Arms Hotel|h|||Cottage Road 20-22|NE71 6AD||15z|1f2|o
+The Black Bull|h|||High Street 2|NE71 6BY||14m|1fc|o
+Tilldale House|mh|||High Street 34-40|NE71 6BG||14s|1ez|o
+Wooler Hostel|ah|||Cheviot Street 30|NE71 6LW||13y|1fc|o
+Cheviot|ch||||||161|1ex|mo
+Humbleton|ch||||||160|1ew|mo
+The Garden House|ch||||||163|1ey|mo

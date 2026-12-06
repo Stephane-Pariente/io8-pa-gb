@@ -1,0 +1,4 @@
+@gb_norham|55.6|-2.3|gb|Norham
+Abbotsford B&B|mh|||West Street 28|TD15 2LB||wz|11s|o
+Dromore House|mh|3||Pedwell Way 12|TD15 2LD||xe|123|o
+The Old Bakehouse|h|||Castle Street 7|TD15 2LQ||xa|12o|o

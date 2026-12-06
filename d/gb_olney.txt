@@ -1,0 +1,4 @@
+@gb_olney|52.0|-0.9|gb|Olney
+Lamorna Bed & Breakfast|mh|||East Street 38B|MK46 4DW||16v|1jm|o
+The Lindens|mh|||High Street 30a|MK46 4BB||16z|1j6|o
+The Queen Hotel|h|||Dartmouth Road 40|MK46 4BH||18a|1ix|o

@@ -1,0 +1,36 @@
+@gb_callander|56.1|-4.6|gb|Callander
+Ben A'an House Bed and Breakfast|mh||3|Main Street 158|FK17 8BG||13j|30i|o
+Abbotsford Lodge|mh|||Stirling Road FK17 8DA|||138|32f|o
+Achray Farm - The Cake House|mh||||||z9|1r3|o
+Achray Farm - The Old Farmhouse|mh||||||za|1r6|o
+Callander Hostel|ah|||Bridge Street|||13j|2y8|o
+Callander Meadows|h|4||Main Street 24|FK17 8BB||141|2ye|o
+Corriemar|mh|||Stirling Road|||12k|345|o
+Crown Hotel|h|||Main Street 13|FK17 8DU||145|2yd|o
+Dalgair House Hotel|h|2||Main Street 113-115|||13r|2zy|o
+Dunmor|mh|4||Leny Road|||14b|2wj|o
+Green Bank|h||||||133|32l|o
+Hartfield B&B|mh||||||13v|2zi|o
+Linley Guest House|mh||||||13m|30d|o
+Loch Achray Hotel|h||||||z1|1f2|o
+Macnabs|h||||||148|2y2|o
+Poppies|h|3||Leny Road|||14b|2wc|o
+Riverview|mh||||||14a|2w3|o
+Roman Camp|h||||||132|30i|o
+Roslin Cottage|mh||||||12b|34t|o
+Southfork Villa Guesthouse|mh|||Cross Street 25|FK17 8EA||14c|2yu|o
+Straid House B&B|mh||||FK17 8LJ||z3|3b6|o
+The Crags Hotel|h|||Main Street 101|FK17 8BQ||13r|2zs|o
+The Highland Guest House|mh||||||13q|2ze|o
+The Knowe Guesthouse|mh|||Ancaster Road|FK17 8EL||14e|2zw|o
+The Old Rectory|mh|3||Leny Road|||14b|2x6|o
+The Ridings|mh||||FK17 8HT||zw|1ui|o
+The Waverley Hotel|h|||Main Street 88-94|FK17 8BD||13s|2zd|o
+Trossachs Tryst|ah|||Invertrossachs Road|FK17 8HW||11r|2pk|o
+Tulipan Lodge|mh||||||14d|2wn|o
+Westcot Guest House|mh||||||14a|2xe|o
+Farmston Lodge|ch||||FK17 8HD||15o|2pc|mo
+Forest Holidays Strathyre|ch|||Rob Roy Way|FK17 8HF||1b4|2du|mo
+Invertrossachs Country House|ap||||||wc|25n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14o|2pn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zx|1ug|mo

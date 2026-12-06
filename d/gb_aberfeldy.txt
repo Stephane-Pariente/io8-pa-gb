@@ -1,0 +1,21 @@
+@gb_aberfeldy|56.4|-4.3|gb|Aberfeldy
+Balnearn House B&B|mh|||Crieff Road|PH15 2BJ||1oc|3c1|o
+Ben Lawers Hotel|h||||PH15 2PA||zv|156|o
+Boreland Loch Tay Bunkhouse|ah||||PH15 2PG||1cz|1m5|o
+Breadalbane Arms Hotel|h||||PH15 2DF||1ow|3cp|o
+Fortingall Hotel|h|||Main Road|PH15 2NQ||1j2|1wz|o
+Haugh Cottage B&B|mh||||||1b7|23o|o
+Schiehallion Hotel|h|||Dunkeld Street 6|PH15 2AF||1p9|3di|o
+The Townhouse Aberfeldy|h|||Breadalbane Terrace|PH15 2AG||1pc|3do|o
+Chalet (nom non renseigné)|ch||||||1nl|3e4|mo
+Chalet (nom non renseigné)|ch||||||1no|3d9|mo
+Chalet (nom non renseigné)|ch||||||1w2|272|mo
+Chalet (nom non renseigné)|ch||||||1wt|280|mo
+Chalet (nom non renseigné)|ch||||||1wg|27g|mo
+Chalet (nom non renseigné)|ch||||||1n4|3ml|mo
+Edengrove|ch|||Taybridge Road|PH15 2BH||1p4|3be|mo
+Fernbank House|ch|||Kenmore Street|PH15 2BL||1on|3am|mo
+Hôtel (nom non renseigné)|h|||Home Street|PH15 2AG||1pc|3dn|mo
+Hôtel (nom non renseigné)|h||||||yt|1h4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1p1|3an|mo
+Shepherd's Hut|ch||||||1wi|27k|mo

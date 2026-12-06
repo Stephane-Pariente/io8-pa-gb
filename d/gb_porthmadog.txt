@@ -1,0 +1,10 @@
+@gb_porthmadog|52.8|-4.3|gb|Porthmadog
+Royal Sportsman Hotel|h|3|28|Stryd Fawr 131|LL49 9HB||zo|1ab|o
+Aberdunant Hall Hotel|h||||||16m|1gn|o
+Gwesty Queen's Hotel|h||||||10h|19x|o
+Premier Inn|h||||||yk|1cm|o
+Rose Cottage|mh|||Ffordd Morfa Bychan|LL49 9UG||ut|166|o
+Travelodge Porthmadog|h||||LL49 9GB||10b|17t|o
+Tudor Lodge|mh|||Penamser Road|LL49 9NY||ze|1a0|o
+Yr Hen Fecws|mh|||Stryd Lombard 16|LL49 9AP||yp|1av|o
+Snowdon Lodge|ch|||Church Street|LL49 9PS||12a|18l|mo

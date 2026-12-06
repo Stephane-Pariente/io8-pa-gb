@@ -1,0 +1,5 @@
+@gb_porthaethwymenaibridge|53.1|-4.3|gb|Porthaethwy / Menai Bridge
+Anglesey Arms|h|||Mona Road|LL59 5EA||y2|115|o
+Bryn Aethwy|mh|||Pentraeth Road|LL59 5HS||z5|10v|o
+The Auckland Arms|h|||Water Street|LL59 5DD||yu|12b|o
+Victoria Hotel|h|||Stryd y Bont|LL59 5DR||ym|124|o

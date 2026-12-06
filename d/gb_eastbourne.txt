@@ -1,0 +1,71 @@
+@gb_eastbourne|50.6|0.1|gb|Eastbourne
+The Hydro Hotel|h||82|Mount Road|BN20 7HZ||17u|1d9|o
+West Rocks Townhouse Hotel|h||47|Grand Parade 44|BN21 4DL||19h|1g4|o
+Belle Tout Lighthouse|mh||6|Beachy Head|BN20 0AE||12g|vu|o
+Ebor Lodge|mh|4|6|Royal Parade 71|BN22 7AQ||1ci|1jg|o
+Afton Hotel|h|||Cavendish Place 1-8|BN21 3EJ||1al|1ha|o
+Alexandra Hotel|h|||King Edward's Parade|BN21 4DR||195|1fq|o
+Arundel Private Hotel|h||||||190|1ec|o
+Atlanta Hotel|h|||Royal Parade 10|BN22 7AR||1bj|1ii|o
+Bassets|mh|||Royal Parade 72|BN22 7AQ||1cj|1jh|o
+Bay Lodge Guest House|mh|||Royal Parade 61|BN22 7AQ||1cb|1jb|o
+Bay Majestic Eastbourne Hotel|h|||Royal Parade 26-34|BN22 7AN||1bt|1iu|o
+Beach Front Guest House|mh|||Royal Parade 13|BN22 7AR||1bl|1ij|o
+Beamsley Lodge|mh|||Royal Parade 86-87|BN22 7AE||1cu|1jo|o
+Best Western York House Hotel|h|||Royal Parade 14-22|BN22 7AP||1bn|1im|o
+Breakers Bed & Breakfast|mh|||Royal Parade 56|BN22 7AQ||1c6|1j9|o
+Burlington Hotel|h|||Grand Parade 11-23|BN21 3YN||1ac|1h5|o
+Carlton Court Hotel|h||||||18y|1f4|o
+Citrus Hotel|h|||King Edward's Parade|BN21 4EB||18u|1fd|o
+Coast|mh|||Royal Parade 84|BN22 7AE||1cs|1jm|o
+Congress ApartHotel|h||||||191|1ef|o
+Cromwell House|mh|||Cavendish Place 23|BN21 3EJ||1ar|1hc|o
+Devonia|mh|||Royal Parade 74|BN22 7AQ||1ck|1jh|o
+Devonshire Park Hotel|h||||||191|1ep|o
+Diamond Hotel|h|||Grand Parade 42-43|BN21 4DJ||19j|1g6|o
+Eastbourne Riveira|h|||Marine Parade 26|BN22 7AY||1b4|1i2|o
+Garfield|mh|||Royal Parade 90|BN22 7AE||1cx|1jq|o
+Glastonbury Hotel|h|||Royal Parade|BN22 7AR||1bh|1if|o
+Haddon Hall|h|||Devonshire Place|BN21 4AJ||19s|1ga|o
+Hotel Iverna|h|||Marine Road 32|BN22 7AY||1b9|1i6|o
+Imperial Hotel|h|||Devonshire Place 16|BN21 4AH||19w|1ge|o
+Mansion (Lions) Hotel|h|||Grand Parade 32-35|BN21 3YS||19w|1gm|o
+Marine Guest House|mh|||Marine Parade 3|BN21 3DX||1ar|1hv|o
+New Wilmington Hotel|h||||||18w|1f2|o
+Number Ninety One|mh|||Royal Parade 91|BN22 7AE||1cx|1jq|o
+OYO Marine Parade Hotel|h|||Marine Parade 13-14|BN21 3DX||1av|1hx|o
+OYO The Strand Hotel|h||||||1bw|1j0|o
+Oban Hotel|h|||King Edward's Parade|BN21 4DS||193|1fo|o
+Parkview Hotel|h||||||191|1et|o
+Pearl & Pebbles|h||||||19a|1fq|o
+Premier Inn|h|||Willingdon Drove|BN23 8AL||1jz|1ib|o
+Premier Inn Eastbourne Town Centre|h|||Terminus Road 202|BN21 3DF||1ag|1gh|o
+Queens Hotel|h|||Marine Parade|BN21 3DY||1ar|1hq|o
+Ritz Apartments And Hotel|h||||||191|1ei|o
+Savoy Court Hotel|h|||Cavendish Place 11-15|BN21 3EJ||1ap|1hd|o
+Sea Beach House|mh|||Marine Road 39-40|BN22 7AY||1bd|1i7|o
+Sea Shell Hotel|h||||||19o|1fz|o
+Sea View Guest House|mh|||Royal Parade 57|BN22 7AQ||1c7|1ja|o
+Sherwood|mh|||Lascelles Terrace 7|||19e|1fr|o
+Shore View Hotel Eastbourne|h|||Marine Parade 20|BN22 7AY||1b0|1i1|o
+South Downs Club House|ah||||||1az|15u|o
+Stirling House Hotel|h|||Cavendish Place 5-7|BN21 3EJ||1an|1he|o
+The Berkeley|mh|||Lascelles Terrace 3|||19f|1fp|o
+The Cavendish Hotel|h|||Grand Parade 37-40|BN21 4DH||19o|1gc|o
+The Chatsworth Hotel|h|||Grand Parade 29 - 31|BN21 3YR||1a0|1gq|o
+The Cumberland Hotel|h|||Grand Parade 34-36|BN21 3YT||19u|1gj|o
+The East Beach Hotel|h|||Royal Parade 23-25|BN22 7AN||1bq|1iq|o
+The Grand Hotel|h|||King Edward's Parade|BN21 4EQ||18l|1eu|o
+The Halcyon|h|||South Cliff 8|BN20 7AF||188|1ej|o
+The Langham Hotel|h|||Royal Parade 43-49|BN22 7AH||1bz|1j5|o
+The Langtons|mh|||Royal Parade 85|BN22 7AE||1cs|1jn|o
+The Lansdowne|h||||||18p|1f8|o
+The Mowbray|h|||Lascelles Terrace 2|||19c|1fl|o
+The New England|mh|||Royal Parade 60|BN22 7AQ||1ca|1ja|o
+The Pier Hotel|h|||Grand Parade 4|BN21 3EH||1al|1hg|o
+The Royal|h|||Marine Parade 8-9|BN21 3DX||1at|1hw|o
+The Sheldon B&B|mh||||||19r|1fs|o
+The View Hotel|h|||Grand Parade|BN21 4DN||19c|1fy|o
+Travelodge Eastbourne|h|||Willingdon Drove|BN23 8AL||1j1|1gp|o
+Beachside|ch|||Royal Parade 52|BN22 7AQ||1c3|1j9|mo
+Ef St. Leonard Residence|ap||||||1bl|1eo|mo

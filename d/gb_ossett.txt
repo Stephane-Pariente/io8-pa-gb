@@ -1,0 +1,6 @@
+@gb_ossett|53.5|-1.7|gb|Ossett
+Dimple Well Lodge Hotel|h|4|8|The Green 35|WF5 8JX||1cm|xq|o
+Heath House Bed & Breakfast|mh|||Chancery Road|WF5 9RZ||1hm|tg|o
+Holiday Inn|h|||Queens Drive|WF5 9BE||1eb|15n|o
+Mews Hotel|h|||Dale Street 77-79|WF5 9HN||1f2|xy|o
+Ramada|h|||Fryers Way|WF5 9TJ||1et|15k|o

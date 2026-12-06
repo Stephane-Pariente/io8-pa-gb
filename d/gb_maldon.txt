@@ -1,0 +1,17 @@
+@gb_maldon|51.5|0.5|gb|Maldon
+Anchor Guest House|mh|||Church Street 7;9|CM9 5HW||1ro|1fl|o
+Borough Arms|mo|||Wantz Road 159|||1qs|1es|o
+Crouch Motel|mo||||||1an|1qw|o
+Crystal Cafe & Restaurant|mo|||High Street 154|CM9 5BX||1rs|1f3|o
+Five Lakes|h||||||27j|2cj|o
+Star House B&B|mh|||Wantz Road 72|CM9 5DE||1rg|1eh|o
+The Blue Boar|h|||Silver Street 3;5;7|CM9 4QE||1sg|1cx|o
+The Captain's House|h||||||1ov|23c|o
+The Rose Suite|h||||||1rj|t6|o
+The Swan Hotel|h|||High Street 73|CM9 5EP||1s9|1e1|o
+Travelodge|h|||The Causeway|CM9 4DY||1ts|1ee|o
+Vaulty Manor|h||||||1u2|1rj|o
+Chalet (nom non renseigné)|ch||||||1tg|1q4|mo
+Chalet (nom non renseigné)|ch||||||1s0|1tp|mo
+Chalet (nom non renseigné)|ch||||||1sa|1st|mo
+Chalet (nom non renseigné)|ch||||||1uh|1p6|mo

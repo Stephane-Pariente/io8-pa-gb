@@ -1,0 +1,5 @@
+@gb_braintree|51.7|0.4|gb|Braintree
+Holiday Inn Express|h||||CM77 7AB||1as|11y|o
+Premier Inn|h|||Braintree Bypass|CM77 8GG||1b2|1el|o
+Premier Inn|h||||||1aa|1ew|o
+Travelodge|h|||Victoria Street|CM7 3HN||1dd|16x|o

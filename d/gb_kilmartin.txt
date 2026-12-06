@@ -1,0 +1,14 @@
+@gb_kilmartin|55.9|-5.7|gb|Kilmartin
+Dunchraigaig House Bed and Breakfast|mh||5|A816|PA31 8RG||1n6|1o5|o
+Argyll Arms Hotel|h|||Chalmers Street|PA30 8DX||w1|1xz|o
+Crinan Hotel|h||||||1h6|13n|o
+Dalriada B&B|mh|||Glenburn Road|PA30 8EU||x9|1y3|o
+Kilmartin Hotel|h||||PA31 8RQ||1sr|1no|o
+Kilmory|mh|||Paterson Street|PA31 8JP||11b|22z|o
+Kings Reach Vegan Bed & Breakfast|mh||||PA31 8QA||1em|1wd|o
+Rosebank Bed & Breakfast|mh|||A816|PA31 8RQ||1sz|1nd|o
+Stag Hotel|h|||Argyll Street 47|PA31 8NE||12c|225|o
+The Corran|mh||||||124|1zw|o
+The Grey Gull Hotel|h||||PA30 8EU||wr|1xw|o
+Kilmartin Castle|ch|||Barrmor View|PA31 8RQ||1tg|1nt|mo
+The Bothy Suite|ap||||||1q6|1iq|mo

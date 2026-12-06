@@ -1,0 +1,20 @@
+@gb_cowes|50.6|-1.5|gb|Cowes
+Beds@46 - The Disrespect|h|||High Street 81|||19i|1k6|o
+Caledon Guest House|mh|||Mill Hill Road 59|PO31 7EG||17u|1jn|o
+Endeavour House|mh|||Mill Hill Road 47|PO31 7EG||17x|1js|o
+Fountain Hotel|h|||High Street|PO31 7AW||196|1k7|o
+Halcyone Villa B&B|mh|||Grove Road|PO31 7JP||17j|1j4|o
+Holly Tree House|mh|||Park Road 260|PO31 7NG||17c|1gz|o
+Mimosa Lodge|mh|||Baring Road|PO31 8DW||19n|1fs|o
+New Holmwood Hotel|h|||Queens Road 65|PO31 8BW||1ac|1g6|o
+No 10 Of Cowes|mh|||Westhill Road 10|PO31 7SF||18f|1kc|o
+North House|mh|||Sun Hill 30,32|PO31 7HY||199|1jo|o
+Onefifty|mh|||Park Road 150|PO31 7NE||184|1i1|o
+Pinnacle Suites Hotel|h|||High Street 104A|PO31 7AT||193|1k6|o
+Rothsay Hotel|h|||Baring Road|PO31 8DF||1a0|1h4|o
+The Anchor Inn|h|||High Street 1|PO31 7SA||18t|1k7|o
+The Duke of York|mh|||Mill Hill Road|PO31 7BT||189|1kp|o
+Ward Avenue B&B|mh|||Ward Avenue 24|PO31 8AY||19h|1ib|o
+Seafarers View|ap||6|High Street|PO31 7RL||19m|1jy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Queens Road 61|PO31 8BW||1ac|1gb|mo
+Tiny Homes Holidays|ap|||Hillis Gate Road|PO30 5UB||zp|1by|mo

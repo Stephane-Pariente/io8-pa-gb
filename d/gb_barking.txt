@@ -1,0 +1,8 @@
+@gb_barking|51.4|-0.1|gb|Barking
+Travelodge London Beckton|h||113|Jenkins Lane|IG11 0YX||zc|1dc|o
+Barking Hotel|h||||||12h|1e7|o
+Barking Park Hotel|h|||Tanner Street 56-60|IG11 8QF||13o|1da|o
+Ibis|h|||Highbridge Road|IG11 7BA||116|1bs|o
+Ibis Budget|h|||Highbridge Road|IG11 7BA||11j|1bh|o
+Premier Inn|h|||Highbridge Road|IG11 7BA||11a|1bp|o
+Travelodge|h|||Ripple Road|IG11 7RX||124|1dz|o

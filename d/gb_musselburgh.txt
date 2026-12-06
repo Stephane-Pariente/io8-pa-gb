@@ -1,0 +1,8 @@
+@gb_musselburgh|55.7|-3.2|gb|Musselburgh
+Arden House|mh|||Linkfield Road 26|EH21 7LL||1w7|18o|o
+Carberry Tower|h||||EH21 8PY||1o0|1du|o
+Craigesk|mh|||Albert Terrace 10|EH21 7LR||1w4|1a0|o
+Edinburgh Lodges|h||||EH21 8PY||1o9|1dv|o
+Premier Inn Edinburgh A1 (Musselburgh)|h|||Carberry Road|EH21 8PT||1qn|1a3|o
+The Tower, Keith Marischal|mh||||||1b6|2gf|o
+Musselburgh High Street Apartments|ap||||||1vm|167|mo

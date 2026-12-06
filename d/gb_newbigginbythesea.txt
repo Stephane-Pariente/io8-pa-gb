@@ -1,0 +1,6 @@
+@gb_newbigginbythesea|55.0|-1.7|gb|Newbiggin-by-the-Sea
+Captains Lodge|mh|||Haven View 2|NE64 6NR||1f4|1g0|o
+Number 21|mh|||Front Street 21|NE64 6NU||1f6|1fv|o
+Ship Shape|mh|||Front Street 92|NE64 6AA||1fi|1go|o
+The Old Ship|mh|||Front Street 63|NE64 6NJ||1fe|1gj|o
+Witheys Lodge|mh||||||1f6|1fh|o

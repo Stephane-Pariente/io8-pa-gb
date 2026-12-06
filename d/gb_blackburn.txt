@@ -1,0 +1,14 @@
+@gb_blackburn|53.6|-2.7|gb|Blackburn
+Hampton by Hilton Blackburn|h|3|152|Frontier Avenue 2|BB1 3AL||16q|1zg|o
+Blakewater Hotel|mh|||Bridge Street 1|BB2 2BX||14c|1ot|o
+Bluebird Inn|h|||Myerscough Road|BB2 7LE||1cx|x9|o
+Everything Retreat|h|||Primrose Hill|BB2 7EQ||1d3|1g5|o
+Hill View Hotel|h|||Preston New Road 90|BB2 6BH||160|1kk|o
+Hotel 99|h||||||14p|1o3|o
+Millstone Hotel|h|||Mellor Lane|BB2 7JR||1c8|1az|o
+Mytton Fold Hotel|h||||||1lw|20a|o
+Northcote|h|||Northcote Road|BB6 8BE||1m4|1y6|o
+Premier Inn Blackburn Town Centre|h|||Cathedral Square 3|BB1 1FB||14r|1ow|o
+The Avenue Hotel|h||||BB6 8AY||1pz|1wq|o
+The Fox Field|h||||||1ml|22d|o
+Chalet (nom non renseigné)|ch|||Longsight Road|BB1 9EX||1i0|1g7|mo

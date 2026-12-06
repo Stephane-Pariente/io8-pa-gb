@@ -1,0 +1,45 @@
+@gb_hopevalley|53.1|-2.0|gb|Hope Valley
+The Poachers Arms|mh||9|Castleton Road|S33 6SB||1wr|1wy|o
+The Byre|ah||3||S32 1BQ||1tx|2ki|o
+Thorndene B&B|mh||3|Hope Road|S33 6RU||1ve|245|o
+Bike & Boot|h|||Hope Road|S33 0AL||1v8|28v|o
+Breton Hostel|ah||||S32 5QD||1j8|2b3|o
+Causeway House|mh||||||1vo|1qi|o
+Cheshire House|mh||||||1vu|1r2|o
+Crown Cottage|mh||||||1fk|2hk|o
+Dalehead Bunkhouse & Information Barn|ah||||||1yu|15u|o
+Dunscar Farm|mh||||||1wv|1n1|o
+Edale Camping Barn|ah||||||22w|1ju|o
+Edale Youth Hostel|ah|||Nether Booth|S33 7ZH||24p|1m2|o
+Edges|ah||||||24m|1lz|o
+Eyam youth hostel|ah||||||1gk|2ix|o
+Four Seasons|mh|||How Lane|S33 8WJ||1vw|1r8|o
+George Hotel|h|||Main Road|S32 1BB||1rz|2ne|o
+Innisfree Cottage B&B|mh|||Tideswell Lane|S32 5RD||1fs|2g8|o
+Kinder|ah||||||24m|1ls|o
+Losehill House Hotel & Spa|h|||Lose Hill Lane|S33 6AF||20p|1w9|o
+Lyndale House|mh||||||1qs|20i|o
+Pervil House|mh|||Millbridge|||1vs|1qe|o
+Pond-Side Bunkhouse|ah||||||1v7|2jx|o
+Ramblers Rest|mh|||Millbridge|S33 8WR||1vv|1qd|o
+Stonecroft B&B|mh||||||22v|1f1|o
+Swiss House|mh|4||How Lane|S33 8WJ||1vv|1r6|o
+Technical Speleological Group|ah||||||1vm|1qe|o
+The Maynard|h|||Main Road|S32 2HE||1jz|2ve|o
+The Moon Inn|mh|||High Street|S32 4TL||1cn|2nq|o
+The Old Hall Hotel|h||||S33 6RH||1wy|1zm|o
+The Shoulder of Mutton|mh|||Church Street|S33 9HJ||1qt|20b|o
+Thorpe Farm Bunkhouses|ah||||S32 1BQ||1tx|2kj|o
+Underleigh House|mh|5|||||20h|1w9|o
+Western House B&B|mh|||Grindsbrook Booth|S33 7ZD||236|1en|o
+YHA Castleton Losehill Hall|ah|||How Lane|S33 8WB||1xs|1rj|o
+YHA Hathersage|ah|||Castleton Road|S32 1EH||1rw|2mt|o
+Ye Olde Cheshire Cheese|mh|||How Lane|S33 8WG||1vr|1r1|o
+Ye Olde Nags Head|h||||||1vj|1qc|o
+Bretton Cottage|ch|||Sir William Hill Road|S32 5QD||1j0|2b4|mo
+Chalet (nom non renseigné)|ch||||||1oo|2sv|mo
+Cheshire Mews|ap||||||1vt|1r0|mo
+Lockerbrook Farm Outdoor Centre|ch||||||2bs|1wh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uv|2e0|mo
+Morley Lodge;Morley Cottage|ch||||||1s4|2od|mo
+Twitchill Farm|ch||||||1zu|21o|mo

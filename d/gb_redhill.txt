@@ -1,0 +1,7 @@
+@gb_redhill|51.1|-0.3|gb|Redhill
+Travelodge|h||68|London Road|RH1 1NN||13j|10t|o
+Brompton Guest House|mh|||Crossland Road 6|RH1 4AN||12g|11z|o
+Premier Inn Redhill|h|||Brighton Road|RH1 5BT||te|115|o
+The White Harte Hotel|h||||||131|1jm|o
+Travelodge|h||||||12h|11d|o
+Auberge de jeunesse (nom non renseigné)|ah||||||11c|zw|mo

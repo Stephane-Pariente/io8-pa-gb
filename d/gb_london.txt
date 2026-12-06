@@ -1,0 +1,1539 @@
+@gb_london|51.2|-0.6|gb|London
+Hilton London Metropole|h|4|1099|Edgware Road 225|W2 1JU||2gq|3b9|o
+Holiday Inn Kensington Forum|h|4|906|Cromwell Road 97|SW7 4DN||29r|378|o
+Copthorne Tara Hotel London Kensington|h||833|Scarsdale Place W8 5SY|W8 5SR||2b0|35n|o
+Holiday Inn London - Kensington High St.|h|4|706|Wrights Lane 2|W8 5SP||2ax|35e|o
+Novotel London West|h|4|630|Shortlands 1|W6 8DR||294|2xf|o
+LSE Bankside House|ah||614|Sumner Street 24|SE1 9JA||2d5|3v9|o
+Millennium Gloucester Hotel & Conference Centre|h|4|610|Harrington Gardens 4-18|SW7 4LH||29k|37p|o
+Hilton London Kensington|h|4|601|Holland Park Avenue 179-199|W11 4UL||2co|2z7|o
+DoubleTree by Hilton Hotel London - Tower of London|h|4|583|Pepys Street 7|EC3N 4AF||2ee|40x|o
+Grosvenor House Hotel|h|5|494|Park Lane 90|W1K 7TN||2e1|3fn|o
+Hotel Riu Plaza London The Westminster|h|4|464|John Islip Street 30|SW1P 4DD||29h|3nh|o
+London Hilton on Park Lane|h||453|Park Lane 22|W1K 1BE||2cw|3h2|o
+Intercontinental London Park Lane|h|5|449|Hamilton Place 1|W1J 7QY||2cf|3gv|o
+Hyatt Regency London - The Churchill|h|5|440|Portman Square 30|W1H 7BH||2fn|3f0|o
+Hotel Riu Plaza London Victoria|h|4|435|Neathouse Place 1|SW1V 1LJ||29v|3j8|o
+Hilton London Paddington|h|4|422|Praed Street 146|W2 1BA||2fq|39t|o
+Hilton London Olympia|h|4|404|Kensington High Street 380|W14 8NL||2af|319|o
+Corus Hotel Hyde Park|h|4|380|Lancaster Gate 1|||2em|39e|o
+The Langham|h|5|380|Portland Place 1c|||2g9|3iq|o
+a&o London Docklands Riverside|ah|4|378|Rotherhithe Street 265A|SE16 5HW||2cn|4dg|o
+The Londoner|h||350|Leicester Square 38|||2e1|3mf|o
+Ibis London City|h|3|348|Commercial Street 5|E1 6BF||2fo|42h|o
+Canopy by Hilton London City|h|4|340|Minories 11-15|EC3N 1BJ||2ex|41r|o
+Kimpton Fitzroy London Hotel|h|5|334||||2hn|3ny|o
+St. Ermin's Hotel|h|4|331|Caxton Street|SW1H 0QW||2b2|3lf|o
+Residence Inn by Marriott|h|3|319|Warwick Road 181-183|W14 8PU||29k|32i|o
+Dorsett Shepherds Bush London|h|4|317|Shepherds Bush Green 58|||2cg|2w8|o
+The Biltmore Mayfair, LXR Hotels & Resorts|h|5|308|Grosvenor Square 44|W1K 2HP||2ea|3gq|o
+Sheraton Grand London Park Lane Hote|h|5|307|Piccadilly|W1J 7BX||2cq|3hr|o
+Hotel ibis Styles London Excel|h||302|Victoria Dock Road 272-283|E16 3BY||2e6|4u6|o
+Central Park Hotel|h|3|299|Queensborough Terrace 49-67|W2 3SY||2eh|376|o
+The Waldorf Hilton, London|h|4|298|Aldwych|WC2B 4DD||2ew|3pl|o
+Hampton by Hilton London Waterloo|h|3|297|Waterloo Road 157|SE1 8XA||2bl|3so|o
+Hilton London Bankside|h||292|Great Suffolk Street 2-8|SE1 0UG||2cw|3ug|o
+The Gantry London, Curio Collection by Hilton|h||291|Celebration Avenue 40|E20 1DB||2o8|4kj|o
+DoubleTree by Hilton Hotel London Excel|h|4|287|Festoon Way 2|E16 1RH||2dg|4xc|o
+Hilton London Canary Wharf|h|4|282|Marsh Wall|E14 9SH||2bn|4ha|o
+Hyatt Place London City East|h|4|280|Whitechapel Road 45|E1 1DU||2g2|43n|o
+The Park Tower Knightsbridge|h|5|280|Knightsbridge 101|||2bu|3ej|o
+Locke at Canary Wharf|h||279|Cartier Circle 1|E14 5HF||2ci|4j8|o
+Hampton by Hilton London City|h|4|278|Osborn Street 12-20|E1 6TE||2fz|43a|o
+Radisson Blu Portman Hotel|h|4|272|Portman Square 22|W1H 7BG||2ft|3et|o
+The Standard, London|h||266|Argyle Street 10|WC1H 8EG||2jj|3o5|o
+DoubleTree by Hilton Hotel London - West End|h|4|261|Southampton Row 92|WC1B 4BH||2gx|3or|o
+Conrad London St. James|h|5|256|Broadway 22-28|SW1H 0BH||2b5|3lv|o
+The Dorchester|h|5|250|Park Lane 53|W1K 1QA||2de|3gb|o
+The Ned|h|5|250|Poultry 27|EC2R 8AJ||2f5|3xn|o
+Hilton London Tower Bridge|h|4|248|More London Place 5|SE1 2BY||2cn|3zu|o
+Marylebone Hotel|h|4|242|Welbeck Street 47|||2gc|3gy|o
+London Marriott Hotel Marble Arch|h|4|240|George Street 134|W1H 5DN||2fw|3d8|o
+The Derby London City, Curio Collection by Hilton|h|4|234|Great Tower Street 5-10|EC3R 5AA||2e6|3zu|o
+DoubleTree by Hilton Hotel London - Victoria|h|4|232|Bridge Place 2|SW1V 1QA||29n|3iv|o
+100 Queen's Gate Hotel London Kensington, Curio Collection by Hilton|h|5|228|Queen's Gate 100|SW7 5AG||298|38z|o
+DoubleTree by Hilton Hotel London - Hyde Park|h|4|228|Bayswater Road 150|W2 4RT||2e9|35q|o
+Hyatt Regency London Stratford|h|5|225|Montfichet Road|E20 1GL||2n5|4kq|o
+Millennium Hotel London Knightsbridge|h|4|222|Sloane Street 17|||2bb|3e6|o
+K West Hotel & Spa|h|4|219|Richmond Way|||2c0|2yl|o
+Marriott Hotel Kensington|h||217|Cromwell Road 147c|SW5 0TH||29q|35x|o
+Radisson Blu Hotel, London South Kensington|h|4|215|Cromwell Road 68-86|||2a2|387|o
+The Berkeley|h|5|214|Wilton Place|||2bw|3fe|o
+Clayton Hotel|h|4|212|New Drum Street 10|E1 7AT||2fg|431|o
+The Bailey’s Hotel|h|4|212|Gloucester Road 140|||29l|37x|o
+The Hoxton|h||210|Great Eastern Street 81|EC2A 3HU||2if|3zl|o
+Hampton by Hilton London Docklands|h|3|209|Dockside Road 1014A|E16 2FQ||2dq|4y1|o
+Moxy London Excel|h|3|209|Dockside Road 1014|E16 2FQ||2dq|4y6|o
+Hyatt Regency London Blackfriars|h|5|205|New Bridge Street 19|EC4V 6DB||2er|3tm|o
+Novotel London Tower Bridge|h|4|203|Pepys Street 10|EC3N 2NR||2ea|417|o
+Park Hyatt London River Thames|h|5|203|Nine Elms Lane 7|SW8 5PH||26y|3n6|o
+St Martins Lane Hotel|h||203|St Martin's Lane 45|WC2N 4HX||2e9|3nl|o
+NH Harrington Hall|h|4|200|Harrington Gardens 5-25|||29e|37s|o
+Park Grand Paddington Court|h||200|Devonshire Terrace 27|W2 3QA||2f4|38n|o
+Grand Plaza Serviced Apartments|h|4|198|Prince's Square 42|||2f4|35o|o
+The Rembrandt|h|4|194|Thurloe Place 11|||2a7|3bf|o
+DoubleTree by Hilton Hotel London - Ealing|h|4|189|Hanger Lane 2-8|W5 3HN||2ek|2dy|o
+Grand Royale London Hyde Park Hotel|h||189|Inverness Terrace 1-9|||2ef|36w|o
+Hilton London Angel Islington|h|4|188|Upper Street 53|N1 0UY||2ld|3tl|o
+Lancaster Gate Hotel|h|3|188|Lancaster Gate 66-71|W2 3NA||2ej|381|o
+Premier Inn London Kensington (Earl's Court)|h|3|184|Knaresborough Place 11|SW5 0TJ||29m|35p|o
+Mandarin Oriental Hyde Park|h|5|181|Knightsbridge 66|SW1X 7LA||2by|3e8|o
+Thistle Kensington Gardens|h||175|Bayswater Road 104|W2 3HL||2ec|37i|o
+DoubleTree by Hilton Hotel London - Chelsea|h|4|172|Imperial Road, Imperial Wharf|SW6 2GA||245|37k|o
+Park International Hotel|h|4|171|Cromwell Road 117-129|||29t|36t|o
+Bayswater Inn Hotel|h||168|Prince's Square 8-16|||2ew|35b|o
+Hilton London Euston|h|4|167|Upper Woburn Place 17-18|WC1H 0HT||2ip|3mg|o
+Holiday Inn London - Oxford Circus|h|3|164|Welbeck Street 57-59|W1G 9BL||2g1|3h4|o
+DoubleTree by Hilton London Kensington|h|4|163|Cromwell Road 100|SW7 4ER||2a0|37n|o
+Hilton London Green Park|h|4|163|Half Moon Street 27-41|W1J 7BG;W1J 7BN||2d4|3i7|o
+Four Points Flex by Sheraton London Shoreditch East|h||161|Cambridge Heath Road 309-317|E2 9LH||2ja|475|o
+Miiro Templeton Garden|h|4|154|Templeton Place 1-15|SW5 9NB||297|34f|o
+The Montcalm London Marble Arch|h|5|153|Wallenberg Place 2|||2fl|3eg|o
+Travelodge|h||151|Broadway 1-11|E15 4BQ||2mf|4n0|o
+Ambassadors Hotel|h|3|150|Collingham Road 16|SW5 0LX||29o|36e|o
+The Kensington Hotel|h|5|150|Queen's Gate 109-113|||29a|398|o
+Radisson Blu Edwardian Bond Street|h|4|149|Oxford Street 350|W1C 1BY||2fg|3hg|o
+Torquay house|ah||149|Torquay Street 1|||2gx|35f|o
+Aethos London Shoreditch|h||148|Willow Street 10-50|EC2A 4BH||2ib|3zn|o
+DoubleTree by Hilton London Greenwich|h|4|147|Catherine Grove|SE10 8FR||249|4h8|o
+London City YMCA|ah||146|Errol Street 8|EC1Y 8SE||2hl|3x9|o
+Canary Riverside Plaza Hotel|h|5|142|Westferry Circus 46|E14 8RS||2d7|4ev|o
+Hyatt Regency London Albert Embankment|h|5|142|Albert Embankment 10,11|SE1 7SP||292|3oy|o
+The Mandeville Hotel|h|4|142|Mandeville Place 6-14|||2fy|3gr|o
+The Caesar Hotel|h|4|140|Queen's Gardens 26-33|||2f4|37s|o
+K Hotel Kensington|h|3|138|Cromwell Road 131-137|SW7 4DU||29s|36l|o
+Point A Hotel London - Paddington|h|3|137|Praed Street 41|W2 1NR||2gd|3b9|o
+Hilton London Hyde Park|h|4|136|Bayswater Road 129|||2e9|36l|o
+Bowden Court|ah||135|Ladbroke Road 24|W11 3NN||2e1|32u|o
+Holiday Inn Express London Hammersmith|h|3|135|King Street 120-124|||29g|2ue|o
+Park Grand London Kensington|h|4|133|Hogarth Road 33-37|||29n|35e|o
+Adagio|h||132|Whitechapel Road 100|E1 1JG||2ga|44p|o
+The Trafalgar St. James London, Curio Collection by Hilton|h|5|131|Spring Gardens 2|SW1A 2TS||2dd|3mp|o
+Lincoln Plaza London, Curio Collection by Hilton|h|4|129|Lincoln Plaza 2|E14 9BD||2aw|4ha|o
+Ibis Shepherd's Bush|h||128|Rockley Road 3-5|W14 0DJ||2cb|2xi|o
+Hart Shoreditch Hotel London, Curio Collection by Hilton|h|4|126|Great Eastern Street 61 - 67|EC2A 3HU||2i9|3zz|o
+Phoenix Hotel|h|3|125|Kensington Gardens Square 1-8|W2 4BH||2f3|361|o
+The Athenaeum Hotel|h|5|123|Piccadilly 116|W1J 7BJ||2cn|3ho|o
+DoubleTree by Hilton Hotel London - Marble Arch|h|4|122|Bryanston Street 4|W1H 7BY||2fe|3f6|o
+Ember Locke Hotel, Kensington|h|4|121|Cromwell Road 202-220|||29y|34n|o
+Pembridge Palace Hotel|h|3|120|Prince's Square 55|||2f2|359|o
+Park Grand London Hyde Park|h||119|Westbourne Terrace 78-82|||2fp|38m|o
+The Chilworth London Paddington|h||119|Westbourne Terrace 55|W2 3UY||2fl|396|o
+Holmes Hotel London|h|4|118|Chiltern Street 83|W1U 6NF||2h6|3f8|o
+Royal Eagle Hotel|h||116|Craven Road 26-30|||2fb|395|o
+Ham Yard Hotel|h|5|115|Ham Yard 1|||2eg|3l7|o
+ibis Styles London Kensington|h|3|115|Hogarth Road 15-25|||29k|35b|o
+The July London Victoria|h||114|Vauxhall Bridge Road 282|SW1V 1BB||29x|3jg|o
+Berjaya Eden Park Hotel|h||111|Inverness Terrace 35-39|||2eo|36s|o
+The Ampersand Hotel|h|5|111|Harrington Road 10|||29r|39w|o
+Hampton by Hilton London Old Street|h|3|109|Westland Place 17-33|N1 7LP||2jc|3xk|o
+Holiday Inn Express London - Park Royal|h||108|Victoria Road|W3 6UP||2hq|2mm|o
+Spark by Hilton London Chiswick|h||106|Chiswick High Road, Chiswick 69-73|W4 2LS||29b|2p0|o
+One Aldwych|h||105|Aldwych 1|WC2B 4BZ||2em|3pi|o
+The Henry Hotel|h|4|105|Leinster Gardens 23|W2 3AN||2es|37n|o
+Ellen Kensington|h|3|104|Barkston Gardens 18-26|||298|35l|o
+Point A Hotel London - Kensington Olympia|h|3|104|West Cromwell Road 42-48|||29p|33p|o
+Travelodge Greenwich High Road|h|3|104|Greenwich High Road|SE10 8JA||252|4ig|o
+Columbia Hotel|h|2|103|Lancaster Gate 95-99|W2 3NS||2ej|38u|o
+Leman Locke|h||103|Leman Street 15|E1 8EN||2fd|430|o
+London House Hotel|h|3|103|Kensington Gardens Square 81|W2 4DJ||2f9|362|o
+Hotel Indigo London - Kensington|h|4|100|Barkston Gardens 34-44|||295|35e|o
+Queens Park Hotel|h|3|100|Queensborough Terrace 48|||2el|37a|o
+Sloane Square Hotel|h|4|100|Sloane Square 7-12|SW1W 8EE||29e|3f0|o
+Hotel Xenia, Autograph Collection|h|4|99|Cromwell Road 160|SW5 0TL||29x|35x|o
+Mowbray Court Hotel|h|3|98|Penywern Road 28-32|||28t|34s|o
+Alexandra Hotel|h||97|Sussex Gardens 159-161|W2 2RY||2fe|3ao|o
+The Westbourne Hyde Park|h|4|96|Gloucester Terrace 51|||2f0|399|o
+Treehouse Hotel London|h||95|Langham Place 14-15|W1B 2QS||2gb|3j4|o
+Citadines South Kensington|h||92|Gloucester Road 35a|||2as|37q|o
+Travelodge London Central Marylebone|h|3|92|Harewood Row|||2hi|3d3|o
+easyHotel Old Street / Barbican|h||92|Old Street 80|EC1V 9AZ||2i3|3wd|o
+NoMad London|h|5|91|Bow Street 28|WC2E 7AW||2f4|3ot|o
+Oxford Hotel|h|3|90|Penywern Road 24|||28v|34u|o
+Premier Inn London Kensington (Olympia)|h|3|90|West Cromwell Road 22-32|SW5 9QJ||29r|33w|o
+Queen's Gate Hotel|h|4|90|Queen's Gate 31-34|SW7 5JA||2au|38n|o
+St Christopher's Inn|ah||90|Hammersmith Broadway 28|W6 7AB||29h|2wb|o
+Heeton Concept Hotel - Luma Hammersmith|h|3|89|Glenthorne Road 28-36|||29u|2ve|o
+Norfolk Plaza Hotel|h|3|87|Norfolk Square 29-33|W2 1RX||2fq|3ao|o
+Mercure London Paddington|h|4|86|Praed Street 144|W2 1HU||2fu|3a3|o
+Bulgari Hotel|h|5|85|Knightsbridge 171|||2bp|3dg|o
+Norfolk Towers Hotel|h|4|85|Norfolk Place 34|W2 1QW||2fu|3av|o
+The Hari|h|5|85|Chesham Place 20|SW1X 8HQ||2al|3f9|o
+ibis Styles London Gloucester Road|h||85|Cromwell Road 110|||2a0|37h|o
+Commodore Hotel|h||82|Lancaster Gate 50|||2en|38f|o
+Mercure London Kensington|h|4|82|Lexham Gardens 1a|W8 5JJ||29y|35q|o
+The Prince Akatoki|h|5|82|Great Cumberland Place 50|||2ft|3e8|o
+Melia London Kensington|h|4|81|Gloucester Road 61|||2a4|37x|o
+Eden Plaza Kensington|h|3|80|Queen's Gate 68-69|||29z|38u|o
+Snoozebox|h||80|Pudding Mill Lane|||2ko|4ja|o
+The Westbridge Hotel|h|4|80|High Street 335-337|E15 2TF||2lo|4m1|o
+Holiday Inn Express Swiss Cottage|h||79|Finchley Road 152-156|NW3 5HS||2os|38i|o
+La Suite West - Hyde Park|h|4|79|Inverness Terrace 41-51|W2 3JN||2es|36r|o
+Strathmore Hotel|h|4|77|Queen's Gate Gardens 41|SW7 5NB||2a6|38a|o
+Park City Grand Plaza Kensington|h|4|76|Lexham Gardens 18-30|||2a4|364|o
+Hotel 65|h|3|75|Shepherds Bush Road 65|W6 7LS||2b4|2x3|o
+Park Grand London Lancaster Gate|h|4|75|Craven Hill 14-16|W2 3DU||2f1|38f|o
+City Continental Kensington London|h|3|74|Penywern Road 11-13|SW5 9TT||28t|351|o
+The Pilgrm Hotel|h|4|73|London Street 25|||2fq|3a9|o
+The Resident Victoria|h||73||||2b1|3j0|o
+Mercure London Hyde Park|h|4|72|Talbot Square 8-14|W2 1TS||2fj|3a8|o
+Ascot Hyde Park Hotel|h||70|Craven Road 11|W2 3BP||2fg|39l|o
+Best Western Mornington|h|4|70|Lancaster Gate 12|W2 3LG||2ep|394|o
+Cromwell International Hotel|h|3|70|Cromwell Road 139-141|||29s|36i|o
+Hyde Park International|h|4|70|Inverness Terrace 52-56|W2 3LB||2es|36z|o
+Religious Of Mary Immaculate Hostel|ah||70|Southwell Gardens 15-16|SW7 4RN||2a5|37h|o
+Mitre House Hotel|h|3|69|Sussex Gardens 178-184|W2 1TU||2fd|3a6|o
+Lords Hotel|h||68|Leinster Square 20-22|||2fc|35d|o
+The Premier Notting Hill|h||68|Prince's Square 5-7|W2 4NP||2ev|356|o
+The Zetter Bloomsbury|h||68|Montague Street 2-7|WC1B 5BP||2gw|3no|o
+Baglioni Hotel London|h|5|67|Hyde Park Gate 60|||2bs|37d|o
+The Piccadilly London West End Hotel|h|4|67|Shaftesbury Avenue 65-73|||2eq|3m1|o
+Halpin House|ah||66|Queen's Gate 97|||29e|38y|o
+Dreamtel London Kensington|h|3|65|Hogarth Road 32-36|||29h|35d|o
+Hotel Indigo London - Paddington|h|4|64|London Street 12-20|||2fk|3aa|o
+The Bentley Hotel London|h|5|64|Harrington Gardens 27-33|SW7 4JX||29c|37i|o
+Native Hyde Park|h|4|63|Sussex Gardens 208|W2 3UA||2f7|39u|o
+Milestone Hotel|h|5|62|Kensington Court 1|W8 5DL||2bv|36t|o
+Seraphine Hammersmith Hotel|h|4|62|King Street 84-94|||29c|2uv|o
+Yotelpad London Stratford|h||62|Broadway 104-106|E15 1NN||2n7|4ni|o
+Trebovir Hotel|h|3|61|Trebovir Road 18-20|||292|34o|o
+Garden View Hotel|h|3|60|Nevern Square 29-31|||290|33x|o
+New Linden Hotel|h||60|Leinster Square 59|||2f3|34v|o
+Princes Square Hotel|h||60|Prince's Square 23-25|W2 4NJ||2ex|35n|o
+The Cardiff Hotel|h|3|60|Norfolk Square 5-9|W2 1RU||2fm|3ag|o
+The Wedgewood Hotel|h||60|Leinster Square 49-51|W2 4PU||2f4|355|o
+Ventures Hotel|h|3|60|Sussex Gardens 12-20|||2gc|3bw|o
+Belvedere House|ah||59|Grenville Place 6|SW7 4RT||2a4|377|o
+The Rosebery|h||58|Rosebery Avenue 20|||2hw|3rt|o
+The Gresham Hotel|h||57|Sussex Gardens 116|W2 1UA||2fs|3aw|o
+1 Lexham Gardens Hotel|h||56|Lexham Gardens 1|W8 5JL||29z|35s|o
+11 Cadogan Gardens|h|5|56|Cadogan Gardens 11|SW3 2RJ||29k|3eg|o
+Best Western Boltons Hotel|h|4|56|Penywern Road 19-21|||28r|34y|o
+Days Inn London Hyde Park|h|3|55|Sussex Gardens 148-152|W2 1UD||2fm|3am|o
+Hotel Oliver|h|2|55|Cromwell Road 198|SW5 0SN||29y|34r|o
+Montana Hotel|h|3|55|Gloucester Road 67/69|||2a1|37y|o
+OYO Elysee Hotel|h||55|Craven Terrace 25-26|W2 3EL||2et|396|o
+OYO Royal Park Hotel|h||55|Inverness Terrace 86-92|||2f2|36x|o
+Belmond Cadogan Hotel|h|5|54|Sloane Street 75|SW1X 9SG||2ai|3ee|o
+Sonder – Chelsea Green|h|4|54|Ixworth Place 35|||293|3bv|o
+Thistle Hyde Park|h||54|Lancaster Gate 90-92|W2 3NL||2eg|38f|o
+Chrysos Hotel|h|3|52|Norfolk Square 25-27|||2fp|3am|o
+Crestfield Hotel|h||52|Crestfield Street 2-4|WC1H 8AT||2jm|3oo|o
+The Pelham London|h|5|52|Cromwell Place 15|SW7 2JX||29t|3a1|o
+The Royale Chulan Hyde Park|h||52|Leinster Square 23-25|W2 4NE||2fc|35i|o
+Lord Jim Hotel|h|3|50|Penywern Road 23-25|||28q|34w|o
+My Place Hotel|h|3|50|Trebovir Road 1-3|||298|34r|o
+The Voyage Hotel Paddington|h|3|50|Norfolk Square 13-17|||2fo|3ai|o
+Westbury Hotel Kensington|h|3|50|Collingham Place 22-24|||29j|35z|o
+London Elizabeth Hotel|h||49|Lancaster Terrace 4|||2eo|39p|o
+The Capital Hotel|h|5|49|Basil Street 22-24|SW3 1AT||2bc|3ds|o
+Leisure Inn Hotel|h|2|48|Leinster Gardens 40-41|||2f4|37j|o
+Mayflower Hotel|h|3|48|Trebovir Road 26-28|||290|34l|o
+Meininger Hotel|ah||48|Queen's Gate 65-67|||2a3|38q|o
+Roseate House Hotel|h|4|48|Westbourne Terrace 3-5|W2 3UL||2f7|39q|o
+Smart Hyde Park Inn Hostel|ah||48|Inverness Terrace 48-50|W2 3JA||2er|370|o
+Stylotel|h|3|48|Sussex Gardens 160-162|W2 1UD||2fk|3aj|o
+Prince William Hotel|h|3|47|Gloucester Terrace 42-44|W2 3DA||2f7|395|o
+Vancouver Studios|h||47|Prince's Square 30|||2f0|35o|o
+Grand Concerto Hotel|h|3|46|Sussex Gardens 164-166|W2 1HH||2fj|3ah|o
+Oliver Plaza|h|3|46|Trebovir Road 33|||290|34d|o
+Blakes Hotel|h|5|45|Roland Gardens 33|||28c|38k|o
+Byron Hotel|h||45|Queensborough Terrace 36-38|W2 3SH||2eo|379|o
+Hotel Edward|h||45|Spring Street 1a|W2 3RA||2fa|3a0|o
+Park Avenue Baker Street|h|3|45|Gloucester Place 173|||2i1|3dy|o
+Knightsbridge Hotel|h|5|44|Beaufort Gardens 10|SW3 1PT||2au|3d2|o
+Ten Manchester Street|h|4|44|Manchester Street 10|W1U 4DG||2gj|3fy|o
+YHA London Earls Court|ah||44|Bolton Gardens 38|SW5 0AQ||28m|361|o
+Apollo Hotel|h||43|Queensborough Terrace 64-66|||2eh|37b|o
+Orchard Hotel|h||43|Sussex Gardens 86-90|W2 1UH||2fx|3b7|o
+Park Avenue J Hotel Hyde Park|h||43|Queensborough Terrace 60-62|W2 3SH||2ei|37b|o
+Rose Court Hotel|h|3|43|Great Cumberland Place 35|||2fl|3e6|o
+Hyde Park Boutique Hotel|h|3|42|Leinster Gardens 47-48|W2 3AT||2f9|37i|o
+Palace Court Hotel|h|2|42|Prince's Square 64-65|W2 4PX||2f1|350|o
+Park Grand Marble Arch|h|5|42|Great Cumberland Place 31|W1H 7TA||2fj|3e6|o
+Queensway Hotel|h||42|Sussex Gardens 147-149|W2 2RY||2fh|3as|o
+Aquarius Hotel|h|2|41|Hogarth Road 20-22|||29e|359|o
+Kensington House Hotel|h|3|41|Prince of Wales Terrace 15-16|W8 5PQ||2bo|370|o
+Kensington Suite Hotel|h|3|41|Holland Road 128-130|||2bu|2zm|o
+Linden House Hotel|h||41|Sussex Place 4-6|W2 2TP||2fc|3al|o
+Number Sixteen|h|5|41|Sumner Place 16|SW7 3EG||29f|39x|o
+Garden Court Hotel|h|3|40|Kensington Gardens Square 30-31|W2 4BG||2fb|35o|o
+Lancaster Court Hotel|h||40|Sussex Gardens 202-204|W2 3UA||2f8|39x|o
+Olympic House Hotel|h|3|40|Sussex Gardens 138-140|W2 1UB||2fo|3ap|o
+Paddington Park Hotel|h|3|40|Craven Terrace 13-14|||2ew|38y|o
+Reem Hotel|h|3|40|Prince's Square 50-51|W2 4PX||2f2|35d|o
+Seraphine Kensington Olympia|h|4|40|Kensington High Street 225|||2b4|33t|o
+Signature Townhouse Hyde Park|h|4|40|Lancaster Gate 36|W2 3NA||2ev|38l|o
+St Joseph Hotel|h|3|40|Longridge Road 43-45|||29e|33w|o
+The Darlington Hyde Park|h|3|40|Sussex Gardens 111-117|W2 2RU||2fn|3b2|o
+The Rockwell|h|4|40|Cromwell Road 181-183|SW5 0SF||29t|353|o
+Belvedere Hotel|h||39|Norfolk Square 52-54|W2 1RT||2fy|3ap|o
+Best Western Plus Delmere Hotel|h|3|39|Sussex Gardens 128-130|W2 1UB||2fq|3at|o
+Park Avenue Inn Craven Hotel|h|3|39|Craven Terrace 10/11|W2 3QD||2ex|38w|o
+Royal Cambridge Hotel|h|3|39|Sussex Gardens 124-126|W2 1UB||2fq|3au|o
+The Cranley|h|4|39|Bina Gardens 10|||28y|37t|o
+The W14 Kensington|h|3|39|Gunterstone Road 16-22|W14 9BU||290|307|o
+Ashburn Hotel|h|4|38|Cromwell Road 111|SW7 4DP||29t|36z|o
+Beaver Hotel|h|3|38|Philbeach Gardens 57-59|SW5 9EE||28z|331|o
+Celtic Hotel|h|2|38|Guilford Street 62|WC1N 1DD||2hm|3o6|o
+Dorset Square Hotel|h|4|38|Dorset Square 39-40|NW1 6QN||2hl|3e5|o
+The Queens Hostel|ah||38|South Africa Road 121|W12 7PA||2e8|2up|o
+The Villa Kensington|h|3|38|Ashburn Gardens 10-11|SW7 4DG||29m|371|o
+ABC Hyde Park Hotel|h|3|37|Sussex Gardens 119 - 121|W2 2RU||2fm|3b0|o
+Railton House|ah||37|Craven Hill 10|W2 3DT||2f1|38i|o
+The Exhibitionist Hotel|h|5|37|Queensberry Place 8-10|||29w|39a|o
+Athena Hotel|h|3|36|Sussex Gardens 110/114|W2 1UA||2fs|3ay|o
+Hyde Park Radnor Hotel|h||36|Sussex Place 7-9|W2 2SX||2fc|3ar|o
+Rhodes Hotel|h||36|Sussex Gardens 195|W2 2RJ||2f8|3aa|o
+88 Studios|h|2|35|Holland Road 88|||2b5|30l|o
+Draycott Hotel|h|5|35|Cadogan Gardens 22-26|||29e|3ea|o
+Haven Hotel|h|2|35|Sussex Gardens 6-8|W2 1UL||2gd|3bz|o
+Kensington Court Hotel|h|3|35|Nevern Place 33|SW5 9NP||29a|346|o
+Leinster House|ah||35|Leinster Gardens 44-46|||2f7|37i|o
+St Paul's Hotel|h|4|35|Hammersmith Road 153|||29j|2yv|o
+The Devonshire Hotel|h||35|Devonshire Terrace 1-2|||2f6|38r|o
+The Franklin London|h|5|35|Egerton Gardens 24|||2a9|3bt|o
+The Rose Park Hotel|h|3|35|Talbot Square 1-3|W2 1TR||2fe|3a5|o
+Hotel 261|h|2|34|Uxbridge Road 261-263|W12 9DS||2d5|2qr|o
+The Mandrake Hotel|h|5|34|Newman Street 20-21|W1T 1PG||2g8|3l3|o
+Wynfrid House|ah||34|Mulberry Street 20|E1 1EH||2fs|442|o
+easyHotel London South Kensington|h||34|Lexham Gardens 14|W8 5JE||2a1|362|o
+Troy Hotel|h||33|Queensborough Terrace 68-70|||2ef|37c|o
+Pacific Hotel|h|3|32|Sussex Gardens 108|W2 1UA||2ft|3ay|o
+The Jade|h|3|32|Hogarth Road 52|SW5 0PU||29l|35j|o
+Adria Hotel|h|2|30|Glenthorne Road 44-46|||29u|2v4|o
+Duke of Leinster Hotel|h||30|Leinster Gardens 20|||2ey|37r|o
+Four Stars Hotel|h|2|30|Sussex Gardens 26-28|W2 1UL||2ga|3bt|o
+Hellenic Hotel|h||30|Shepherds Bush Road 77-79|||2b0|2x2|o
+London Town Hotel|h|3|30|Penywern Road 15|||28s|350|o
+Space Apart Hotel|h||30|Kensington Gardens Square 36-37|W2 4BQ||2fe|35m|o
+Templeton Place by Supercity Aparthotels|ap||30|Templeton Place 17|||299|34b|o
+The Cleveland Hotel|h|4|30|Cleveland Square 39-40|W2 6DA||2f6|37t|o
+Whiteleaf Hotel|h||30|Inverness Terrace 66-68|||2ew|36y|o
+Americana Hotel|h|3|29|Gloucester Place 172|||2i6|3e0|o
+Comfort Inn Hyde Park|h|3|29|Queensborough Terrace 73|||2ed|377|o
+Coronation Hotel|h|3|29|Nevern Square 59|||29b|33z|o
+Marble Arch Inn|h|2|29|Upper Berkeley Street 49/50|||2fj|3dt|o
+The Beaufort Hotel|h|4|29|Beaufort Gardens 33|||2ap|3d2|o
+The Pavilion Hotel|h||29|Sussex Gardens 34-36|W2 1UL||2g8|3bq|o
+W6 Hotel|h|4|29|Glenthorne Road 38-40|||29u|2v8|o
+Egerton House Hotel|h|5|28|Egerton Terrace 17-19|SW3 2BX||2ah|3c5|o
+Forest House|h||28|Green Lanes 70|N13 6BE||36e|3sc|o
+London Lodge Hotel|h|3|28|Lexham Gardens 134-136|||2a6|34h|o
+London Visitors Hotel|h|2|28|Holland Road 42-44|||2au|30z|o
+New Dawn Hotel|h|2|28|Inverness Terrace 95|W2 3JU||2f5|36o|o
+Mina House Hotel|h||27|Craven Road 21-23|||2f8|398|o
+Paramount Hotel|h|2|27|Nevern Square 50|||298|33p|o
+Regency Hotel Parkside|h|3|27|Nottingham Place 25|W1U 5LL||2he|3g2|o
+Sloane Place Hotel|h|4|27|Lower Sloane Street 62|||28n|3f0|o
+Somerset Hotel|h|3|27|Dorset Square 6|NW1 6QA||2hs|3e6|o
+Holland Inn Hotel|h|2|26|Holland Road 59|W14 8HL||2aw|30p|o
+James Hora Home|ah||26|Ashfield Street|E1 2AJ||2fx|460|o
+Manor Hotel|h|2|26|Nevern Place 23|||29c|34d|o
+Brompton Hotel|h|3|25|Old Brompton Road 30|SW7 3DL||29l|39y|o
+Caring Hotel|h||25|Craven Hill Gardens 24|W2 3EA||2ex|37s|o
+Holland Court Hotel|h||25|Holland Road 31-33|||2ao|310|o
+Hotel Blue Bells|h|3|25|Pembridge Square 14|||2ei|34o|o
+Hotel Olympia|h|3|25|Earls Court Square 49|||28h|34p|o
+Merit Kensington Hotel|h||25|Penywern Road 12|||28x|34z|o
+St Mark Hotel|h|3|25|Barkston Gardens 4|||29c|35r|o
+The Alma|h||25|Old York Road 499|SW18 1TF||20c|36k|o
+The London Carlton Hotel|h|3|25|Maida Vale 120|||2kv|36h|o
+54 Queen's Gate|h|4|24|Queen's Gate 54|SW7 5JW||2ab|38r|o
+Maitrise Hotel|h|4|24|Edgware Road 346-348|W2 1EA||2h8|3b3|o
+Notting Hill Gate Hotel|h||24|Clanricarde Gardens 7|W2 4JJ||2e6|352|o
+The Adria|h|5|24|Queen's Gate 88|||29k|38x|o
+The Dome Hyde Park|h||24|Inverness Terrace 21|||2ek|36u|o
+The Zetter Townhouse Marylebone|h|4|24|Seymour Street 28-30|W1H 7JA||2fh|3em|o
+Twenty Nevern Square Hotel|h|4|24|Nevern Square 20|SW5 9PD||28z|346|o
+Astoria Hotel|h||23|Sussex Gardens 100|W2 1UH||2fv|3b3|o
+Belmont Hotel|h||23|Sussex Gardens 104|W2 1UH||2fv|3b2|o
+Dylan Apartments Paddington|h||23|Devonshire Terrace 14|W2 3DW||2fb|38l|o
+Hotel 82 London|h||23|Gloucester Place 82|W1U 6HN||2gs|3ep|o
+Hotel Moonlight|h|3|23|Knaresborough Place 9|SW5 0TP||29o|35l|o
+Lord Kensington Hotel|h|3|23|Trebovir Road 38|SW5 9NJ||28y|34h|o
+OYO Mystay Inn|h|2|23|Warwick Road 15|||28a|34u|o
+The Beverley House Hotel|h|3|23|Sussex Gardens 142|W2 1UB||2fo|3ao|o
+The Woodford Hotel|h||23|Grove Hill 38|E18 2JG||31f|4ro|o
+Abbey Court Hotel|h||22|Pembridge Gardens 20|W2 4DU||2e5|33z|o
+Glendale Hyde Park Hotel|h||22|Devonshire Terrace 8|W2 3DN||2f8|38o|o
+Hyde Park Gate Hotel|h||22|Hyde Park Gate 36|SW7 5DW||2bn|386|o
+London Court Hotel|h|3|22|Earl's Court Road 194-196|SW5 9QF||29b|34q|o
+MStay 39 Studios|h||22|Queensborough Terrace 39|W2 3SY||2en|374|o
+MStay Hotel 43|h|3|22|Queensborough Terrace 43|W2 3SY||2em|374|o
+Marylebone Inn Hotel|h||22|Gloucester Place 119|W1U 6JX||2h4|3ed|o
+O Paddington Hotel|h||22|Craven Road 25-27|W2 3BU||2f8|396|o
+Peckham Rooms Hotel|h||22|Queen's Road 2|SE15 2PT||241|44z|o
+Ravna Gora Hotel|h||22|Holland Park Avenue 29|||2de|325|o
+Rushmore Hotel|h|3|22|Trebovir Road 11|||297|34n|o
+Saba Hotel|h||22|Shepherds Bush Road 101-103|W6 7LP||2at|2wz|o
+St George Hotel|h||22|Norfolk Square 46|W2 1RT||2fx|3an|o
+Star Hotel|h|2|22|Shepherds Bush Road 97-99|||2au|2x0|o
+Henley House Hotel|h|3|21|Barkston Gardens 30|SW5 0EN||297|35h|o
+Hotel Shepherds Bush|h|3|21|Poplar Mews 11-12|||2cz|2vv|o
+Hyde Park Court Hotel|h||21|Norfolk Square 48|W2 1RT||2fy|3ao|o
+MStay 146 Studios|h|3|21|Gloucester Place 146|||2hy|3e5|o
+Paddington Court Rooms Hotel|h||21|Devonshire Terrace 3|W2 3DN||2f6|38q|o
+Stüdyo Paddington by Bridgestreet|h||21|Sussex Gardens 190|||2fb|3a3|o
+Sydney House Chelsea|h|5|21|Sydney Street 9-11|SW3 6PU||28w|3aw|o
+The Portobello Hotel|h|3|21|Stanley Gardens 22|W11 2NG||2eq|326|o
+West Cromwell Hotel|h|2|21|West Cromwell Road 66|SW5 9QS||29k|33b|o
+Acacia Hostel|ah||20|Queensberry Place 14|||29u|39a|o
+Adare Hotel|h||20|Sussex Gardens 153|W2 2RY||2fg|3aq|o
+Avon Hotel|h||20|Norfolk Square 50|W2 1RT||2fy|3ao|o
+Chilworth Court|h||20|Gloucester Terrace 125-129|W2 6DX||2fj|38h|o
+Dolphin Inn - The Lodge|h||20|Norfolk Square 44|W2 1RT||2fx|3am|o
+Europa House Hotel|h||20|Sussex Gardens 151|W2 2RY||2fg|3ar|o
+Exhibition Court Hotel|h||20|Philbeach Gardens 1|||28p|342|o
+Exhibition Court Hotel 4|h|3|20|Collingham Place 25|SW5 0QF||29o|35y|o
+Falcon Hotel|h|3|20|Norfolk Square 11|W2 1RU||2fn|3ah|o
+Gower Hotel|h|3|20|Sussex Gardens 129|W2 2RX||2fl|3ay|o
+Hotel La Place|h||20|Nottingham Place 17|W1U 5LG||2hb|3g2|o
+London Continental Hotel|h||20|Gloucester Place 88|W1U 6HR||2gu|3eo|o
+Regency Hotel Westend|h||20|Nottingham Place 19|W1U 5LQ||2hc|3g2|o
+Russel Court|h||20|Russell Road 9|W14 8JA||2al|30x|o
+St Simeon Hotel|h|2|20|Harrington Gardens 38|||29b|36v|o
+The Omega Hotel|h|3|20|Sussex Gardens 136|W2 1UB||2fp|3aq|o
+The Sumner Hotel|h|4|20|Upper Berkeley Street 54|W1H 7QR||2fk|3dz|o
+Albro House|h||19|Sussex Gardens 155|W2 2RY||2fg|3ap|o
+Comfotel PRPL|h|3|19|Shepherds Bush Road 33|W6 7LU||2bm|2x4|o
+Curzon House Hotel|h|2|19|Courtfield Gardens 58|SW5 0NF||29m|36t|o
+Kensington Prime Hotel|h|3|19|Russell Road 7|||2ak|30y|o
+Montagu Place Hotel|h|4|19|Montagu Place 2-3|W1H 2ER||2gn|3eh|o
+OYO Amsterdam Hotel|h|3|19|Trebovir Road 7|||298|34o|o
+Opulence Central London|h|4|19|Gloucester Place 47|W1U 8JE||2gc|3eq|o
+San Domenico House|h|5|19|Draycott Place 29/31|||292|3dr|o
+St. George Hotel|h|4|19|Gloucester Place 49|W1U 8JE||2gd|3ep|o
+The Crescent Hyde Park|h||19|Gloucester Terrace 28|W2 3DA||2f4|399|o
+W12 Rooms|h||19|Uxbridge Road 54|||2cm|2xs|o
+Fairways Hotel|h|2|18|Sussex Gardens 186|W2 1TU||2fc|3a4|o
+Justin James Hotel|h||18|Worple Road 43|SW19 4JZ||1p7|2zz|o
+Mandalay Picton House Hotel|h|2|18|Sussex Gardens 122|W2 1UB||2fr|3av|o
+Marina Hotel London|h|3|18|Sussex Gardens 10|W2 1UL||2gd|3by|o
+Merlyn Court Hotel|h|2|18|Barkston Gardens 2|||29c|35s|o
+OYO Sino Hotel|h|3|18|Shepherds Bush Road 85|||2ay|2x1|o
+Springfield Hotel|h|2|18|Sussex Gardens 154|W2 1UD||2fl|3al|o
+Barry House|h|3|17|Sussex Place 12|W2 2TP||2fa|3an|o
+Brook Green Hotel|h|3|17|Shepherds Bush Road 170|||2al|2wp|o
+Brook Hotel|h|3|17|Stamford Brook Road 52-54|||2as|2pz|o
+Classic Hyde Park Hotel|h|2|17|Sussex Gardens 109|W2 2RU||2fo|3b4|o
+Kensington Gardens Hotel|h|2|17|Kensington Gardens Square 9|W2 4BH||2f2|35x|o
+Number 63|h||17|Bayswater Road 63|||2el|39m|o
+Piccolino Hotel|h||17|Sussex Place 14|W2 2TP||2fa|3ao|o
+Sara Hotel|h||17|Eardley Crescent 15|||283|34a|o
+The Dog and Fox|h||17|High Street 24|SW19 5EA||1qk|2y7|o
+Comfotel Blu|h|3|16|Shepherds Bush Road 114|||2b2|2ww|o
+Comfotel Grn|h|3|16|Shepherds Bush Road 120|||2b1|2wv|o
+Crawford Suites Serviced Apartments|h|4|16|Crawford Place 1-3|||2gb|3cf|o
+Earl’s Court Gardens Hotel|h|2|16|Earl's Court Gardens 36|||29i|35m|o
+Maranton House Hotel|h|3|16|Barkston Gardens 14|||29a|35n|o
+OYO Abbey Hotel|h||16|Wood Lane 23|||2d3|2w7|o
+Paddington Apartments|h||16|Talbot Square 9|W2 1TR||2fg|3a3|o
+Parkwood Hotel|h|3|16|Stanhope Place 4|W2 2HB||2f3|3db|o
+Simply Rooms and Suites Kensington|h|4|16|Avonmore Road 21|W14 8RP||29t|316|o
+The Park Hotel|h|3|16|Belgrave Road 64|SW1V 2BP||28p|3k3|o
+23 Matheson Road|h|2|15|Matheson Road 23|W14 8SN||29i|31g|o
+Anwar House Hotel|h|3|15|Collingham Place 31|SW5 0QF||29n|35w|o
+Aviva Studios|h||15|Glenthorne Road 42|W6 0LS||29u|2v6|o
+Boston Court Hotel|h|2|15|Upper Berkeley Street 26|W1H 7QL||2fn|3dx|o
+Euro Hotel|h|2|15|Shepherds Bush Road 31|W6 7LX||2bo|2x3|o
+Griffin House Hotel|h|3|15|Connaught Street 10|W2 2AH||2fg|3cw|o
+Metro Hotel|h||15|Craven Road 7|W2 3BP||2fh|39n|o
+Pickwick Hall Hostel|h||15|Bedford Place 7|WC1B 5JE||2gw|3oa|o
+Regency Court Hotel|h|2|15|Penywern Road 14|||28x|34y|o
+Shaftesbury Suites London Marble Arch|h|3|15|Great Cumberland Place 41|W1H 7LG||2fq|3e4|o
+The London Hotel|h||15|Sussex Gardens 32|W2 1UL||2g9|3br|o
+White House Hotel|h||15|Sussex Gardens 102|W2 1UH||2fv|3b3|o
+Amber Hotel (reception elsewhere)|h|2|14|Edith Road 53|W14 0TH||29a|307|o
+Europa House Apartments|h|4|14|Randolph Avenue 79A|W9 1DW||2iu|37w|o
+OYO London 24 Sussex|h|3|14|Sussex Gardens 24|W2 1UL||2ga|3bu|o
+Sapphire Hotel|h|3|14|Shepherds Bush Road 31|||2bm|2x3|o
+Aster House|h||13|Sumner Place 3|SW7 3EE||29a|39x|o
+Dean Court Hotel|h||13|Inverness Terrace 57|W2 3JN||2ev|36r|o
+Hotel Sophia|h||13|London Street 5A|||2fo|3a4|o
+OYO Townhouse 30 Sussex Hotel|h|3|13|Sussex Gardens 30|W2 1UL||2g9|3bs|o
+Oakley Hotel|h|3|13|Oakley Street 73|||274|3bu|o
+The Rose and Crown|h||13|High Street 55|SW19 5BA||1qr|2xi|o
+9A Craven Road Hotel|h||12|Craven Road|W2 3BP||2fh|39m|o
+Alhambra Hotel|h||12|Argyle Street 20|WC1H 8EG||2jg|3o9|o
+Plaza Hotel|h|3|12|Shepherds Bush Road 53|W6 7LU||2bh|2x3|o
+The Capital Townhouse|h|4|12|Basil Street 28|SW3 1AS||2ba|3dr|o
+Marple Cottage Guest House|mh||11|Woodside 113|SW19 7BA||1r3|32k|o
+Nevern Place by Supercity Aparthotels|ap||11|Nevern Place 27|||29b|349|o
+The Hadleigh Hotel|h|3|11|Upper Berkeley Street 24|W1H 7QH||2fn|3dz|o
+City Inn Russell Square|h|3|10|Tavistock Place 42|WC1H 9RE||2if|3nq|o
+Melandre Hotel By Saba|h||10|Shepherds Bush Road 75|||2b2|2x2|o
+Orlando|h|2|10|Shepherds Bush Road 83|W6 7LR||2az|2x1|o
+Three Falcons|h|4|10|Orchardson Street 1|NW8 8NG||2i1|3a5|o
+3 Sloane Gardens Boutique Aparthotel|ap||9|Sloane Gardens 3|SW1W 8EA||293|3f9|o
+The Duke Rooms & Bar|h|3|9|Harrowby Street 45|||2g7|3d3|o
+The Prince of Wales Townhouse|h||9|Dalling Road 73|W6 0JD||29y|2tg|o
+Park Villa Boutique Hostel|ah||8|Grove Road 51|E3 4PE||2it|4cj|o
+SACO Marylebone|h|4|8|Gloucester Place 155/157|||2hx|3e0|o
+The Hayden Pub & Rooms|h||8|Westbourne Grove 65|W2 4UJ||2fl|35i|o
+Le Sorelle|h||7|Thames Quay 1|E14 9SG||2bk|4i9|o
+The KPH|h|3|7|Ladbroke Grove 139|W10 6HJ||2g1|30c|o
+6 Portobello Road Hotel|h|3|6|Portobello Road 6|||2ef|33n|o
+Gosfield House Hotel|h|2|5|Gosfield Street 1a|W1W 6HA||2gp|3jd|o
+Putney Bed and Breakfast|mh||3|Lytton Grove 11|SW15 2EP||1z5|2yt|o
+.Kip|h|||Aspland Grove 2|E8 1FJ||2oj|470|o
+1 Hotel Mayfair|h|||Berkeley Street 3|W1J 8DJ||2dh|3j5|o
+22 York Street|h|||York Street 22|W1U 6PX||2h4|3eo|o
+41 Hotel|h|||Buckingham Palace Road 41|SW1W 0PP||2at|3iu|o
+45-53|ah|||George Groves Road 45-53|SE20 8TH||1mv|43v|o
+69TheGrove|mh|||Vauxhall Grove 69|SW8 1TA||275|3p7|o
+9A Lurline Gardens|ah||||||24x|3h9|o
+A Home from Home|ah|||Ernest Street|E1 4LS||2hg|4bf|o
+A to Z|h|||Horn Lane 150|W3 6PG||2fb|2jz|o
+AKA Marylebone|h|||Bentinck Street 5|W1U 2EG||2g5|3h0|o
+Abbey Court Hotel|h|||Sussex Gardens 168-172|||2fh|3ad|o
+Abercorn House|ah|||Bute Gardens 28-32|W6 7DS||29t|2x1|o
+Absolute Pleasure Yacht|h|||North Quay Dock Footbridge|E14 4QJ||2d9|4gk|o
+Accomodation London Bridge|h||||||2ak|3xl|o
+Admiral Hotel at Park Avenue|h|||Sussex Gardens 143|W2 2RY||2fi|3at|o
+Albany Hotel|h|||Tavistock Place 34|WC1H 9RE||2ie|3no|o
+Alexandar House Hotel|h|||Hugh Street 32|||296|3i6|o
+Alexandra Court Hotel|h|||Sussex Place 10|W2 2TP||2fb|3an|o
+Alexandra Hostel|ah|||Cross Lane|N8 7GA||2zx|3qm|o
+Aloft|h|||Eastern Gateway 1|E16 1FR||2do|4wi|o
+Amber Residence Hotel|h|||Gloucester Place 42-44|||2gb|3ev|o
+Anchor House Hotel|h|2||West Heath Drive 10|NW11 7HQ||2uy|34y|o
+Andaz Liverpool Street|h|5||Liverpool Street 40|EC2M 7QN||2g6|400|o
+Angus Hotel|h|||Argyle Square 32|WC1H 8AP||2j9|3or|o
+Annexe Hotel|h|||Hugh Street 34|||295|3i5|o
+Antoinette Hotel|h|||The Broadway 249-263|SW19 1SD||1ow|34i|o
+Aparthotel Adagio London Stratford|ap|||Celebration Avenue 42|E20 1DB||2oa|4kj|o
+Apartments Inn London Lancaster Gate|h|||Sussex Place 5|W2 2SX||2fd|3aq|o
+Apex City of London|h|||Seething Lane 1|EC3N 4AX||2ea|40m|o
+Apex Temple Court Hotel|h|||Serjeants Inn 1-2|EC4Y 1AG||2f6|3sf|o
+Aptel East|h|||Commercial Road 169-171|E1 2DA||2fh|45o|o
+Argo Hotel|h|||Argyle Square 23-25|||2jc|3oy|o
+Argyle Apart Hotel|h|||Seven Sisters Road 105|N7 7QS||2s9|3qz|o
+Arosfa Hotel|h|||Gower Street 83|WC1E 6HJ||2hi|3lt|o
+Arran Hotel|h|||Gower Street 77|WC1E 6HJ||2hh|3lv|o
+Arriva Hotel|h||||||2jb|3pt|o
+Arsenal Tavern Backpackers|ah|||Blackstock Road 175|N4 2JS||2s9|3vd|o
+Art 'otel London Battersea Power Station|h|||Electric Boulevard 1|SW11 8BJ||260|3ib|o
+Artist Residence|h|||Cambridge Street 52|SW1V 4QQ||28q|3if|o
+Aspen Apartments|h|||Sussex Gardens 176|||2fg|3ac|o
+Assaha Hyde Park Apartments|h|||Westbourne Street 16|W2 2TZ||2ew|3a2|o
+Astor Court Hotel|h|3||Hallam Street 20|W1W 6JQ||2gt|3ix|o
+Astor Hyde Park Hostel|ah|||Queen's Gate 191|SW7 5EU||2bg|38s|o
+Astor Kensington Hostel|ah|||Queensborough Terrace 45|W2 3SY||2el|375|o
+Astor Museum Hostel|ah|||Montague Street 27|WC1B 5BH||2gs|3o0|o
+Astor Oxford Street|ah|||Noel Street 14|W1F 8GJ||2fg|3kq|o
+Astor Victoria Hostel|ah|||Belgrave Road 73|||28m|3kg|o
+Astors Belgravia|h|||Ebury Street 106-112|SW1W 9QD||29k|3gy|o
+Atlas Hostel / Talbot House|ah|||Talbot Square 16|W2 1TS||2fk|3a7|o
+Avonmore Hotel|h|||Cartwright Gardens 57|WC1H 9EL||2il|3nj|o
+Axiom|h||||||248|3f1|o
+B+B Belgravia|h|||Ebury Street 64-66|||29t|3h9|o
+Baggies Backpackers Angel|ah|||City Road 333|||2jz|3ue|o
+Bakers Hotel|h|||Warwick Way 126|SW1V 4JA||28r|3ii|o
+Balmoral Hotel|h|2||Sussex Gardens 156|W2 1UD||2fl|3ak|o
+Bankside Hotel Autograph Collection|h|||Blackfriars Road 2|SE1 9JU||2dh|3tf|o
+Barmy Badgers Backpackers|ah|||Longridge Road 17|||29j|349|o
+Barons Hotel|h|||Queensborough Terrace 1|W2 3TA||2f6|36y|o
+Batty Langley's 1724|h||||||2h6|410|o
+Bayswater Hotel|h|||Prince's Square 60-61|||2f1|354|o
+Beaverbrook Town House|h|||Sloane Street 115|SW1X 9PJ||29w|3em|o
+Bed Station Earls Court Road|ah|||Earl's Court Road 270|||28y|35a|o
+Bedford Hotel|h|3||Southampton Row 83-93|WC1B 4HD||2h3|3oc|o
+Belgrave House Hotel|h||||||295|3j5|o
+Belle Cour|h||||||29i|3jt|o
+Berkeley Court Hotel|h|||Sussex Gardens 94|W2 1UH||2fw|3b5|o
+Berkeley Court Hotel|h|2||Upper Berkeley Street 22|||2fn|3e1|o
+Bermondsey Square Hotel|h|||Bermondsey Square|SE1 3UN||2ap|403|o
+Best Western|h||||NW3 3HP||2np|3aq|o
+Best Western Corona Hotel|h|||Belgrave Road 85-89|SW1V 2BQ||28k|3km|o
+Best Western Hotel|h|||St George's Drive 8-12|SW1V 4BJ||294|3i3|o
+Best Western London Highbury|h|3||Seven Sisters Road 374|N4 2PG||2u7|3v3|o
+Best Western London Peckham Hotel|h|3||Peckham Road 110|||243|41p|o
+Best Western Northfields Ealing Hotel|h|||Northfield Avenue 264|W5 4UB||2b1|277|o
+Best Western Victoria Palace|h|||Warwick Way 60-64|SW1V 1SA||290|3jd|o
+Beverley Hotel|h|||Belgrave Road 13|SW1V 1RB||297|3jb|o
+Bishop's Lodge Hotel|ah|||Mowbray Road 2|NW6 7QU||2nq|31a|o
+Blades Hotel|h|||Belgrave Road 122|SW1V 2BL||28f|3kp|o
+Blakemore Hyde Park Hotel|h|||Leinster Gardens 30|W2 3AN||2ex|37m|o
+Blandford Hotel|h|||Chiltern Street 80|W1U 5AF||2h8|3fe|o
+Bloomsbury Palace Hotel|h|||Gower Street 31|WC1E 6HG||2h4|3ma|o
+Bloomsbury Park Hotel|h|||Southampton Row 126|WC1B 5AD||2h4|3oh|o
+Blue Star Hotel|h|||Steyne Road 51-53|W3 9NU||2dy|2j0|o
+Bluedaws Hotel|h|||Sussex Gardens 133-135|||2fk|3aw|o
+Bob W.|h||||||2f0|3wj|o
+Boston Manor Hotel|h|||Boston Road 150-152|||2ce|224|o
+Boundary|h|||Boundary Street 2-4|E2 7JE||2i5|41h|o
+Brick Lane Hotel|h|||Brick Lane 13|E1 6PU||2ga|42x|o
+Bridge Park Hotel|h|||Hillside 16|NW10 8BN||2mt|2lz|o
+Brookland Guest House|mh|||Golders Green Road 220|||2wu|31f|o
+Brown's Hotel|h|||Albemarle Street 30|W1S 4BP||2dv|3j5|o
+Brownswood Guest House|h|||Queen's Drive 113|N4 2BE||2t0|3ve|o
+COMO Metropolitan|h|5||Old Park Lane 19|||2cr|3h2|o
+COMO The Halkin|h||||SW1X 7DJ||2bj|3gf|o
+Cable Street Inn|mh|||Cable Street 232|E1 0BL||2ed|46b|o
+California Hotel|h||||||2jj|3oe|o
+Camden Lock Hotel|h||||||2nl|3ge|o
+Camden Road Room|mh||||||2lu|3kd|o
+Camden Town Garden Cabin|mh|||Rochester Square 15|NW1 9SA||2nd|3li|o
+Cannizaro Park Hotel|h|||West Side Common 20|SW19 4UE||1qb|2uz|o
+Cape House|ah|||Dalston Lane 39-41|||2o8|42r|o
+Captain Bligh Guest House|mh|||Lambeth Road 100|SE1 7PT||2ag|3rw|o
+Carlisle Hotel|h|||Birkenhead Street|WC1H 8BA||2jp|3ot|o
+Carlton Hotel|h||||||2js|3oq|o
+Carlton Hotel|h|||Belgrave Road 90|SW1V 2BJ||28k|3kd|o
+Caspian Hotel|mh|||Haven Green 14|W5 2UU||2fs|29z|o
+Castle Hotel|h||||||29b|3v8|o
+Cedar Guest House|h|||Hugh Street 30|||296|3i6|o
+Central Hote|ah|||Prince's Square 26|W2 4NJ||2ey|35n|o
+Central Hotel|h|||Argyle Street 16-18|WC1H 8EG||2jg|3o8|o
+Central Hotel|ap||||||2wf|33v|o
+Central Hoxton|h|||Kingsland Road 100|E2 8DP||2jo|419|o
+Central London Budget Hotel|h|2||Westbourne Street 12|W2 2TZ||2ey|3a0|o
+Central Station B&B|mh||||||2km|3p3|o
+Central Victorian House|mh|||Camden Road 101|NW1 9HA||2nn|3kx|o
+Chapter King's Cross|h||||||2k0|3q0|o
+Charlotte Street Hotel|h|||Charlotte Street 15-17|W1T 1RJ||2gg|3l6|o
+Chelsea Guest House|mh||||||23e|3kj|o
+Chelsea Harbour Hotel|h|||Chelsea Harbour Drive|SW10 0XG||24l|384|o
+Chelsea House Hotel|h|||Redcliffe Gardens 96|||289|35u|o
+Cherry Court Hotel|h||||||299|3id|o
+Cheshire Hotel|h|||Great Russell Street|WC1B 3NA||2g7|3mp|o
+Chiswick Lodge Hotel|h||||||29x|2nt|o
+Choice Quality Hole Hampstead|h|||Frognal 5|||2p7|38f|o
+Church Army Hostel for Women|ah|||Cosway Street 1-5|NW1 5NR||2h7|3cq|o
+Church Street Hotel|h|||Camberwell Church Street 29-33|SE5 8TR||245|3xn|o
+Citadines|h|||High Holborn 94-99|||2gb|3pr|o
+Citadines|h||||||2hf|3vj|o
+Citadines Trafalgar Square|h|||Northumberland Avenue 18-21|WC2N 5EA||2dc|3o2|o
+CitizenM London Victoria Station|h|||Vauxhall Bridge Road 292|SW1V 1AE||2a0|3jc|o
+City Inn Express|h||||||2m7|474|o
+City Lodge London|h||||||2j9|4hh|o
+City View|mh|||Cambridge Heath Road 287a|E2 0EL||2ir|476|o
+City View Hotel|h|||Roman Road 527|E3 5EL||2kg|4e1|o
+City View Hotel|h|||Church Street 11|E15 3HU||2le|4os|o
+City of London Flats|mh|||Widegate Street 20|E1 7HP||2gf|40z|o
+CitySpace Borough|h|||Borough High Street 200|SE1 1JX||2bo|3wm|o
+CityStay Hotel|h|||Bow Road 94|||2j2|4gs|o
+Clapham Guest House|mh||||||22i|3ip|o
+Claridge's|h|||Brook Street 47-57|W1K 4HR||2et|3hp|o
+Classic Hotel|h|||Sussex Gardens 92|W2 1UH||2fx|3b6|o
+Clayton Hotel|h|||Chiswick High Road 626|W4 5RY||298|2hc|o
+Clayton Hotel  London Wall|h|||Copthall Avenue 7-9|EC2R 7NJ||2fs|3y6|o
+Clifton Hotel|h||||||2jn|3ow|o
+Clink 261|ah|||Gray's Inn Road 261-263|WC1X 8QT||2je|3pb|o
+Clink 78|ah|||King's Cross Road 78|||2ja|3ql|o
+Clink78|h|||King's Cross Road 78|WC1X 9QG||2jc|3qm|o
+Cloudesley House|h|||Seven Sisters Road 420|||2ut|3vw|o
+Club Quarters|h|||Gracechurch Street 7|EC3V 0DR||2ev|3z3|o
+Club Quarters|h|||Lincoln's Inn Fields 61-62|WC2A 3JW||2fs|3pq|o
+Club Quarters Hotel|h||||||2d9|3nq|o
+Club Quarters Hotel|h|||Ludgate Hill 24|EC4M 7DR||2fa|3ul|o
+Colliers Hotel|h|||Warwick Way 95/97|||28x|3iu|o
+Collingham Place Hotel|h|2||Collingham Place 37|SW5 0QF||29l|35v|o
+Comfort Inn|h|||Edgware Road 450|W2 1EG||2hu|3a8|o
+Comfort Inn Kings Cross|h|||St Chad's Street 2-5|WC1H 8BD||2jp|3p0|o
+Comfort Inn London|h|||Belgrave Road 37-41|SW1V 2BB||28t|3k2|o
+Comfort Inn Victoria|h|||Belgrave Road 18-24|SW1V 1QF||29e|3il|o
+Connaught Hall|mh||||||2i5|3mp|o
+Continental Hotel|h|||Norfolk Square 36-42|W2 1RT||2fw|3ak|o
+Corbigoe Hotel|h||||||28h|3ks|o
+Corinthia Hotel|h|||Whitehall Place 10|SW1A 2BD||2d5|3o4|o
+Corinthia Residences|h|||Whitehall Place 10|SW1A 2BD||2d3|3nv|o
+Cotton Rooms|h|||University Street 1|WC1E 6AQ||2hr|3kt|o
+Courthouse Hotel|h|5||Great Marlborough Street 19-21|W1F 7HL||2fe|3jw|o
+Courthouse Hotel Shoreditch|h|||Old Street 335-337|EC1V 9LL||2iz|40k|o
+Courtney Hotel|h|||Aldersbrook Road 89|E12 5DG||2rp|4yh|o
+Courtyard by Marriott London City Airport|h|||Connaught Road 10|E16 2AE||2cb|4yo|o
+Cove|h||||||2ep|3ws|o
+Covent Garden Hotel|h|||Monmouth Street 10|WC2H 9HB||2fe|3nc|o
+Crane Court Apartments|h||||||2fc|3sd|o
+Craven Gardens Hotel|h|||Leinster Terrace 16|W2 3EU||2em|37v|o
+Crescent Hotel|h|||Cartwright Gardens 49-50|WC1H 9EL||2in|3nc|o
+Croft Court Hotel|h||||||2wf|32q|o
+Crowne Plaza|h||||W5 1HG||2jk|2cw|o
+Crowne Plaza King's Cross|h|||King's Cross Road 1|WC1X 9HX||2in|3r2|o
+Crowne Plaza London - Docklands|h|||Western Gateway 16|E16 1AL||2do|4sb|o
+D8 House|h|||Bethnal Green Road 124-128|E2 6DG||2i9|42w|o
+Dashwood Studios|mh|||Walworth Road 120-138|SE17 1RW||28z|3vg|o
+Davies Court|ah|||East India Dock Road 56|E14 6JE||2ef|4fu|o
+Dean Street Townhouse|h|||Dean Street 69-71|W1D 3SE||2f3|3lu|o
+Diana Hotel|h|||High Street Harlesden|||2ki|2rw|o
+Docklands Lodge|h|||Poplar High Street 244|E14 0BB||2dq|4jn|o
+Dockside Hotel|h|||Sutton Street 55|E1 0AY||2ev|47u|o
+Dolphin House Serviced Apartments|h||||||27s|3kn|o
+Don Gratton House|mh|||Old Montague Street|E1 5NN||2gh|44d|o
+DoubleTree by Hilton London Angel Kings Cross|h|4||Pentonville Road 60|N1 9LA||2k9|3s9|o
+Dover Castle Hostel|ah|||Great Dover Street 6a|SE1 4XW||2bh|3wv|o
+Dover Hotel|h|||Belgrave Road 44|SW1V 1RG||293|3ja|o
+Durrants|h|||George Street 26-32|W1H 5BJ||2gc|3g4|o
+Ealing Guest House|mh||||||2c6|29h|o
+Earl's Court Hotel|mh|||Warwick Road 28|||28k|34l|o
+Easyhotel London Heathrow|h|||Brickfield Lane|||28d|1az|o
+Eaton Square Hotel|h|||Ebury Street 50|SW1W 0LU||2a1|3hh|o
+Eaton Town House|h||||||29o|3ji|o
+Eccleston Square Hotel|h|||Eccleston Square 37|SW1V 1PB||28v|3ie|o
+Ed's Shed|mh|||De Beauvoir Road 75A|N1 4EL||2mu|408|o
+Elmwood Hotel|h|||Argyle Square 19-20|WC1H 8AS||2jd|3ox|o
+Emerald Hotel|h|||Shepherds Bush Road 51|||2bi|2x3|o
+England's Lane Residence|ah|||England's Lane|NW3 4XQ||2og|3e1|o
+Enrico Hotel|h||||||28z|3j1|o
+Euro Hotel|h|||Cartwright Gardens 51-53|WC1H 9EL||2im|3ne|o
+Euro Hotel Clapham|h|||Clapham South Side Road|||1yy|3ih|o
+Euro Lodge Clapham|h|||Clapham South Side Road 89|SW4 9DJ||1yr|3ia|o
+European Hotel|h|||Argyle Square 11-15|WC1H 8AS||2jg|3ou|o
+Eurotraveller Premier Hotel|h|||Old Kent Road 194-202|SE1 5TY||28m|409|o
+Euston Square Hotel|h|||North Gower Street 154-158|||2ij|3kw|o
+Fairway Hotel|h|||Argyle Street 13-15|WC1H 8EJ||2ji|3ob|o
+Fielding Hotel|h|||Broad Court 4|WC2B 5QZ||2f7|3os|o
+Finu|mh||||||2sx|2p5|o
+FitzBB|mh|||Colville Place 15|||2go|3l5|o
+Fitzrovia Hotel|h|||Bolsover Street 20-28|W1W 5NB||2hd|3j3|o
+Fitzroy Hotel|h|||Fitzroy Street 41|||2hx|3jo|o
+Flemings Mayfair Hotel|h|||Half Moon Street 9-12|W1J 7BH||2d5|3id|o
+Florence Hotel|h|||Argyle Street 9|WC1H 8EJ||2jj|3oa|o
+Forest YMCA|ah||||||309|4jd|o
+Forest in City Lodge|h|||Chestnut Avenue 63|||2py|4u9|o
+Four Points Flex by Sheraton|h|||Upper Woburn Place 8-11|WC1H 0JW||2io|3mp|o
+Four Seasons Hotel|h|||Trinity Square 10|EC3N 4AJ||2e8|40x|o
+Four Seasons Hotel, Park Lane|h|5||Hamilton Mews|W1J 7DR||2ck|3h2|o
+Fox Hill Bed and Breakfast|mh|||Fox Hill 24|SE19 2XE||1no|40y|o
+Franciscan Sisters|mh|||St George's Drive 9|SW1V 4DJ||290|3i3|o
+Fraser Place|h|||Boardwalk Place 80|E14 5SF||2cp|4jj|o
+Fraser Residence City|h||||||2e7|3zc|o
+Friendship House|h|||Belvedere Place 3|SE1 0AD||2b8|3up|o
+Gainsborough Hotel|h|||Queensberry Place 7-11|SW7 2DW||29w|39f|o
+Gallery Hyde Park Hostel|ah|||Inverness Terrace 23|W2 3JR||2ek|36u|o
+Gateway Hotel|h||||||1xq|3hk|o
+Generator London|ah|||Tavistock Place 37|WC1H 9SE||2in|3o1|o
+George Hotel|h|||Cartwright Gardens 58-60|WC1H 9EL||2il|3nk|o
+George IV Regency Hotel|h|||Ida Street 7|E14 6LT||2em|4jh|o
+Glenlyn Hotel|mh|3||Woodside Park Road 4-6|N12 8RP||380|39b|o
+Golden Hotel By Saba|h|||Shepherds Bush Road 43|||2bk|2x4|o
+Golden Star Hotel|h||||||290|3j4|o
+Golders Green Hotel|h|||Golders Green Road 147-151|NW11 9BN||2w5|327|o
+Golders Park Hotel|h|||Golders Green Road 175|||2wd|31r|o
+Good Hotel London|h|||Western Gateway|E16 1FA||2df|4s3|o
+Goodwood Hotel|h|||Tavistock Place 40|WC1H 9RE||2if|3nq|o
+Gower House Hotel|h|||Gower Street 57|WC1E 6HJ||2hc|3m1|o
+Grand Residences by Marriott|h|||Park Street 47|||2ef|3fm|o
+Grange Clarendon Hotel|h|||Bedford Place 34|WC1B 5JR||2gu|3o6|o
+Great Northern Hotel|h||||||2jz|3o2|o
+Great Scotland Yard Hotel|h|5||Great Scotland Yard 3-5|SW1A 2HN||2d4|3nl|o
+Great St Helen Hotel|h|||Great St. Helens 36|||2fh|3zr|o
+Green Ariana|h|||Station Road 42|NW10 4UP||2ko|2q3|o
+Green Rooms|h|||Station Road 13-27|N22 6UW||328|3rw|o
+Greenleafe Hotel|h|||Romford Road 361-363|E7 8AA||2og|4v3|o
+Greenville Hotel|h|||Guilford Street 4|||2i1|3qc|o
+Greenwich Novotel|h|||Greenwich High Road 173 - 185|SE10 8JA||256|4iu|o
+Gresham Hotel|h|||Bloomsbury Street 36|WC1B 3QJ||2gg|3n5|o
+Grove Guest House|mh|||Earlham Grove 153|E7 9AP||2or|4sh|o
+Guild Hotel Fitzrovia|h|||Tottenham Court Road 130|W1T 5AY||2i0|3kc|o
+Guild Hotel Marble Arch|h|5||Granville Place 19-25|W1H 6PA||2fc|3fg|o
+Guildford|h|||Guilford Street 6|||2i1|3qb|o
+H10 London Waterloo|h|4|||SE1 8RQ||2b1|3t5|o
+Hampstead Britannia Hotel|h||||||2nn|3dm|o
+Hampton Court Palace Hotel|h|3||Hampton Street 35|SE17 3AN||290|3uq|o
+Hampton by Hilton London Ealing|h|4||Uxbridge Road 111|W5 5TL||2ej|27k|o
+Hampton by Hilton London Park Royal|h|||Connell Crescent|W5 3BQ||2j0|2f5|o
+Hanover Hotel|h|||St George's Drive 30-32|SW1V 4BN||28s|3iv|o
+Happy Vale Hotel|h|||Harrington Square 21|NW1 2JJ||2kj|3kb|o
+Haringey Hotel|h|||Wightman Road 60-62|N4 1RU||2ww|3tt|o
+Harlingford Hotel|h|||Cartwright Gardens 61-63|WC1H 9EL||2il|3nn|o
+HarmonyNest Parkview Elegance|h|||Exeter Way 22|SE14 6LL||24z|4dd|o
+Hartley Hotel|h|||Romford Road 365-367|E7 8AA||2og|4v8|o
+Haverstock Hotel|h|||Haverstock Hill 154|||2oz|3do|o
+Haymarket Hotel|h|||Suffolk Place 1-5|SW1Y 4HX||2do|3m9|o
+Hazlitt's|h|4||Frith Street 6|W1D 3JA||2fc|3m2|o
+Helen Graham House|ah|||Great Russell Street 57|WC1B 3BA||2ge|3nu|o
+Helen's Hotel|h||||||2mn|2nk|o
+Henrietta Hotel|h|||Henrietta Street 15|WC2E 8QG||2ee|3ob|o
+Her Majesty Hotel|h|2||Shepherds Bush Green 49|||2c9|2wv|o
+Hillspring Lodge|ah|||Willesden Lane 233|||2o2|2xs|o
+Hilltop Hotel|h|||Pembridge Gardens 26|W2 4DX||2e9|33y|o
+Holiday Inn|h||||||2hl|3j1|o
+Holiday Inn Brent Cross|h|||Tilling Road|NW2 1LP||2vl|2wt|o
+Holiday Inn Express|h|||Southwark street 103-109|||2d1|3ub|o
+Holiday Inn Express|h|||Belgrave Road 106-110|||28h|3kk|o
+Holiday Inn Express|h|||Silvertown Way 1|E16 1EA||2en|4pv|o
+Holiday Inn Express|h|||Walthamstow Avenue 5|E4 8ST||33z|4h9|o
+Holiday Inn Express|h|||Smugglers Way|SW18 1EG||20u|367|o
+Holiday Inn Express|h|||Old Street 275|EC1V 9LN||2is|3zn|o
+Holiday Inn Express|h|||South Lambeth Road 87|SW8 1RN||260|3o5|o
+Holiday Inn Express|h|||High Street Colliers Wood 200|SW19 2BH||1oh|38x|o
+Holiday Inn Express - Stratford|h|||High Street 196|E15 2NE||2lf|4ld|o
+Holiday Inn Express Golders Green|h|||Regents Park Road 58|N3 3JN||30g|33a|o
+Holiday Inn Express London - Limehouse|h|||The Highway 469-475|E1W 3HN||2ec|4ak|o
+Holiday Inn Express London Excel|h|||Dockside Road 1018|E16 2FQ||2dq|4yn|o
+Holiday Inn Express London Greenwich|h|||Bugsby Way 85|SE10 0GD||297|4pg|o
+Holiday Inn London - West|h|4||Portal Way 4|W3 6RT||2h6|2lo|o
+Holiday Inn London - Whitechapel|h|4||Cavell Street 5|E1 2BP||2fh|46r|o
+Holiday Inn, Bloomsbury|h|||Coram Street|WC1N 1HT||2hy|3ny|o
+Hollingbury Hotel|h|||Craven Park 106|NW10 8QE||2mn|2o6|o
+Holly House Hotel|h|||Hugh Street 20|SW1V 1RP||298|3i9|o
+Hootananny Brixton|ah|||Effra Road 95|SW2 1DF||1yy|3r8|o
+Hostelle|ah|||Bethnal Green Road 458|E2 0EA||2iu|46j|o
+Hotel 55|h|||Hanger Lane 55|W5 3HL||2g6|2dv|o
+Hotel Britannia International|h|||Marsh Wall 163|E14 9SJ||2bt|4g6|o
+Hotel Café Royal|h||||||2e6|3kz|o
+Hotel Cavendish|h|||Gower Street 73-75|WC1E 6HJ||2hg|3lw|o
+Hotel Columbus|h|||Sussex Gardens 141|W2 2RX||2fi|3au|o
+Hotel D.C.|h|||Romford Road 207|E7 9HL||2nw|4ri|o
+Hotel Dolphin|h|||Norfolk Square 32-34|W2 1RS||2fv|3ai|o
+Hotel Indigo|h|||Leicester Square 1|WC2H 7NA||2ec|3mb|o
+Hotel Indigo|h|||Clerkenwell Road 2|||2hv|3v4|o
+Hotel Indigo London - Tower Hill, an IHG Hotel|h|||Minories 142|EC3N 1LS||2ew|41l|o
+Hotel LCG|h|||Golders Green Road 198|||2wn|31q|o
+Hotel Lily|h|||Lillie Road 23-33|SW6 1UG||27k|33q|o
+Hotel Makedonia|h|||Caledonian Road 427|||2o1|3pu|o
+Hotel Meridiana|h|||Argyle Square 43-44|WC1H 8AL||2je|3ok|o
+Hotel Montana|h|||Argyle Square 16-17|WC1H 8AS||2je|3ow|o
+Hotel Saint|h|||Aldgate High Street 9|EC3N 1AH||2fa|41k|o
+Hotel Sergul|h|||Shepherds Bush Road 87|||2ay|2x1|o
+Hotel Strand Continental|h|||Strand 143-145|WC2R 1JA||2ei|3ps|o
+Hotel The Grand at Trafalgar Square|h||||||2d9|3no|o
+Hotel Xanadu|h|||Bond Street 26-42|W5 5AA||2em|29o|o
+Hotelis|ap||||||2e2|429|o
+House 519|h|||Commercial Road 519|E1 0HQ||2f3|49m|o
+House of Gods|h|||Bank Street 12|E14 4DD||2cf|4g8|o
+Howard Winchester|h|||Argyle Square 9|WC1H 8AS||2jh|3ot|o
+Hub by Premier Inn London Goodge Street|h||||||2hb|3l9|o
+Huttons Hotel, Victoria London|h|||Belgrave Road 55|SW1V 2BB||28q|3k8|o
+Hux Hotel|h|||Kensington High Street 7-9|W8 5NP||2bx|36h|o
+Hyatt House London Stratford|h|4||Montfichet Road 10B|E20 1GL||2n6|4kn|o
+Hyatt Place London Paddington|h|4||Norfolk Place 29-33|W2 1RX||2fs|3ar|o
+Hyatt Regency London Olympia|h|5||Olympia Way 7|W14 0EY||2an|301|o
+Hyde London City|h||||||2fu|3u8|o
+Hyde Park Hostel|ah|||Inverness Terrace 2-6|||2ed|374|o
+Hyde Park Rooms Hotel|h|||Sussex Gardens 137|W2 2RX||2fj|3av|o
+Hyde Park Talbot Square|h|||Talbot Square 18|||2fk|3a6|o
+Ibis|h|||Stockwell Street 30|SE10 9JN||25p|4k6|o
+Ibis|h|||Romford Road 1a|E15 4LJ||2n4|4nw|o
+Ibis Blackfriars|h|||Blackfriars Road 49|SE1 8NZ||2cq|3th|o
+Ibis Budget London Whitechapel|h|2||Whitechapel Road 100|E1 1JG||2g9|44n|o
+Ibis London Docklands|h|||Baffin Way 1|E14 9PE||2db|4kq|o
+Ibis London Earls Court|h|||Lillie Road 47|SW6 1UD||27f|33c|o
+Ibis London Excel Docklands|h|||Western Gateway 9|E16 1AB||2dj|4sz|o
+Ibis Styles Hotel|h|||Uxbridge Road 32-38|W5 2BS||2eu|283|o
+Ibis Styles London Leyton Hotel|h|||Lea Bridge Road 543|E10 7EB||2vq|4ii|o
+Igar Hotel|h|||Salusbury Road 110-124|||2m4|30t|o
+Imperial Hotel|h|3|||||2he|3o8|o
+Indian YMCA|ah|||Fitzroy Street 41|W1T 6AQ||2ho|3k2|o
+Inhabit Southwick Street|h|||Sussex Gardens 78-84|||2fz|3b9|o
+Inhabit, Queen's Gardens|h|||Queen's Gardens 1|||2fc|38d|o
+InterContinental London - The O2|h|||Waterview Drive 1|SE10 0TW||2c9|4ml|o
+International Students House|ah|||Great Portland street 229|W1W 5PN||2hx|3if|o
+Islington Inn|h|||Essex Road 366|N1 3PD||2np|3xz|o
+Ivy Gate House|mh|||Temple Road 6|W4 5NW||2ap|2jq|o
+Ivy House Hotel|h|||Hugh Street 18|||299|3i9|o
+Jesmond Hotel|h|||Gower Street 63|WC1E 6HJ||2hd|3lz|o
+Jim's Guesthouse|mh||||||2cy|2wu|o
+Journey's End|ah||||||2kb|3pc|o
+Jubilee Bed and Breakfast|h|||Eccleston Square 31|SW1V 1NZ||28y|3i9|o
+Judd Hotel|h|||Cartwright Gardens 46|WC1H 9EL||2io|3na|o
+Jumeirah Lowndes Hotel|h||||||2b5|3ew|o
+Kabannas London St Pancras|ah|||Euston Road 79-81|||2jc|3nk|o
+Kadimah|h|||Clapton Common 146|E5 9AG||2vm|431|o
+Kensal Green Backpackers|ah|||Harrow Road 639|NW10 5NU||2jo|2vz|o
+Kensington Court Hotel Notting Hill|h|||Prince's Square 4|W2 4NP||2ev|354|o
+Kensington Hotel Apartments|ap|||Knaresborough Place 8|SW5 0TG||29p|35o|o
+Kensington West Hotel|h|||Matheson Road 25|W14 8SN;W14 8UJ||29j|31g|o
+Kent Hall|h|||Seven Sisters Road 414|N4 2LX||2ur|3vu|o
+Keystone Hostel|h||||||2jy|3p3|o
+King Solomon Hotel|h|||Golders Green Road 155|||2w9|31z|o
+King William Hotel|h|||Trafalgar Road 153|SE10 9TX||275|4nm|o
+King's Cross|h|||Argyle Street 60|||2j9|3ol|o
+Kings Cross Inn Hotel|h|||Euston Road 9-11|NW1 2SA||2jq|3oj|o
+Kingslamd Hotel|h||||NW9 9RR||2yw|2g7|o
+KingswayPark Hotel at Park Avenue|h|3||Sussex Gardens 139|W2 2RX||2fj|3av|o
+Komo Pods|h|||Andre Street 12|||2pf|45c|o
+Kula Kensington|h|||Courtfield Gardens 25|SW5 0PG||29e|35t|o
+Kx Rooms|h|||Argyle Square 41-42|||2jd|3ok|o
+LSE High Holborn Residence|mh|||High Holborn 178|WC1V 7AA||2fr|3o0|o
+LSE Northumberland House|mh|||Northumberland Avenue 8A|||2d8|3nt|o
+Lanark Hotel|h|||Seven Sisters Road 346|N4 2PG||2ty|3ur|o
+Lancaster Hall Hotel|h|||Craven Terrace 35|||2ez|38z|o
+Lea Bridge East|ah||||||2uy|4fz|o
+Leigham Court Hotel|h||||||1tb|3o1|o
+Leonardo Royal Hotel London City|h|||Cooper's Row 8-14|EC3N 2BQ||2eb|41g|o
+Leonardo Royal Hotel London St Paul's|h|||Godliman Street 10|EC4V 5AJ||2ev|3ux|o
+Leonardo Royal Hotel London Tower Bridge|h|||Prescot Street 45|E1 8GP||2em|42s|o
+Lidos Hotel|h|||Belgrave Road 45|SW1V 2BB||28s|3k4|o
+Lime Tree Hotel|h|||Ebury Street 135-137|SW1W 9QU||29h|3h0|o
+Limehouse District Public Library|h|||Commercial Road 638|E14 7HS||2eq|4dd|o
+London Backpackers|ah|||Queen's Road 8, 10|NW4 3NS||2ya|2vu|o
+London Bridge Hotel|h|||London Bridge Street 8-18|SE1 9SG||2cs|3y7|o
+London Central YMCA|ah||||||2g5|3mg|o
+London City Airport Hotel|h|||Albert Road 74|E16 2DY||2br|513|o
+London Euston Travelodge|h|||Grafton Place 1-11|NW1 1BR||2j5|3ma|o
+London Hotel|h||||||20o|3ra|o
+London Marriott Hotel County Hall|h|||Westminster Bridge Road|SE1 7PB||2bt|3pn|o
+London Marriott Hotel Grosvenor Square|h|||Grosvenor Square|W1K 6JP||2et|3gp|o
+London Olympus Hotel|h||||||2n6|4ou|o
+London Olympus Hotel Nirvana|h||||||2n5|4op|o
+London Zoo Lodges|mh||||||2ky|3g6|o
+Lost Property St Paul's London - Curio Collection by Hilton|h|||Ludgate Hill 3-5|EC4M 7AA||2f3|3uj|o
+Luna Simone Hotel|h|||Belgrave Road 49|SW1V 2BB||28r|3k6|o
+Lynton B&B Hotel|h|||Ebury Street 113|||29n|3h7|o
+Líbere London Edgware Road|h|||Edgware Road 254|W2 1DS||2go|3bu|o
+M by Montcalm Shoreditch|h|||City Road 151-157|EC1V 1JH||2j2|3xy|o
+MAX Serviced Apartments|h|||Commercial Road 657|E14 7LW||2ew|4c4|o
+MB Hotel|h||||NW2 2PU||2sc|324|o
+Mabeldon Court Hotel|h||||||2j1|3na|o
+Macdonald Hotel|h|||Argyle Square 45-46|WC1H 8AL||2je|3oi|o
+Maida Vale Aparthotel|h|||Kilburn High Road 34a-36|NW6 5UA||2lm|35f|o
+Maison de l’institut de France à Londres|h|||Queen's Gate Terrace 8|SW7 5PF||2b2|38d|o
+Maldron Hotel|h|||Seven Sisters Road 240|N4 2HX||2sw|3sw|o
+Maldron Hotel Shoreditch|h|||Paul Street 49|||2i2|3z7|o
+Malmaison|h|||Charterhouse Square 18-21|EC1M 6AH||2h4|3us|o
+Malmesbury Hotel|h|||Walm Lane 152-154|||2pn|2xw|o
+Manor House Hotel|h||||||2o4|4sc|o
+Manor Lodge Hotel|h|||Queensborough Terrace 14-15|W2 3SS||2ez|370|o
+Manson Place|h|||Manson Place 7-8|SW7 5LT||29h|39e|o
+Marlin Waterloo|h|||Westminster Bridge Road 111|SE1 7HR||2b4|3r6|o
+Marrable's Hotel|h|||Clerkenwell Road 86-88|EC1M 5RJ||2ho|3tw|o
+Marriott|h|||Park Lane 140|W1K 7AA||2ez|3et|o
+Marriott Executive Apartments|h|||Hertsmere Road 22|E14 4ED||2dd|4gt|o
+Marriott Hotel Regent's Park|h||||NW3 3ST||2n2|3bd|o
+Marriott London Maida Vale|h|||Plaza Parade|NW6 5RP||2la|35t|o
+Martel Guest House|mh||||||2v6|331|o
+Mason & Fifth|h|||Woodfield Road 11|W9 2BA||2ho|338|o
+May Fair Hotel|h|5||Stratton Street|W1J 8LT||2dn|3in|o
+Mayfair Guesthouse|h|3||Curzon Street 41|W1J 7UB||2d7|3hu|o
+Me London|h|||Strand 336-337|||2em|3pq|o
+Megaro Hotel|h||||||2jm|3ob|o
+Melbourne House Hotel|h||||||28l|3kk|o
+Melita Hotel|h|||Charlwood Street 35|SW1V 2DU||28m|3k4|o
+Meliá White House|h|||Albany Street|NW1 3UP||2ic|3is|o
+Mentone Hotel|h|||Cartwright Gardens 54-56|WC1H 9EL||2im|3ng|o
+Mercure Hotel Heathrow|h||||||29s|1b5|o
+Mercure London Bridge|h|||Southwark Street 71-79|SE1 0JA||2ct|3v5|o
+Mermaid Hotel|h|3||Blenheim Street 3-4|||2f9|3hv|o
+Middle Eight Hotel|h|||Great Queen Street 61-65|WC2B 5DA||2fq|3pb|o
+Millennium Hotel|h||||||263|365|o
+Mimi's Hotel Soho|h||||||2f8|3m0|o
+Miriam Lodge|ah||||||1sr|46m|o
+Missionaries of Charity|ah|||St George's Road 112|SE1 6EU||2af|3tb|o
+Monopole Hotel|h|||Sussex Gardens 98|W2 1UH||2fw|3b4|o
+Montcalm|h||||||2eq|3m2|o
+More House|ah|||Cromwell Road 53|SW7 2ED||29z|394|o
+Morgan Hotel|h|||Bloomsbury Street 24|WC1B 3QJ||2gd|3n9|o
+Mornington Hotel|h|||Gloucester Street 25|||28n|3jo|o
+Morton Hotel|h|||Woburn Place 2|WC1H 0LH||2hq|3nq|o
+Motel One London Tower Hill|h|||Minories 24-26|EC3N 1BJ||2ev|41s|o
+Mountrose Hotel|h|||Shoot-up Hill 67-69|NW2 3PS||2pp|30g|o
+Mowbray Court Annexe|h|||Penywern Road 22|||28v|34v|o
+Moxy|h||||||2e1|3ln|o
+Moxy London Stratford|h|||Great Eastern Road 86|E15 1GR||2na|4mf|o
+NOX Hotels|h|||Golders Green Road 148|||2w0|32o|o
+NX London Hostel|ah|||New Cross Road 323A|SE14 6AS||24m|4cd|o
+NYX Hotel London Holborn|h|||Southampton Row 50-60|WC1B 4AR||2gq|3p1|o
+National Hotel|h|||Queens Avenue 17-19|N10 3PE||30s|3ig|o
+Native|h|||North End Road 284-288|SW6 1NH||26r|32s|o
+Nayland Hotel|h|3||Sussex Gardens 132-134|W2 1UB||2fp|3ar|o
+New Century Inn|h|2||Shepherds Bush Road 112|W6 7PD||2b3|2ww|o
+New Globe Hotel|h|||Mile End Road 359|E3 4QS||2i5|4cf|o
+New Mansion House|ah|||Lancaster Gate 38-40|||2eu|38i|o
+New Road Hotel|h|||New Road 103-107|E1 1HJ||2g8|458|o
+Newham Hotel|h|||Romford Road 349-353|E7 8AA||2of|4us|o
+No 5 Cavendish Square|h|||Cavendish Square 5|W1G 0PG||2fz|3in|o
+No. 19 Barkston Rooms|ah||||||29a|35z|o
+No.8 Hostel Seven Sisters|ah|||Seven Sisters Road 618|||2x3|3zw|o
+No.8 Willesden hostel|ah||||||2ov|2sc|o
+Normandie Hotel|h|||Sussex Gardens 96|W2 1UH||2fw|3b4|o
+Norwegian YWCA|mh|||Holland Park 52|W11 3RS||2cz|312|o
+Notting Hill Hotel|h|||Pembridge Square 2|W2 4EW||2eh|33w|o
+Nottingham Place Hotel|h|||Nottingham Place 37|||2hh|3g1|o
+Novotel London Blackfriars|h|||Blackfriars Road 46|SE1 8NZ||2cr|3th|o
+Novotel London Brentford|h||||TW8 0GP||28t|2ap|o
+Novotel London Canary Wharf|h|||Marsh Wall 40|E14 9TP||2bo|4g7|o
+Novotel London City South|h|||Southwark Bridge Road 53-61|SE1 9HH||2cu|3wc|o
+Novotel London Excel|h|||Western Gateway 7|E16 1AA||2dj|4t5|o
+Novotel London Paddington|h|4||Kingdom Street 3|W2 6BD||2gm|37v|o
+Novotel London Waterloo|h|||Lambeth Road 113|SE1 7LS||29t|3pp|o
+Nox Hyde Park|h|||Queensway 104|W2 3RR||2f2|36l|o
+Numa London Bloomsbury|h|||Bayley Street 11-13|WC1B 3HD||2gl|3m1|o
+O Hyde Park|h|||Craven Hill Gardens 1|||2eo|383|o
+OYO Epsilon Hotel|h|||Romford Road 27A|E15 4LJ||2n5|4oi|o
+OYO Grantly Hotel|h|3||Shepherds Bush Green 50-51|W12 8PS||2c8|2wu|o
+OYO Stratford Hotel|h|||Romford Road 41-43|||2n6|4os|o
+OYO Townhouse|h|||St George's Drive 20|SW1V 4BN||28u|3iq|o
+Oban Victoria Hotel|h|||Warwick Way 101|SW1V 1QL||28w|3ir|o
+One Hundred Shoreditch|h|||Shoreditch High Street 100|E1 6JQ||2ig|417|o
+Onefam Notting Hill Hostel London|ah|||Prince's Square 63|W2 4PX||2f1|352|o
+Onefam Waterloo Hostel London|ah|||Lambeth Walk 73|SE11 6DX||29r|3qw|o
+Ostello dei Padri Scalabriniani|ah|||Clapham Road 174-176|SW9 0LA||24w|3pu|o
+Otherwander Soho|h|||Dean Street 91-92|W1D 3SY||2fj|3lk|o
+POINT.a hotels|h|||Folgate Street 13-15|E1 6BX||2h7|414|o
+Palm Hotel|h||||||2sz|31x|o
+Palmers Lodge|ah|||College Crescent 40|NW3 5LB||2ny|39r|o
+Palmers Lodge|ah|||Mapesbury Road 7A|NW2 4HX||2o3|300|o
+Pan Pacific|h|5||Houndsditch 80|EC3A 7AB||2fx|40b|o
+Park Lane Apartments|h|||Chesterfield Street 6|W1J 5JQ||2dc|3hh|o
+Park Lane Apartments|h|4||Clarges Street 34-36|W1J 7EJ||2d8|3ib|o
+Park Lane Apartments Crawford Place|h||||||2gg|3ck|o
+Park Lane Mews Hotel|h|4||Stanhope Row 2|||2d0|3ha|o
+Park Plaza County Hall London|h|||Addington Street 1|SE1 7RY||2bq|3qg|o
+Park Plaza London Park Royal|h||||W3 0TA||2iy|2g1|o
+Park Plaza London Waterloo|h|||Hercules Road 6|SE1 7DP||2au|3r6|o
+Park Plaza Riverbank|h|||Albert Embankment 18|SE1 7TJ||28y|3oy|o
+Park Plaza Westminster Bridge|h|||Westminster Bridge Road 200|SE1 7UT||2bl|3qa|o
+Pasha|h|||Camberwell Road 158|SE5 0EE||25n|3wg|o
+Paul O'Gorman Patient Hotel|h||||||2ha|3p0|o
+Pearl Hotel|h|||Shepherds Bush Road 49|||2bi|2x3|o
+Pelican House|h|||Blackshaw Road 203|SW17 0BZ||1qr|395|o
+Pembury Hotel|h|||Seven Sisters Road 326-328|N4 2AP||2to|3uc|o
+Phoenix Heights by Bridgestreet|h||||||2bc|4gm|o
+Plaza London Hotel|h|||Roman Road 115a-117a|E2 0QN||2jb|492|o
+Point A Hotel London Canary Wharf|h|||Hertsmere Road West 33|E14 4BF||2dj|4fo|o
+Point A Hotels|h|||Paul Street 8-10|EC2A 4JH||2hm|3zb|o
+Point A King's Cross|h|||Gray's Inn Road 324|WC1X 8BU||2jd|3pi|o
+Point.a|h|||Westminster Bridge Road 118 - 120|SE1 7RW||2b3|3re|o
+Premier Inn|h|||Tower Bridge Road 159|SE1 3LP||2b7|40p|o
+Premier Inn|h|||Leicester Place 1|WC2H 7BP||2ef|3mh|o
+Premier Inn|h|||Dorset Rise 1-2|EC4Y 8EN||2ex|3tg|o
+Premier Inn|h|||Corsham Street|||2iy|3yd|o
+Premier Inn|h|||Highgate Hill 19|N19 5LS||2tl|3ky|o
+Premier Inn|h|||Borough High Street 127-143|SE1 1NP||2ca|3xd|o
+Premier Inn|h|||The Hyde|NW9 6LH||2yy|2pq|o
+Premier Inn|h|||Burlington Lane 3|W4 2TH||27n|2o4|o
+Premier Inn|h|||Silvertown Way|E16 1DJ||2ex|4pe|o
+Premier Inn|h||||||24l|4h8|o
+Premier Inn|h|||Lambeth Walk|||2a8|3re|o
+Premier Inn|h|||Talgarth Road 181|W6 8DN||28t|2xm|o
+Premier Inn|h|||Putney Bridge Approach 3-5|SW6 3JD||22g|302|o
+Premier Inn|h|||Park Street 34|SE1 9EF||2d9|3wt|o
+Premier Inn|h|||Chapter Way 27|SW19 2RF||1nf|38l|o
+Premier Inn|h|||Haverstock Hill|NW3 4RB||2pn|3c9|o
+Premier Inn|h|||International Square 9|E20 1EE||2nk|4k5|o
+Premier Inn|h|||King Street 255|W6 9LU||29f|2sg|o
+Premier Inn|h|||Great Suffolk Street 15a|SE1 0FL||2cr|3un|o
+Premier Inn|h|||Ritz Parade 1-6|W5 3RA||2jd|2dv|o
+Premier Inn|h|||Coldharbour Lane 434|SW9 8HH||20p|3qt|o
+Premier Inn|h|||Parkfield Street 18|N1 0PS||2l1|3td|o
+Premier Inn|h|||Dalston Lane 27|E8 3DF||2o8|42b|o
+Premier Inn|h|||The Broadway 153-161|SW19 1NE||1ot|33h|o
+Premier Inn|h||||||36c|3kv|o
+Premier Inn|h|||North End Road 295|W14 9NS||27j|32f|o
+Premier Inn|h|||Great West Road|TW8 0LW||28s|29x|o
+Premier Inn|h|||Limehouse Causeway 173|E14 8QN||2e2|4fd|o
+Premier Inn|h||||||36j|499|o
+Premier Inn|h|||John Bradshaw Road|N14 6BT||3bs|3nj|o
+Premier Inn|h|||The Cut 31|||2c3|3t7|o
+Premier Inn|h|||Woolwich Manor Way 1|E6 5NT||2fj|53q|o
+Premier Inn|h||||||3a5|4vo|o
+Premier Inn|h|||Alie Street 66|E1 8PX||2f8|438|o
+Premier Inn|h|||Prescot Street 24|E1 8BB||2eg|42s|o
+Premier Inn|h|||York Way 26-30|N1 9AA||2k7|3ot|o
+Premier Inn - London New Eltham|h|||Sidcup Road 738|SE9 3NS||1t3|54g|o
+Premier Inn Battersea|h|||Wandsworth Road 638|SW8 3JW||222|3h2|o
+Premier Inn Ealing|h|||Uxbridge Road 22-24|W5 2RJ||2ey|28k|o
+Premier Inn London Bank (Tower)|h|||St. Mary at Hill|EC3R 8EE||2dz|3zg|o
+Premier Inn London County Hall|h|||Belvedere Road|SE1 7PB||2c1|3pt|o
+Premier Inn London Docklands (Excel)|h|||Festoon Way|E16 1SJ||2do|4xg|o
+Premier Inn London Euston|h|||Duke's Road 1|WC1H 9PJ||2j1|3mu|o
+Premier Inn London Farringdon (Smithfield)|h|||West Smithfield 24-30|EC1A 9HB||2g7|3ub|o
+Premier Inn London Greenwich|h|||Merryweather Place 1|SE10 8BN||24n|4h6|o
+Premier Inn London Hammersmith|h|||Shepherds Bush Road 229|W6 7AS||29l|2wj|o
+Premier Inn London Holborn|h|3||Red Lion Street 27-29|WC1R 4PF||2gw|3q4|o
+Premier Inn London Lewisham|h|3||Lewisham High Street 1-13|SE13 5AF||21n|4jp|o
+Premier Inn London Paddington Basin|h||||||2gr|3ae|o
+Premier Inn London Victoria|h|||Eccleston Square 82-83|SW1V 1PS||29d|3ix|o
+Premier Inn London Woolwich|h|||Beresford Street 91|SE18 6BF||29b|55f|o
+Premier Inn St Pancras|h|||Euston Road 88|NW1 2RA||2ja|3ng|o
+Premier Inn Tottenham Hale|h|||Station Road|N17 9LR||300|459|o
+Premier Inn Wandsworth|h|||Garratt Lane 33-45|SW18 4AD||1yv|357|o
+Premier Inn Waterloo|h|||York Road 85|SE1 7NJ||2bs|3qa|o
+President Hotel|h|||Russel Square 66|WC1B 5BB||2hi|3o7|o
+Prime London|h|||Grosvenor Gardens 21|||2al|3i2|o
+Prince Regent Hotel|h|||Prince Regent Lane 361-363|E16 3JP||2f9|4vj|o
+Princess|h|||Argyle Street|||2jc|3og|o
+Pullman London St Pancras|h|||Euston Road 100-110|NW1 2AJ||2j9|3n1|o
+Putney Hotel|h|||Upper Richmond Road 214|SW15 6TD||20k|2y4|o
+Quality Hotel Hampstead|h|||Frognal 5|NW3 6AL||2p8|38f|o
+Queen Elisabeth Chelsea|ah||||||24b|369|o
+Queen's Drive Hotel|h|||Queen's Drive 169|N4 2AR||2tl|3ug|o
+RGH Staff Hostel|ah|||Old Court Place 9|W8 4PL||2c4|35s|o
+Radisson Blu Canary Wharf East|h|||Fairmont Avenue 5|E14 9PQ||2d9|4li|o
+Radisson Blu Hotel London Bloomsbury|h|||Bloomsbury Street 9|WC1B 3QD||2g7|3n5|o
+Radisson Blu Hotel London Tottenham Court Road|h|||Great Russell Street 97|WC1B 3LB||2gc|3n3|o
+Radisson Blu Hotel, London Leicester Square|h|||Leicester Square 31-36|WC2H 7LH||2e3|3mm|o
+Radisson Blu Hotel, London Mercer Street|h|||Mercer Street 20|WC2H 9HD||2f9|3nc|o
+Radisson RED London Greenwich The O2|h|||Tunnel Avenue 228|SE10 0PL||295|4ow|o
+Ramada London Finchley|h|||Leisure Way 3|N12 0QZ||34q|3aa|o
+Ramada London North M1|h|||Gateway Services|NW7 3HU||3b8|2le|o
+Rathbone Hotel|h|4||Rathbone Street 30|W1T 1LB||2gj|3l2|o
+Rayan's Lodge Stratford|ah|||Romford Road 45|E15 4LY||2n6|4ot|o
+Redchurch Townhouse|h|||Whitby Street 25|E1 6JU||2i2|420|o
+Redland Hotel|h|||Seven Sisters Road 418|N4 2LX||2us|3vv|o
+Regal Hotel|h|||Golders Green Road 170|NW11 8BB||2w8|32e|o
+Regency House Hotel|h|||Gower Street 71|WC1E 6HJ||2hf|3lx|o
+Residence Inn|h||||||2az|400|o
+Richmond University’s Kensington accommodation|mh|||Queen's Gate Terrace 26-28|||2b1|384|o
+Ridgemount Hotel|h|||Gower Street 65-67|WC1E 6HJ||2he|3ly|o
+Roma Hotel|h|||Tavistock Place 24|||2ic|3nl|o
+Romanos Hotel|h|||Charlwood Street 31|SW1V 2DU||28n|3k5|o
+Romany House Hotel|h|||Longmoore Street 35|SW1V 1JQ||296|3jh|o
+RoomZzz Aparthotel|h|||West Ham Lane 66|E15 4PT||2lq|4o9|o
+Roseview Hotel|h|||Queen's Avenue 2|N10 3NR||30t|3is|o
+Rosewood London|h|||High Holborn 252|WC1V 7EN||2g6|3py|o
+Rough Luxe|h||||||2jr|3or|o
+Royal Garden Hotel|h|5||Kensington High Street 2-24|W8 4PT||2c3|36e|o
+Royal Guest House|h|||Shepherds Bush Road 105|W6 7LP||2as|2wz|o
+Royal Lancaster|h|||Lancaster Terrace|W2 2TY||2eq|39z|o
+Royal London Hotel By Saba|h|3||Shepherds Bush Road 47|||2bj|2x4|o
+Royal National Hotel|h|||Bedford Way 35-81|WC1H 0DG||2hv|3nc|o
+Royal Trafalgar Hotel|h||||||2dv|3mi|o
+Ruby Lucy Hotel|h|||Lower Marsh 100-108|SE1 7AB||2bo|3rh|o
+Ruby Zoe Hotel London|h|||Notting Hill Gate 146-164|||2ds|334|o
+Russell Hotel|h||||||2a5|3j9|o
+Russell House Hotel|mh|||Bernard Street 11|WC1N 1LN||2hr|3o7|o
+Ryder Street Chambers|h||||||2da|3ke|o
+SACO St Pauls - Red Lion Court|h||||||2fh|3sg|o
+SO King's Cross|h||||||2ju|3pw|o
+STG Hotel Oxford Street|h|||Bedford Avenue 12|WC1B 3GH||2g6|3mf|o
+SafeStay Hostel|ah||||||28r|3vk|o
+Safestay London Holland Park|ah|||Holland Walk|W8 7QU||2c4|32n|o
+Samarkand Hotel|h|||Lansdowne Crescent 21-22|||2eu|316|o
+Sanctum Soho Hotel|h|5||Warwick Street 20|||2ek|3k9|o
+Sandeman-Allen House|ah|||Inverness Terrace 36-42|W2 3JB||2eo|371|o
+Sanderson Hotel|h|5||Berners Street 50|W1T 3NF||2g7|3kj|o
+Savoy Hotel|h|||Strand 105-109|WC2R 0AA||2e5|3p9|o
+Schinkler B&B|mh|||Garthorne Road|||1w5|49h|o
+Sea Containers House|h|||18|||2dn|3t0|o
+Second Nature Chiswick|h|||Windmill Road 10|W4 1SD||29h|2n6|o
+Seven Dials Hotel|h||||||2fg|3nh|o
+Seymour Hotel|h|2||Sussex Gardens 106|W2 1UH||2fu|3b1|o
+Shakespeare Hotel|h|||Norfolk Square 22-28|W2 1RS||2ft|3af|o
+Shangri-La Hotel|h||||||2cj|3yl|o
+Sheriff Hotel|h|||Warwick Way 115|SW1V 4HT||28t|3if|o
+Shoreditch Inn|h|||Austin Street 1|E2 7NB||2ix|41c|o
+Sidney Hotel|h|||Belgrave Road 68-76|||28n|3k6|o
+Silver Birch Hotel|h|||Romford Road 357-359|E7 8AA||2og|4uz|o
+Sir Alfred Hitchcock|h|||Whipps Cross Road 147-151|E11 1NP||2wn|4pv|o
+Sir Devonshiresquare|h|||Devonshire Square 5|EC2M 4YE||2fw|412|o
+Six Senses London|h|||Redan Place 1|||2fk|36a|o
+Smart Camden Inn|ah|||Bayham Street 55-57|NW1 0AA||2lk|3jx|o
+Smart Hyde Park View|ah|||Leinster Terrace 16|||2em|37v|o
+Smart NHS Russell Square Hostel|ah|||Guilford Street 72|WC1N 1DF||2ho|3ok|o
+So Paddington|h|||Norfolk Square 6-8|W2 1RS||2fq|3aa|o
+Sofitel London St James|h|||Waterloo Place 6|SW1Y 4AN||2dh|3lx|o
+Somerset Residences|ah||||||2k6|3li|o
+Sonder|h|||Harrington Gardens 40-44|||29a|36t|o
+Sonder|h|||Camden Road 201 - 203|NW1 9AA||2op|3md|o
+Sonder St. John's Garden|h|||St. John Street 120|EC1V 4JS||2ho|3ud|o
+Sonder The Prince|h|||Black Prince Road 49|||28y|3ps|o
+South Place Hotel|h||||||2gp|3yp|o
+Southgate Hotel London|h|||Burleigh Gardens 93|N14 5AJ||3bw|3ms|o
+Spread Eagle|h|||Wandsworth High Street 69-71|SW18 2PT||1z9|35a|o
+St Athans Hotel|h|||Tavistock Place 20|WC1H 9RE||2ib|3nj|o
+St Christopher's Inn|ah||||||2lc|3jw|o
+St Christopher's Inn - The Inn|ah||||||2cc|3xe|o
+St Christophers Village|ah|||Borough High Street 161,165|SE1 1HR||2c4|3x7|o
+St George Hotel|h||||||2ub|3pc|o
+St James Backpackers|ah|||Longridge Road 21-23|||29i|347|o
+St James's Hotel and Club|h|||Park Place 7-8|SW1A 1LS||2d1|3jp|o
+St John's Wood Boutique Hotel|h|3||Allitsen Road 2|NW8 6LB||2l7|3ci|o
+St Leonards Hotel|h|||Longmoore Street 21|SW1V 1JQ||298|3jm|o
+St Mark's Apartments|h||||||2jm|3v7|o
+St Mungo's - Hope Gardens|ah|||Lime Grove 47|||2ck|2vl|o
+St Pancras Renaissance London Hotel|h|||Euston Road|NW1 2AR||2jn|3nt|o
+St. David's Hotels|h|||Norfolk Square 14-20|W2 1RS||2fs|3ad|o
+St. George's Inn Victoria|h|||Belgrave Road 25|SW1V 1RB||295|3jf|o
+St. George's Pimlico|h|||St George's Drive 115|||285|3jz|o
+St. James' Court Hotel|h|||Buckingham Gate 41-54|SW1E 6BS||2av|3kg|o
+Stamford Bridge Hotel|h|||Fulham Road|SW6 1HS||263|35w|o
+Stanley House|h|||Belgrave Road 19-21|SW1V 1RB||296|3jd|o
+Staunton Hotel|h|||Gower Street 13-15|WC1E 6HE||2gy|3mg|o
+StayCity|ah||||||247|4g9|o
+Staybridge Suites|h|||Vauxhall Walk 100|SE11 5EL||28c|3p4|o
+Staycity|h|||Kingsland High Street 130|E8 2NS||2p7|41w|o
+Staycity Aparthotels|h|||Greenwich High Road 65|SE10 8JL||24p|4hj|o
+Steam Engine Hostel|ah|||Cosser Street 41-42|SE1 7BU||2ag|3re|o
+Stow-Away|h|||Lower Marsh 137|SE1 7AE||2be|3qy|o
+Strand Palace Hotel|h||||||2ef|3p3|o
+Stratford Rooms|mh|||Church Street 3|E15 3HU||2lf|4oo|o
+Streatham Common B&B|mh|||Donnybrook Road 12/14|||1oi|3ke|o
+Suffolk Lane by BridgeStreet|h|||Suffolk Lane 2|EC4R 0AT||2ee|3xw|o
+Sunborn Hotel|h|||Western Gateway|E16 1XL||2dc|4tk|o
+Sunningdale Hotel|h|||Lonsdale Road 35|E11 2PH||2vj|4rt|o
+Swinton Hotel|h||||||2jh|3q8|o
+Taj 51 Buckingham Gate Suites and Residences|h||||||2ax|3kc|o
+Thanet Hotel Annex|h|||Bedford Place 10|||2gy|3o8|o
+The 29 London|h|||St George's Drive 29-31|SW1V 4DG||28r|3in|o
+The 55 By Le Mirage|h|||Prince's Square 33-36|W2 4NJ||2f0|35r|o
+The Academy|h|4||Gower Street 21|||2h1|3mc|o
+The Apollo|h|||Argyle Street|||2jb|3oi|o
+The Bay Tree|h|||Vicarage Lane 59|E15 4HG||2mk|4pq|o
+The Beauchamp|h|4||Bedford Place 24-27|WC1B 5JH||2h0|3o0|o
+The Beaumont|h|||Balderton Street 8|W1K 6TF||2ex|3gc|o
+The Belgrave|h|||Belgrave Road 80-86|SW1V 2BJ||28l|3kb|o
+The Blair Victoria & Tudor Inn Hotel|h|||Warwick Way 78-84|SW1V 1RZ||28y|3j6|o
+The Bloomsbury|h||||WC1B 3NN||2g4|3mu|o
+The BoTree Hotel|h|||Marylebone Lane 30|W1U 2DR||2fo|3hc|o
+The Boathouse|h||||||2gj|3b1|o
+The Bridge Hotel|h||||||2b2|3ud|o
+The Brunel Hotel|h|||Gloucester Terrace 79-81|W2 3HB||2f7|38y|o
+The Bryson Hotel|h|||Clerkenwell Road 124-132|EC1R 5DL||2hi|3sh|o
+The Buckingham|h|||Bedford Place 39|||2gs|3o8|o
+The Buxton|h|||Osborn Street 42|E1 6TD||2g5|435|o
+The Carlton Tower Jumeirah|h|||Cadogan Place|SW1X 9PY||2az|3em|o
+The Cavendish|h|||Jermyn Street 81-84|SW1Y 6JF||2di|3ke|o
+The Chamberlain|h|||Minories 130-135|EC3N 1NU||2ep|41n|o
+The Chester Hotel|h|||Longmoore Street 29|SW1V 1JQ||297|3jj|o
+The Chesterfield Hotel|h|||Charles Street 35|W1J 5EB||2dh|3hu|o
+The Clarendon|h|||Montpelier Row 8-16|SE3 0RW||22m|4pg|o
+The Clermont|h||||WC2N 5HX||2do|3o1|o
+The Clermont Victoria|h|||Buckingham Palace Road 101|SW1W 0RP||2a4|3ic|o
+The Commongate Hotel|mh|||Markhouse Road 131-133|E17 8DQ||2wk|4ef|o
+The Coninghams Hostel|ah|||Coningham Road 160|||2ct|2tg|o
+The Connaught|h||||||2e6|3h0|o
+The Corner Hotel, London City|h|||Adler Street 42|E1 1EE||2fu|440|o
+The Cricklewood Lodge|h|||Cricklewood Broadway|||2pw|305|o
+The Crown Moran Hotel|h||||||2qy|2z6|o
+The Cumberland Hotel|h|4||Great Cumberland Place 11|W1H 7DL||2f7|3en|o
+The Derby London City|h|||Great Tower Street 5-10|EC3R 5AA||2e4|3zu|o
+The Dictionary|ah|||Kingsland Road 10-20|E2 8DA||2j1|412|o
+The Dilly|h|||Piccadilly 21|W1J 0BH||2dy|3kr|o
+The Diplomat Hotel|h|||Chesham Street 2|SW1X 8DT||2ad|3fg|o
+The Dixon Hotel|h|||Tooley Street 211|SE1 2JY||2bz|41d|o
+The Drayton Court Hotel|h|||The Avenue 2|W13 8PH||2fa|260|o
+The Eltham Hotel|h|||Westmount Road 31|SE9 1JF||1yd|53q|o
+The Forest Gate Hotel|h|||Godwin Road 105|E7 0LW||2q9|4w2|o
+The Forester|mh|||Leighton Road 2|W13 9EP||2d2|25n|o
+The Fox and Goose|h||||||2kh|2cc|o
+The Garth Hotel|h|||Gower Street 69|WC1E 6HJ||2hf|3lx|o
+The Globe|h||||||2jc|3oc|o
+The Goodenough|h|||Mecklenburgh Square 23|WC1N 2AD||2ie|3pz|o
+The Gore Hotel|h|4||Queen's Gate 190|SW7 5EU||2be|38s|o
+The Goring|h||||SW1W 0JW||2an|3i8|o
+The Grange Rochester Hotel|h|||Vincent Square 69|SW1P 2PA||29q|3ks|o
+The Grapevine Hotel|h|||Warwick Way 117|SW1V 4HT||28t|3ie|o
+The Grazing Goat|h|||New Quebec Street 6|W1H 7RQ||2fl|3er|o
+The Grove Apartments|h|||Carlton Grove 59-61|SE15 2UD||24q|45o|o
+The Gyle|h||||||2jf|3ov|o
+The Harpy Houseboat|mh|||Mill street|SE1 2BB||2c0|435|o
+The Hermitage|mh|||Bayswater Road 108|||2ee|37f|o
+The Highbury Centre|mh|||Aberdeen Park 20-26|N5 2BJ||2pk|3w9|o
+The Hour Glass|h||||||27k|3z9|o
+The House of Toby|h|||Swinton Street 61-65|WC1X 9NT||2jb|3pp|o
+The Hoxton|h|||High Holborn 199-206|WC1V 7BD||2g4|3or|o
+The Hoxton Hotel|h|||Blackfriars Road 40|SE1 8NY||2cy|3tk|o
+The Jesmond Dene|h|||Argyle Street 31|||2jd|3of|o
+The Kilburn Arms|mh|||Willesden Lane 99-101|NW6 7SD||2mp|31s|o
+The Landmark|h||||NW1 6JQ||2he|3df|o
+The Lanesborough|h||||SW1X 7TA||2c0|3g9|o
+The Langham Court Hotel|h|4||Langham Street 31-35|W1W 6BU||2gp|3jf|o
+The Laslett|h|||Pembridge Gardens 8|||2e0|340|o
+The Latvian Welfare Fund|mh|||Queensborough Terrace 72|W2 3SH||2ef|37c|o
+The Leonard Hotel|h|4||Seymour Street 15|W1H 7JW||2fe|3eu|o
+The Lincoln Suites|h|||Kingsway 37-39|WC2B 6TP||2fd|3pq|o
+The Liverpool Street Hostel|ah|||Wilson Street 52|||2h0|3z2|o
+The Lodge Hotel|h|||Upper Richmond Road 52-54|SW15 2RN||1zk|31i|o
+The London EDITION|h|||Berners Street 10|W1T 3NP||2g0|3ky|o
+The Lord Milner|h|||Ebury Street 111|||29o|3h8|o
+The Maiden Oval Hotel|h|||Clapham Road 9-13|SW9 0JD||25x|3r6|o
+The Main House|h|||Colville Road 6|W11 2BP||2ff|32n|o
+The Maitrise Hotel|h|||Kilburn High Road 53-59|NW6 5SB||2lh|35c|o
+The Marylebone Project|ah|||Daventry Street 10|||2ha|3cb|o
+The Melville Hotel|h|||Argyle Square 38-39|WC1H 8AL||2jc|3ol|o
+The Memoir Club|h|||Upper Woburn Place 12|WC1H 0HX||2iq|3mn|o
+The Montcalm|h|||Chiswell Street 52|EC1Y 4SA||2h2|3xc|o
+The Montcalm Royal London House|h||||||2hc|3yv|o
+The Oaks Guest House|mh|||Blagden's Lane 76|N14 6DD||3ay|3m8|o
+The Pack & Carriage London|h|||Eversholt Street 162|NW1 1BL||2k8|3l0|o
+The Peninsula London|h|||Grosvenor Place 1|SW1X 7HJ||2br|3gf|o
+The Penn Club|h|||Bedford Place 21|||2h2|3nx|o
+The Phoenix Hostel|ah|||Daventry Street 6|NW1 5NX||2h9|3cd|o
+The Pillar Hotel|h||||||2yg|2yi|o
+The Portland|h|||Bedford Place 31|||2gw|3o4|o
+The Resident Covent Garden|h|||Bedford Street 51|WC2R 0PZ||2e2|3oe|o
+The Resident Soho|h|4||Carlisle Street 10|||2fg|3lf|o
+The Ritz London|h|5||Piccadilly 150|W1J 9BR||2db|3jc|o
+The Rookery|h|||Peter's Lane 12|EC1M 6DS||2gz|3u8|o
+The Rose & Crown|ah|||Union Street 65|||2ce|3wc|o
+The Rose Hotel|h|||Stoke Newington Road 69-71|N16 8AD||2q7|41u|o
+The Royal Forest|h|||Ranger's Road 4|E4 7QH||3cn|4rc|o
+The Royal Foundation of St. Katharine|h|||Butcher Row 2|E14 8DS||2el|4b7|o
+The Royal Horseguards Hotel, London|h|||Whitehall Court 2|SW1A 2EJ||2cy|3o5|o
+The Rubens at the Palace|h|||Buckingham Palace Road 39-41|SW1W 0PS||2aw|3iw|o
+The Soho Hotel|h|||Richmond Mews 4|W1D 3DH||2f8|3li|o
+The Stafford|h||||||2cz|3jr|o
+The Standard London|h||||||2jh|3ot|o
+The Stratford Hotel|h|||International Way 20|E20 1FD||2ny|4ki|o
+The Tavistock Hotel|h|||Tavistock Square|WC1H 9EU||2i3|3n1|o
+The Tower Hotel|h|||St. Katharine's Way|E1W 1LD||2d6|42c|o
+The Victoria|mh|||West Temple Sheen 10|SW14 7RT||20j|2i3|o
+The Victoria Inn London|h|||Belgrave Road 65-67|SW1V 2BG||28n|3kf|o
+The Warwick by Nestor|h|||Warwick Way 94|SW1V 1SB||28x|3j0|o
+The Washington Mayfair Hotel|h|||Curzon Street 5|||2de|3i2|o
+The Wellesley|h|||Knightsbridge 11|SW1X 7LY||2bz|3fy|o
+The Wellington|h|||Vincent Square 71|SW1P 2PA||29t|3ku|o
+The Wesley|h|||Euston Street 81-103|NW1 2EZ||2ir|3kx|o
+The Wesley Camden Town|h|||Plender Street|NW1 0JN||2lc|3k3|o
+The Westbury Mayfair|h|5||Conduit Street 38|W1S 2YF||2eh|3j2|o
+The Wimbledon Hotel|h|||Worple Road 78|SW19 4HZ||1oa|2yq|o
+The Windermere Hotel & Brasserie|h|||Warwick Way 142-144|SW1V 4JE||28n|3i5|o
+The Windmill|h||||||1zm|3il|o
+The Z Hotel Gloucester Place|h|||Gloucester Place 23|W1U 8HS||2g4|3et|o
+The Z Hotel Gloucester Place|h|4||Gloucester Place 87|W1U 6JF||2gq|3ej|o
+The Z Hotel Holborn|h|||Kingsway 75|WC2B 6SR||2fq|3pg|o
+The Z Hotel Trafalgar|h|||Chandos Place 53|||2e4|3nu|o
+The Z Hotel Victoria|h|||Lower Belgrave Street 5|SW1W 0NR||2a4|3i1|o
+The Zetter Townhouse|h|||St John's Square 49-50|EC1V 4JJ||2hr|3tt|o
+Think London Bridge|h||||||2az|3zf|o
+Thistle City Barbican Hotel|h|4||Central Street|EC1V 8DS||2iz|3w1|o
+Thistle Holborn, The Kingsley|h|4||Bloomsbury Way|||2ga|3o6|o
+Thistle London Park Lane|h|||Great Cumberland Place 20|||2fb|3eg|o
+Thistle Marble Arch|h||||||2f8|3f2|o
+Thistle Piccadilly Hotel|h|||Coventry Street 39|||2e6|3m5|o
+Threadneedles Hotel|h|||Threadneedle Street 5|EC2R 8AY||2f8|3yy|o
+Tony's House Hotel|h|||Norfolk Square 30|W2 1RS||2fu|3ah|o
+Tophams Hotel|h|||Ebury Street 24-32|SW1W 0LU||2a6|3hm|o
+Tower Suites by Blue Orchid|h|||Minories 100|||2e8|41r|o
+Town Hall Hotel & Apartments|h|||Patriot Square 8|E2 9NF||2jt|47a|o
+Travel Joy Hostels|ah||||||27a|3jc|o
+Travelodge|h|||City Road 1-23|EC1Y 1AG||2hm|3yk|o
+Travelodge|h|||Gray's Inn Road 362|WC1X 8BH||2jp|3p9|o
+Travelodge|h|||The Green 22|N14 6EN||3a2|3oj|o
+Travelodge|h|||Balham High Road 177|SW12 9BW||1vg|3g7|o
+Travelodge|h|||Amity Grove 1B|SW20 0LQ||1ma|2ua|o
+Travelodge|h|||Newington Causeway 87|SE1 6FZ||2al|3vc|o
+Travelodge|h||||||31p|3si|o
+Travelodge|h|||Peckham Street 121|||245|43t|o
+Travelodge|h|||Tanner Street 67-71|||2bb|418|o
+Travelodge|h|||North End Road 290-302|SW6 1NQ||26n|32v|o
+Travelodge|h|||North Circular Road|NW10 7UG||2lw|2g0|o
+Travelodge|h|||Drury Lane 10|WC2B 5RE||2fp|3o6|o
+Travelodge|h|||Union Street 202-206|SE1 0LH||2cf|3u7|o
+Travelodge|h|||Uxbridge Road 77|W5 5ST||2en|28b|o
+Travelodge|h|||King's Cross Road 10-42|WC1X 9QE||2iv|3qy|o
+Travelodge|h|||Hollybush Hill|E11 1PE||2yd|4sj|o
+Travelodge|h|||Falcon Road 155|SW11 2PD||21g|3c2|o
+Travelodge|h||||||2vh|2tw|o
+Travelodge|h|||Goodmans Yard 1|E1 8AT||2ee|429|o
+Travelodge|h|||Amhurst Road 7-19|E8 1LL||2oi|473|o
+Travelodge|h||||||2sl|3ss|o
+Travelodge|h|||Epsom Road|SM4 5PH||1ha|31r|o
+Travelodge|h|||Bondway 3|SW8 1SJ||27a|3oa|o
+Travelodge|h|||York Road 200|SW11 3SA||21u|38l|o
+Travelodge|h|||Hartfield Road 27-29|SW19 3SG||1oy|31j|o
+Travelodge|h|||Seven Sisters Road 420-424|N4 2LX||2uu|3vz|o
+Travelodge|h|||King's Cross Road 100|WC1X 9DT||2jh|3qo|o
+Travelodge Finchley|h|||Dollis Park 2|N3 1HF||33d|34j|o
+Travelodge London Acton|h|||Victoria Road|W3 6UU||2hk|2ne|o
+Travelodge London Bethnal Green Hotel|h|||Cambridge Heath Road 231- 237|E2 0EL||2id|479|o
+Travelodge London Central Aldgate East|h|||Chamber Street 6-13|E1 8BL||2eg|43b|o
+Travelodge London Central Bank|h||||||2eo|3y0|o
+Travelodge London Central Waterloo|h|||Waterloo Road 195-203|SE1 8UX||2bg|3st|o
+Travelodge London Chiswick High Road|h|||Chiswick High Road 632|W4 5RY||297|2gp|o
+Travelodge London City|h|||Middlesex Street 20|E1 7EZ||2fn|41w|o
+Travelodge London City Airport|h|||Connaught Road 1|E16 2FA||2ch|4xy|o
+Travelodge London Cricklewood|h||||||2rk|2yf|o
+Travelodge London Crystal Palace|h|||Croydon Road 61-63|SE20 7TS||1mk|47c|o
+Travelodge London Docklands Central|h|||Oregano Drive 1|E14 2AE||2ei|4ml|o
+Travelodge London Excel|h|||Dockside Road 1016|E16 2FQ||2dq|4yd|o
+Travelodge London Greenwich|h|||Blackheath Road 28|SE10 8DA||244|4gs|o
+Travelodge London Lewisham|h|||Lewisham High Street 227|SE13 6LY||1zt|4j8|o
+Travelodge London Liverpool Street|h|||Harrow Place 1|E1 7DB||2fo|416|o
+Travelodge London Mile End|h|||Mile End Road 141-147|E1 4AQ||2he|49c|o
+Travelodge London Stratford|h|||High Street|E15 2JG||2ll|4ll|o
+Travelodge London Whetstone|h|||High Road 1446|N20 9BS||3cv|39v|o
+Travelodge London Woolwich|h|||Powis Street 129|SE18 6LQ||297|547|o
+Tribe|h|||Water Street 15|E14 5GX||2c7|4j2|o
+Tudor Court Hotel|h|||Norfolk Square 10-12|||2fr|3ab|o
+Tudor Inn Hotel|h||||||290|3j4|o
+United Lodge Hotel|h|||Green Lanes 368-370|N4 1DA||2vz|3vj|o
+Urbany Hostel London|ah|||Prince's Square 48-49|||2f2|35f|o
+Vaughn|mh||||||2eu|3br|o
+Vegas Hotel|h|||Warwick Way 104|||28v|3iv|o
+Venture Hostel|ah||||||240|4f2|o
+Via Lewisham|ah|||Old Road 30|SE13 5SZ||1zi|4np|o
+Vicarage Private Hotel|h|||Vicarage Gate 10|||2cr|357|o
+Victor Hotel|h|||Belgrave Road 51|||28r|3k7|o
+Victoria Park Plaza Hotel|h|||Vauxhall Bridge Road 239-251|SW1V 1EQ||29q|3jd|o
+Victory House Hotel|h|||Leicester Square 14|WC2H 7NG||2ef|3ml|o
+Viking Hotel|h|||Romford Road 162|E15 4LD||2nk|4qx|o
+Villas Apart Hotel|h|||Seven Sisters Road 146a|N7 7PL||2s9|3r6|o
+Vincent House|h|||Pembridge Square 5|W2 4EG||2ef|344|o
+Vintry and Mercer Hotel|h|||Garlick Hill 19|EC4V 2AU||2eh|3wm|o
+Virgin Hotels|h|||Curtain Road 45|EC2A 3PT||2hx|40b|o
+VoCo  - Camden Lock|h|||Jamestown Road 30|NW1 7BY||2ml|3i3|o
+Voco|h|||Old Marylebone Road 233-237|NW1 5QT||2gj|3ci|o
+W London|h|||Wardour Street 10|W1D 6QF||2ec|3m6|o
+Walrus Hostel|ah|||Westminster Bridge Road 172|SE1 7RW||2bc|3qv|o
+Wanstead Hotel|h|||Lonsdale Road 2b|E11 2PH||2vr|4rl|o
+Wardonia Hotel|h|||Argyle Street 46-54|WC1H 8ER||2j9|3oi|o
+Waterloo Hub Hotel|h|||Kennington Road 54|SE1 7BJ||2ae|3rg|o
+West London YMCA|ah||||||2da|2a7|o
+Westin London City|h|||Upper Thames Street|EC4V 3AD||2ee|3w8|o
+Westpoint Hotel|h|||Sussex Gardens 168-172|W2 1TP||2fh|3ae|o
+White Lodge Hotel|h|||Church Lane 1|N8 7BU||2yz|3qk|o
+Whitechapel Hotel|h|||New Road 49 - 53|E1 1HH||2ft|45b|o
+Wide|h||||||2gr|3ae|o
+Wilde Aparthotels Covent Garden|h|||Adam Street 11|WC2N 6AA||2e3|3op|o
+Wombat's|ah|2||Dock Street 7|E1 8JN||2e8|43r|o
+Xenia (Chapter 1, Christian Alliance)|ah||||||2cm|3rt|o
+YHA London Central|ah|||Bolsover Street 104|W1W 5NU||2h2|3j4|o
+YHA London St Pauls|ah|||Carter Lane 36|EC4V 5AB||2ez|3uq|o
+YHA London Thameside|ah|||Rotherhithe Street|SE16 5PR||2ck|49t|o
+YMCA London City and North|ah|||Tottenham Lane 184|N8 8SG||2y4|3p3|o
+YOTEL London City|h|||Clerkenwell Road 60-100|EC1M 5RJ||2hn|3to|o
+Z City Hotel|h|||Fleet Street 23-28|EC4Y 1AA||2f4|3s1|o
+Z Hotel Piccadilly|h|||Orange Street 2|WC2H 7DF||2dt|3m5|o
+Z Hotel Shoreditch|h|||City Road 136-144|EC1V 2NJ||2is|3y3|o
+Z Hotels|h||||||2f4|3mn|o
+Zedwell Capsule Hotel|h|||Great Windmill Street|W1J 0DA||2e9|3lh|o
+Zedwell Greenwich|h|||Harmony Place 7|SE8 3FB||261|4hb|o
+Zedwell Knightsbridge|h|||Knightsbridge 127-139|||2bs|3ds|o
+Zedwell Piccadilly Circus|h||||||2e8|3lk|o
+Zedwell Underground Hotel|h||||||2g4|3mf|o
+art'otel London Hoxton|h|||Rivington Street 1-3|EC2A 3DT||2in|3zk|o
+beautiful living|ah|||Plashet Grove 101A|||2lp|4xi|o
+citizenM|h||||||2a9|30i|o
+citizenM London Shoreditch|h|||Holywell Lane 6|EC2A 3ET||2i1|40t|o
+citizenM Tower of London|h|||Trinity Square 40|EC3N 4DJ||2e6|41g|o
+citizenM hotel London Bankside|h|||Lavington Street 20|SE1 0NZ||2cq|3vd|o
+easyHotel Victoria|h|||Belgrave Road 36-40|SW1V 1RG||294|3j8|o
+easyHotel.com Paddington|h|2||Norfolk Place 10|W2 1QL||2g0|3au|o
+hub|h|||Old Marylebone Road 191|NW1 5DZ||2h0|3ct|o
+hub by Premier Inn|h|||St Martin's Lane 110|WC2N 4BA||2e4|3na|o
+hub by Premier Inn|h|||Brick Lane 86|E1 6RL||2gp|42v|o
+hub by Premier Inn|h|||Dacre Street 15|SW1H 0DJ||2b2|3lu|o
+hub by Premier Inn|h|||Quaker Street 1-9|E1 6SN||2hj|41z|o
+hub by Premier Inn|h|||Lillie Road 11-15|SW6 1TX||27o|340|o
+hub by Premier Inn (Tower Bridge)|h|||Great Tower Street 28|EC3R 5AT||2dy|406|o
+hub by Premier Inn Kings Cross|h|||Wharfdale Road 50|N1 9FA||2kp|3ou|o
+hub by Premier Inn London Clerkenwell hotel|h|||Farringdon Road 80|EC1R 3EA||2i5|3s8|o
+hub by Premier Inn London Soho hotel|h|||Hopkins Street|W1F 0DP||2ez|3l7|o
+hub by Premier Inn London Westminster Abbey|h|||Tothill Street 21|SW1H 9LL||2b8|3m5|o
+ibis London Canning Town|h|||Silvertown Way 8|E16 1ED||2fe|4pa|o
+ibis Styles London Southwark|h|||Southwark Bridge Road 43,45,47|SE1 9HH||2cw|3wd|o
+mk Hotel London|h|||Putney Bridge Road 317|SW15 2PG||21f|2zd|o
+silverdale court|mh||||||2ic|3v7|o
+sussex hotel|h||||||2fd|3fe|o
+via Limehouse Hostel|ah|||Commercial Road 628-634|E14 7HS||2er|4d6|o
+voco London - Bloomsbury by IHG|h|||Southampton Row 130-134|WC1B 5AF||2h6|3of|o
+Chelsea Cloisters|ap||250|Sloane Avenue|||29b|3c8|mo
+Hyde Park Executive Apartments|ap||122|Inverness Terrace 8-18|||2eg|373|mo
+Fraser Suites Queens Gate|ap|4|105|Queen's Gate Gardens 39b|||2a2|38j|mo
+Cheval Gloucester Park|ap||98|Ashburn Place|||29r|37l|mo
+Roland House|ap||96|Old Brompton Road 121|||28s|38h|mo
+Fraser Suites Kensington|ap||69|Cromwell Road 75|||29y|38e|mo
+Cheval Thorney Court|ap||59|Palace Gate|||2bo|37o|mo
+Presidential Apartments|ap||58|Barkston Gardens 6-12|||29b|35p|mo
+130 Queen's Gate Apartments|ap||50|Queen's Gate 130|||29t|393|mo
+Courtfield Studios|ap||50|Courtfield Gardens 23|||29d|35v|mo
+Cheval Harrington Court|ap|4|47|Harrington Road 13|||29n|39w|mo
+Hyde Park Economy Apartments|ap||43|Inverness Terrace 11-13|||2eh|36v|mo
+The Harrington|ap||39|Harrington Gardens 1|||29f|382|mo
+Cheval Knightsbridge|ap||33|Cheval Place 15|||2az|3cg|mo
+Cheval Phoenix House|ap||33|Wilbraham Place 1|SW1X 9AE||29p|3ex|mo
+Lexham Gardens by Cheval Maison|ap||30|Lexham Gardens 32|W8 5JU||2a7|366|mo
+Imperial Court Studios|ap||27|Inverness Terrace 77-79|||2f1|36q|mo
+LAK Serviced Apartments|ap||26|Ashburn Gardens 3-4|||29q|370|mo
+Collingham Serviced Apartments|ap||25|Collingham Gardens 26-27|||297|36g|mo
+Fraser Residence Prince of Wales Terrace|ap||24|Prince of Wales Terrace 2-14|W8 5PE||2bt|370|mo
+Imperial Court Suites|ap||24|Inverness Terrace 81-83|||2f2|36q|mo
+Valet Apartments Kensington Gardens|ap||21|Kensington Gardens Square 84|||2f6|362|mo
+Ashburn Court Apartments|ap||19|Ashburn Gardens 1-2|||29r|36z|mo
+The Apartments by The Sloane Club|ap||18|Sloane Gardens 15-19|||28z|3fa|mo
+Cheval Hyde Park Gate|ap||17|Hyde Park Gate 2-4|||2bn|38g|mo
+Fountain House|ap||17|Lancaster Terrace 1|W2 3PF||2em|39q|mo
+Hyde Park Apartments|ap||15|Craven Hill 8|||2f3|38l|mo
+Kensington Olympia Apartments|ap||15|Masbro' Road 69|||2b8|2yp|mo
+New Kent Apartments|ap||15|Inverness Terrace 55|W2 3JN||2ev|36s|mo
+St James House|ap||15|Holland Park Avenue 173|||2cs|2zm|mo
+room2 Hammersmith|ap||15|Hammersmith Grove 15|W6 7HB||2ak|2vo|mo
+73 Studios|ap||14|Inverness Terrace 73|W2 3JT||2f0|36q|mo
+Claverley Court|ap||14|Beaufort Gardens 13-14|SW3 1PS||2at|3d4|mo
+Buckingham & Lloyds|ap||13|Hyde Park Gate 35|SW7 5DN||2bn|388|mo
+The Carlyle by Nestor|ap||12|Cromwell Road 171|SW5 0SE||29t|35a|mo
+Leinster Square by Bridgestreet|ap||10|Leinster Square 37|W2 4NQ||2f5|35k|mo
+The Apartments|ap||10|Draycott Place 41|SW3 2SH||28z|3dn|mo
+Kempsford House Apartments|ap||8|Kempsford Gardens 45|||28d|34j|mo
+At Home Inn Chelsea|ap||2|Park Walk 5|||27h|38n|mo
+1|ap||||||31a|2nv|mo
+11, Devalls Close|ap|||Devalls Close 11|E6 5PL||2e1|550|mo
+12|ap||||||31d|2ns|mo
+17 Hertford Street|ap|||Hertford Street 17|W1J 7RS||2cu|3hc|mo
+2 Devonshire Rooms|ap|||Devonshire Street 2|W1W 5DB||2hm|3ik|mo
+20 Hertford Street|ap|||Hertford Street 20|W1J 7RX||2ct|3h9|mo
+27a,28a,29a|ap||||||317|2nq|mo
+44 Curzon Street by Mansley|ap|||Curzon Street 44|W1J 7UG||2d7|3hx|mo
+51a|ap||||||31c|2o1|mo
+55a|ap||||||31d|2o2|mo
+78a/78b|ap||||||31b|2o2|mo
+Allous London|ap||||||2bc|4gr|mo
+Appartement touristique (nom non renseigné)|ap|||Blenheim Gardens|||2pu|2xq|mo
+Appartement touristique (nom non renseigné)|ap|||Kitson Road 28|SE5 7LF||25u|3wq|mo
+Appartement touristique (nom non renseigné)|ap|||1-18|||1j3|334|mo
+Appartement touristique (nom non renseigné)|ap|||Croftdown Road 89|NW5 1EY||2st|3ih|mo
+Appartement touristique (nom non renseigné)|ap|||Greenfield Gardens 32|NW2 1HX||2tc|31a|mo
+Appartement touristique (nom non renseigné)|ap||||||29n|35c|mo
+Appartement touristique (nom non renseigné)|ap|||North Mall|N9 0EF||3a1|46u|mo
+Appartement touristique (nom non renseigné)|ap||||||2d7|3ic|mo
+Appartement touristique (nom non renseigné)|ap|||Turnpike Lane 1a|N8 0EP||30b|3to|mo
+Arlington House Apartments|ap||||||2d5|3jj|mo
+Artgol|ap|||Westminster Bridge Road 7|SE1 7XP||2aw|3t9|mo
+Atlas Residence|ap|||South Lambeth Road|SW8 1DN||26t|3oc|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||28q|40g|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2jb|3qn|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Chamberlayne Road 49|NW10 3ND||2kj|2y4|mo
+Avari Apartments - Hatton Collection|ap|||Hatton Wall 17-21|EC1N 8JE||2ha|3sc|mo
+Bob W. London Spitalfields|ap|||Commercial Street 43B|||2g6|426|mo
+B’Shan Apartments|ap|||Kensington Court 51|W8 5DB||2bv|36e|mo
+Carlton Court|ap|||Down Street 10|||2cv|3hf|mo
+Charmstay Studio SW 24|ap|||Belsize Park 57|||2o0|3a5|mo
+Cliffords Inn Residential Flats|ap|||Fetter Lane 133-137|EC4A 1BF||2fe|3s7|mo
+Cove|ap|||Westferry Road 15|E14 8FQ||2c3|4fk|mo
+DC candy|ap||||||1v9|2wp|mo
+Dockside Apartments|ap|||Dockside Road|E16 2FQ||2dm|4xx|mo
+Dylan Kensington|ap|||Warwick Road 109|SW5 9HB||292|33c|mo
+Earls Court Studios|ap|||Eardley Crescent 71|||28i|34d|mo
+Emperors Gate Residence|ap|||Emperor's Gate 6|||2a6|371|mo
+Florentia House|ap|||Vale Road 110|||2wi|3y1|mo
+Hertfords Mayfair Apartments|ap|||Hertford Street 12|W1J 7RW||2cw|3hj|mo
+Home stars|ap||||||2fh|4wn|mo
+Hyde Park Budget Apartments|ap||||||2el|370|mo
+Hyde Park Superior Apartments|ap|||Inverness Terrace 32-34|||2em|370|mo
+Hôtel (nom non renseigné)|h|||Prescot Street 30|E1 8BB||2ei|42o|mo
+Hôtel (nom non renseigné)|h||||||217|3cq|mo
+Hôtel (nom non renseigné)|h||||||2ex|3cs|mo
+Hôtel (nom non renseigné)|h||||||2ft|3o5|mo
+Hôtel (nom non renseigné)|h||||||2f0|3um|mo
+Hôtel (nom non renseigné)|h|||Southwick Street 25-27|W2 1JQ||2g0|3b8|mo
+Hôtel (nom non renseigné)|h|||Whitehall Place 57|||2cv|3nt|mo
+Kensington Park Apartments|ap|||Kensington Court 58|W8 5DG||2bu|36l|mo
+Kensington Rooms - Philbeach Garden|ap|||Philbeach Gardens 27-28|||28n|33f|mo
+Knaresborough Boutique Apartments|ap|||Knaresborough Place 2|SW5 0TG||29r|35n|mo
+Langley Mansions|ap|||Langley Lane|||270|3os|mo
+Large Studio Apartment #HD|ap|||Acton Lane|||2ll|2o9|mo
+Liberty Mews|ap||||||1xs|3hc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2be|3wx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hazelwood Lane 38|N13 5EX||38j|3tn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Blanmerle Road|||1ua|568|mo
+Maison d'hôtes (nom non renseigné)|mh|||Langthorne Street 80|SW6 6JX||25i|2x6|mo
+Medium Studio Apartment #KB3|ap|||Kilburn High Road|NW6 7PY||2nt|32n|mo
+Medium Studio Apartment #MR1|ap|||Mora Road|NW2 6SD||2rp|2xf|mo
+Medium Studio Apartment #R1|ap|||Rucklidge Avenue|NW10 4QB||2ks|2rq|mo
+Motel (nom non renseigné)|mo||||||33n|458|mo
+New London Apartment|ap|||The Riding|NW11 8HN||2vr|32q|mo
+Oakley Square Gardens Lodge|ch|||Oakley Square 40|||2l2|3l0|mo
+Oxbridge Apartments|ap|||Collingham Road 8|||29q|36d|mo
+Peach Tree Homes|ap||||||2bg|4gr|mo
+Princes Square Serviced Apartments|ap|||Prince's Square 1|||2ev|351|mo
+Rossan Point|ap||||||2ao|4h7|mo
+Sehr and Danyal’s Flat|ap||||||2bm|3x8|mo
+St. George's Apartments|ap|||Knaresborough Place 4|SW5 0TG||29q|35n|mo
+Sweet Inn|ap|||Lancaster Gate 41|W2 3NA||2eu|38g|mo
+The Croft|ap|||Bromley Road 30|SE6 2TP||1v8|4gv|mo
+The Elegant Mayfair|ap|||Brick Street 51-53|W1J 7DH||2cv|3hv|mo
+The Gate|ap|||White Church Lane 41|E1 7QR||2fj|43k|mo
+The Knaresborough by Nestor|ap|||Knaresborough Place 6|SW5 0TG||29q|35o|mo
+The Mansion Apartments by Mansley|ap|||Earl's Court Road 219|||28q|35o|mo
+The Milestone Residences|ap|||Kensington Court 3|W8 5DL||2bu|36t|mo
+Unite Students Hayloft Point|ap|||Middlesex Street 4-6;16-22|E1 7BN||2fi|422|mo
+Vertus Edit|ap|||West Lane 3|E22 3AA||2c6|4jk|mo
+Victoire|ap|||Severus Road 17|||20y|3bt|mo
+Vlad|ap|||Oakford Road 2|||2qr|3jk|mo
+Widegate Apartments|ap|||Widegate Street 26a|E1 7HP||2ge|40v|mo

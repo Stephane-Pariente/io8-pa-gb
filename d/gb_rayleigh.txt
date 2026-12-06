@@ -1,0 +1,5 @@
+@gb_rayleigh|51.4|0.4|gb|Rayleigh
+Crafty Casks|h|||Eastwood Road 33|SS6 7JD||1fe|1l8|o
+Premier Inn|h|||Arterial Road|SS6 7SP||1d9|1jq|o
+The Oysterfleet|h||||||yf|1hc|o
+Chalet (nom non renseigné)|ch||||||15q|1jp|mo

@@ -1,0 +1,15 @@
+@gb_beaumaris|53.1|-4.3|gb|Beaumaris
+Bishopsgate Hotel|h|||Castle Street 54|LL58 8BB||195|1lc|o
+Castle Court|h||||LL58 8DA||19i|1mb|o
+Cremlyn Farm B&B|mh||||LL58 8RY||1a8|1a7|o
+Gwesty'r Bulkeley / Bulkeley Hotel|h|||Castle Street 19|LL58 8AW||19b|1lw|o
+Gwesty'r Pen y Tarw / Olde Bull's Head|h|||Castle Street 12-14|LL58 8AP||19h|1lu|o
+Henllys Hall|h|||Henllys Lane|LL58 8HU||1d8|1jf|o
+The George and Dragon|h|||Church Street|LL58 8AA||19c|1lm|o
+Chalet (nom non renseigné)|ch|||Allt Bron-Philip|LL58 8UL||1jd|184|mo
+Chalet (nom non renseigné)|ch|||Lon Ganol|LL58 8YF||1iz|1di|mo
+HPB Henllys|ap|||Henllys Lane|LL58 8HU||1cy|1jo|mo
+Hôtel (nom non renseigné)|h|||Rating Row 4|LL58 8AF||19i|1ly|mo
+Plas Chicle (wonderfully Wild)|ch||||LL58 8PS||1f7|1ja|mo
+Tros Yr Afon|ch||||||1gz|1p9|mo
+Ty Biwmares|ch|||Chapel Street 1|LL58 8DS||197|1l7|mo

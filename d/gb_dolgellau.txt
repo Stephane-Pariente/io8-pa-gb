@@ -1,0 +1,38 @@
+@gb_dolgellau|52.5|-4.1|gb|Dolgellau
+Penmaenuchaf Hotel|h||14||LL40 1YB||1wt|1bi|o
+Tyddyn Mawr|mh||2|Cader Road|LL40 1TL||1p7|1dl|o
+Aber Cottage Guest House|mh||||LL40 1DE||1vr|1nt|o
+Borthwnog Hall|h||||||1yc|16e|o
+Bryn Mair House|mh|||Bryn Teg|LL40 1SR||1uz|1mt|o
+Bunkhouse Caban Cader Idris|ah||||||1t2|14h|o
+Dolserau Hall|h||||LL40 2AG||1yu|1y4|o
+Farchynys Court Cottage|mh||||||1vz|vs|o
+Farchynys Hall|mh||||||1vf|vp|o
+Ffynnon Boutique Accomodation|h|||Bryn Teg|LL40 1RR||1v1|1mx|o
+George III Hotel|h||||||1wv|19l|o
+Gwesty Minffordd|h||||||1g1|1qb|o
+Hengwrt Hall Hotel|h||||||262|2gm|o
+Ivy House|mh|||Porth Canol|LL40 1RF||1v9|1nh|o
+King's Youth Hostel|ah||||LL40 1TB||1qq|15f|o
+Plas Dolmelynllyn|h||||||2ay|1ln|o
+Plas Gwyn B&B|mh|||Ffordd Y Gader|LL40 1RH||1v6|1n9|o
+Plas Isa|ah|||Heol Plas Isaf|LL40 1DG||1vo|1nh|o
+Royal Ship Hotel|h|||Queen Square|LL40 1AR||1vk|1nj|o
+Tandalar B&B|mh|||Llanelltyd Dolgellau|LL40 2SU||1zu|1iz|o
+The Old Rectory|mh||||||1b6|1he|o
+Torrent Walk Hotel|h|||Ffos Y Felin|LL40 1AA||1vg|1nu|o
+Ty Seren Bed and Breakfast|mh|||Heol Feurig|LL40 1LN||1v9|1np|o
+Tyn y Groes Hotel|h||||LL40 2HN||28t|1mo|o
+White Horses Cottage|mh||||||1xp|13e|o
+Y Meirionnydd|h|||Smithfield Square|LL40 1ES||1vb|1nw|o
+Bryn Hyfryd|ap||||||1xw|10v|mo
+Dolffanog Fach|ch||||||1di|1ow|mo
+Dolffanog Fawr|ch||||||1d6|1or|mo
+Dwrs Y Nant|ch||||LL40 1RY||1v4|1mh|mo
+Gwengraig Self Catering Cottage|ch|||Cwm Hafodoer|LL40 2SG||1pk|20g|mo
+Hôtel (nom non renseigné)|h||||||1xz|11d|mo
+Maison d'hôtes (nom non renseigné)|mh|||Barmouth Road|LL40 2SP||1w5|1jh|mo
+Penybryn Cottage|ch|||Hafod y Meirch|LL40 2RD||1r3|21m|mo
+Stabal Holiday Cottage|ch||||||1od|227|mo
+The Bunkhouse|ch||||||1tr|zk|mo
+Tŷ Capel Carmel|ch||||||25a|26a|mo

@@ -1,0 +1,28 @@
+@gb_okehampton|50.5|-4.4|gb|Okehampton
+Betty Cottles Inn|h||10|Tavistock Road|EX20 4LR||1pw|2tg|o
+Collaven Manor Hotel|h|4|7||EX20 4HH||1fi|2g1|o
+Aish Villa B & B|mh|||Rectory Rise|EX20 3HN||2sk|27j|o
+Alma|mh||||||2r0|2la|o
+Anglers Paradise Holidays|h||||||284|1jc|o
+Ashbury Hotel|h||||EX20 4NL||1sz|2jh|o
+Coombe Trenchard Manor|mh||||||16p|1kv|o
+Downtown Farm B & B|mh||||||15s|2di|o
+Fountain Hotel|h|||Fore Street|EX20 1AP||1uk|32t|o
+Fox & Hounds Hotel|h|||A386|EX20 4HF||18p|2eq|o
+Friars Hele|mh||||EX20 3QB||2nd|2hq|o
+Lewtrenchard Manor|h||||EX20 4PN||16r|1oo|o
+Lydford House Hotel|h|||School Road|EX20 4AU||159|2bs|o
+Manor House Hotel|h||||EX20 4NA||1rz|2re|o
+Moor View House|mh|||Vale Down|EX20 4BB||176|2e0|o
+Pipers Cottage B&B|mh||||||2hx|2jb|o
+Taikoo|mh||||||1pl|3f1|o
+The White Hart Hotel|h|||Fore Street|EX20 1HD||1ub|328|o
+Travelodge Okehampton Sourton Cross|h|3||Sourton Cross|EX20 4LY||1lv|2ms|o
+Travelodge Okehampton Whiddon Down|h|||Exeter Road|EX20 2QT||1p4|48p|o
+Week Farm|mh||||EX20 4HZ||1k3|2bu|o
+Wolf Wood Treehouses|mh||||||1ok|1r1|o
+YHA Bracken Tor|ah||||EX20 1QW||1r4|32r|o
+YHA Okehampton|ah|||Klondyke Road|EX20 1EW||1si|346|o
+Auberge de jeunesse (nom non renseigné)|ah||||EX20 1QW||1r3|32l|mo
+Beer Farm Cottages|ch||||EX20 1SG||1wd|3jv|mo
+Tawcroft Cottage|ch||||||1oq|3fu|mo

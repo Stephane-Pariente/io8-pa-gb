@@ -1,0 +1,17 @@
+@gb_watford|51.5|-0.6|gb|Watford
+Hilton London Watford|h|4|200|North Western Avenue Elton Way|WD25 8HA||19x|1um|o
+Best Western White House Hotel|h|||Upton Road 27-31|WD18 0JF||17f|1j0|o
+Everest Southern Cross|h|||Langley Road 41-43|WD17 4PP||19q|1id|o
+Holiday Inn|h|||Clarendon Road 65-67|WD17 1DS||193|1ka|o
+Holiday Inn Express Watford|h|||Bridle Path 19|WD17 1UE||19t|1k1|o
+Leonardo Hotel London Watford|h|||Clarendon Road 31 - 35|WD17 1BP||17x|1k8|o
+Mercure London Watford|h||||||17u|1xu|o
+Premier Inn|h|||Ascot Road 2|WD18 8AP||162|1cy|o
+Premier Inn|h|||Water Lane 69|WD17 2NJ||16w|1n0|o
+Premier Inn Watford North|h|||St Albans Road 859|WD25 0LH||1hc|1n7|o
+Ricky Road Guest House Ltd|mh|||Rickmansworth Road 73|WD18 7ED||175|1gi|o
+The Grove|h||||WD17 3NL||1dc|190|o
+Travelodge|h|||Market Street 23-25|WD18 0PA||171|1k7|o
+Watford Bed & Breakfast|mh|||Whippendell Road 184-186|WD18 7NA||16d|1h7|o
+Ymca|ah|||Charter Place|WD17 2RT||17k|1kk|o
+Hôtel (nom non renseigné)|h||||||17z|1vc|mo

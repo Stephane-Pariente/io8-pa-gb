@@ -1,0 +1,5 @@
+@gb_baldock|51.8|-0.4|gb|Baldock
+Days Inn|h|||Great North Road|SG7 5TR||1nj|1in|o
+Redwings Lodge Baldock|mo|||A1 Southbound|SG7 5EX||1rv|1fr|o
+Templars Cross Lodge|h|||North Road|SG7 5DN||1ig|1lw|o
+The Jester|h|||Station Road 116|SG7 5RS||1s4|28a|o

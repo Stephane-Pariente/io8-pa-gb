@@ -1,0 +1,101 @@
+@gb_greatyarmouth|52.4|1.5|gb|Great Yarmouth
+The Kensington|mh||26|North Drive 29|NR30 4EW||1nx|1ty|o
+The Troll Cart|h||23|Regent Road 7-9|NR30 2AF||1lm|1rs|o
+3 Norfolk Square|h||||||1ml|1to|o
+A'rona Hotel|h|||Sandown Road 14-15|NR30 1EY||1nd|1tt|o
+Anglia House|mh|||Wellesley Road 56|NR30 1EX||1n3|1t9|o
+Annabelle Rooms|h|||Sandown Road 13|NR30 1EY||1nd|1tn|o
+Arrandale|mh||||||1mn|1t7|o
+Barons Court Hotel|h|||Norfolk Square 5|NR30 1EE||1ml|1tl|o
+Beach View|mh||||||1n7|1t9|o
+Beaumont House|mh|||Wellesley Road 52|NR30 1EX||1mz|1t8|o
+Blyth House|h|||Marine Parade|||1m6|1tp|o
+Carlton Hotel|h|||Kimberley Terrace 1-7|NR30 3JE||1jk|1ta|o
+Chatsworth|mh||||||1mh|1t6|o
+Classic Lodge|h|||Euston Road 12-13|NR30 1DY||1ma|1te|o
+Cleasewood|mh|||Wellesley Road 55|NR30 1EX||1n2|1t9|o
+Cliff Hotel|h|||Cliff Hill|NR31 6DH||1bf|1s7|o
+Decoy Barn Bed & Breakfast|mh|||Beccles Road|NR31 9AB||13d|123|o
+Fritton Arms|h|||Beccles Road|NR31 9HA||13o|15o|o
+Furzedown Hotel|h|||North Drive 19-20|NR30 4EN||1ng|1tz|o
+Gable End Hotel|h|||North Drive 30|NR30 4EW||1nz|1ty|o
+Henry's on the Prom|mh|||Marine Parade 71|NR30 2DQ||1lx|1tp|o
+Hotel Ocean|mh|||Marine Parade 54|NR30 2EJ||1lh|1to|o
+Hotel Victoria|h|||Kings Road 2|NR30 3JW||1j7|1t4|o
+Imperial Hotel|h|||North Drive 13-15|NR30 1EQ||1n6|1ty|o
+King's Lodge Hotel|h|||Norfolk Square 6|NR30 1EE||1ml|1tj|o
+Knight's Court|h|||North Drive 22|NR30 4EW||1nk|1u0|o
+Marine House|h|||Marine Parade|||1m7|1tp|o
+Marine Lodge|h|||Euston Road 19-20|NR30 1EB||1md|1tv|o
+Maryland|mh|||Wellesley Road 53|NR30 1EX||1n0|1t8|o
+Nelson Hotel|h|||Marine Parade 1|NR30 3AG||1jr|1te|o
+New Beach Hotel|h|||Marine Parade 67|NR30 2EJ||1lr|1to|o
+No. 78|h|||Marine Parade|||1m4|1tp|o
+Norfolk  Lodge|mh||||||1mf|1t6|o
+Palm Court Hotel|h|||North Drive 9-12|NR30 1EG||1n1|1ty|o
+Potter's Leisure Resort|h||||||11g|1t7|o
+Premier Inn|h|||North River Road|NR30 1SH||1ny|1p9|o
+Premier Inn|h|||South Beach Parade|NR30 3DD||1h1|1tk|o
+Royal Hotel|h|||Marine Parade 4|NR30 3AE||1jw|1tf|o
+Royston House|mh||||||1ma|1t9|o
+Rycroft|mh|||North Denes Road 91|NR30 4LW||1os|1t2|o
+Sea View Guest House|mh|||Marine Parade|||1ly|1tp|o
+Seaways Hotel|h|||Marine Parade|NR30 2EJ||1lm|1tp|o
+Senglea Lodge|mh|||Euston Road|||1ma|1t1|o
+Silverstone House|mh|||Wellesley Road 29|NR30 1EU||1mf|1t6|o
+Sky's House|mh|||Marine Parade|||1lg|1to|o
+Spindrift|mh||||||1ml|1t7|o
+St Anne's Hotel|h|||Norfolk Square 7|NR30 1EE||1ml|1tg|o
+Sunnydene Guest House|mh|||North Denes Road 83|||1oz|1t3|o
+Swiss Cottage|mh|||North Drive 31|NR30 4EW||1o0|1u0|o
+The Chateau|h|||North Drive 1|NR30 1ED||1mk|1tv|o
+The Elmfield|mh|||Wellesley Road 38|NR30 1EU||1mn|1t7|o
+The Georgian House|h|||North Drive 16|NR30 4EW||1nd|1tz|o
+The Hamilton|h|||North Drive|||1nn|1tz|o
+The Hazlehurst Hotel|h||||NR30 1EL||1mm|1td|o
+The Majestic|h|||North Drive 6-7|NR30 1ED||1mw|1tx|o
+The Pier Hotel|h||||NR31 6PL||1bi|1sy|o
+The Prom Hotel|h|||Marine Parade 76-77|NR30 2DH||1m2|1tp|o
+The Trotwood|h|||North Drive 2|NR30 1ED||1ml|1tv|o
+Three Acres B&B|mh|||Winterton Road|NR29 4DR||2gk|199|o
+Travelodge|h||||NR31 7RW||17g|1nt|o
+Trevi House|mh||||||1n4|1t9|o
+Wellesley Park Hotel|h||||||1n8|1ta|o
+Woods End|mh|||Wellesley Road 49|NR30 1EX||1mw|1t7|o
+1 Breydon|ap||||||1ol|1p7|mo
+10 Breydon|ap||||||1ok|1pe|mo
+11 Breydon|ap||||||1oj|1pe|mo
+12 Breydon|ap||||||1oj|1pf|mo
+13 Breydon|ap||||||1ok|1pg|mo
+14 Breydon|ap||||||1ok|1ph|mo
+15 Breydon|ap||||||1oj|1ph|mo
+16 Breydon|ap||||||1oj|1ph|mo
+17 Waveney|ap||||||1p5|1o1|mo
+18 Waveney|ap||||||1p5|1o1|mo
+19 Waveney|ap||||||1p6|1o2|mo
+2 Breydon|ap||||||1ol|1p7|mo
+20 Waveney|ap||||||1p6|1o2|mo
+21 Waveney|ap||||||1p7|1o3|mo
+22 Waveney|ap||||||1p8|1o3|mo
+23 Waveney|ap||||||1p8|1o3|mo
+24 Waveney|ap||||||1p8|1o4|mo
+25 Waveney|ap||||||1p8|1o1|mo
+26 Waveney|ap||||||1p8|1o1|mo
+27 Waveney|ap||||||1p9|1o1|mo
+28 Waveney|ap||||||1p9|1o2|mo
+29 Waveney|ap||||||1p6|1nz|mo
+3 Breydon|ap||||||1ok|1p7|mo
+30 Waveney|ap||||||1p6|1nz|mo
+31Waveney|ap||||||1p7|1nz|mo
+32 Waveney|ap||||||1p7|1o0|mo
+4 Breydon|ap||||||1ok|1p7|mo
+5 Breydon|ap||||||1ol|1pa|mo
+6 Breydon|ap||||||1ok|1pa|mo
+7 Breydon|ap||||||1ok|1pa|mo
+8 Breydon|ap||||||1ok|1pa|mo
+9 Breydon|ap||||||1ok|1pe|mo
+Beach Road Chalet Park|ch||||||25k|1nh|mo
+Dukes|ap|||Marine Parade|||1le|1to|mo
+Maison d'hôtes (nom non renseigné)|mh|||North Denes Road 40|NR30 4LU||1pc|1sy|mo
+Midway Holiday Flats|ap|||Marine Parade 19|NR31 6DX||1a9|1rs|mo
+South East Tower|ap||||||1jt|1s3|mo

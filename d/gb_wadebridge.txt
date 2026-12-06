@@ -1,0 +1,25 @@
+@gb_wadebridge|50.3|-5.1|gb|Wadebridge
+Burlawn Farm B&B|mh||||||1j1|23b|o
+Penjoly Guest House|mh||||PL28 8LB||1qd|155|o
+Premier Inn|h|||Gonvena Hill|PL27 6BN||1pw|24q|o
+Ring O'Bells|mh|||Ring O' Bells|PL27 7QA||1mc|1d6|o
+St Moritz|h||||PL27 6SD||225|1dx|o
+The Swan Hotel|h|||Molesworth Street 9|PL27 7DD||1o5|216|o
+The White Heron|mh||||||22x|1f1|o
+Travelodge|h||||||1on|1w8|o
+Bert's Place|ch|||Rosehill Rd, Little Petherick|PL27 7QT||1mi|17n|mo
+Camelog|ap|||Rosehill Rd, Little Petherick|PL27 7QT||1md|17t|mo
+Coachman's cottage|ch|||Tregonna Hill, Little Petherick|PL27 7QT||1n3|17g|mo
+Forge Cottage|ch||||||1ib|1cv|mo
+Glebe Cottage|ch|||Tregonna Hill, Little Petherick|PL27 7QT||1n2|17f|mo
+Heylyn|ch|||5 Saints Way, Little Petherick|PL27 7QT||1nc|190|mo
+Higher Sea Mills|ch|||St Issey|PL27 7QH||1qg|19p|mo
+Hôtel (nom non renseigné)|h||||||225|1dv|mo
+Little Tregonna|ch|||Little Petherick|PL27 7QT||1n0|17p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21a|1ir|mo
+Milton lodge|ch|||Little Petherick|PL27 7QT||1mj|17x|mo
+Quay House Apartments|ch|||Bridge, Little Petherick|PL27 7QT||1ng|18z|mo
+Sundowner|ch||||||1i8|1ck|mo
+The Long Barn|ch||||||1ms|13i|mo
+The Old Dairy|ch||||||1i8|1cg|mo
+the Barn|ap||||||1qx|1gk|mo

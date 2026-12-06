@@ -1,0 +1,3 @@
+@gb_hellingly|50.7|0.1|gb|Hellingly
+Boship Hotel|h||||||1df|10c|o
+Travelodge|h|||Boship Roundabout|||1dw|107|o

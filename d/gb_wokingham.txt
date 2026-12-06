@@ -1,0 +1,9 @@
+@gb_wokingham|51.2|-1.0|gb|Wokingham
+DoubleTree by Hilton Reading M4 J10|h|4|129|Mill Lane|RG41 5DG||1r5|sg|o
+Anne's B&B|mh|||6|||1rn|ya|o
+Cantley House Hotel|h|||Milton Road|RG40 5QG||1p8|18v|o
+Club Wokingham|mh|||Reading Road 355|RG41 5LR||1r7|yw|o
+DoubleTree by Hilton St. Anne's Manor|h|||London Road|RG40 1ST||1mg|1k0|o
+Easthampstead Park Hotel|h|||Easthampstead Park|RG40 3DF||1j5|1mw|o
+Montague House|h|||Broad Street 31|||1mq|19r|o
+Premier Inn|h||||||1ls|197|o

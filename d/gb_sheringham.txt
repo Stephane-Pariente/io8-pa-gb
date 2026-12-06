@@ -1,0 +1,11 @@
+@gb_sheringham|52.8|1.1|gb|Sheringham
+Sandrock House|mh||3|West Cliff|NR26 8JT||149|ut|o
+Ramey|mh|||St Nicholas Place|||148|t4|o
+Sheringham Youth Hostel|ah|||Cremer's Drift 1|NR26 8HX||12s|v8|o
+The Two Lifeboats Hotel|h|||High Street 2|NR26 8JR||14c|v4|o
+Augusta|ch|||Augusta Street|NR26 8LB||144|u6|mo
+Bennett|ch|||Augusta Street|NR26 8LB||145|u5|mo
+Chalet (nom non renseigné)|ch|||Lifeboat Plain 2|||149|vk|mo
+Duncan|ch||||||145|u3|mo
+Foresters|ch|||Augusta Street|||145|u5|mo
+Madge|ch||||NR26 8LN||13m|t3|mo

@@ -1,0 +1,5 @@
+@gb_thirlmere|54.4|-3.2|gb|Thirlmere
+Dalehead Hall|h||||CA12 4TN||155|128|o
+Stybeck Farm|mh||||||18i|14k|o
+The Lodge in the Vale|mh|||Back Lane|CA12 4TQ||190|146|o
+Maison d'hôtes (nom non renseigné)|mh|||Fisher Place|CA12 4TN||17i|146|mo

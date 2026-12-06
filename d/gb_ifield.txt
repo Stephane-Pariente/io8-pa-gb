@@ -1,0 +1,11 @@
+@gb_ifield|51.0|-0.4|gb|Ifield
+Trivelles Gatwick Hotel|h|4|46||RH11 0JY||10j|1ed|o
+Little Foxes|h||16|Charlwood Road|RH11 0JY||11i|1dp|o
+Caprice Guest House|mh|||Bonnetts Lane|RH11 0NY||12f|1gk|o
+Da Vinci Manor Hotel|mh|||Ifield Green|RH11 0NU||10h|1g0|o
+Maple Manor|h||||||13n|1it|o
+Russ Hill Hotel|h||||RH6 0EL||14q|16s|o
+Stanhill Court Hotel|h||||||1ab|184|o
+The Manor House|mh|||Bonnetts Lane|RH11 0NY||128|1gj|o
+Water Hall Hotel|h||||RH11 0LA||12k|1aa|o
+Camfield House|ap|||Langley Lane|RH11 0NB||z9|1gd|mo

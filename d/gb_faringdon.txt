@@ -1,0 +1,8 @@
+@gb_faringdon|51.4|-1.8|gb|Faringdon
+Sudbury Court Hotel|h||50|London Street 56|SN7 7AA||1zu|1q1|o
+Down Barn Farm B&B|mh||||OX12 9XD||19k|257|o
+The Old Crown Coaching Inn|mh|||Market Place 25|SN7 7HU||1zs|1o1|o
+The Rose & Crown Inn|mh|||High Street 3|SN6 8NA||19g|1e4|o
+The White Horse|mh||||SN7 7QL||1ga|1pq|o
+Travelodge|h||||||1xt|1qz|o
+Faringdon Grange Holiday Lodges|ch||||||1ug|1ic|mo

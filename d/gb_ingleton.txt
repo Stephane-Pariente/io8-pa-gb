@@ -1,0 +1,11 @@
+@gb_ingleton|54.0|-2.6|gb|Ingleton
+The Station Inn|mh||6|Low Sleights Road|LA6 3AS||1li|1tm|o
+Crina Bottom|mh|||Fell Lane|LA6 3AN||17k|1c8|o
+Inglenook Guest House|mh|||Main Street 20|LA6 3HJ||15n|yw|o
+Ingleton Youth Hostel|ah|||The Square|LA6 3EG||173|10r|o
+Riverside Lodge|mh|||Main Street 24|LA6 3HJ||15l|yv|o
+The Cells|mh|||High Street 56|LA6 3AH||16c|120|o
+The Pines Country House|mh|||New Road|LA6 3HN||160|wr|o
+The Station Inn Bunkhouse|ah||||||1lj|1tq|o
+Chalet (nom non renseigné)|ch|||High Street 20B|LA6 3AD||16r|115|mo
+Stationmaster's House|ch||||LA6 3AS||1l8|1u8|mo

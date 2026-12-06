@@ -1,0 +1,6 @@
+@gb_presteigne|52.1|-3.3|gb|Presteigne
+Wegnells House|mh||3||||18y|2d9|o
+Bach House|mh||||||172|1bl|o
+Middlemoor Barn|mh||||||1ci|2ei|o
+Radnorshire Arms Hotel|h|||High Street|LD8 2BE||1cj|28y|o
+Brookside Loft|ch||||||1id|265|mo

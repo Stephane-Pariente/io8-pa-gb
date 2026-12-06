@@ -1,0 +1,6 @@
+@gb_antrim|54.3|-6.4|gb|Antrim
+Dunsilly Hotel|h||||||3f2|1ab|o
+Express by Holiday Inn|h||||||3av|1ci|o
+Norfolk Court Hostel|ah||||||38j|1n3|o
+Premier Inn|h|||Hillsborough Road 136-144|BT27 5QY||1im|2np|o
+The Dunadry Hotel|h|||Islandreagh Drive 2|BT41 2HA||32q|1zz|o

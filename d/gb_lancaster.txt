@@ -1,0 +1,21 @@
+@gb_lancaster|53.9|-3.0|gb|Lancaster
+Go2 Lancaster Centre Hotel|h||115|Spring Garden Street|LA1 1RQ||14u|1ja|o
+The Traddock|h||14|Graystonber Lane|LA2 8BY||1mg|4yu|o
+Brookhouse|mh|||Station Road|LA2 8ER||1o3|4of|o
+Crows Hotel|h|||King Street 10|LA1 1JN||156|1ir|o
+Domain|h|||New Street 14|LA1 1EG||15j|1iz|o
+Holiday Inn|h|||Caton Road|LA1 3RA||1bj|1pv|o
+John Creed Guest Rooms|mh||||||v2|1oa|o
+Lancaster House Hotel|h|||Green Lane|LA1 4GJ||tj|1ms|o
+Lancaster Town House|mh|||Caton Road|LA1 3PB||198|1mw|o
+New Inn|h|||Old Road|LA2 8HH||1oa|4p0|o
+Premier Inn|h|||Caton Road|LA1 3PE||1b8|1po|o
+Scarthwaite Country House Hotel|h||||||1c4|21m|o
+Station Guest House|mh|||Meeting House Lane 25|LA1 1TX||154|1ho|o
+The Ashton|mh|||Wyresdale Road|LA1 3JJ||133|1q1|o
+The Royal Hotel and Bar|h|||Thurnham Street|LA1 1YD||14s|1jz|o
+The Shakespeare Bed and Breakfast|mh|||St Leonard's Gate 96|LA1 1NN||15p|1ka|o
+Toll House Inn Hotel|mh|||Penny Street|LA1 1XT||14a|1jn|o
+Dalesbridge Lodge|ch||||LA2 8AZ||1kq|4we|mo
+Sun Street Studios|ap|||Sun Street|||15e|1iv|mo
+The Glassworks Apartments|ap|||Chapel Street 7-11|LA1 1NZ||15r|1jn|mo

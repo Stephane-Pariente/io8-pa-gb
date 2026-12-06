@@ -1,0 +1,8 @@
+@gb_thornhill|53.2|-4.0|gb|Thornhill
+The Old Chapel|mh||1|Slack Lane|||154|hpl|o
+Cheesehouse|ah||||||15g|htk|o
+Homestead|ah||||||15h|htk|o
+The Buccleuch & Queensberry Arms Hotel|h|||Drumlanrig Street 112|DG3 5LU||fqr|1ta|o
+Thornhill Inn b&b|mh|||Drumlanrig Street 103-106|DG3 5LU||fqp|1tg|o
+Trigony House Hotel|h||||||fm0|1xl|o
+Volunteers Arms Hotel|h||||||fom|1fh|o

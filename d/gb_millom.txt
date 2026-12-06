@@ -1,0 +1,5 @@
+@gb_millom|54.0|-3.4|gb|Millom
+Cambridge House Hotel|h|||Cambridge Street|LA18 5BD||1mq|zh|o
+Hodbarrow House|h|||Steel Green|LA18 4LG||1ja|zg|o
+The Pavilion|mh|||Duke Street 36|LA18 5BB||1mp|z5|o
+The Station Hotel|h|||Salthouse Road|LA18 5AD||1mx|104|o

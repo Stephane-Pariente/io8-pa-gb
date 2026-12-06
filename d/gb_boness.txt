@@ -1,0 +1,5 @@
+@gb_boness|55.9|-3.8|gb|Bo'ness
+Richmond Park Hotel|h|||Linlithgow Road 26|EH51 0DN||v9|1g4|o
+Saorsa House|mh|||Low Causeway|KY12 8HL||17r|1ew|o
+The Dundonald Guesthouse & Cottage|mh||||KY12 8HS||177|1bk|o
+Veere Park House|mh|||Veere Park 11|KY12 8NE||17i|1es|o

@@ -1,0 +1,5 @@
+@gb_petworth|50.8|-0.8|gb|Petworth
+Brook Barn|mh|||Graffham, Petworth|GU28 0PU||17j|xg|o
+The Angel Inn|h|||Angel Street 1|GU28 0BG||1fq|1hj|o
+The Old Railway Station|h|||Station Road|GU28 0JF||19h|1dx|o
+Willow Barns|mh|||Woodcote Lane|GU28 0NT||15o|wc|o

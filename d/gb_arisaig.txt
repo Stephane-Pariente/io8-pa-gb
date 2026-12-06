@@ -1,0 +1,9 @@
+@gb_arisaig|56.8|-6.0|gb|Arisaig
+Rhenetra B&B|mh||3|Moss Of Keppoch|PH39 4NS||xy|140|o
+Arisaig Bunkhouse|h||||PH39 4NH||uu|16a|o
+Arisaig Hotel|h||||PH39 4NS||ur|168|o
+Arisaig Moon B&B|mh||||||v1|174|o
+Cnoc na Faire Hotel|h||||||y0|12x|o
+Midfield B&B|mh||||PH39 4NJ||v0|19b|o
+Seann Airidh|mh|||Back of Keppoch Road|||ya|11d|o
+Keeper's Pod|ch||||||rv|1ng|mo

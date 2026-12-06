@@ -1,0 +1,19 @@
+@gb_eastgrinstead|50.9|-0.2|gb|East Grinstead
+Gravetye Manor|h|4|17|Vowels Lane|RH19 4LJ||1gm|13q|o
+Alexander House Hotel|h||||RH10 4QD||1ls|10p|o
+Claridge house|mh||||||225|1l3|o
+Copthorne Hotel Effingham Park|h||||RH10 3EU||1v0|um|o
+Cranston House|mh|||Cranston Road|RH19 3HW||1rq|1i0|o
+Gothic House|mh|||High Street 55|RH19 3DD||1q7|1i0|o
+Great Harwoods Farm|mh|||Harwoods Lane|RH19 4NJ||1ni|1i9|o
+Grinstead Lodge Guest House|mh|||London Road|RH19 1QE||1tf|1be|o
+Premier Inn|h|||London Road|RH19 2QR||1uq|18m|o
+Ravenswood Hotel|h|||Horsted Lane|RH19 4HY||171|194|o
+St Peter's House|mh|||Moat Road 55|RH19 3LJ||1rz|1gg|o
+The Crown|h|||High Street 35|RH19 3AF||1q8|1hp|o
+The Dorset Arms|h|||High Street 58|RH19 3DE||1q4|1i0|o
+The Greyhound|mh|||Uckfield Lane|TN8 7LJ||24y|2d2|o
+Travelodge|h|||Little King Street 2|RH19 3DJ||1qt|1h4|o
+Woodcock Inn|h|||Woodcock Hill|RH19 2RE||1y6|162|o
+Ashown Gate Apartments|ap|||Ashdown Gate|RH19 1FG||1sg|1dp|mo
+Hôtel (nom non renseigné)|h||||||1uw|um|mo

@@ -1,0 +1,10 @@
+@gb_tain|57.6|-4.2|gb|Tain
+Monangie House Hotel|h||26|Morangie Road|IV19 1PY||1nz|10z|o
+The Springfield Guest House|mh||6|Morangie Road 19|IV19 1PY||1ns|11v|o
+Carnegie Lodge Hotel|h||||||1lg|zb|o
+Heatherdale|mh||||||1ng|12p|o
+Mansfield Castle Hotel|h|||Scotsburn Road|IV19 1PR||1ln|12j|o
+Shandwick Inn|h||||||16i|13a|o
+St. Duthus Hotel|h|||Tower Street 2|IV19 1DY||1n8|13t|o
+The Royal Hotel Tain|h|||High Street|IV19 1AB||1mw|143|o
+Maison d'hôtes (nom non renseigné)|mh||||||1nv|121|mo

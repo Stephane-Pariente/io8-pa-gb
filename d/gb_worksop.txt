@@ -1,0 +1,8 @@
+@gb_worksop|53.1|-1.3|gb|Worksop
+Charnwood Hotel|h||45||||25n|1r1|o
+Dukeries Park Hotel|h|||Park Street 29|S80 1HW||1jl|1d0|o
+Premier Inn|h|||Ryton View|||1m7|16u|o
+The Lion Hotel|h|||Bridge Street 112-114|S80 1HR||1k3|1cm|o
+Travelodge|h|||Blyth Services|S81 8HG||27q|1uj|o
+Travelodge|h||||||1kp|18v|o
+Eons sailing club|ch||||||17l|165|mo

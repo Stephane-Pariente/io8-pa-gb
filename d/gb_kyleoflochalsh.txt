@@ -1,0 +1,22 @@
+@gb_kyleoflochalsh|57.1|-5.9|gb|Kyle of Lochalsh
+The Byre|ah||1||||1j9|3sk|o
+Balmacara Hotel|h|||Reraig|IV40 8DH||1er|23r|o
+Balmacara Lodge|mh||||IV40 8DP||1hc|1z0|o
+Ceol Na Mara B&B|mh||||||1eq|232|o
+Chonchra House|h|||Sallachy Road Dornie|||1h0|2zr|o
+Creag Dubh B&B|mh|||5|||1kb|1f5|o
+Cromarty House|mh||||||1h7|1zs|o
+Dornie Lodges|mh|||Princes Street|||1fv|326|o
+Glensona Self Catering Holiday Cottage|mh||||||117|3nx|o
+Glomach House|mh||||||zi|3tk|o
+Kintail Lodge Hotel|h|||Glenshiel Bridge|IV40 8HL||xi|3q0|o
+Moyvegan House|mh||||||xp|3py|o
+Otterburn House|mh||||||115|3nx|o
+Ratagan Youth Hostel|ah||||||y0|3hp|o
+The Sheiling B&B|mh||||||1h5|1zn|o
+Tingle Creek Hotel|h|||Erbusaig|IV40 8BB||1jz|1eu|o
+Bothan Bheag|ch||||||1h0|1zx|mo
+Faery Fort|ch||||||1jc|3rt|mo
+Gardeners Cottage|ap||||||1gz|2zj|mo
+Rocky Mountain|ch||||||1ji|3rp|mo
+Tigh Iseabail|ch||||||1ja|3sp|mo

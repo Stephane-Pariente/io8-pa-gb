@@ -1,0 +1,33 @@
+@gb_shrewsbury|52.4|-3.0|gb|Shrewsbury
+Hawkstone Hall|h||40||||3l7|2wn|o
+Abbey Court House|mh|||Abbey Foregate 134|SY2 6AU||2cv|21e|o
+Abbots Mead Hotel|h|2||Saint Julian's Friars 9-10|SY1 1XL||2cv|1xn|o
+Albrighton Hall Hotel|h|||Shrewsbury Road|SY4 3AG||2rs|1xw|o
+Anton Guest House|mh||||||2dw|20x|o
+Bridges Youth Hostel|ah||||SY5 0SP||194|tb|o
+Castlecote B&B|mh|||Monkmoor Road 77|SY2 5AT||2ef|216|o
+Class Stays|h|||Frankwell|SY3 8JY||2eb|1ur|o
+Cromwell's Tap House|h|||Dogpole 11|SY1 1EN||2df|1x3|o
+Darwin's Town House|h|||Saint Julian's Friars 37|SY1 1XL||2cv|1xh|o
+Ferndell B&B|mh||||||2ea|20e|o
+Fieldside Guest House|mh|4|||SY2 6NX||2bs|237|o
+Hawkstone Park Hotel|h||||SY4 5UY||3j0|2r8|o
+Holiday Inn Express|h|||Sitka Drive|SY2 6LG||29a|27i|o
+Lion & Pheasant|h|3||Wyle Cop 49-50|SY1 1XJ||2d1|1xr|o
+Mytton and Mermaid|h|||Atcham|SY5 6QG||25k|2h0|o
+Premier Inn|h|||Smithfield Road|SY1 1QB||2ec|1wj|o
+Prince Rupert Hotel|h|||Butcher Row|SY1 1UQ||2dl|1wt|o
+Prynces Villas|mh|||Monkmoor Road 15|SY2 5AG||2de|20g|o
+St Nicholas|h|||Castle Street|||2e4|1xc|o
+Sydney House B&B|mh||||||2fw|1wk|o
+The Albright Hussey Manor Hotel|h|||Ellesmere Road|SY4 3AF||2q7|20h|o
+The Citadel|mh||||||3hp|2sg|o
+The Lion Hotel|h|||Wyle Cop|SY1 1UY||2d4|1x0|o
+The Shrewsbury Hotel|h|||Mardol|SY1 1PU||2dy|1vf|o
+Travelodge|h|||Robert Jones Way|SY4 3EQ||2or|26k|o
+Applewood|ch||||SY5 6DN||1rz|3a2|mo
+Kemps Eye Cottage|ap||||||2a7|1y9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2d8|1vz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kennedy Road 13|SY3 7AD||2bk|1u3|mo
+The Grange Holiday Home|ch||||SY4 3AA||2kb|1uj|mo
+Wild Moor Cottage|ch||||||18k|zn|mo

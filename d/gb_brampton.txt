@@ -1,0 +1,6 @@
+@gb_brampton|54.8|-2.9|gb|Brampton
+Farlam Hall|h||||CA8 2NG||118|1r6|o
+Lanercost Equestrian and Country Accomodation|mh||||CA8 2HL||19y|1on|o
+Oakwood Park Hotel|h||||||15g|184|o
+Scotch Arms Mews|mh|||Main Street 35|CA8 1SB||13n|19n|o
+White Lion|h||||||13n|19y|o

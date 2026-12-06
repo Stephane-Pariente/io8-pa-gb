@@ -1,0 +1,18 @@
+@gb_banbury|51.8|-1.5|gb|Banbury
+Premier Inn|h|4|200|Ermont Way|OX16 4AE||23h|1ew|o
+Banbury Cross Bed and Breakfast|mh|||Broughton Road 1|OX16 9QB||1zt|174|o
+Cartwright Hotel|h|||Croughton Road 1-5|OX17 3BE||1i8|1wt|o
+Easington House|mh|||Oxford Road 50|OX16 9AN||1yy|18l|o
+Gate House B&B|mh|||Main Road 65|OX17 2LU||23j|1sr|o
+Kimber's Ark B&B|mh||||||21m|16z|o
+Mawle Court- Banbury Foyer|ah||||||20g|19l|o
+Mercure Whately Hall Hotel|h||||||20j|18a|o
+Premier Inn|h||||||21g|19t|o
+The Evergreen Inn|mh|||Overthorpe Road|OX17 2XA||21d|1hg|o
+The Lismore Hotel|h|||Oxford Road 61|OX16 9AJ||1yz|18s|o
+Travelodge|h||||||15p|2ba|o
+Wroxton House Hotel|h||||OX15 6QB||244|ts|o
+Chalet (nom non renseigné)|ch||||||1g0|1ui|mo
+Motel (nom non renseigné)|mo||||||231|16g|mo
+The Hayloft|ch||||OX17 3BW||1fv|1ut|mo
+The Stalls|ch||||OX17 3BW||1fu|1uu|mo

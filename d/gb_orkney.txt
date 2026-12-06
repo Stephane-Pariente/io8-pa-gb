@@ -1,0 +1,6 @@
+@gb_orkney|58.7|-3.1|gb|Orkney
+Hostel|ah||3||||52n|52i|o
+Cleaton House|h||||KW17 2DB||4om|16w|o
+Sands Hotel|h|||Pier Road|KW17 2SS||13w|1fg|o
+Twingness|mh||||KW17 2BE||52m|52d|o
+VitaVer B&B|mh|||Vitaver, Burray, Orkney|KW17 2AX||13z|1dq|o

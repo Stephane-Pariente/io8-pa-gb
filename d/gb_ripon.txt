@@ -1,0 +1,22 @@
+@gb_ripon|53.9|-1.8|gb|Ripon
+Bay Horse|h||4|Silver Street 5|HG4 4DX||2hi|13r|o
+Black A Moor Inn|mh|||Boroughbridge Road|HG4 5AA||1ra|2f0|o
+Crescent Lodge|mh|||North Street 42|HG4 1EN||1up|24k|o
+Fountain Guest House|mh|||North Road 25|||1vc|26c|o
+Grantley Hall|h||||||1ot|1an|o
+King's Head Hotel|h|||Market Place 40|HG4 4EF||2h9|140|o
+The Old Coach House|mh||||HG4 3HT||273|1ug|o
+The Old Deanery|h||||HG4 1QS||1tg|25t|o
+The Ripon Inn|h|||Park Street|HG4 2BU||1ti|231|o
+Abbey Cottage|ch||||||1m7|1n1|mo
+Abbey Stores|ch||||||1m7|1n3|mo
+Chalet (nom non renseigné)|ch||||||1w1|25z|mo
+Fountains Cottage|ch||||||1m7|1my|mo
+How Hill Cottages|ap||||||1ji|1pd|mo
+Little Seed Field|ch||||||1v0|v1|mo
+Riverdale|ch||||HG4 5JG||2as|1lx|mo
+The Boot Room|ch||||||1rn|1r1|mo
+The Chorister's House|ch||||HG4 3DY||1oy|1pi|mo
+The Old Cottages|ch|||High Skellgate 13|HG4 1BA||1tc|24b|mo
+West Gate Lodge|ch||||||1m6|1nr|mo
+Whitefields Cottage|ch||||||1rn|1qz|mo

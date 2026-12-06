@@ -1,0 +1,12 @@
+@gb_seahouses|55.4|-1.8|gb|Seahouses
+Bamburgh Castle Inn|h|||Harbour Road|NE68 7SQ||1eo|14v|o
+Beach House Hotel|h||||||1f5|12q|o
+Chandlers BnB|mh|||Main Street|NE68 7RD||1eo|153|o
+Horncliffe|mh|||King Street 5|||1e4|14l|o
+Links Lets|mh|||King Street 8|NE68 7XP||1e1|14h|o
+Longstone House Hotel|h|||Main Street 182|NE68 7UA||1d3|10p|o
+St Cuthbert's House B&B|mh|||Main Street 192|NE68 7UB||1cx|10f|o
+The Lookout|ah||||||1e7|wo|o
+The Old Buoy Inn|mh|||Seafield Road 2|NE68 7SR||1f1|13h|o
+Chalet (nom non renseigné)|ch||||||1ea|wk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ee|15h|mo

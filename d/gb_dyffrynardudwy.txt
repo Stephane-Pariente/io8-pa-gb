@@ -1,0 +1,13 @@
+@gb_dyffrynardudwy|52.6|-4.2|gb|Dyffryn Ardudwy
+Ael Y Bryn|h|4|||||1h8|sj|o
+LLlwyn Ynn Cottage|mh||||||1cw|un|o
+Moelfre Cottage|mh||||||1ix|x2|o
+Nant Cottage|mh||||||1iw|x2|o
+Stabal-Byrdir|mh||||||1iy|wx|o
+Talybont Bed & Breakfast|mh||||||1co|ts|o
+The Old Farmhouse|h|||Penrhiw|LL44 2DW||1fs|ui|o
+Ty-Gwair-Bydir|mh||||||1iy|wx|o
+Chalet (nom non renseigné)|ch||||||1fo|ue|mo
+Melin-Byrdir|ch||||||1iy|ww|mo
+Pandy Cottage|ch||||||1cw|s8|mo
+Tyddyn-mawr Farmhouse|ch||||||19b|ul|mo

@@ -1,0 +1,7 @@
+@gb_leven|56.0|-3.2|gb|Leven
+Caledonian Hotel|h|||High Street 81|KY8 4NG||1ib|1kl|o
+Dunclutha Guest House|mh|||Victoria Road 16|KY8 4EX||1ix|1kn|o
+Fantasia Bed And Breakfast|mh|||Vettriano Vale 24|KY8 4GD||1j2|1d0|o
+Lomond Guest House|mh|||Church Road 4|KY8 4JE||1is|1m7|o
+Windsor Hotel|h|||High Street 42,44|KY8 4NA||1i3|1k9|o
+Appartement touristique (nom non renseigné)|ap|||Wellesley Road 78|KY8 3AF||1fz|1gd|mo

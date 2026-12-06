@@ -1,0 +1,11 @@
+@gb_plockton|57.2|-6.0|gb|Plockton
+An Caladh|mh||||||12y|2pa|o
+Applecross Inn|h|||Shore Street|IV54 8LR||1sn|1f6|o
+Hartfield House|ah|||Hartfield Road|||1y9|1ji|o
+Mackenzies Bed and Breakfast|mh||||||12r|2oz|o
+Plockton Hotel|h|||Harbour Street|IV52 8TN||12h|2ou|o
+Station Bunkhouse|ah||||||110|2kq|o
+The haven|h|||Innes Street|IV52 8TW||129|2om|o
+Plockton Cottages|ch||||||13i|2oi|mo
+Pod|ch||||||1sf|1fh|mo
+The Sheiling|ch||||IV52 8AB||z2|2ra|mo

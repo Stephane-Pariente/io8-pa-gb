@@ -1,0 +1,6 @@
+@gb_newcastleemlyn|51.9|-4.6|gb|Newcastle Emlyn
+Melin Pandy B&B|mh||3|Station Road|SA38 9BX||126|13k|o
+Gwesty'r Emlyn|h|||Bridge Street|SA38 9DU||12t|10u|o
+Plough Hotel|h|||Emlyn Square|SA38 9BG||120|107|o
+Chalet (nom non renseigné)|ch||||SA38 9HD||13x|157|mo
+Hôtel (nom non renseigné)|h||||||12v|10r|mo

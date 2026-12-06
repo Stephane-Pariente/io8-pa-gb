@@ -1,0 +1,53 @@
+@gb_swansea|51.4|-4.4|gb|Swansea
+Ancient Briton|h|||Brecon Road|SA9 1YY||34r|5ir|o
+Beachcomber|mh||||||1n6|3f0|o
+Bunkhouse|ah||||||1iv|15j|o
+Capstan House|h||||||1n8|3f8|o
+Coast House|mh|||Mumbles Road 708|SA3 4EE||1bp|367|o
+Cwtsh Hostel|ah|||Castle Street 10-14|SA1 1JF||1pc|3j6|o
+Dan Y Coed House Activity Centre|ah|||Huntington Close|SA3 5AL||1gz|333|o
+Dolphin SA1 Hotel|h|||Whitewalls 12-14|SA1 3AA||1oz|3il|o
+Gower Hotel|h||||||1fk|2o5|o
+Grand Hotel|h|||Ivey Place|SA1 1NX||1qg|3je|o
+Hilton's Hotel|mh||||SA2 9LP||1pv|34r|o
+Hurst Dene Hotel|h|||Sketty Road 10|SA2 0LJ||1oq|3bp|o
+Ibis|h||||SA1 8LD||1p6|3rc|o
+Langland Road B&B|mh|||Langland Road 19|||1cf|31s|o
+Mercure Swansea|h|||Phoenix Way|SA7 9EG||1ys|3rf|o
+Morgans Hotel|h|||Somerset Place|SA1 1RR||1or|3kn|o
+New Tredegar Arms|mh||||||2ze|4lj|o
+Norton House Hotel|h||||||1dx|32f|o
+Oxwich Bay Hotel|h||||SA3 1LS||177|1u2|o
+Parc Le Breos|h||||SA3 2HA||1fb|24i|o
+Patricks|h|||Mumbles Road 636-638|SA3 4EA||1bx|352|o
+Premier Inn|h|||Wind Street|SA1 1EE||1os|3k5|o
+Premier Inn|h||||||21m|3re|o
+Premier Inn Swansea Waterfront|h|||Langdon Road|SA1 8PL||1p6|3my|o
+Rhossili Hostel|ah||||SA3 1PJ||1b0|yg|o
+Rhossili Village Hall & Bunkhouse|ah||||SA3 1PJ||1ad|xl|o
+Station Hotel|h|||High Street 17|SA4 4BX||22h|2td|o
+Swansea Marriott Hotel|h|4||Trawler Road|SA1 3SS||1nd|3im|o
+The Alexander|h|||Sketty Road 3|||1on|3c0|o
+The Dragon Hotel|h|||The Kingsway 39|SA1 5LS||1pk|3il|o
+The King Arthur Hotel|h|||Higher Green|SA3 1AD||1g3|1lp|o
+The Mirador|mh||||||1ox|3cy|o
+The Mumbles (Carlton) Hotel|h|||Mumbles Road 654-656|SA3 4EA||1bx|35a|o
+The Old Tredegar|mh||||||2zi|4l9|o
+The Village|h|||Fabian Way|SA1 8QY||1ph|3oo|o
+Travelodge|h|||Princess Way|SA1 3LQ||1on|3jc|o
+Travelodge|h||||SA4 9GT||25k|34m|o
+Tudor Court Hotel|h|||Oystermouth Road 300-306|SA1 3UJ||1nb|3fs|o
+Windmill Farm Cottages|mh||||||1m3|1je|o
+Windsor Lodge Hotel|h|||Mount Pleasant|SA1 6EG||1pv|3ho|o
+Wynberg House|mh|||Eversley Road 1|SA2 9DB||1oe|38f|o
+Ynyscedwyn Arms Hotel|h|||Commercial Street 53|SA9 1LA||2xb|4xl|o
+Burrows Cottage|ch||||||1q2|138|mo
+Chalet (nom non renseigné)|ch||||||1bq|1uk|mo
+Cwm Ivy Bunkhouse|ch||||||1r0|14v|mo
+Garden House|ch||||||1bg|1tw|mo
+Heronstone Holiday Retreat|ch||||||2v5|4yt|mo
+Laundry House|ch||||||1ct|1sl|mo
+Oxwich Leisure Park|ch||||||17w|1rj|mo
+River Tawe Holiday Apartment|ap||||||2w5|4xv|mo
+Summercliffe Chalet Park|ch||||||1b9|2vu|mo
+Violet Farm|ch|||Ddol Road|||1pq|2ro|mo

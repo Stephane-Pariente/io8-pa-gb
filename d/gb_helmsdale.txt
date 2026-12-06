@@ -1,0 +1,6 @@
+@gb_helmsdale|58.0|-3.8|gb|Helmsdale
+Belgrave Arms Hotel|h|||Dunrobin Street|KW8 6JX||w9|15d|o
+Helmsdale Hostel|ah|||Stafford Street|KW8 6JR||wq|15z|o
+Kindale Guest House; 4 Star STB|mh|||Lilleshall Street 5|KW8 6JF||wm|14s|o
+Navidale House Hotel|h||||KW8 6JS||xp|1al|o
+Piper's Cave B&B|mh||||||vh|yy|o

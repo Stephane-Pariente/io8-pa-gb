@@ -1,0 +1,5 @@
+@gb_torridon|57.4|-5.8|gb|Torridon
+Tigh Loran|mh||||||15p|267|o
+Torridon Youth Hostel|ah||||IV22 2EZ||143|2a3|o
+Eleven Diabaig Cottage|ch|||Diabaig 11|||1ef|w6|mo
+Glen Cottage|ch||||||15w|2md|mo

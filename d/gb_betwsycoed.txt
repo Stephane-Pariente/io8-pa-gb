@@ -1,0 +1,62 @@
+@gb_betwsycoed|52.9|-4.1|gb|Betws-y-Coed
+Tyn-Y-Coed Hotel|h||14||LL24 0EE||1j8|1l2|o
+Olif|h||6|Holyhead Road|LL24 0AY||1hm|2a1|o
+Aberconwy House|mh|||Lon Miriau|LL24 0HD||1he|2db|o
+Afonview Guest house|mh|||Holyhead Road|LL24 0AN||1gq|2b7|o
+Bod Gwynedd|mh|||Holyhead Road|LL24 0BN||1hk|26p|o
+Bron Celyn Guest House|mh|||Lon Miriau|LL24 0HD||1hg|2db|o
+Bron Eryri Guest House|mh||||LL24 0EE||1iz|1la|o
+Bryn Afon Guest House|mh|||Pentre Felin (Mill Steet)|LL24 0BB||1hu|29u|o
+Bryn Bella Guest House|mh|||Lon Miriau|LL24 0HD||1hc|2db|o
+Bryn Engan Cottage|ah||||||1jr|1fq|o
+Bryn Llewelyn Bed and Breakfast|mh|||Holyhead Road|LL24 0BN||1hu|292|o
+Bryn-Glo|mh||||LL24 0DT||1if|1ms|o
+Churchill House|mh|||Vicarage Road|LL24 0AD||1h1|2al|o
+Coed Y Fron|mh|||Vicarage Road|LL24 0AD||1h2|2aj|o
+Craig-Y-Dderwen|h|4|||LL24 0AS||1ey|2ca|o
+Dol Gethin|mh|||Holyhead Road|LL24 0BN||1hm|27v|o
+Dolgam|mh||||LL24 0DS||1ji|1qh|o
+Dragon Hotel and Restaurant|h|||Holyhead Road|LL24 0BN||1hn|283|o
+Eagles|ah||||LL24 0UG||12j|29f|o
+Fairhaven Stay|mh|||Holyhead Road|LL24 0AY||1hm|29z|o
+Garth Dderwen Guest House|mh|||Vicarage Road|LL24 0AD||1gx|2b2|o
+Glan Aber Hotel|h|||Holyhead Road|LL24 0AB||1h0|2b2|o
+Glan Llugwy|mh|||Holyhead Road|LL24 0BN||1hm|27y|o
+Glyntwrog House|mh||||LL24 0SG||1f0|2d3|o
+Grove House B&B|mh|||Holyhead Road|LL24 0AN||1gv|2b5|o
+Gwesty Cobdens|h||||||1js|1kj|o
+Gwydr Hotel|h|||Holyhead Road|LL24 0AB||1h3|2az|o
+Llwyn Onn Guest House|mh||||LL24 0TW||13a|3j4|o
+Maes-y-Garth|mh|||Lon Muriau, Llanrwst Road|LL24 0HD||1ha|2d8|o
+Mary's Court (Mairlys) Guest House|mh|||Holyhead Road|LL24 0AN||1go|2b6|o
+Mount Garmon View B&B|mh|||Holyhead Road|LL24 0AN||1gt|2b6|o
+Oakfield B&B|mh|||Holyhead Road|LL24 0BY||1ht|257|o
+Park Hill Hotel|mh|||Betws Road|LL24 0HD||1hl|2da|o
+Pen-y-Clogwyn|ah||||||1f3|2b8|o
+Pengwern Guest House|mh||||LL24 0HF||1c6|2es|o
+Penmachno Hall|mh||||LL24 0PU||12p|28m|o
+Summerhill Leisure|mh||||LL24 0BL||1i5|29a|o
+Swallow Falls Inn|h||||LL24 0DW||1k5|1yq|o
+Tan Dinas Country House|mh||||LL24 0BL||1ie|27c|o
+The Acorns B&B|mh|||Holyhead Road|LL24 0AR||1g4|2bn|o
+The Courthouse|mh|||Ffordd Hen Eglwys|LL24 0AL||1h6|2bg|o
+The Ferns guest house|mh|||Holyhead Road|LL24 0AN||1gp|2b7|o
+The Riverside Hotel|h||||LL24 0AS||1fb|2cf|o
+The Rocks at Plas Curig Hostel|ah|||Plas Curig|LL24 0EL||1ke|1if|o
+The Royal Oak Hotel|h|||Holyhead Road|LL24 0AY||1hg|2a8|o
+The Vagabond Bunkhouse|ah||||||1gc|2b3|o
+Ty Gwyn Coaching Inn|h||||LL24 0SG||1fc|2cy|o
+Ty'r Bont Bed & Breakfast|mh||||LL24 0SR||17k|2p3|o
+Tyn Y Bryn Guest House|mh||||LL24 0BL||1i5|29y|o
+Tyn Y Fron Bed & Breakfast|mh|||Lon Miriau|LL24 0HD||1hi|2db|o
+Waterloo Hotel and Lodge|h|||Holyhead Road|LL24 0AR||1fv|2bx|o
+Benar Cottages|ch|||B4406 Penmachno, Penmachno, Wales LL24 0PS|LL24 0PS||15f|2bh|mo
+Bythynod Hendre Rhys Gethin|ch||||||1hf|26m|mo
+Chalet (nom non renseigné)|ch||||LL24 0ES||1im|15l|mo
+Cwm-clorad-isaf|ch||||||1gb|12y|mo
+Gwydyr Mountain Club Cottage|ch||||||1hj|1mv|mo
+St Curig's Church|ch||||||1ky|1gc|mo
+Trem Machno|ch||||||12v|27r|mo
+Ty Capel|ch||||||1fv|214|mo
+Ty Coch|ch||||||1fm|20e|mo
+Ty Uchaf|ch||||||1fu|204|mo

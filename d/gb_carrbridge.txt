@@ -1,0 +1,13 @@
+@gb_carrbridge|57.1|-4.0|gb|Carrbridge
+Cairn Hotel|h|||Main Road|PH23 3AS||1eu|1fh|o
+Carrbridge Hotel|h|||Main Street|PH23 3AB||1f5|1fd|o
+Dalrachney Lodge|h||||PH23 3AT||1f7|1gd|o
+Docharn Lodge|mh||||||16c|1jg|o
+Fairwinds|h||||||1eh|1eq|o
+Fraoch Lodge|ah|||Deshar Road|PH24 3BN||15f|1u8|o
+MacDonald Lochanhully Resort|h||||PH23 3NA||1gq|1k5|o
+Melon Patch B&B|mh|||Station Road|||1et|1cj|o
+The Boat|h|||Deshar Road|PH24 3BH||159|1wm|o
+Big Husky Lodge|ch||||||15k|1l5|mo
+Chalet (nom non renseigné)|ch||||||1ej|1el|mo
+Westcroftmore Holiday Cottage|ch||||||wp|1tq|mo

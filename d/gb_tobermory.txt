@@ -1,0 +1,36 @@
+@gb_tobermory|56.4|-6.7|gb|Tobermory
+Coll Hotel|h||10||PA78 6SY||1qf|1c7|o
+Ach Na Circe|mh|||Strongarbh Road|||1qa|4w2|o
+Ardrioch Farm|mh||||||1er|3tt|o
+Camus Cuin|mh||||||1i1|3ti|o
+Carnaburg Guest House|mh|||Main Street 55|PA75 6NT||1pl|4v1|o
+Coll Bunkhouse|ah||||||1qc|1b9|o
+Copeland House|mh|||Viewmount Drive|PA75 6PG||1qi|4ub|o
+Cuidhe Leathain|mh|||Breadalbane Street 13|||1pw|4uj|o
+Dun Fraoch|mh||||||1qm|1bx|o
+Fuaran B&B|mh|||Raeric Road|PA75 6PU||1qq|4uh|o
+Harbour Guest House|mh|||Main Street 59|PA75 6NT||1pj|4uz|o
+Harbour View Bed and Breakfast|mh|||Argyll Terrace 1|||1pz|4uy|o
+Highland Cottage Hotel|h|||Breadalbane Street|PA75 6PD||1pr|4ul|o
+Ivybank|mh|||Argyll Terrace 15|||1pq|4uu|o
+Killoran House|h|||Dervaig|PA75 6QR||1g3|3ro|o
+Lonan Bed and Breakfast|mh|||Western Road|||1ql|4w3|o
+MacDonald Arms|mh|||Main Street 47|PA75 6NT||1pp|4v6|o
+Mishnish|h||||||1pz|4wa|o
+Park Lodge Hotel|h|||Western Road|PA75 6RA||1qa|4wd|o
+Raraig House Bed And Breakfast|mh|||Raeric Road|PA75 6PU||1qu|4uv|o
+Strongarbh House|mh||||||1q8|4vl|o
+Tobermory Hotel|mh|||Main Street 53|PA75 6NT||1pm|4v3|o
+Tobermory Youth Hostel|ah||||||1pz|4vy|o
+Western Isles Hotel|h||||||1q4|4wk|o
+Willow Cottage B&B|mh|||Breadalbane Street 25|PA75 6PD||1pm|4ue|o
+Ambleside|ap||||||1ol|4ud|mo
+Bad-Daraich House|ch|||Memorial Road|||1qr|4wq|mo
+Carnanamish|ch|||Pattullo Lane|PA75 6RA||1qs|4wh|mo
+Grazings|ap||||||1o2|4vv|mo
+Kittiwake|ch||||||1eh|3a5|mo
+Oakfield Cottage|ch||||||1qm|4wl|mo
+Oakfield House|ch||||||1ql|4wn|mo
+Rubha Nan Gall|ap||||||1u4|4vp|mo
+The Cabin, Taigh Solas|ch||||||1pz|1c2|mo
+Waterfront|ap|||Main street|||1q0|4wg|mo

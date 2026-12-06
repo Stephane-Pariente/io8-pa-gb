@@ -1,0 +1,28 @@
+@gb_coniston|54.2|-3.3|gb|Coniston
+Yorkshire Mountaineering Club Hut|ah||3||||1d3|1lz|o
+Bank Ground Farm|mh||||LA21 8AA||19n|1w6|o
+Beech Tree House|mh|||Yewdale Road|LA21 8DX||1bl|1qk|o
+Black Bull Inn & Hotel|h|||Yewdale Road 1|LA21 8DU||1b1|1q8|o
+Bluebird Lodge|mh||||LA21 8AJ||1aw|1tp|o
+Coniston Holly How|ah|||Hollow How|LA21 8DD||1c4|1qc|o
+Dixon Ground Cottages|mh||||||1ay|1pf|o
+HF Holidays Monk Coniston|h|||Hawkshead Road|LA21 8AQ||1ct|1x4|o
+High Arnside Farm - Holiday Cottages|mh||||LA21 8DW||1lc|232|o
+Low Bank Ground|ah||||||19d|1w6|o
+Meadowdore B&B|mh|||Hawkshead Old Road|LA21 8ET||1b2|1qk|o
+Oaklands Guest House|mh|||Yewdale Road|LA21 8DX||1bl|1qf|o
+Peasecroft B&B|mh||||LA21 8HW||1bt|1pg|o
+The Coniston Inn|h||||LA21 8AJ||1as|1ts|o
+The Sun Above Coniston|h||||LA21 8HQ||1b0|1pi|o
+The Yewdale Inn Hotel|h|||Yewdale Road 2|LA21 8DU||1az|1qd|o
+YHA Coppermines|ah||||LA21 8HP||1dc|1kv|o
+Chalet (nom non renseigné)|ch||||||1a2|1py|mo
+Cockley Beck Cottage|ch||||||1kt|12e|mo
+Coniston Lodge|ch|||Station Road|LA21 8HH||1ap|1pr|mo
+Mountain Cottage|ch||||||1a1|1q0|mo
+Richmond House Apartment 2|ch|||Tilberthwaite Avenue|LA21 8ED||1b0|1r6|mo
+Rowlandson Ground|ch||||LA21 8AF||1by|1yu|mo
+Shepherds Villa Holiday Cottage|ch|||Tilberthwaite Avenue|LA21 8EE||1b4|1rn|mo
+The Coppermines Lakes Cottages|ch||||||1ax|1q4|mo
+The Lodge|ch|||East of Lake|LA21 8AD||16i|1us|mo
+Thurston House|ch|||Tilberthwaite Avenue|LA21 8EE||1b4|1rk|mo

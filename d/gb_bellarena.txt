@@ -1,0 +1,4 @@
+@gb_bellarena|54.9|-7.1|gb|Bellarena
+Ballycarton Guest House|mh||||||1n4|15o|o
+Bellarena Railway Station|mh|||Seacoast Road|||1qu|14y|o
+Roe Valley Resort|h||||||12j|147|o

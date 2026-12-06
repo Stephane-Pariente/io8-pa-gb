@@ -1,0 +1,10 @@
+@gb_stonehaven|56.8|-2.4|gb|Stonehaven
+Belvedere Hotel|h|2|||||19j|1g1|o
+Glencairn B&B|mh||||||18v|1gv|o
+Newton B&B|mh||||||1a9|1db|o
+Number 44|h|||Allardice Street 44|AB39 2BU||19m|1hb|o
+Queen's Hotel|h|||Allardice Street 9|AB39 2BS||19b|1h9|o
+Rooms at 31|mh|||Ann Street 31|||19p|1gp|o
+Station Hotel|h|||Arduthie Road|AB39 2NE||1a6|1cl|o
+The Marine Hotel|h|4||Shorehead 8|AB39 2JY||18h|1ig|o
+The Ship Inn|h|3||Shorehead 5|AB39 2JY||18l|1ij|o

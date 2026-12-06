@@ -1,0 +1,7 @@
+@gb_birnam|56.4|-3.7|gb|Birnam
+Birnam Hotel|h||25|Perth Road|PH8 0AA||||o
+Chalet (nom non renseigné)|ch||||||17g|zn|mo
+Chalet (nom non renseigné)|ch||||||17v|10e|mo
+Chalet (nom non renseigné)|ch||||||17d|10f|mo
+Dowiestone|ap|||Perth Road|||173|10a|mo
+Hôtel (nom non renseigné)|h||||||18a|xz|mo

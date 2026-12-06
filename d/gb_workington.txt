@@ -1,0 +1,10 @@
+@gb_workington|54.5|-3.7|gb|Workington
+Dower House|mh|||Portland Square 22|CA14 4BW||13i|18g|o
+Hall Park hotel|h|||Carlton Road 23|CA14 4BX||13n|18q|o
+Osbourne House|mh|||Brow Top|||14c|16g|o
+The Cumberland Hotel|h|||Station Road|CA14 2XQ||148|13m|o
+The Green Dragon Hotel|h|||Portland Square|CA14 4BJ||13k|185|o
+The Sleepwell Inn|h|||Washington Street|CA14 3AX||13e|17h|o
+Travelodge|h||||||14u|150|o
+Washington Central|h|||Washington Street|CA14 3AY||13n|17c|o
+Waverley|h|||Gordon Street 1|CA14 2EN||149|158|o

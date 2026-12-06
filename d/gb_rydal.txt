@@ -1,0 +1,8 @@
+@gb_rydal|54.3|-3.1|gb|Rydal
+Nab Cottage B&B|mh||10||LA22 9SD||15d|ss|o
+Rydal Hall Youth Centre Bunkhouse|ah||4||LA22 9LX||15e|xl|o
+Cote How|mh||||LA22 9LW||14j|wl|o
+Glen Rothay Hotel|h||||LA22 9LR||14u|wg|o
+Rydal Hall|h||||LA22 9LX||15b|xd|o
+Rydal Lodge|mh||||LA22 9LR||14r|x0|o
+Coach House Cottage|ch||||LA22 9LX||15c|xo|mo

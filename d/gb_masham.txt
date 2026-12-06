@@ -1,0 +1,15 @@
+@gb_masham|54.0|-1.9|gb|Masham
+Bellfield|mh|||Leyburn Road|||1qd|1tu|o
+Castle Arms Inn|h||||||1yr|2dn|o
+Garden House|mh|||Park Street 1|HG4 4HN||1pj|1v9|o
+Swinton Bivouac|h||||||1ku|1c8|o
+Swinton Park|h||||||1n5|1qa|o
+The White Bear|h|||Wellgarth|HG4 4EN||1qg|1v3|o
+Barbers Bolthole|ch|||Silver Street 45|HG4 4EJ||1q3|1vc|mo
+Chalet (nom non renseigné)|ch||||||1qr|1z1|mo
+Holt Barn|ch||||||1by|1he|mo
+Maltings|ch|||Wellgarth|HG4 4EN||1qd|1v7|mo
+Setch Barn|ch|||Quaker Terrace 25|HG4 4EH||1pz|1v6|mo
+The Old Bank|ch||||HG4 4HF||1po|1v8|mo
+The Old Library|ch||||HG4 4HF||1po|1v6|mo
+Warren Barn|ch||||||1by|1hd|mo

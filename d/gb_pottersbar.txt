@@ -1,0 +1,5 @@
+@gb_pottersbar|51.5|-0.4|gb|Potters Bar
+Brigands B&B|mh|||Bradgate Close 2|EN6 4RF||1nn|24p|o
+Mulberry Lodge|mh||||||1vc|25r|o
+Premier Inn|h|||Swanland Road|EN6 3NH||1gw|1cq|o
+Ramada|h||||EN6 3NE||1fx|1dp|o

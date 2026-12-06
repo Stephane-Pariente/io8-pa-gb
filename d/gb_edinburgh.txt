@@ -1,0 +1,461 @@
+@gb_edinburgh|55.7|-3.6|gb|Edinburgh
+Delta Hotels Edinburgh|h||241|Glasgow Road 111|EH12 8NF||1up|286|o
+The Caledonian Edinburgh, Curio Collection by Hilton|h|5|241|Lothian Road 4|EH1 2AB||1xc|311|o
+Hampton by Hilton Edinburgh Airport|h|3|240|Almond Avenue 5|EH12 9GN||1vz|1tx|o
+Hampton by Hilton Edinburgh West End|h|3|228|Fountainbridge 166|EH3 9RX||1vf|2zr|o
+Moxy Edinburgh Airport|h||218|Fairview Road 1|EH28 8AP||1vq|1u2|o
+Hilton Edinburgh Carlton|h|4|211|North Bridge 19|EH1 1SD||1xo|36l|o
+DoubleTree by Hilton Hotel Edinburgh Airport|h|4|150|Eastfield Road 100|EH28 8LL||1vq|1uw|o
+DoubleTree by Hilton Hotel Edinburgh City Centre|h|4|138|Bread Street 34|EH3 9AF||1w9|325|o
+Mercure Edinburgh Haymarket|h|4|110|Gardner's Crescent 38|EH3 8DQ||1vq|30h|o
+Ibis Styles|h|3|103|St Andrew Square 19|EH2 1AU||1yq|34k|o
+Braid Hills Hotel|h||71|Braid Road 134|EH10 6JB||1ob|2zm|o
+Haymarket Hotel|h||70|Coates Gardens 1-11|EH12 5LG||1wg|2x0|o
+Hotel Indigo|h|3|64|Princes Street 20|EH2 2AN||1yc|35o|o
+Cairn Hotel|h||52|Windsor Street 10-18|EH7 5JR||1zt|381|o
+Tynecastle Park Hotel|h||25|McLeod Street|EH11 2NL||1uf|2ug|o
+No. 32 Hotel|h||11|Coates Gardens 32|EH12 5LE||1wp|2x7|o
+Mono Suites|h||10|South Bridge 87|EH1 1HN||1x5|36o|o
+Victoria Park House Hotel|h||10|Ferry Road 221|EH6 4NN||23w|35h|o
+4 Friends House|mh||9|Ferry Road 106|EH6 4PG||24b|37g|o
+Capital Guest House|mh||8|Mayfield Road 5|EH9 2NG||1sn|39g|o
+Edinburgh Holiday Guest House|mh||7|Minto Street 7|||1tp|39m|o
+Airdenair Guest House|mh||6|Kilmaurs Road 29|EH16 5DB||1t6|3cn|o
+The Lane|h||6|Canaan Lane 4|EH10 4SY||1r9|30s|o
+21212|h||4|Royal Terrace 3|EH7 5AB||1zb|38h|o
+100 Princes Street|h|||Princes Street 100|EH2 3AB||1xw|333|o
+16 Pilrig Guest House|mh|||Pilrig Street 16|||21d|38y|o
+22 Chester Street|mh|||Chester Street 22|||1xc|2yl|o
+23 Mayfield Boutique Guest House|mh|||Mayfield Gardens 23|EH9 2BX||1sl|3ar|o
+24 Royal Terrace|h|||Royal Terrace 24|EH7 5AH||1zb|39b|o
+28 York Place|h|||York Place 28|||1z8|35p|o
+4Kt|mh|||Kew Terrace 4|||1w6|2un|o
+7 London Street B&B|mh|||London Street|||1zv|352|o
+A-Haven Townhouse Hotel|mh|||Ferry Road 180|EH6 4NS||245|366|o
+ALTIDO Haymarket|h|||Rosebery Crescent 13-14|||1we|2xp|o
+Aaran Lodge B&B|mh|||Milton Road East 30|||1vx|3vo|o
+Aaron Lodge|mh|||Old Dalkeith Road 128|EH16 4SD||1pn|3hk|o
+Abbey Hotel|h|||Royal Terrace 9|EH7 5AB||1zc|38o|o
+Abbey Lodge|h|||Drum Street 137|EH17 8RJ||1kp|3nl|o
+Abbot's House Hotel|h|||Links Place 10|EH6 7EZ||23u|3d5|o
+Abbotsford|mh|||Pilrig Street 36|||21j|38r|o
+Abercorn Guest House|mh|||Abercorn Terrace 1|||1xo|3so|o
+Acelyn|mh|||Queensferry Road 553|||208|2bh|o
+Acorn Lodge|mh|||Pilrig Street 26|EH6 5AJ||21g|38v|o
+Adagio Aparthotel|h|||Canongate 231|EH8 8BJ||1xr|383|o
+Adam Drysdale House|mh|||Gilmore Place 42|||1v3|310|o
+Adelphi Hotel|h|||Links Gardens 7|||23i|3dq|o
+Ailsa|mh|||Eyre Place 11|||20h|332|o
+Alba Hills|mh|||Mayfield Gardens 33|EH9 2BX||1sf|3ax|o
+Alba House|mh|||Craigmillar Park 29|EH16 5PE||1rf|3by|o
+Albany Hotel|h|||Albany Street 39-47|||1zg|35v|o
+Albyn Townhouse|mh|||Hartington Gardens 16|||1ty|2zy|o
+Allburys|mh||||||1wm|2wp|o
+Allermuir|mh|||Downie Terrace 27|||1v5|2jt|o
+Allison House|mh|||Mayfield Gardens 17|EH9 2AX||1ss|3ak|o
+Alpha Guest House|mh||||||1r7|3fc|o
+Alva House|mh|||45|EH7 5AX||1zk|3bc|o
+Amar Agua Guest House|mh|||Kilmaurs Terrace 10|EH16 5DR||1t2|3cg|o
+Amaryllis|mh|||Upper Gilmore Place 21|||1uu|30x|o
+Angels Share Hotel|h|||Hope Street 7-11|||1xn|30y|o
+Antler|mh|||Pilrig Street 58|||21q|38j|o
+Aonach Mor Guesthouse|mh|4||Kilmaurs Terrace 14|||1t3|3ci|o
+Apex Edinburgh City|h|||Grassmarket 61|EH1 2HJ||1wq|34e|o
+Apex Edinburgh International|h|||Grassmarket 31-33-35|EH1 2HS||1wl|343|o
+Apex Waterloo Place Hotel|h|4||Waterloo Place 23-27|EH1 3BG||1yj|36r|o
+Appin House|mh|3||Queen's Crescent 4|EH9 2AZ||1sz|3aw|o
+Ard-Na_Said Guest House|mh|||Priestfield Road 5|||1tg|3c1|o
+Ardblair B&B|mh|||Duddingston Crescent 1|||1vn|3qb|o
+Arden Edinburgh|mh|||Old Dalkeith Road 126|EH16 4SD||1po|3hh|o
+Ardenlea Guest House|mh|||Abercorn Terrace 25C|||1xi|3te|o
+Ardenlee|mh|||Eyre Place 9|EH3 5ES||20h|331|o
+Ardgowan House Hotel|mh|||Lady Road 1|||1r4|3ch|o
+Ardleigh House|mh|||Ferry Road 260|||23j|325|o
+Ardmillan Hotel|h|||Ardmillan Terrace 9,10|EH11 2JW||1u7|2vv|o
+Ardmor House|mh|||Pilrig Street 74|||21v|38d|o
+Argyle Backpackers|ah||||||1u9|35k|o
+Arrandale|mh|||Mayfield Gardens 28|EH9 2BZ||1sc|3ar|o
+Ascot Guest House|mh|||Dalkeith Road 98|EH16 5AF||1tn|3b9|o
+Ashgrove House|mh|||Osborne Terrace 12|EH12 5HG||1w8|2vr|o
+Atlas Guest House|mh|||London Street 30|||201|35c|o
+Auld Reekie|mh||||||1sg|3an|o
+Averon Guest House|mh|||Gilmore Place 44|EH3 9NQ||1v2|30y|o
+Aynetree B&B|mh|||Duddingston Crescent 12|EH15 3AS||1vq|3rd|o
+B+B Edinburgh|mh|||Rothesay Terrace 3|EH3 7RY||1xs|2yi|o
+Balmoral|mh|||Pilrig Street 32|||21i|38t|o
+Balmoral Hotel|h|||Princes Street 1|EH2 2EQ||1y8|361|o
+Balmore|mh|||Gilmore Place 34|EH3 9NQ||1v3|314|o
+Barony House|mh|||Mayfield Gardens 20|EH9 2BZ||1sd|3aq|o
+Beachfront B&B|mh|||Straiton Place 33|||1ye|3so|o
+Belford Hostel|ah|||Douglas Gardens 6-8|||1xp|2xf|o
+Bellevue|mh|||Minto Street 40|EH9 2BR||1tk|39i|o
+Bellevue Eleven|mh|||Bellevue Crescent 11|||20a|350|o
+Ben Craig|mh||||||1s4|3b9|o
+Ben Cruachan|mh|4||McDonald Road 17|EH7 4LX||20r|38a|o
+Bield|mh||||||1zj|2w1|o
+Black Ivy|h|||2-4|EH9 1DU||1tz|32d|o
+Blinkbonny House|mh|||Blinkbonny Gardens 23|EH4 3HG||1yn|2su|o
+Blossom|mh|||Minto Street 8|||1to|39n|o
+Bobby's Bunkhouse|ah||||||1wv|35j|o
+Bonnie's Guest House|mh|||McDonald Road 11|||20q|38c|o
+Brae Lodge|mh|||Liberton Brae 30|||1og|3c1|o
+Braveheart|mh|||Gilmore Place 26|EH3 9NQ||1v4|31a|o
+BrewDog Edinburgh Doghouse|h|||New Street 5|EH8 8BH||1xt|37w|o
+Brig O' Doon|mh|||Ferry Road 262|||23j|324|o
+Britannia Hotel Edinburgh|h|||Belford Road 69|EH4 3DG||1xm|2wx|o
+Brothaigh House|mh|||Craigmillar Park 18|EH16 5PS||1rl|3bi|o
+Broughton Townhouse|mh|||Broughton Place 37|||1zx|36n|o
+Bruntsfield Hotel|h|||Bruntsfield Place 69-74|EH10 4HH||1u6|31h|o
+Calton Apartments|mh|||Annandale Street 44|||20i|377|o
+Calton Hill Rockhouse|h|||Calton Hill 28|EH7 5AA||1yn|377|o
+Cambridge House|mh||||||21v|38w|o
+Cameron Bed & Breakfast|mh|||Cameron Terrace 5|||1rt|3e3|o
+Carrington|mh|||Pilrig Street 38|||21j|38r|o
+Castle Park Guest House|mh|||Gilmore Place 75|EH3 9NU||1uw|30l|o
+Castle Rock Hostel|ah|||Johnston Terrace 15|EH1 2PW||1wy|349|o
+Castle View|mh|||Castle Street 30|EH2 3HT||1y0|324|o
+Cherry Tree Villa|mh|||East Mayfield 9|EH9 1SD||1t0|3ar|o
+Cheval Old Town Chambers|h|||Roxburgh Court 323|EH1 1LW||1xh|35k|o
+City Break Guest House|mh|||Minto Street 30|EH9 1SB||1t0|3ab|o
+City Guest House|mh|||Mayfield Road 15|||1sk|39i|o
+Clan Walker Guest House|mh|||Dalkeith Road 96|||1to|3b9|o
+Claremont Hotel|h|||Claremont Crescent 14-15|EH7 4HX||21b|35d|o
+Clarin Guest House|mh|||East Mayfield 4|EH9 1SD||1sz|3am|o
+Classic House|mh|||Mayfield Road 50|||1s9|39i|o
+Claymore|mh|||Pilrig Street 68|EH6 5AS||21t|38g|o
+Cluaran House|mh|||Leamington Terrace 47|||1ue|311|o
+Code|ah|||Rose Street North Lane 50|||1y5|339|o
+Code - The Court|ah|||Parliament Square 1A|EH1 1RF||1xa|35y|o
+Corstorphine Lodge Hotel|h|||St John's Road 188|EH12 8SG||1vn|2ea|o
+Courtyard|h|||The Avenue 2|EH14 4BA||1mp|26x|o
+Courtyard - Marriott Edinburgh|h|||1-3|EH1 3AF||1zh|37d|o
+Craigievar Guest House|mh|||Glasgow Road 112|EH12 8LP||1v2|29r|o
+Craigmoss|mh|||Pilrig Street 62|||21r|38h|o
+Crescent House|mh|||Claremont Crescent 13|EH7 4HX||21a|35c|o
+Crioch Guest House|mh|||East Hermitage Place 23|EH6 8AD||22w|3dz|o
+Cruachan Guest House|mh|||Gilmore Place 53|||1v0|30z|o
+Culane House Hotel|h|||Hermitage Place 9|||22r|3cw|o
+Cumberland Hotel|h|||West Coates 1|EH12 5JQ||1wd|2vc|o
+DR Guest House|mh|||Dalkeith Road 94|||1to|3b8|o
+Dalmore Lodge|mh|||Downie Terrace 14|EH12 7AU||1v7|2k3|o
+Dalry Guest House|mh|||West End Place 10|||1v6|2x4|o
+Dechmont House|mh|||Glasgow Road 114|EH12 8LP||1v1|29m|o
+Dene|mh|||Eyre Place 7|||20g|330|o
+Destiny Student Brae House|h|||Abbeyhill 31|EH8 8EH||1z0|3b5|o
+Destiny Student Murano|h|||Murano Place|||20t|39a|o
+Destiny Student – Shrubhill|h|||Middlefield 8|EH7 4QW||212|38x|o
+Dorstan Hotel|mh|3||Priestfield Road 7|||1ti|3c7|o
+Duthus Lodge|mh|||West Coates 5|EH12 5JG||1wc|2uv|o
+East Claremont Guest House|mh|||East Claremont Street 2|EH7 4JP||20f|356|o
+EasyHotel Prince Street West|h|||Princes Street 125A|||1xp|31v|o
+Ecosse|mh|||McDonald Road 15|||20q|38b|o
+EdinB&B|mh|||Robertson's Close 12/1|EH1 1LY||1x0|370|o
+Edinburgh Backpackers Hostel|ah|||Cockburn Street 65|||1xm|36b|o
+Edinburgh Castle Apartments & Suites|mh|||Castle Street 28|EH2 3HT||1xz|324|o
+Edinburgh Central Guest House|mh|||Hill Street 8|||1ye|32l|o
+Edinburgh Central Youth Hostel|ah|5||9|EH7 4AL||207|37r|o
+Edinburgh City Suites|h|||Torphichen Street 16|EH3 8JB||1wl|2za|o
+Edinburgh Grand|h||||||1yj|35j|o
+Edinburgh House Hotel|h|||Pilrig Street 90-92|EH6 5AY||221|385|o
+Edinburgh Marriott Holyrood Hotel|h|4||Holyrood Road 81|EH8 8AU||1xp|39j|o
+Edinburgh Metro|ah||||||1x2|372|o
+Edinburgh Regency|mh|||Granville Terrace 12|EH10 4PQ||1u6|2yq|o
+Edinburgh Sixteen|mh|||Craigmillar Park 11A|EH16 5PF||1rw|3bi|o
+Edinburgh Tour Guest House|mh|||McDonald Road 5|||20p|38e|o
+Edinburgh Townhouse|mh|||North Castle Street 38|EH2 3BN||1y8|31z|o
+Edinburgh Whisky House Hotel|h|||Hampton Terrace 5|||1w7|2v4|o
+Elder York|mh|||Elder Street 38|EH1 3DX||1z3|35o|o
+Eliza House|h|||Grosvenor Street 14-18|EH12 5EG||1wl|2y7|o
+Ellwyn Hotel|h|||Moira Terrace 37-39|||1z9|3l2|o
+Eyre|mh|||Eyre Place 5|||20g|32z|o
+Falcon Crest|mh|||South Trinity Road 70|EH5 3NX||240|30p|o
+Fingal|h||||EH6 7DX||25k|3bp|o
+Forth House|h|||Broughton Street Lane 6|EH1 3LY||1zj|36o|o
+Fountain Court Apartments - Morrison|h|||Morrison Street 228|EH3 8EA||1wf|2zc|o
+Fountain Court EQ2|h|||Lower Gilmore Place 1|EH3 9QP||1v6|30s|o
+Four Points|h|||Haymarket Terrace 90|EH12 5LQ||1we|2wr|o
+Four Points Flex|h|||Shandwick Place 25-33|EH2 4RG||1xd|30n|o
+Fraoch House|mh|||Pilrig Street 66|EH6 5AS||21s|38g|o
+Fraser Suites Edinburgh|h|||St Giles' Street 12-26|EH1 1PT||1xg|35d|o
+Frederick House Hotel|h|3||Frederick Street 42|||1yd|32v|o
+Garfield|mh|||Ferry Road 264|EH5 3AN||23j|323|o
+Garlands|mh|||Pilrig Street 48|EH6 5AL||21m|38n|o
+Garner By IHG|h|3||Clifton Terrace 7|EH12 5DR||1wd|2y1|o
+Gifford House|mh|||Dalkeith Road 103|EH16 5AJ||1tm|3bk|o
+Gil-Dun Guest House|mh|||Dalkeith Road 9|||1tk|3ba|o
+Gilmore Rooms|mh|||Gilmore Place 51|||1v0|310|o
+Gladstone|mh|||Dalkeith Road 90|||1tq|3b6|o
+Glenalmond House|mh|4||Mayfield Gardens 25|||1sj|3as|o
+Glendale House|mh|||Lady Road 5|EH16 5PA||1r7|3ck|o
+Gleneagles Townhouse|h|||St Andrew Square 38-39|EH2 2AD||1yl|35g|o
+Glenturret|mh|||Downie Terrace 18|EH12 7AU||1v6|2jz|o
+Grosvenor Gardens Hotel|h||||||1wi|2xn|o
+Grosvenor Suites|h|||Grosvenor Crescent 6|||1wx|2y3|o
+Grove House Hotel|h|||Grove Street 70-72|EH3 8AP||1vk|2zy|o
+Hampton Hotel|h|||Corstorphine Road 14|EH12 6HN||1w9|2r7|o
+Hanover 71 Suites|h|||Hanover Street 71|EH2 1EE||1yk|33x|o
+Hanover House Hotel|mh|||Windsor Street 26|EH7 5JR||1zx|384|o
+Haystack Hostel|ah|||West Register Street 5/3|||1yg|35t|o
+Heriott Park|mh|||Ferry Road 256-254|EH5 3AN||23k|328|o
+Hermitage Guest House|mh|||East Hermitage Place 16|EH6 8AB||22v|3dr|o
+High Street Hostel|ah|||Blackfriars Street 8|||1xf|36x|o
+Highfield|mh|||Mayfield Road 83|||1rs|3a0|o
+Holiday Inn Edinburgh|h|||Corstorphine Road 132|EH12 6UA||1vh|2ke|o
+Holiday Inn Express|h|||Queensferry Road 107|EH4 3HL||1z2|2r6|o
+Holiday Inn Express Edinburgh Airport|h|||Ingliston Road 101|EH28 8AU||1vn|1qk|o
+Holiday Inn Express Edinburgh City Centre|h|||Picardy Place 16-18-20-22|||1zg|36x|o
+Holiday Inn Express Edinburgh-Royal Mile|h|||Cowgate 300|EH1 1NA||1x9|37e|o
+Holiday Inn Express Edinburgh-Waterfront|h|||Ocean Drive 101|EH6 6JJ||25g|38t|o
+Holyrood Aparthotel|h|||Nether Bakehouse 1|EH8 8PE||1xq|393|o
+Hopetoun Guest House|mh|||Hopetoun Crescent 8|||20m|37f|o
+Hot-el Apartments|h|||Western Harbour Breakwater 9|EH6 6PZ||27p|360|o
+Hotel Ceilidh-Donia|h|||Marchhall Crescent 14-16|EH16 5HL||1tk|3bw|o
+Hotel Indigo|h|||York Place 51-53-55-57-59|EH1 3JD||1z8|36a|o
+Hotel du Vin|h|||Bristo Place 11|EH1 1EZ||1wc|35t|o
+House of Gods|h|||Cowgate 233|EH1 1JQ||1x2|36m|o
+Ibis|h|||Hunter Square 6|EH1 1QW||1xc|36g|o
+Ibis Budget Edinburgh Park|h|||Lochside View 6|EH12 9DH||1u1|25v|o
+Ibis Edinburgh Centre South Bridge|h|||South Bridge 77|EH1 1HN||1x0|36q|o
+Ingleneuk|mh|||Drum Brae North 31|||1zq|2bg|o
+International|mh|||Mayfield Gardens 37|||1sd|3az|o
+Ivy Guest House|mh|||Mayfield Gardens 7|||1sw|3ag|o
+Joppa Turrets Guest House|mh|||Lower Joppa 1|EH15 2ER||1xg|3v5|o
+Just B|mh|||Lanark Road West 472|||1go|21w|o
+Just Sleep Hostel|ah|||Newhaven Road 62|||23a|36r|o
+KM Central|h|||Richmond Place 5|EH8 9ST||1wb|37m|o
+Kellerstain Stables|mh||||||1r9|21x|o
+Ken Vie Guest House|mh|||Kilmaurs Road 16|||1t8|3cd|o
+Kew House|mh|||Kew Terrace 1|EH12 5JE||1w6|2ut|o
+Kick Ass Hostels|ah|||Cowgate 37-39|EH1 1JR||1wv|352|o
+Kick Ass Hostels|ah|||West Port 2|EH1 2JA||1wj|33q|o
+Kildonan Lodge Hotel|h|4||Craigmillar Park 27|EH16 5PE||1ri|3bv|o
+Kimpton Charlotte Square Hotel|h|||Charlotte Square 35-38|EH2 4HQ||1xw|31i|o
+Kings Manor Hotel|h|||Milton Road East 100|EH15 2NP||1vv|3w3|o
+Kingsley Guest House|mh|||Craigmillar Park 30|EH16 5PS||1rh|3bm|o
+Kingsview|ah|||Gilmore Place 28|||1v4|318|o
+Kingsway Guest House|mh|||East Mayfield 5|EH9 1SD||1t0|3an|o
+Lady Nairne Premier Inn|h|||Willowbrae Road 228|||1wh|3ki|o
+Lantern Guest House|mh|||Windsor Street 3|||1zp|383|o
+Lauderville House|mh|||Mayfield Road 52|||1s8|39i|o
+Le Monde|h|||George Street 16|EH2 2SL||1yf|347|o
+Leonardo Boutique Hotel Edinburgh City|h|||Lauriston Place 79|EH3 9HZ||1vw|32v|o
+Leonardo Hotel Edinburgh Haymarket|h|||Morrison Link 1|EH3 8DN||1w6|2ze|o
+Leonardo Hotel Edinburgh Murrayfield|h|||Clermiston Road 187|EH12 6UG||1z1|2gy|o
+Leonardo Royal Hotel Edinburgh|h|||Jeffrey Street 43|EH1 1DH||1xr|36y|o
+Light House Hostel|ah|||Gilmore Place 20|||1v5|31e|o
+MEININGER Hotel Edinburgh Haymarket|h|||Osborne Terrace 1|EH12 5GH||1w9|2wc|o
+MW Townhouse|mh|||Dalkeith Road 11|||1tl|3bd|o
+MacIntosh|mh|||Downie Terrace 21|||1v6|2jx|o
+Mackenzie Guest House|mh|||East Hermitage Place 2|EH6 8AA||22t|3da|o
+Malmaison|h|||Tower Place 1|EH6 7BZ||256|3bu|o
+Malmaison Edinburgh City|h|||St Andrew Square 21-22|EH2 1AF||1yt|34q|o
+Market Street Hotel|h|||Market Street 6|EH1 1DE||1xp|35z|o
+Martin's|mh|||Granville Terrace 5|EH10 4PQ||1u9|2yw|o
+Mayfield Lodge|mh|||Mayfield Road 75|||1rv|39x|o
+Mayville|mh|||Minto Street 5|||1tr|39k|o
+McCrae's B&B|mh|||East Claremont Street 44|||20u|35g|o
+McGregor's Guest House|mh|||Mayfield Gardens 15|||1st|3aj|o
+McNair Hotel|h|||Links Gardens 6|EH6 7JH||23j|3dp|o
+Meininger|h|||Osborne Terrace 1|EH12 5HG||1w8|2wb|o
+Menzies|mh|||Leamington Terrace 33|EH10 4JS||1ui|30w|o
+Merith House Hotel|h|||Hermitage Place 2-3|||22s|3d3|o
+Millers|mh|||Pilrig Street 64|||21s|38h|o
+Milton House B&B|mh|||Duddingston Crescent 25|||1vs|3s7|o
+Minto House|mh|||Minto Street 23|EH9 1RQ||1t6|3a6|o
+Missionaries of Charity|ah|||Hopetoun Crescent 18|EH7 4AY||20r|37q|o
+Motel One Edinburgh-Princes|h|||Princes Street 10-15|EH2 2AN||1yf|35w|o
+Motel One Edinburgh-Royal|h|||Market Street 18-21|EH1 1BL||1xm|35g|o
+Mount Royal Hotel|h|3||Princes Street 53|EH2 2DG||1y6|34o|o
+Moxy Edinburgh Fountainbridge|h|||Freer Gait 2|EH3 9FR||1ve|306|o
+Murrayfield Hotel|h|||Corstorphine Road 18|EH12 6HN||1w8|2r1|o
+Murrayfield Park Guest House|mh|||Corstorphine Road 89|||1w1|2pu|o
+NYX Hotel Edinburgh|h|||Jeffrey Street 61|EH1 1DH||1xs|36s|o
+Netherby Guest House|mh||||||1v6|2c1|o
+New Town Hotel|h|||York Place 8-10-12|EH1 3EP||1z5|359|o
+New Town Rooms|h|||Dundas Street 168|EH3 5DT||20f|32q|o
+Nira Caledonia|h|||Gloucester Place 6-8-10|EH3 6EF||1zb|314|o
+No 6 West Coates Hotel|h|||West Coates 6|EH12 5JG||1wc|2ur|o
+No. 53 Frederick Street|h|||Frederick Street 53|EH2 1LH||1yj|32y|o
+Northumberland Hotel|h|||Craigmillar Park 31-33|EH16 5PE||1rc|3c1|o
+Novotel|h|||Lauriston Place 80|EH3 9DG||1w3|337|o
+Novotel Edinburgh Park|h|||Lochside Avenue 15|EH12 9DJ||1qz|289|o
+Number 11 Brunswick Street Hotel|h|||Brunswick Street 11|EH7 5JB||1zv|38s|o
+Number 27 Morningside|mh|||Braid Crescent 27|||1ph|2zy|o
+Number 29|mh|||Manor Place 29|||1x3|2yy|o
+Observatory House|mh|||Calton Hill 38|EH7 5AA||1ys|37i|o
+Ocean Apartments|h|||Western Harbour Midway 2|EH6 6PN||27h|36d|o
+Ocean Inn|mh|||South Fort Street 7|||248|37t|o
+Ocean Mist|h|||Shore 14|EH6 6QN||24w|3bj|o
+Old Town Chambers|h||||||1xf|35n|o
+Oyo St Andrews|h|||Jane Street|||22s|3ae|o
+POINT.a|h|||Morrison Street 152|EH3 8EB||1we|305|o
+Panda Villa|mh|||Kilmaurs Road 12|||1t9|3cb|o
+Park View House Hotel|h||||||22o|3cr|o
+Parkview|mh|||Downie Terrace 17|||1v6|2k0|o
+Parliament House Hotel|h|||Calton Hill 15|EH1 3BJ||1ym|36z|o
+Pearl View|mh|||Seaview Terrace 2|||1x2|3wr|o
+Peffermill House|h||||||1sm|3hd|o
+Pillars House|mh|||Constitution Street 125|EH6 7AE||23n|3br|o
+Piries Hotel|h|||Coates Gardens 4-8|EH12 5LB||1wf|2x7|o
+Playfair House Hotel|h|||20|EH7 5LB||1zo|38c|o
+Premier Inn|h|||Lauriston Place 82|EH3 9DG||1w2|332|o
+Premier Inn|h|||Princes Street 121-123|EH2 4AD||1xq|321|o
+Premier Inn|h|||East Market Street 33|EH8 8FR||1xu|37k|o
+Premier Inn|h|||York Place 44|EH1 3HU||1zb|363|o
+Premier Inn|h|||Rose Street 24|EH2 2QA||1y9|34c|o
+Premier Inn|h|||Newcraighall Road 91|EH21 8RX||1ta|3wa|o
+Premier Inn|h|||Hallbarns Crescent 5|EH28 8TH||1va|1i0|o
+Premier Inn Edinburgh Park|h|||Lochside Court 1|EH12 9FX||1rd|28z|o
+Premier Inn Leith Waterfront|h|3||Newhaven Place 51-53|EH6 4TX||26k|34b|o
+Prestonfield House|h|||Priestfield Road 71|EH16 5HX||1tq|3f1|o
+Priestville Guest House|mh|||Priestfield Road 10|||1tf|3ca|o
+Princes Street Hostel|ah|||West Register Street 5|EH2 2AA||1yg|35t|o
+Princes Street Suites|h|||Waterloo Place 16|EH1 3BG||1yf|36s|o
+Q Residence|mh|||Queen Street 23|EH2 1JX||1yq|33e|o
+Queens Guest House|mh|||Queen Street 45|EH2 3NH||1yk|32h|o
+Rabble|h|||Frederick Street 55A|EH2 1LH||1yk|32x|o
+Radisson Blu Hotel|h|4||High Street 80|EH1 1TH||1xh|36r|o
+Radisson Collection Royal Mile Edinburgh|h|||George IV Bridge 1|EH1 1AD||1x7|354|o
+Ramsay's|mh|||East London Street 25|||201|35x|o
+Ravensdown|mh|||Ferry Road 248|||23k|32d|o
+Regent House Hotel|h|||Forth Street 3|EH1 3JX||1zk|36e|o
+Residence Inn|h|||Simpson Loan 36|EH3 9GG||1vq|353|o
+Rooms at GPO|h|3||Constitution Street 57|EH6 7AF||247|3c8|o
+Roomzzz Aparthotel|h||||EH1 3AD||1yp|36k|o
+Roseate|h|||West Coates 4|EH12 5JQ||1wd|2v2|o
+Rosehall Hotel|h|||Dalkeith Road 101|EH16 5AJ||1tm|3bj|o
+Rosevale Guest House|mh|||Kilmaurs Road 15|||1ta|3ci|o
+Rowan House|mh||||||1sd|3aa|o
+Royal Mile Apartments|h|||High Street 377|||1xd|35f|o
+Royal Mile Backpackers|ah|||High Street 105|EH1 1SG||1xl|36y|o
+Royal Mile Mansions|h|||North Bridge|||1xk|36h|o
+Rutland Hotel|h|||Rutland Street 1-3|EH1 2AE||1xf|30x|o
+Safestay|ah|||Cowgate 96-112|EH1 1JN||1x1|35s|o
+Sailte House|mh|||Willowbrae Road 117|EH8 7HN||1ya|3i9|o
+Sakura House|mh|||West Preston Street 18|||1ug|38m|o
+Sandaig Guest House|mh|||East Hermitage Place 5|||22t|3dd|o
+Sandilands House|mh|||Queensferry Road 25|EH4 3HB||1yn|2tu|o
+Seahaven Hotel|h|||Joppa Road 89|||1x2|3vy|o
+Seaview Guesthouse|mh|||Seaview Terrace 9|||1x1|3wy|o
+Shalimar|mh|||Newington Road 20|||1u8|38v|o
+Sheraton Hotel|h|||Festival Square 1|EH3 9SR||1wm|30z|o
+Sheridan|mh|||Bonnington Terrace 1|EH6 4BP||23u|36a|o
+Sherwood|mh|||Minto Street 42|||1tl|39h|o
+Six Brunton Place|mh|||6|||1zm|3a5|o
+Smith Place Hotel|h|||Smith's Place 3|EH6 8NT||22b|3ad|o
+Smith's Guest House|mh|||Mayfield Road 77|||1rv|39x|o
+Sonas B&B|mh|||East Mayfield 3|EH9 1SD||1sz|3al|o
+Southside|mh|||Newington Road 8|EH9 1QS||1ud|38s|o
+St Albans Lodge|mh|||St Alban's Road 1|||1sg|39e|o
+St Christopher's Inn|ah|||Market Street 9-13|EH1 1DE||1xp|35t|o
+St. Christopher’s Inn - Edinburgh Old Town|ah|||Market Street 32-34|||1xr|35s|o
+St. Giles Apartments|h|||High Street 369|||1xe|35i|o
+Stay Central|h|||Cowgate 139|EH1 1JS||1wz|35w|o
+Stay Hush|h|||Crichton's Close 4|||1xu|393|o
+Staycity Edinburgh|h||||||1vm|2zk|o
+Stewart Aparthotel|ap|||Young Street 10|EH2 4JB||1y9|31r|o
+Strathallan|mh|||Minto Street 44|||1tn|39g|o
+Straven Guesthouse|mh|||Brunstane Road North 3|EH15 2DL||1xm|3ub|o
+Student Castle Edinburgh|mh|||Causewayside 199|EH9 1PH||1tf|38t|o
+Swan Travel Hotel|mh|||Minto Street 29|EH9 1SB||1t1|3ab|o
+Tania Guest House|mh|||Minto Street 19|EH9 1RQ||1tb|3a1|o
+Tantallon Place|mh|||Tantallon Place 17|EH9 1NZ||1tt|371|o
+Ten Hill Place|h|||Hill Place 10|EH8 9DS||1wg|37o|o
+Terrace Hotel|h|||Royal Terrace 37|EH7 5AH||1zb|39v|o
+The Alexander|mh|4||Mayfield Gardens 35|||1se|3ay|o
+The Ashlyn Guest House|mh|||Inverleith Row 42|EH3 5PY||22s|311|o
+The Ayden|mh|||Pilrig Street 70|||21t|38f|o
+The Baxter Hostel|ah|||West Register Street 5|||1yh|35t|o
+The Ben Doran|mh|||Mayfield Gardens 11|EH9 2AX||1sv|3ah|o
+The Bonham Hotel|h|||Drumsheugh Gardens 35|EH3 7RN||1xu|2yq|o
+The Chester Residence|h|5||Rothesay Place 9|EH3 7SL||1xm|2yd|o
+The Conifers|mh|||Pilrig Street 56|||21q|38j|o
+The Four Sisters|h|||Lochrin Basin|EH3 9QP||1vf|30w|o
+The Gates B&B|mh|||Milton Road West 103|||1vb|3mp|o
+The Glasshouse|h|||2|EH1 3AA||1z9|378|o
+The Grassmarket Hotel|h|||Grassmarket 94,96|EH1 2JR||1ww|34l|o
+The Guards Hotel|h|||Clifton Terrace 1|EH12 5DR||1wf|2yb|o
+The Hedges|mh|||Hillside Crescent 19|EH7 5EB||1zr|39f|o
+The Hostel|ah||||||1we|2y9|o
+The Hoxton|h|||Grosvenor Street 5-21|EH12 5EF||1wm|2yd|o
+The Inn On The Mile|h|||High Street 82|EH1 1LL||1xg|36n|o
+The Inn Place|h|||Cockburn Street 20-30|EH1 1NY||1xl|360|o
+The InterContinental Edinburgh - The George|h|||George Street 19-21|EH2 2PB||1yl|343|o
+The Kinnaird Guesthouse|mh|||Morrison Street 252|EH3 8DT||1wf|2yx|o
+The Maple Leaf|mh|||Pilrig Street 23|||21n|38t|o
+The Old Waverley Hotel|h|3||Princes Street 43|EH2 2BY||1y8|352|o
+The Place|h|||York Place 34-36-38|EH1 3HU||1z9|35v|o
+The Raeburn|h|||Raeburn Place 112|EH4 1HG||203|2z0|o
+The Residence|mh|||Gilmore Place 57|||1uz|30x|o
+The Residence|ah|||Merchant Street 8|||1wu|35i|o
+The Resident|h|||Drumsheugh Gardens 15|EH3 7QG||1xt|2zl|o
+The Salisbury|h|4||Salisbury Road 41-45|EH16 5AA||1u2|39h|o
+The Salvation Army Life House|ah|||Pleasance 1|EH8 9UE||1x7|37p|o
+The Scholar|h|||Holyrood Park Road 18|EH16 5AY||1ua|3b0|o
+The Scotsman Hotel|h|||North Bridge 20-24|EH1 1TR||1xr|36b|o
+The Scott|h|4||Holyrood Park Road 18|EH16 5AY||1u5|3b3|o
+The Staghead Hotel|h|||High Street 8|EH30 9PP||28o|1kf|o
+The Thistle House|mh|||Kilmaurs Terrace 1|EH16 5BZ||1t4|3cc|o
+The Town House|mh|||Gilmore Place 65|||1uy|30q|o
+The Valentine|h|||Gilmore Place 19-21|EH3 9NE||1v5|31w|o
+The White House|mh|||Corbiehill Road 4|||20u|2lg|o
+Thistle Hotel|h|3||Manor Place 59|EH3 7EG||1xj|2yb|o
+Thrums Hotel|mh|||Minto Street 14|EH9 1RQ||1tg|39v|o
+Travelodge|h||||||1jp|2tw|o
+Travelodge|h|||South Gyle Broadway 53|EH12 9LR||1sv|2ar|o
+Travelodge Cameron Toll|h|||Craigmillar Park 43|EH16 5PD||1r1|3cc|o
+Travelodge Edinburgh Central|h|||St Mary's Street 33|EH1 1TA||1xd|37m|o
+Travelodge Edinburgh Central Queen Street|h|||Queen Street 30|EH2 1JX||1yo|334|o
+Travelodge Edinburgh Central Waterloo Place|h|||Waterloo Place 17|EH1 3BG||1yh|36k|o
+Travelodge Haymarket|h|||Eglinton Crescent 24-26|EH12 5BY||1wv|2x0|o
+Travelodge Rose Street|h|||Rose Street 39-41-43-45-47|EH2 2NH||1y7|33o|o
+Twin Lions Hotel|h|||Corstorphine Road 92|EH12 6JG||1vy|2nw|o
+Two Hillside Crescent|mh|||Hillside Crescent 2|||1zp|38f|o
+Village Hotel|h|||Crewe Road South 140|EH4 2NY||22f|2tk|o
+Virgin Hotels Edinburgh|h|||India Buildings 1|EH1 2EX||1x0|352|o
+Voco Hotel Edinburgh-Haymarket|h|||Torphichen Street 46|EH3 8JB||1wk|2zw|o
+W Hotel|h|||St James Square 1|EH1 3AX||1yt|366|o
+Westend Hotel|h|||Palmerston Place 35|EH12 5AU||1xc|2xz|o
+White Lady|h|||St John's Road 92-96|EH12 8AT||1vj|2g7|o
+Wilde Aparthotel - Edinburgh Grassmarket|h|||King's Stables Road 26|EH1 2JY||1wm|334|o
+YMCA Scotland|ah|||Rutland Street 11|EH1 2AE||1xc|30u|o
+YOTEL Edinburgh|h|||Queen Street 68-73|EH2 4NA||1yd|31h|o
+York House Hotel|h|||York Place 27|EH1 3HP||1z4|35t|o
+a&o Hostel|ah|5||Blackfriars Street 50|EH1 1NE||1x7|36z|o
+hub by Premier Inn|h|||East Market Street 37|EH8 8FR||1xu|37r|o
+hub by Premier Inn|h|||Rose Street 56-58|EH2 2NN||1y6|33r|o
+hub by Premier Inn (Haymarket)|h|||Torphichen Street 24-28|EH3 8JB||1wk|2zh|o
+voco|h|||Royal Terrace 18|EH7 5AQ||1zb|393|o
+Dragon Suites|ap||5|Alva Street 21|EH2 4PS||1xh|306|mo
+Appartement touristique (nom non renseigné)|ap|||Lindean Place 6|||22s|3e5|mo
+Braid Apartments|ap|||Thistle Street 27|EH2 1DX||1ym|33j|mo
+Brewer's Rooms|ap|||Canongate 126|||1xv|390|mo
+Canon Court|ap||||||210|33g|mo
+Cheval Abbey Strand Apartments at Holyrood|ap|||Abbey Strand 2|EH8 8DU||1y9|3aa|mo
+Cluaran House|ap|||Blair Street|||1x8|36i|mo
+Crosskeys Studios|ap|||Lanark Road 41-43|EH14 1TL||1pu|2pg|mo
+Destination Edinburgh|ap|||Newington Road 7|||1ud|38y|mo
+Destiny Scotland Hanover Apartments|ap|||Hanover Street 18|||1y4|33x|mo
+Eden Locke|ap|||George Street 127|EH2 4JN||1y4|31m|mo
+Elgin House Apartments|ap|||Easter Road 6|||1zn|3ay|mo
+Gladstone’s Land Apartments|ap||||||1xb|34v|mo
+Linton Connection|ap|||North Bridge 28|||1xp|36e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Balfour Place 16|EH6 5DW||22g|38t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zi|2w2|mo
+Mitchells Young Street|ap|||Young Street 13|EH2 4HU||1ya|31m|mo
+Museum Apartments|ap||||||1wp|35n|mo
+Native|ap|||Queen Street 74-77|||1ye|31c|mo
+No. 1 Apartments|ap|||George IV Bridge 23|||1wr|35e|mo
+On the Walk|ap|||18|EH7 5HN||20r|38v|mo
+One Allanfield|ap|||Allanfield 1|||20k|39z|mo
+Out of This World|ap|||Royston Terrace 1A|||234|30x|mo
+Palmerston Suites|ap|||Palmerston Place 37|||1xd|2xy|mo
+Pillow Stops|ap|||Advocate's Close 4|||1xf|35k|mo
+RIGH Residences|ap|||George Street 71|EH2 3EE||1yc|32v|mo
+Regent Terrace Georgian|ap|||Regent Terrace 11|EH7 5BN||1yq|39h|mo
+Royal Garden Apartments|ap|||Queen Street 2|||1z3|34x|mo
+The Knight Residence|ap|||Lauriston Street 12|EH3 9DJ||1w6|32o|mo
+The Malt House|ap||||||1x0|30a|mo
+The Neuk|ap||||||1rx|3nh|mo
+The Residence|ap|||Minto Street 47|EH9 2BR||1tq|39c|mo
+The Spires|ap|||Hanover Street 93-95|EH2 1DJ||1yo|33u|mo

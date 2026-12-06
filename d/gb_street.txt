@@ -1,0 +1,4 @@
+@gb_street|51.0|-2.9|gb|Street
+Mullions|h||||||zt|19b|o
+Wessex Hotel|h|||High Street 5-15|BA16 0EF||100|19n|o
+YHA Hostel Street|ah|||Cockrod|BA16 0TX||u1|17j|o

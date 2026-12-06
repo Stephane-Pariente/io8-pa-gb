@@ -1,0 +1,4 @@
+@gb_highamonthehill|52.4|-1.7|gb|Higham-On-The-Hill
+The Old House|mh|||Witherley Road|||1b3|1e6|o
+Vale Farm B & B|mh|||Stoke Lane|||184|21t|o
+Maison d'hôtes (nom non renseigné)|mh||||||1eb|2f0|mo

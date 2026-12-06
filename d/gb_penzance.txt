@@ -1,0 +1,52 @@
+@gb_penzance|49.9|-5.9|gb|Penzance
+The Land's End Hotel|h||30|Lands End Road|TR19 7AA||1a1|1fk|o
+Chapel House|h||6|Chapel Street|TR18 4AQ||1o7|2u1|o
+Treventon Guest House|mh||6|Alexandra Place|TR18 4NE||1ne|2rb|o
+Ardensawah Farm|mh||||TR19 6JL||15f|1r0|o
+Beachfield Hotel|h|||Western Promenade Road|TR18 4NW||1n2|2rp|o
+Blue Seas|mh|||Regent Terrace 13|TR18 4DW||1ny|2tl|o
+Boskenna Home Farm|mh||||TR19 6DQ||17y|2b1|o
+Cable Station Inn|mh||||||14l|1vt|o
+Camilla House|mh|||Regent Terrace 12|TR18 4DW||1ny|2tk|o
+Carnson House|mh||||||1pp|2ty|o
+Castallack Farm|mh||||||1c3|2lj|o
+Chiverton House|mh||||||1ng|2rl|o
+Chy An Mor|mh|||Regent Terrace 15|TR18 4DW||1ny|2to|o
+Cliff Hotel|h||||||1q0|2u8|o
+Commercial Hotel|h|||Market Square|TR19 7HE||1qa|1p4|o
+Hotel Penzance|h|||Lescudjack Terrace|TR18 3AE||1qb|2u5|o
+Lamorna Cove Hotel|h|||Well Lane|TR19 6XH||19q|2k3|o
+Lombard House|mh|||Regent Terrace 16|TR18 4DW||1ny|2tq|o
+Morwenna’s Cottage|mh|||Gurnick Street 22|TR19 6SG||1e9|2sb|o
+Mount Royal - Penzance|mh|||Mount Royal Close|||1qa|2uo|o
+Penmorvah|mh||||||1n8|2rl|o
+Penrose Guest House|mh|||Penrose Terrace 8|TR18 2HQ||1px|2tx|o
+Penwith House|h|||Lands End Road|TR19 7AA||1a6|1fj|o
+Penzance Backpackers|ah||||||1ns|2qp|o
+Premier Inn|h||||||1pi|2tx|o
+Queens Hotel|h||||TR18 4HG||1ng|2sl|o
+Sea View House|mh|||The Valley|TR19 6JX||14y|1vf|o
+Shoreline bed and breakfast by the sea|h|||Western Promenade Rd|||1ni|2ss|o
+Sportsmans Arms|mh|||Bolitho Road|TR18 3EH||1rc|2o7|o
+SunnyBank House B&B|mh||||TR19 7AR||1dj|1o4|o
+The Abbey Hotel|h||||||1og|2to|o
+The Longboat Inn|h|||Market Jew Street|TR18 2HZ||1pm|2tt|o
+The Lugger Inn|h||||TR18 4DL||1nn|2t1|o
+The Old Coastguard|h||||TR19 6PR||1fb|2sv|o
+The Old Fire Station B&B|mh||||||1qn|1ot|o
+The Ship Inn|mh|||South Cliff|TR19 6QX||1ew|2s7|o
+The Stanley|mh|||Regent Terrace 23|TR18 4DW||1nu|2tu|o
+The Wellington Hotel|h|||Market Square 8-9|TR19 7HD||1qb|1pa|o
+Tregurnow Farm|mh||||||195|2ie|o
+Tretheene Bed And Breakfast|mh||||TR19 6LG||164|1zm|o
+Venton Vean|mh||||||1o2|2qt|o
+Warwick House|mh|||Regent Terrace 17|TR18 4DW||1ny|2tr|o
+YHA Penzance|ah||||TR20 8TF||1oj|2mz|o
+YMCA Hostel|ah||||||1o7|2ps|o
+Amarrah|ch||||||1oo|2nf|mo
+Borah Farm Cottages|ch||||||1a0|2i3|mo
+Chapel House Suites|ap||||||1o8|2u2|mo
+Mariner's Watch|ap||||||13v|1wc|mo
+Sea Breeze + Driftwood|ap||||||13c|1vx|mo
+Tresilion|ch||||||143|1vn|mo
+Vesacks Holiday Rental|ch||||||133|1v0|mo

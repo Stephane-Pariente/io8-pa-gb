@@ -1,0 +1,7 @@
+@gb_redditch|52.1|-2.1|gb|Redditch
+The Southcrest Manor Hotel & Spa|h||60||||1ih|17m|o
+Blue Inn Redditch|h||||||1mi|1ob|o
+Holiday Inn Express|h|||Hewell Road|B97 6AE||1lu|174|o
+Premier Inn|h|||Bordesley Lane|B97 6AQ||1o4|18h|o
+The Abbey Hotel|h|4|||B98 9BE||1q2|1aq|o
+The White Hart Inn|mh|3||Evesham Road|B97 5EJ||1h9|16x|o

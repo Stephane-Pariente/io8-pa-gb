@@ -1,0 +1,7 @@
+@gb_shap|54.3|-2.8|gb|Shap
+Brookfield B&B|mh|||Main Street|CA10 3PZ||1oq|109|o
+Kings Arms Hotel|h|||Main Street|CA10 3NW||1qw|yq|o
+New Ing Lodge|ah|||Main Street|CA10 3LX||1sw|xx|o
+Shap Wells Hotel|h||||CA10 3QU||1dx|15b|o
+The Hermitage|h|||Main Street|CA10 3LX||1sn|xo|o
+Shap Fell Bothy|ch||||||16l|uc|mo

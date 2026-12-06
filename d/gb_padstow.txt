@@ -1,0 +1,41 @@
+@gb_padstow|50.4|-5.1|gb|Padstow
+Lellizzick Farmhouse B&B|mh||3||||182|14b|o
+10 Treverbyn Road B&B|mh|||Treverbyn Road 10|PL28 8DW||12h|197|o
+Cullinan's Bed & Breakfast|mh|||Riverside 4|||135|196|o
+Cyntwell|mh|||Cross Street 4|PL28 8AT||13f|188|o
+Drang House|mh|||9|||136|18u|o
+Padstow Harbour Hotel|h||||||12u|198|o
+Padstow Townhouse|mh||||||13g|17p|o
+St Petroc's Bistro & Hotel|h||||||133|18u|o
+Strand House|mh||||||136|18w|o
+The Old Mill House|mh|||Little Petherick|PL27 7QT||v3|19a|o
+Tidal Heights Hotel|mh||||||11y|198|o
+Treverbyn House B&B|mh||||||12o|197|o
+Woodlands Country House B&B|mh||||||12k|13d|o
+Appartement touristique (nom non renseigné)|ap|4|||||13a|18q|mo
+Butlers|ch|||Church Street|PL28 8BG||13a|179|mo
+Chalet (nom non renseigné)|ch|||Porthilly View 9|PL28 8DH||11e|19s|mo
+Chalet (nom non renseigné)|ch|||New Street 15|PL28 8EA||12x|18x|mo
+Coast Cottage|ch|||High Street|||13e|17f|mo
+Cob Cottage|ch|4||Cross Street|PL28 8AT||13f|187|mo
+Court House|ch||||PL28 8BY||133|198|mo
+Cwtch Cottage|ch||||||136|18k|mo
+Ellerys|ch|||North Quay Parade|||13f|18w|mo
+Fentonluna House|ch|||Fentonluna Lane|||13i|17u|mo
+Grandpa Dickson's|ch|||Rose Hill Street|PL27 7QT||uq|181|mo
+Laurel Cottage|ch|||Church Lane 14|PL28 8AY||137|186|mo
+Little Dukes|ch|||Duke Street 27|||13d|18d|mo
+Maison d'hôtes (nom non renseigné)|mh|||Treverbyn Road 4|||12i|193|mo
+Miss Mopsy's|ch||||||136|18k|mo
+Ossmill Cottage|ch|4||St. Edmunds Lane 5|||130|193|mo
+Pearl Cottage|ch|4||Barry's Lane|PL28 8AU||13d|189|mo
+Quayside Cottage|ch||||||13b|18v|mo
+Seapink Cottage|ch|||Church Lane 28|||137|17y|mo
+St Edmund's Cottage|ch|4||St. Edmunds Lane|PL28 8BZ||131|18y|mo
+Sunbeam Cottage|ch|||Duke Street 39|||13d|189|mo
+Sunrise Cottage|ch|||High Street|PL28 8BB||13h|17x|mo
+Teazers|ch|||Strand Street 6a|||136|18z|mo
+The Cottage|ch|||High Street 23|||13d|17d|mo
+The Nook|ap|||Church Street 64|PL28 8BG||13d|17b|mo
+Trevorrick Farm|ch|||St Issey|PL27 7QH||xm|1a2|mo
+Wheel Cottage|ch||||||144|1dp|mo

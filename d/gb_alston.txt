@@ -1,0 +1,14 @@
+@gb_alston|54.6|-2.6|gb|Alston
+Alston Hostel|ah|||The Firs|CA9 3RW||1m1|17x|o
+Alston House Hotel|h|||Townfoot|CA9 3RN||1mr|182|o
+Assay Office Bunkhouse|ah||||||1f7|20z|o
+Cherry Tree Cottage|mh||||CA9 3PD||1g0|20k|o
+Harbut Law|mh||||CA9 3BD||1p5|143|o
+Lovelady Shield Country House Hotel|h|||Lovelady Lane|CA9 3LX||1mp|1p2|o
+Lowbyer Manor Country House|mh|||Hexham Road|CA9 3JX||1ny|180|o
+Nent Hall Country Hotel|h||||CA9 3LQ||1l6|1pn|o
+West Nattrass Tea Room & Guest House|mh||||||1iq|1cu|o
+Chalet (nom non renseigné)|ch||||CA9 3PD||1fb|20t|mo
+Harbut Law Holiday Cottages|ch||||CA9 3BD||1p5|13z|mo
+Lovelady Shield Cottages|ch||||||1mo|1p7|mo
+Nent Hall Farm House|ch||||||1la|1pm|mo

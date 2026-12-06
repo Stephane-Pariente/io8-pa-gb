@@ -1,0 +1,14 @@
+@gb_alfreton|52.9|-1.6|gb|Alfreton
+Crich Lane Farm|mh||||||1mq|15p|o
+Days Inn|h|||Newtonwood Lane|DE55 5TX||1tg|225|o
+Greenhill Guest House|mh||||DE55 4EX||1bq|1rx|o
+Park Farm|mh||||||1ew|143|o
+Premier Inn|h|||Carter Lane East|DE55 2EH||1kw|25e|o
+Santo's Higham Farm Hotel|h||||||1qr|1e9|o
+South View|mh||||||23x|1mn|o
+The Boundary|h|||Lea Bank|DE55 3NA||1j4|20f|o
+The Derbyshire Hotel|h|||Carter Lane East|DE55 2EH||1kj|24q|o
+The White Hart Inn|h|||Inns Lane|DE55 7NU||1jq|12d|o
+Travelodge|h||||DE55 1HJ||1g2|1ky|o
+Maison d'hôtes (nom non renseigné)|mh||||||1rr|1el|mo
+The View @ Woolley Moor|ch|||Badger Lane|DE55 6FG||1wx|14z|mo

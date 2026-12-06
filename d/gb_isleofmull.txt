@@ -1,0 +1,20 @@
+@gb_isleofmull|55.9|-6.6|gb|Isle of Mull
+Ardoran House|mh||||PA76 6SP||3ah|1kl|o
+Argyll Hotel|h||||PA76 6SJ||3bu|1lk|o
+B&b|mh||||||36c|2qc|o
+Backpacker's Lodge|ah||||||1gd|352|o
+Bishop's House|mh||||PA76 6SJ||3c8|1m3|o
+Bunessan Inn|h||||||37i|2t8|o
+Colonsay Hotel|h||||||1ax|345|o
+Iona Hostel|ah||||||3fv|1mb|o
+Kinloch Hotel|h||||||3q3|4nq|o
+Leob Croft|mh||||PA70 6HF||3bw|34t|o
+Smithy House B&B + Tea Room|mh||||||3l0|4hc|o
+St Columba Hotel|h||||PA76 6SL||3cg|1le|o
+The MacLeod Centre|ah||||PA76 6SN||3cz|1kx|o
+Tigh na Tobrach|mh||||PA76 6SP||3a8|1ir|o
+Chalet (nom non renseigné)|ch||1||||3dw|1li|mo
+Pod 5|ch||1||||3dw|1ll|mo
+Hôtel (nom non renseigné)|h||||||31l|2qo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||385|2tt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||383|2ig|mo

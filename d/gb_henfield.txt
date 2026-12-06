@@ -1,0 +1,5 @@
+@gb_henfield|50.7|-0.5|gb|Henfield
+The Artisan Bakehouse|mh|||Horsebridge Common, Horsebridge Cottages 1-3|BN44 3AL||1pj|1dc|o
+Tottington Manor Hotel & Restaurant|h|||Edburton Road|BN5 9LJ||1h2|1r8|o
+The Whistle Stop|ap|||Park Road|BN5 9DS||1rx|1r2|mo
+Woodhouse Holiday Cottages|ch|||Wheatsheaf Road|BN5 9BA||1tf|1wx|mo

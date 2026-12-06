@@ -1,0 +1,8 @@
+@gb_felixstowe|51.8|1.2|gb|Felixstowe
+The Orwell Hotel|h||60|Hamilton Road|IP11 7DX||1ag|16o|o
+Hotel Coco|h|||Orwell Road|IP11 7PF||18n|150|o
+Premier Inn|h|||Undercliff Road West 1|IP11 2AN||17z|137|o
+The Fludyers Hotel|h|||Undercliff Road East|IP11 7LU||19h|19x|o
+The Grafton Guest House|mh|||Sea Road|||17f|13k|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ce|11k|mo
+Martello Tower AA|ch|||Shingle Street|IP12 3FB||1s5|1wt|mo

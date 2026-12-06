@@ -1,0 +1,8 @@
+@gb_muchwenlock|52.4|-2.9|gb|Much Wenlock
+Corve Barn Farm|mh||||TF13 6QX||12s|2bo|o
+Court Farm Bed and breakfast|mh|||Gretton Lane|SY6 7HU||166|1f0|o
+The Fox|mh|||High Street 46|TF13 6AD||1i5|2mg|o
+The Gaskell Arms Hotel|h|||High Street|TF13 6AQ||1hz|2m7|o
+The Raven Hotel|h||||||1i8|2nj|o
+Wilderhope Manor|ah|||Longville In The Dale|TF13 6EG||10n|1rd|o
+Yarchester Barns|ap||||||1k8|2ec|mo

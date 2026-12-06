@@ -1,0 +1,49 @@
+@gb_isleofharris|57.6|-7.2|gb|Isle of Harris
+Carminish Guest House|mh|4|3|Strond Road 1A|HS5 3UD||18u|1fj|o
+Ceol na Mara|mh||3|Direcleit 7|HS3 3DP||270|338|o
+Lingay House|mh||3|Obbe Road|HS5 3TS||1bf|1gk|o
+Ben View Bed and Breakfast|mh||2||HS5 3TL||1az|1h5|o
+Dunarain Guest House|mh||2|Direcleit|HS3 3DP||27f|332|o
+Rhenigidale Hostel|ah||2|1|HS3 3BD||2gs|405|o
+Amhuinnsuidhe Castle|h||||HS3 3AS||2se|1m8|o
+Ardhasaig House|h||||HS3 3AJ||2hu|2pg|o
+Avalon|mh||||HS3 3BG||2cj|2x3|o
+Beul na Mara|mh||||HS3 3HP||22q|20k|o
+Harris Hotel|h|3|||HS3 3DL||2b3|315|o
+Hotel Hebrides|h|||Pier Road|HS3 3DG||2am|33i|o
+No. 5 Drinishader|ah||||HS3 3DX||1ya|3bf|o
+Rodean Bed and Breakfast|mh||||||27e|2zu|o
+Sandview House B&B|mh||||HS3 3HX||1rt|19k|o
+Scaladale centre|ah||||||31r|3do|o
+Sorrel Cottage B&B|mh||||HS5 3TY||1e2|18k|o
+The Back Packers Stop|ah|||An t-Sràid Mhòr|HS3 3DJ||2au|325|o
+The Byre - Self-catering cottage|mh||||||1in|122|o
+Òran na Mara|h||||||1s5|19m|o
+Grimsdale Self Catering|ap||5||||1c1|1ga|mo
+Fasgadh Village Cottage|ap||3|Main Street|HS3 3DJ||2ay|31k|mo
+Berneray Cottage|ap||2|Kindulavig 20|HS5 3TX||1cy|1b9|mo
+Blue Reef Cottages|ap||||||1sk|19y|mo
+Borve Lodge|ap||||||1wu|1k2|mo
+Borvemor Cottages|ap||||||1u5|1gp|mo
+Chalet (nom non renseigné)|ch||||||2av|320|mo
+Chalet (nom non renseigné)|ch||||||1r4|194|mo
+Chalet (nom non renseigné)|ch||||||1sz|1dr|mo
+Chalet (nom non renseigné)|ch||||||2ps|3jh|mo
+Chalet (nom non renseigné)|ch||||||22s|21h|mo
+Cleiseabhal|ch|||An t-Sràid Mhòr|HS3 3DJ||2au|323|mo
+Creagach|ch||||||304|wy|mo
+Fasgadh Studio|ap||||||2ax|31n|mo
+Gasker House|ap||||||1ud|1h7|mo
+Glorig Croft House|ch||||||2zy|x2|mo
+Harris White Cottage|ch||||||14h|1st|mo
+Leverburgh Loft holiday rental|ap|||Obbe Road|HS5 3TS||1bk|1gd|mo
+Na Bothain|ch||||||1t0|1dt|mo
+Rodel Valley Log Cabins|ap||||||156|1rk|mo
+Sandview Holiday Cottage|ch||||||1ry|19j|mo
+Sith-Phort|ch|||Rèinigeadal 2|HS3 3BD||2gm|40g|mo
+The Beach House|ap||||||22f|209|mo
+The Schoolhouse|ch|||Reinigeadal|HS3 3BD||2gi|3zl|mo
+The Wee Wooden Yurt|ap||||||26z|3u7|mo
+Tigh Gorm|ap|||An t-Sràid Mhòr|||2aq|32r|mo
+Tor Cottage|ch|||Carriegreich 7B|HS3 3BP||28j|3jo|mo
+Ullabhal|ch|||An t-Sràid Mhòr|HS3 3DJ||2av|322|mo

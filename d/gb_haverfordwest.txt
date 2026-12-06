@@ -1,0 +1,63 @@
+@gb_haverfordwest|51.6|-5.3|gb|Haverfordwest
+Timber Hill Holiday Lodges|h||44|Broad Haven|SA62 3LZ||1h6|1lz|o
+Hotel Mariners|h||26|Mariners Square|SA61 2DU||1k1|2ix|o
+Max and Caroline's Narberth Guest Rooms|mh||2|St James Street 4a|||1j4|4ay|o
+Begelly House|mh||||||11s|4ev|o
+County Hotel|h|||Salutation Square|SA61 2NB||1kc|2kr|o
+Crundale House|mh||||||1p7|2rc|o
+Druidstone Hotel|h|||Welsh Road|SA62 3NE||1m8|1j0|o
+Garn Isaf|mh||||SA62 5HJ||2rd|1df|o
+Grove of Narberth|h|5|||SA67 8BX||1eq|44j|o
+Plas Farmhouse B&B|mh||||||1in|4aa|o
+Plas Hyfred|h|||Moorfield Road|SA67 7AB||1jq|4a3|o
+Premier Inn|h|||Fishguard Road|SA62 4BP||1og|2ld|o
+Preseli Venture|h||||||2qp|1pw|o
+Priskilly Forest Country House|h||||SA62 5EH||2jm|22w|o
+St. Davids Guest House|mh||||||1m1|2l2|o
+The Brynawelon|h||||||2hb|2gf|o
+The Glen Hotel|h|||Merlins Hill|SA61 1XA||1hq|2h2|o
+The Harp Inn|mh|||Haverfordwest Road 31|SA62 5UA||2i2|2f9|o
+The Manian Loge|mh||||||11x|4f2|o
+The Paddock|mh||||||1yz|2zy|o
+The Star|mh||||||1iz|4ax|o
+Top Joe’s Townhouse|mh|||High Street 32|SA67 7AS||1j2|4aj|o
+Wolfscastle Country Hotel|h||||SA62 5LZ||2be|2jg|o
+YHA Broad Haven|ah|||Millmoor Way|SA62 3JH||1f9|1jm|o
+Bryn Olwyn|ch||3||SA62 5TG||2hs|2sp|mo
+Balwen Lodge 1|ch||||||14t|4d1|mo
+Balwen Lodge 2|ch||||||14t|4d4|mo
+Carousel Showman's Wagon|ch||||||14s|4d4|mo
+Chalet (nom non renseigné)|ch||||||1uz|1o7|mo
+Chalet (nom non renseigné)|ch||||||1id|4b7|mo
+Chalet (nom non renseigné)|ch||||||1i3|4bl|mo
+Chalet (nom non renseigné)|ch||||||1hv|4c5|mo
+Fairground Lodge 1|ch||||||14q|4d6|mo
+Fairground Lodge 2|ch||||||14q|4d5|mo
+Fairground Lodge 3|ch||||||14q|4d3|mo
+Fairground Lodge 4|ch||||||14p|4d1|mo
+Fairground Lodge 5|ch||||||14p|4cz|mo
+Fairground Lodge 6|ch||||||14p|4cx|mo
+Folly View|ap||||||13m|4ej|mo
+Hôtel (nom non renseigné)|h|2|||||1jz|2im|mo
+Kifaru Lodge 1|ch||||||14r|4ch|mo
+Kifaru Lodge 2|ch||||||14o|4ch|mo
+Kifaru Lodge 3|ch||||||14r|4ck|mo
+Kifaru Lodge 4|ch||||||14p|4ck|mo
+Simba Lodge 1|ch||||||14r|4cq|mo
+Simba Lodge 2|ch||||||14p|4cq|mo
+Simba Lodge 3|ch||||||14r|4ct|mo
+Simba Lodge 4|ch||||||14p|4cu|mo
+Speedway Showman's Wagon|ch||||||14s|4d0|mo
+Swallow Cottage|ch||||SA68 0NR||146|3wu|mo
+Torwen Lodge 1|ch||||||14v|4d0|mo
+Torwen Lodge 2|ch||||||14w|4d1|mo
+Torwen Lodge 3|ch||||||14v|4d3|mo
+Torwen Lodge 4|ch||||||14v|4d5|mo
+Twiga Tent 1|ch||||||14u|4ci|mo
+Twiga Tent 2|ch||||||14v|4ck|mo
+Twiga Tent 3|ch||||||14v|4cm|mo
+Twiga Tent 4|ch||||||14v|4cq|mo
+Twiga Tent 5|ch||||||14u|4co|mo
+Twiga Tent 6|ch||||||14t|4cr|mo
+Twist Showman's Wagon|ch||||||14s|4d2|mo
+Waltzer Showman's Wagon|ch||||||14s|4d5|mo

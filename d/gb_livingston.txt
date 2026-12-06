@@ -1,0 +1,9 @@
+@gb_livingston|55.6|-3.7|gb|Livingston
+Ashcroft Farmhouse B&B|mh||||||2au|1xp|o
+Bankton House Hotel|h||||EH54 9AQ||24b|1ja|o
+Livingston Lodge Hotel|h||||||2ax|1ay|o
+Marston's|h||||||25q|1ct|o
+Mercure Livingston Hotel|h|||Almondview 1|EH54 6QB||27j|1ii|o
+Red Craig|mh|4|||||24y|1rh|o
+Travelodge|h|||Almondvale Crescent|EH54 7EY||26g|1cj|o
+Gairnshiel Cottage|ch||||||1j7|10r|mo

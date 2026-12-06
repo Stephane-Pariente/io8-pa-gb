@@ -1,0 +1,5 @@
+@gb_manorbier|51.5|-5.0|gb|Manorbier
+Greenhills Hotel|h||||||1co|1r1|o
+Manorbier Bed and Breakfast|mh||||SA70 7SX||154|1k4|o
+Manorbier Youth Hostel|ah||||||147|1q6|o
+Wigwam Holidays Shellstone|ch||||||17z|1g6|mo

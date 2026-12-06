@@ -1,0 +1,22 @@
+@gb_lynton|51.1|-4.0|gb|Lynton
+Highcliffe Hoiuse|mh||6||EX35 6AR||ze|1a6|o
+Bath Hotel|h||||||109|1ax|o
+Castle Hill Guest House|h|||Church Hill|EX35 6JA||zy|1a5|o
+Chough's Nest|h|2|||||10q|198|o
+Fairholme Hotel|h||||||10e|1a6|o
+Gable Lodge|mh||||||101|190|o
+Lee House|mh||||||103|196|o
+Longmead House|mh||||||zs|181|o
+North Walk House|h|||North Walk Lynton Devon EX35 6HJ United Kingdom|||10n|19e|o
+Pine Lodge Guest House|mh|||Lynway|EX35 6AX||y9|1a5|o
+Riverside Cottage|mh||||||108|1b3|o
+South View|mh||||||104|198|o
+Southcliffe|mh||||||101|192|o
+St Vincent Guest House|h|||Market Street|||zv|1a3|o
+The Denes|mh|||Longmead 15|||zt|17r|o
+The Lynhurst|mh||||||zd|1ac|o
+The North Cliff Hotel|h|||North Walk|||10g|19u|o
+Valley of Rocks Hotel|h|||Lee Road|EX35 6HS||106|19z|o
+Chalet (nom non renseigné)|ch||||||xf|18x|mo
+Hôtel (nom non renseigné)|h||||||wt|1bk|mo
+Lynton Cottage Sea View Apartments|ap||||||105|1a7|mo

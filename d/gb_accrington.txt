@@ -1,0 +1,5 @@
+@gb_accrington|53.6|-2.6|gb|Accrington
+Dunkenhalgh Hotel|h|4||Blackburn Road|BB5 5JP||1a8|1ks|o
+Pilkingtons Bed & Breakfast|mh|||Blackburn Road 135|BB5 0AA||16n|1rz|o
+Sparth House|h|||Whalley Road|BB5 5RP||1dt|1nr|o
+Parker|ap||||||1b4|1g6|mo

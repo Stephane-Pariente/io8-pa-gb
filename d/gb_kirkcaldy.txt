@@ -1,0 +1,14 @@
+@gb_kirkcaldy|56.0|-3.4|gb|Kirkcaldy
+Oswald House Hotel|h||15|Dunnikier Park|KY1 3LP||11s|1u2|o
+A Haven|mh|||High Street 288|KY1 1LB||vb|1w2|o
+Ashgrove Bed & Breakfast|mh|||Nicol Street 213|||tx|1s9|o
+Beveridge Park Hotel|h|||Abbotshall Road 6|KY2 5PQ||ul|1s7|o
+Dean Park Hotel|h|||Chapel Level|KY2 6HF||11d|1gn|o
+Dunedin B&B|mh|||Townsend Place 25|KY1 1HB||vm|1v1|o
+Invertiel Bed & Breakfast|mh|||Bennochy Road 19|KY2 5QU||w4|1sj|o
+Merchant House B&B|mh|||East Quality Street 44|KY1 2TN||z8|253|o
+Scotties Bed & Breakfast|mh|||Bennochy Road 15|KY2 5QU||w2|1sl|o
+Strathearn Hotel|h|||Wishart Place 2|KY1 2AS||yf|22n|o
+The Windsor Hotel|h|||Victoria Road 38,40|KY1 1DR||wa|1ua|o
+Victoria Hotel|h|||Victoria Road 28|KY1 1DS||wg|1ul|o
+Linen Lofts|ap|||Olympia Arcade|KY1 1QF||tm|1ud|mo

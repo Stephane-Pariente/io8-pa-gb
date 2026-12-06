@@ -1,0 +1,18 @@
+@gb_hawes|54.1|-2.4|gb|Hawes
+Chapel Gallery Bunkhouse|ah||2|Buttersett Road|DL8 3NP||1kk|1lf|o
+Brandymires|mh||||||1lb|1m4|o
+Fair View House|mh|||Burtersett Road|DL8 3NP||1kd|1mo|o
+Herriots Guest House|h|4||Main Street|DL8 3QW||1kk|1kl|o
+Kingfisher Cottage|mh||||||1ku|1l9|o
+Laburnum House Tea Room|mh|3||The Holme|DL8 3QR||1kq|1kb|o
+Loxley House B&B|mh||||||1kt|1k4|o
+Old School Bunkhouse|ah||||||1o3|1hq|o
+Old Station House|mh||||||1kq|1lc|o
+Simonstone Hall Hotel|h||||DL8 3LY||1ox|1jt|o
+Spring Bank House|mh|3|||||1ke|1l7|o
+Stone House Hotel|h||||||1nf|1nd|o
+The Crown|mh|||Market Place|DL8 3RD||1kq|1jw|o
+The House at Hawes|mh||||||1kh|1lp|o
+The Nook|mh||||DL8 3LT||1v6|13j|o
+YHA Hawes|ah|||Lancaster Terrace|DL8 3LQ||1kk|1ih|o
+Gaudy House Farm|ch||||||1hp|1e7|mo

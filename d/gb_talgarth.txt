@@ -1,0 +1,4 @@
+@gb_talgarth|51.8|-3.4|gb|Talgarth
+Three Views Bungalow|mh|||Back Lane|LD3 0BB||1im|1au|o
+Brecon Bunkhouse|ch||||||173|1m0|mo
+Dragons Back Bunkhouse|ch||||||183|1in|mo

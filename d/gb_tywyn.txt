@@ -1,0 +1,30 @@
+@gb_tywyn|52.4|-4.3|gb|Tywyn
+Arthur Guest House|mh|||Marine Parade 6|LL36 0DE||1f4|1jj|o
+Cefn Coch|mh||||||1qq|1qh|o
+Dolgoch Falls Hotel|h||||LL36 9UW||1pu|2cj|o
+Gwynfa|mh||||||1mf|1vj|o
+Hendy|mh||||||1h8|1rm|o
+Leahurst|mh||||||1ej|1ph|o
+Monfa Guest House|mh|||Ffordd Y Pier|LL36 0AU||1fb|1k5|o
+Pen-y-bont Hotel|h||||||229|30q|o
+Plas Bach|mh|||Neptune Road|LL36 9ET||1fd|1mz|o
+Riverside Guesthouse & Cafe|mh||||||1wc|2mu|o
+Tyn-Y-Cornel Hotel|h||||||228|323|o
+Capel Bethel|ch|||neptune road|LL36 9HA||1fj|1n2|mo
+Chalet (nom non renseigné)|ch||||||1h4|1rr|mo
+Chalet (nom non renseigné)|ch||||||1ed|1pe|mo
+Chalet (nom non renseigné)|ch||||||1ik|1wy|mo
+Chalet (nom non renseigné)|ch|||Pier Road|LL36 0AL||1fj|1ku|mo
+Crynllwyn|ch||||||1ky|1ph|mo
+Dolgoch Holiday Homes|ch||||||1pt|2cn|mo
+Erw Porthor Chalet Park|ch||||||1cq|1v2|mo
+Glan-y-Don Caravan Park|ch||||||1df|1l1|mo
+Gwynedd Holiday Park|ch||||||1dl|1l6|mo
+Maes y Wennol|ch||||||20a|2eu|mo
+Maison d'hôtes (nom non renseigné)|mh|||High Street|LL36 9AD||1fm|1lu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neptune Road 1|LL36 0DN||1em|1m6|mo
+Nantcaw Fawr|ch||||LL36 9TR||21q|2dh|mo
+Neptune Hall Caravan Park|ch||||||1dy|1kz|mo
+Penllyn Caravan Park|ch||||||1cz|1lb|mo
+Tŷ Newydd|ch||||||1v7|1hw|mo
+Y Felin|ch||||||20j|2yp|mo

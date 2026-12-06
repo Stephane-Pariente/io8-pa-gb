@@ -1,0 +1,22 @@
+@gb_westbaysevenmilebeach|0|0|gb|West Bay, Seven Mile Beach
+Casa Caribe|h|||West Bay Road 833|||||o
+Cayman Club|h|||West Bay Road 643|||||o
+Cayman Reef Resort|h|||West Bay Road 407|||||o
+Cayman Sands|h|||West Bay Road|KY-1-1202||||o
+Grand Cayman Beach Suites|h|||West Bay Road|||||o
+Harbour Heights|h|||West Bay Road|||||o
+Lacovia|h|||West Bay Road|||||o
+Laguna Del Mar|h|||West Bay Road|||||o
+Plantana|h|||West Bay Road|||||o
+Regal Beach Club|h|||West Bay Road 431|KY-1-1202||||o
+The Avalon|h|||West Bay Road|||||o
+The Beachcomber|h|||West Bay Road|||||o
+The Caribbean Club|h|||West Bay Road|||||o
+The Colonial Club|h|||West Bay Road|||||o
+The Great House|h|||West Bay Road 1329|||||o
+The Islands Club|h|||West Bay Road|||||o
+The Pinacle|h|||West Bay Road|||||o
+The Ritz-Carlton|h|||West Bay Road|||||o
+The Sovereign|h|||West Bay Road|||||o
+The Water Edge|h|||West Bay Road|||||o
+Villas Of The Galleon|h|||West Bay Road 1088|||||o

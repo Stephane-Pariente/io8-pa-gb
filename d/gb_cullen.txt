@@ -1,0 +1,5 @@
+@gb_cullen|57.5|-3.0|gb|Cullen
+Cullen Bay Hotel|h|3|||AB56 4XA||1hh|18h|o
+Grant Arms Hotel|h|||Grant Street 31|AB56 4RS||1gy|1e0|o
+The Royal Oak|h|||Castle Terrace 34|AB56 4SD||1hc|1bl|o
+The Seafield Arms|h|||Seafield Street 19|AB56 4SG||1h3|1ed|o

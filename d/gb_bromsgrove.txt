@@ -1,0 +1,6 @@
+@gb_bromsgrove|52.2|-2.2|gb|Bromsgrove
+ibis budget Bromsgrove 2 stars|h|2|43|Finstall Road 2|B60 2DZ||y3|16a|o
+Blackwell Court Manor House|ah|||Agmore Road|B60 1PX||13o|1g6|o
+Holiday Inn|h||||||123|wu|o
+Premier Inn|h||||||12l|15y|o
+Stable Block at Blackwell Court|ah|||Agmore Road|B60 1PX||13s|1gb|o

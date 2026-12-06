@@ -1,0 +1,24 @@
+@gb_broadford|57.1|-6.1|gb|Broadford
+Ardhaven|mh||||||12e|1xd|o
+Broadford Backpackers Hostel|ah|||An Rathad Àrd|IV49 9AA||145|1ft|o
+Broadford Hotel|h|||Torrin Road|IV49 9AB||13c|1g5|o
+Broadford House Skye|mh||||||136|1hp|o
+Broadford Youth Hostel|ah||||||14q|1gx|o
+Cleadale Flat|mh|||9|||13o|1yu|o
+Elskan|mh||||||12o|1x1|o
+Fernlea B&B|mh||||||13k|20k|o
+Hebridean Inn|h||||IV49 9AQ||12c|1nz|o
+Hotel Dunollie|h||||IV49 9AE||136|1i1|o
+Riverdale Bed & Breakfast|mh||||||13a|1gd|o
+Ruisgarry|mh|||Upper Breakish 10|||13t|1z1|o
+Shiloh B&B|mh||||||12e|1wy|o
+Taigh an Uillt|mh||||||11t|1sg|o
+Waterside Cottage|ap||3|Harrapool|IV49 9AQ||12f|1o2|mo
+Waterside Cabin|ap||1|Harrapool|IV49 9AQ||12g|1o1|mo
+All Things Coorie|ch||||||12y|1qf|mo
+Aurora Skye|ch||||||13d|20l|mo
+Chalet (nom non renseigné)|ch||||||11q|1rd|mo
+Chalet (nom non renseigné)|ch||||||12o|1wx|mo
+Seasgair|ch||||||12j|1wu|mo
+Taigh na Bata|ch|||Waterloo Road 11|IV42 8QE||13c|1qf|mo
+Waterloo Sunset|ch|||Waterloo Road 16|||12t|1pv|mo

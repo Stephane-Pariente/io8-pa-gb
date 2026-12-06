@@ -1,0 +1,5 @@
+@gb_yate|51.4|-2.6|gb|Yate
+England's Guest House|mh|||Station Road 38|BS37 4PW||132|1bu|o
+Little Orchard|mh||||||16c|1a0|o
+Pool Farm Motel|h||||||1bt|15y|o
+Maison d'hôtes (nom non renseigné)|mh||||||132|1c9|mo

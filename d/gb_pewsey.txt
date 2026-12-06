@@ -1,0 +1,9 @@
+@gb_pewsey|51.2|-2.0|gb|Pewsey
+Cocklebury Farm|mh||||SN9 5PD||13x|1f1|o
+Puckshipton House|mh||||||xl|12a|o
+The Grange|mh||||||17i|sw|o
+Willow House Bed & Breakfast|mh||||||yb|1lv|o
+Appartement touristique (nom non renseigné)|ap||||||12e|1ux|mo
+Deer Barn|ch||||||13u|1f9|mo
+Owl Roost|ch||||||13v|1fa|mo
+Wild Bee|ch||||||13v|1fc|mo

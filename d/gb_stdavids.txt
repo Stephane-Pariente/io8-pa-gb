@@ -1,0 +1,18 @@
+@gb_stdavids|51.7|-5.4|gb|St David's
+St Non's Retreat Centre|mh||11||SA62 6BN||1by|10y|o
+Alandale Guest House|mh|||Heol Non 43|SA62 6NU||1eq|11j|o
+Coach House|mh|||High Street 15|SA62 6SB||1e9|11r|o
+Glendower Guest House|mh|||Heol Non|SA62 6NS||1ef|119|o
+Ocean Haze Hotel|h||||SA62 6QN||1e4|15m|o
+Premier Inn|h||||SA62 6QF||1fm|13r|o
+Ramsey House|mh|||Lower Moor|SA62 6RP||1dj|z6|o
+St Davids Cross Hotel|h|||Sgwâr y Groes|SA62 6SP||1ee|11f|o
+The Grove|h|||High Street 51|SA62 6SB||1e9|12i|o
+The Waterings B&B|mh|||Anchor Drive|SA62 6QH||1dv|136|o
+Twr y Felin Hotel|h|||Ffordd Caerfai|SA62 6QT||1ds|130|o
+Warpool Court Hotel|h||||SA62 6BN||1d4|107|o
+Whitesands Bay Hotel|h||||SA62 6PT||1he|uh|o
+Y Glennydd|mh|||Heol Non 51|SA62 6NU||1es|11l|o
+Y Gorlan|mh|||Heol Non 77|SA62 6NU||1f1|11t|o
+YHA St Davids|ah||||SA62 6PR||1k4|vh|o
+Hôtel (nom non renseigné)|h||||||1hg|u7|mo

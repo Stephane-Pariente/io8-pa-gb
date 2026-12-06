@@ -1,0 +1,14 @@
+@gb_ringwood|50.7|-2.0|gb|Ringwood
+Amberwood Guest House|mh|||Top Lane 3-5|BH24 1LF||14m|1ne|o
+Auld Mother Hubbard's B&B|mh||||||11k|1oj|o
+Blashford Manor Farmhouse|mh|||Salisbury Road|BH24 3PF||19o|1mn|o
+Glen Avon B&B|mh||||||15w|1pq|o
+Heatherbank|mh|||St Ives Park 42|BH24 2JY||12j|1bm|o
+Little Forest Lodge|mh||||||161|1wr|o
+Moortown Lodge|mh|||Christchurch Road 244|BH24 3AS||11y|1o6|o
+Premier Inn|h||||BH24 3AS||12w|1om|o
+St Leonards Hotel|h|||Ringwood Road 185|BH24 2NP||zk|18w|o
+The Star Inn|mh|||Market Place 12|BH24 1AW||14t|1l6|o
+Travelodge|h||||||zw|18y|o
+Coastal Retreats|ch|||Lynes Lane 28|BH24 1EH||14g|1le|mo
+Forest Drove Cottage|ch||||||179|1t5|mo

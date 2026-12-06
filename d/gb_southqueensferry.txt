@@ -1,0 +1,7 @@
+@gb_southqueensferry|55.8|-3.6|gb|South Queensferry
+The Queens|mh||4|The Loan 8|EH30 9NS||1gr|1k9|o
+Dakota|h|4||Ferrymuir 11|EH30 9QZ||1el|1ji|o
+Dundas Castle|h||||EH30 9SP||1cm|1fi|o
+Parkhead House|mh||||||1gh|11c|o
+Premier Inn|h|||Builyeon Road|EH30 9YJ||1f6|1i3|o
+White Lodge|ch||||||1e8|1cc|mo

@@ -1,0 +1,10 @@
+@gb_porthleven|49.9|-5.5|gb|Porthleven
+An Mordros Hotel|h||||||1ev|1fe|o
+Beacon Crag|mh||||TR13 9LA||1fm|1cf|o
+Rosemorran|mh||||||1gp|1fm|o
+Tamarine Guest House|mh||||||1el|1g2|o
+Tidewatch|mh||||||1f2|1fg|o
+Jerboa Cottages|ch||||||1f5|1f6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1iz|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ep|1ff|mo
+The Lamp House|ch||||||1e0|1gm|mo

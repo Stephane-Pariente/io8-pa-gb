@@ -1,0 +1,10 @@
+@gb_motherwell|55.6|-4.2|gb|Motherwell
+Alona Hotel|h|||Hamilton Road|ML1 3RT||1jr|17y|o
+Bentley Hotel|h|||High Road 19|ML1 3HU||1h6|1kt|o
+Calderbank Guesthouse|mh||||||1wc|1td|o
+Dakota|h||||ML1 4WQ||1td|1o8|o
+Dalziel Park Hotel|h||||ML1 5RZ||1j0|1zl|o
+Holiday Inn Express|h|||Hamilton Road|ML1 3RB||1k1|15q|o
+Marston's Inn|h||||ML1 2UE||1hy|1sx|o
+Premier Inn|h||||ML1 5SY||1s5|239|o
+The Moorings|h|||Hamilton Road 114|ML1 3DG||1gd|1k1|o

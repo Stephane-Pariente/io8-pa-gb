@@ -1,0 +1,15 @@
+@gb_builthwells|51.9|-3.6|gb|Builth Wells
+Brecon Forest Farmhouse|ah||5||LD2 3BQ||12a|1s2|o
+Bronwye Guest House|mh|4|5|Church Street 5|LD2 3BS||1xf|1i7|o
+The Pantry B&B|mh||2||LD2 3EQ||1dn|25i|o
+Caer-Beris|h||||||1wa|1dy|o
+Greyhound|h|||Garth Road 3|LD2 3AR||1x7|1hr|o
+Lion Hotel|h|||Broad Street 2|LD2 3DT||1xc|1jg|o
+Llanelwedd Arms Hotel & Restuarant|h||||LD2 3SS||1xx|1j6|o
+Llangoed Hotel|h||||||166|2fj|o
+Pencerrig Gardens Hotel|h||||||24c|1j4|o
+Trericket Mill|mh||||||19j|2ci|o
+White Horse|h|||High Street 13|LD2 3DN||1x9|1j1|o
+Tynant|ch||1||||10a|17d|mo
+Tyncoed|ch||1||||106|17c|mo
+Maison d'hôtes (nom non renseigné)|mh||||LD2 3BP||1xk|1kt|mo

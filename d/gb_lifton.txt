@@ -1,0 +1,6 @@
+@gb_lifton|50.4|-4.4|gb|Lifton
+Frankaborough Farm Holiday Cottages|mh||||||2c8|y9|o
+Hotel Endsleigh|h||||||1fe|yz|o
+Lifton Hall|h|||New Road|PL16 0DR||1vn|wt|o
+The Arundell|h|||Fore Street|PL16 0AA||1vl|w6|o
+The Coach House|mh||||||2u5|1f7|o

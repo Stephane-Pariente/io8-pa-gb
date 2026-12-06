@@ -1,0 +1,5 @@
+@gb_hook|51.1|-1.1|gb|Hook
+Hook House Hotel|h||15||||1g5|15d|o
+Basingstoke Country Hotel|h|||Scures Hill|RG27 9JS||1ci|wk|o
+The Raven|h|||Station Road|RG27 9HS||1ea|12f|o
+Tylney Hall Hotel|h|||Ridge Lane|RG27 9AZ||1hb|wb|o

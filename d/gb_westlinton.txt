@@ -1,0 +1,4 @@
+@gb_westlinton|55.6|-3.5|gb|West Linton
+Allan Ramsay Hotel|h|||Allan Ramsay Square|EH26 9NF||1gy|18g|o
+The Gordon Arms Hotel|h||||||16r|13v|o
+The Meadows|mh|||Robinsland Drive 4|EH46 7JD||16x|162|o

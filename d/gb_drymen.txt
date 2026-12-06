@@ -1,0 +1,24 @@
+@gb_drymen|55.9|-4.7|gb|Drymen
+The Clachan Inn|h||4|Main Street 2|G63 0BG||1a5|1wr|o
+Kip in the Kirk|mh||3|Stirling Road 11|G63 0BW||1a9|1x4|o
+Altquhur Byre|mh||||||16i|22i|o
+Angel Cottage|mh|||Old Gartmore Road 4|||1af|1wy|o
+Arrochoile B&B|ah||||||1ey|1b2|o
+Ashbank|mh||||||1aa|1wp|o
+Balmaha Cottage|mh||||||1fa|188|o
+Bay Cottage B&B|mh||||||1f9|18a|o
+Braeside B&B|mh|||Main Street 5|||1a5|1wu|o
+Bramblewood|mh||||||1b7|1uo|o
+Buchanan Arms Hotel|h||||||19e|1x1|o
+Elmbank Self Catering B&B|h|||Stirling Road 10|||1a3|1x0|o
+Green Shadows B&B|mh||||||1a2|1qg|o
+Loaninghead|mh||||||1dq|2gg|o
+Mulberry Lodge B&B|mh||||||19x|20u|o
+Shandon Farmhouse B&B|mh||||||1c9|1yu|o
+The Drymen Inn|h|||Stirling Road 5|||1a5|1wy|o
+The Hawthorns|mh|||Gartness Road 1|G63 0BH||19y|1wv|o
+The Oak Tree Inn|mh||||G63 0JQ||1f5|18h|o
+The Old School House|mh||||||1au|206|o
+Winnock Hotel|h|3||The Square|G63 0BG||1a2|1wl|o
+Lodge House|ap||3||||1co|2c3|mo
+Balmaha Lodges|ap||||||1fe|189|mo

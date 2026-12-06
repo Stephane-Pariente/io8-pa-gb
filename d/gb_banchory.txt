@@ -1,0 +1,8 @@
+@gb_banchory|56.9|-2.7|gb|Banchory
+Banchory Lodge Hotel & Restaurant|h|4||Dee Street|AB31 5HS||15f|1lw|o
+Burnett Arms|h|||High Street 25|AB31 5TD||165|1ia|o
+Lochtonhouse|mh||||||xq|28v|o
+Raemoir House Hotel|h||||AB31 4ED||1fj|1i6|o
+The Douglas Arms Hotel|h|||High Street 22|AB31 5TB||161|1i1|o
+The Stag Hotel|h|||High Street 40|AB31 5SR||15z|1ib|o
+Tor-na-Coille Hotel|h|4||Inchmarlo Road|AB31 4AB||16v|1fg|o

@@ -1,0 +1,9 @@
+@gb_holmrook|54.2|-3.6|gb|Holmrook
+Bower House Inn|h||||||1gx|207|o
+Dalegarth Hall|mh||||||1gq|2gy|o
+Forest How|mh||||CA19 1TR||1f9|235|o
+Irton Hall|mh||||||1hj|1p3|o
+Lutwidge Arms Annex|h||||||1fr|1e1|o
+Lutwidge Arms Hotel|h||||CA19 1UH||1fq|1e3|o
+Woolpack Inn|mh||||||1iz|2pk|o
+YHA Eskdale|ah||||CA19 1TH||1j8|2rn|o

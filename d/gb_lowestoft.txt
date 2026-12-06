@@ -1,0 +1,21 @@
+@gb_lowestoft|52.3|1.5|gb|Lowestoft
+Barnsdale Cottage Bed & Breakfast|mh||||||1lw|1qz|o
+Coach House Suffolk|h|||Chapel Road|NR33 8BL||166|1fy|o
+Hatfield Hotel|h|||The Esplanade|NR33 0QG||1ar|1wl|o
+Ivy House Country Hotel|h|||Ivy Lane|NR33 8HY||1ba|1iw|o
+Kitchener's Guest House|h|||Kirkley Cliff 10|||19y|1vo|o
+Premier Inn|h|||Yarmouth Road 249|NR32 4AA||1j6|1ss|o
+Rosedale B&B|mh|||Yeovil Road 6|NR32 2NL||1eh|1w4|o
+Somerton House|h|||Kirkley Cliff 7|NR33 0BY||19z|1vr|o
+The Clyffe|h|||Kirkley Cliff 3|NR33 0BY||1a3|1vu|o
+The Coventry Guest House|h|||Kirkley Cliff 8|NR33 0BY||19z|1vq|o
+The Hotel Victoria|h|||Kirkley Cliff Road|NR33 0BZ||19e|1vg|o
+The Wherry Hotel|h|||Bridge Road|NR32 3LN||1cp|1mj|o
+Travelodge|h|||Leisure Way|NR32 4TZ||1k2|1ta|o
+Chalet (nom non renseigné)|ch|||Woodlands 5|||1ky|1ul|mo
+Chalet (nom non renseigné)|ch|||Garden Lodges 9|||1kx|1tb|mo
+Chalet (nom non renseigné)|ch|||Greenwood 7|||1lb|1uc|mo
+Chalet (nom non renseigné)|ch||||||1b5|1lc|mo
+Chalet (nom non renseigné)|ch|||Broadlands Park and Marina 25|||1bf|1kt|mo
+Chalet (nom non renseigné)|ch|||Broadlands Park and Marina 82|||1ay|1kt|mo
+Wolf Inn Serviced Accommodation|ap|||Bridge Road 99|NR32 3LN||1ct|1mu|mo

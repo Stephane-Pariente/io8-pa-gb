@@ -1,0 +1,5 @@
+@gb_chatham|51.2|0.4|gb|Chatham
+Bridgewood Manor Hotel|h||100|Walderslade Woods|ME5 9AX||13q|u6|o
+Holiday Inn Rochester|h|||Maidstone Road|ME5 9SF||15f|ts|o
+St. George Hotel|h|||New Road Avenue 7-8|ME4 6BB||1eo|wu|o
+The Charles Hotel|h|||New Road|ME4 4QJ||1e8|yi|o

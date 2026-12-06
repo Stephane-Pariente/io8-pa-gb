@@ -1,0 +1,4 @@
+@gb_ivybridge|50.2|-4.1|gb|Ivybridge
+Cadleigh Manor B&B|mh|||Cadleigh Lane|PL21 9HW||1gr|15r|o
+Harford Bunkhouse|ah||||||1m4|1fs|o
+Welbeck Manor|h||||||1l4|t8|o

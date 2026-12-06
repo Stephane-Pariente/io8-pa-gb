@@ -1,0 +1,81 @@
+@gb_belfast|54.4|-6.5|gb|Belfast
+Leonardo Hotels|h||270|Fisherwick Place|BT1 6DY||1ih|4cu|o
+Maldron Hotel Belfast City|h||237|Brunswick Street 20|BT2 7GE||1i3|4dl|o
+Hilton Belfast|h|4|198|Lanyon Place 4|BT1 3LP||1ip|4hh|o
+Hampton by Hilton Belfast City Centre|h||178|Hope Street 15|BT12 5EE||1hs|4cu|o
+Ibis|h||124|Castle Street 100|BT1 1HF||1jb|4cy|o
+AC Hotel Belfast|h||||||1kq|4gy|o
+Abbeydene House|mh|||Abbeydene Manor 20|BT37 9JQ||21s|4m4|o
+Ashfield Bed & Breakfast|mh|||Holywood Road 383|BT4 2LS||1ls|4vl|o
+Aylisha|mh||||||1f1|47s|o
+Balmoral Hotel|h|||Blacks Road|BT10 0ND||18m|3v1|o
+Bank Square Townhouse|h||||||1jf|4dm|o
+Bay Cottage Bed and Breakfast|mh|||Loughview Road 61|BT29 4ED||22h|1ql|o
+Bay View B&B|mh||||||232|1ri|o
+Beechlawn House Hotel|h|||Dunmurry Lane 4|BT17 9RR||167|3va|o
+Belfast International Youth Hostel|ah|||Donegall Road 22-32|BT12 5JN||1gk|4cq|o
+Benedicts of Belfast|h|||Bradbury Place 7-21|BT7 1RQ||1gj|4cy|o
+Botanical Backpackers|ah|||Fitzwilliam Street 63|||1fo|4bt|o
+Bullit|h|||Church Lane 40a|BT1 4QN||1jh|4fr|o
+Citi Lodge|mh|||Cromwell Road 7|||1g4|4dq|o
+Clayton Hotel Belfast|h|||Ormeau Avenue 22|BT2 8HS||1hk|4e6|o
+Cordia Serviced Apartments|h||||||1e5|48x|o
+Corr's Corner|h||||||29k|42y|o
+Crowne Plaza|h|||Milltown Road 117|BT8 7SP||15v|49g|o
+DoubleTree by Hilton Belfast City Ten Square|h|||Donegall Square South 10|BT1 5JD||1ic|4e9|o
+Dukes at Queens|h|4|||||1fn|4dt|o
+Europa Hotel|h|||Great Victoria Street|BT12 5EG||1i4|4cx|o
+Farset International|h||||||1jb|430|o
+Fitzwilliam Hotel|h|||Great Victoria Street 1-3|BT2 7BQ||1ic|4cv|o
+Glenola House|mh||||||1js|28w|o
+Global Village|ah|||University Street 87|||1fp|4em|o
+Grand Central Hotel|h|||Bedford Street 9-15|BT2 7EG||1i8|4dt|o
+Holiday Inn|h|||Hope Street 40|||1hl|4co|o
+Holiday Inn Express Queen's Quarter|h||||||1ft|4f7|o
+Ibis Queen's Quarter|h|||University Street 75|BT7 1HL||1fn|4e2|o
+Kate's B&B|mh||||||1fo|4f9|o
+Lagan Backpackers|ah|||Fitzroy Avenue 121|||1fi|4ed|o
+Madison's Hotel|h|||Botanic Avenue 59-63|BT7 1JL||1g2|4di|o
+Maldron Hotel Belfast International|h|3||Airport Road 200|BT29 4ZY||211|25z|o
+Malmaison|h||||||1jk|4g1|o
+Malone Lodge Hotel Belfast|h|||Eglantine Avenue 60|||1eh|4av|o
+Melanie’s Place|mh||||||1e1|4br|o
+Moxy Belfast City|h|||Clarence Street West 4|BT2 7GP||1hu|4dt|o
+Number 11|h|4||Malone Road 11|||1ej|4c2|o
+Paddy's Palace Belfast|ah|||Fitzwilliam Street 68|BT9 6AX||1fn|4bm|o
+Park Inn|h|||Clarence Street West 4|BT2 7GP||1hu|4ds|o
+Parkview Lodge B&B|h|||Cavehill Road 115-117|||1pu|4ax|o
+Premier Inn|h|||Alfred Street|BT2 8ED||1hs|4f3|o
+Premier Inn|h|||Queens Road 2A|BT3 9DT||1ko|4j5|o
+Premier Inn Belfast City Cathedral Quarter|h||||||1jv|4f3|o
+Ramada|h|||Talbot Street 20|BT1 2LD||1kk|4fb|o
+Regency House|h||||||1fx|4d7|o
+Second Nature Belfast|h|||Queen Street 32-36|BT1 6EE||1iz|4df|o
+Simon Community|ah||||||1o1|4c4|o
+Somerton House B&B|mh|||Lansdowne Road 22|BT15 4DB||1t0|4df|o
+Somerton Road Children's Home|ah|||Somerton Road 58|BT15 4DD||1rn|4d1|o
+Standing Stones Lodge|h|||Divis Road 16|BT17 0NG||1kg|3ie|o
+Stormont Hotel|h||||||1hx|53n|o
+Tara Lodge|h|||Cromwell Road 36|BT7 1JW||1g8|4e3|o
+The Foundry|h|||Hill Street 10-16|BT1 2LA||1jy|4f9|o
+The Lansdowne Hotel|h|||Antrim Road 657|BT15 4EF||1t6|4ck|o
+The Merchant Hotel|h|||Skipper Street 16|BT1 2DZ||1jt|4fk|o
+The Old Rectory Guest House|mh|||Malone Road 148|||1a0|48t|o
+The Warren Belfast|mh|||University Road 7|BT7 1NA||1g3|4co|o
+Titanic Hotel|h|||Queens Road 8|BT3 9DT||1lq|4k8|o
+Travelodge - Belfast Central|h|||Brunswick Street 15|BT2 7GE||1i8|4de|o
+Turnaround Accomodation|mh||||||13a|4f9|o
+Vagabonds Belfast Hostel|ah||||||1g2|4co|o
+Wellington Park Hotel|h|||Malone Road 21|BT9 6RU||1ed|4bu|o
+Willow Lodge Residential Short Breaks Services|ah|||Somerton Road 59-61|BT15 4DD||1rp|4d7|o
+Windermere House|mh|||Wellington Park 60|BT9 6DP||1et|4ai|o
+easyHotel|h|||Howard Street 24-26|BT1 6PA||1id|4dj|o
+ibis budget Belfast City Centre|h|||Dublin Road 35-39|BT2 7HD||1hd|4dj|o
+voco|h|4||Cromac Place 3|BT7 2JB||1h9|4g7|o
+At home B&B|ap|||Oldpark Road 503|||1pm|47d|mo
+Ballealy Cottage|ch||||||2j7|1bv|mo
+Belfast Apartment|ap||||||1gy|4do|mo
+Belfast City Centre Apartment|ap||||||1h2|4dp|mo
+Belfast Self Catering Apartment|ap||||||1h3|4e5|mo
+Chalet (nom non renseigné)|ch||||||1kc|3ia|mo
+Hôtel (nom non renseigné)|h||||||1t6|4cg|mo

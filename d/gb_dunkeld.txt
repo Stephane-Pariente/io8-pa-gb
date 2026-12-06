@@ -1,0 +1,34 @@
+@gb_dunkeld|56.4|-3.8|gb|Dunkeld
+Dunkeld House Hotel|h||100|Blairgowrie Road|PH8 0HX||19t|1gk|o
+Royal Dunkeld Hotel|h||35|Atholl Street|PH8 0AR||1a9|1ng|o
+Atholl Arms Hotel|h||16|Tay Terrace|PH8 0AQ||19w|1no|o
+Tay House|h||10|Boat Road|||19w|1nt|o
+Taybank|h||5|Tay Terrace|PH8 0AQ||19w|1nv|o
+Burnham Guest House|mh|||Murthly Terrace 4|PH8 0BG||183|1q0|o
+Merryburn Hotel|h||||||17t|1pv|o
+Perth Arms Hotel|h|||High Street|PH8 0AJ||1a1|1ng|o
+Cottage|ch||3||||18q|1ru|mo
+Appartement touristique (nom non renseigné)|ap|||The Cross 1|||1a2|1n8|mo
+Appartement touristique (nom non renseigné)|ap||||||19v|1gw|mo
+Bakehouse Cottage|ap|||St Ninian's Wynd|||1a7|1nb|mo
+Butterstone Holiday Chalets|ch||||||1iz|23q|mo
+Butterstone Holiday Chalets|ch||||||1ik|23w|mo
+Chalet (nom non renseigné)|ch||||||17w|1ra|mo
+Chalet (nom non renseigné)|ch||||||16u|19b|mo
+Chalet (nom non renseigné)|ch||||||18n|1l7|mo
+Chalet (nom non renseigné)|ch||||||18q|1kj|mo
+Chalet (nom non renseigné)|ch||||||18j|1jx|mo
+Coach House|ap||||||17a|1po|mo
+Drummond House|ap||||||17z|1q5|mo
+Glen Glack Holiday Chalets|ch||||||1dp|1n0|mo
+Hazel|ch||||||1dp|1mw|mo
+Inchmagrannachan Farm Cottages - The Bothy|ap||||||1ej|1bt|mo
+Inchmagrannachan Farm Cottages - The Stables|ap||||||1ej|1bt|mo
+Inchmagrannachan Farm Cottages- The Byre|ap||||||1ei|1bt|mo
+Juniper|ch||||||1dv|1n6|mo
+Lairds Inn Court|ap||||||1ad|1ne|mo
+Larch|ch||||||1dp|1n5|mo
+Moselle|ch||||||18o|1l6|mo
+Rowan|ch||||||1dl|1ms|mo
+Willow|ch||||||1di|1ms|mo
+Workshop|ch||||||18p|1rx|mo

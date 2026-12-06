@@ -1,0 +1,5 @@
+@gb_wincanton|50.9|-2.6|gb|Wincanton
+East Barn|mh||||||1bd|231|o
+Travelodge|h|||Lawrence Hill|BA9 8AB||15d|1e6|o
+Chalet (nom non renseigné)|ch||||||sk|24q|mo
+Deepest Dorset|ch||||||sk|24n|mo

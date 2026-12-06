@@ -1,0 +1,29 @@
+@gb_carnforth|54.0|-3.0|gb|Carnforth
+Truckhaven Carnforth|h||27|Scotland Road|LA5 9RQ||12p|1vw|o
+Ferncliffe Guest House|mh|||Main Street 55|LA6 3HJ||15g|420|o
+Gale Green Cottage|mh|||A65|LA6 3NJ||19j|3qe|o
+Nutstile Farm|mh||||||11i|433|o
+Pinecroft & Timberlodge|mh||||||13h|45g|o
+The County Lodge & Brasserie|h|||Lancaster Road|LA5 9LD||zq|1sn|o
+The Royal Station Hotel|h|||Market Street|LA5 9BT||zv|1rx|o
+Underley Grange|mh||||||1q0|377|o
+Chalet (nom non renseigné)|ch||||||1nd|38u|mo
+Chalet (nom non renseigné)|ch||||||18j|1c7|mo
+Chalet (nom non renseigné)|ch||||||155|1yu|mo
+Chalet (nom non renseigné)|ch||||||14v|1za|mo
+Chalet (nom non renseigné)|ch||||||156|1zr|mo
+Chalet (nom non renseigné)|ch||||||15i|1z0|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||13i|1ww|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||13x|1xa|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||149|1xl|mo
+Chalet (nom non renseigné)|ch||||||14m|1xv|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||139|1xg|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||13d|1y3|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||13g|1yq|mo
+Chalet (nom non renseigné)|ch||||LA6 1JZ||13l|1ze|mo
+Chalet (nom non renseigné)|ch||||||15n|1zo|mo
+Chalet (nom non renseigné)|ch||||||11r|24l|mo
+Chalet (nom non renseigné)|ch||||||14h|201|mo
+Chalet (nom non renseigné)|ch||||||1o6|3cn|mo
+Damson Barn|ch||||||1lw|3cu|mo
+Oysterber Farm Holiday Cottages|ch||||||zj|3ko|mo

@@ -1,0 +1,14 @@
+@gb_newry|53.9|-6.8|gb|Newry
+Ashdene House|mh|||Windsor Avenue 28|BT34 1EG||26x|3mo|o
+Belleek Country House|h||||||26z|2f5|o
+Canal Court Hotel|h|||Merchants Quay 34|BT35 8HF||24q|3jl|o
+Killeavy Castle Estate|h|||Ballintemple Road 12|BT35 8LQ||1pv|30k|o
+Mourne Country Hotel|h|||Belfast Road 52|BT34 1TR||29z|3ld|o
+Yewwood Cottage|mh|||Foughilletra Road 25|||1jz|37p|o
+Clonlum Holiday Cottages|ch|||Clonlum Road 18|BT35 8LB||1sj|32k|mo
+Cottage A|ch|||Clonlum Road 18|BT35 8LB||1si|32j|mo
+Cottage C|ch|||Clonlum Road 18|BT35 8LB||1sl|32l|mo
+Hôtel (nom non renseigné)|h||||||1dd|1h5|mo
+Hôtel (nom non renseigné)|h|||Newry Road 12|||26x|2ff|mo
+Maison d'hôtes (nom non renseigné)|mh||||||268|3lh|mo
+Tory Bush Cottages|ch|||Tullyree Road 79|BT34 5LD||2i1|6bn|mo

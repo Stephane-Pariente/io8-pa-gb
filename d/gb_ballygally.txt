@@ -1,0 +1,5 @@
+@gb_ballygally|54.7|-6.0|gb|Ballygally
+Ballygally Castle Hotel|h|3||Coast Road|BT40 2QZ||1jd|12g|o
+Brae View|mh|||Ballymullock Road 84a|||1f9|x9|o
+Halfway House Hotel|h|||Coast Road|||1l7|yd|o
+Lynden Heights|mh|||Drumnagreagh Road 97|BT40 2RR||1sr|sv|o

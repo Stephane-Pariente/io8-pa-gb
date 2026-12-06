@@ -1,0 +1,8 @@
+@gb_martock|50.7|-2.9|gb|Martock
+Ash House|h||||||26e|16b|o
+B&B Hotel|h||||||1s5|1be|o
+B&B Hotel|h||||||1xd|1ev|o
+The Hollies Hotel|h|||Bower Hinton|TA12 6LG||1zz|z6|o
+Chalet (nom non renseigné)|ch||||||1gc|16q|mo
+Kingfisher Lodge|ch||||||1g9|16s|mo
+The Hideaway|ch||||||1sc|v6|mo

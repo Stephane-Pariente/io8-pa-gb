@@ -1,0 +1,27 @@
+@gb_crawley|51.0|-0.4|gb|Crawley
+Sofitel Gatwick|h|4|500|Northway|RH6 0PH||18p|1qs|o
+Grange Hotel|h||40|Brighton Road 15|RH10 6AE||v0|1m0|o
+Arora Hotel|h|||Southgate Avenue|RH10 6LW||uz|1nx|o
+Barrington Lodge Crawley|h|||Hunter Road|RH10 6SY||sx|1lm|o
+Copthorne Hotel Gatwick|h||||RH10 3PG||10w|24i|o
+Crawley Hotel|h|||Springfield Road 42-44|RH11 8AH||ve|1kv|o
+Crowne Plaza London - Gatwick Airport|h|||Langley Drive|RH11 7SX||yv|1mf|o
+Europa Gatwick Hotel|h|||Balcombe Road|RH10 7ZR||ta|1z1|o
+Hampton by Hilton London Gatwick Airport|h|||Longbridge Gate|RH6 0PJ||18y|1ps|o
+Holiday Inn|h||||||wz|21k|o
+Holiday Inn Express London-Gatwick Crawley|h||||||vl|1rn|o
+Ibis Styles|h|||London Road|RH10 9GY||120|1nm|o
+Premier Inn|h|||Goffs Park Road 45|RH11 8AX||u9|1k1|o
+Premier Inn|h||||||11b|1om|o
+Premier Inn Crawley Town West|h||||||uz|1hp|o
+Premier Inn Gatwick Airport South|h||||||12s|1o4|o
+Premier Inn Gatwick North Terminal|h|||Crossway|RH6 0PH||18x|1qo|o
+Premier Inn London Gatwick Airport (A23)|h||||||19j|1qu|o
+Radisson RED London Gatwick Airport|h||||||14n|1on|o
+Ramada George|h||||||vx|1m6|o
+Sandman Signature London Gatwick Hotel|h|||Tinsley Lane South 18-23|RH10 8XH||z4|1sl|o
+Three Bridges B&B|mh|||Three Bridges Road|||wj|1t3|o
+Travelodge|h|||Pegler Way|RH10 1GE||wo|1md|o
+Travelodge Gatwick Airport Central Hotel|h||||||1a2|1pm|o
+Hôtel (nom non renseigné)|h||||||xc|20x|mo
+Hôtel (nom non renseigné)|h||||||vw|1m4|mo

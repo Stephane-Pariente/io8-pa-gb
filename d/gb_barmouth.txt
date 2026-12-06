@@ -1,0 +1,22 @@
+@gb_barmouth|52.6|-4.2|gb|Barmouth
+Aber House B&B|mh|||Stryd Fawr|LL42 1DS||xj|14v|o
+Arbour Hotel|h||||||yd|12k|o
+Bae Abermaw|h|3|||||xq|178|o
+Bryn Teg Hotel|mh|||Kings Crescent|||z4|13m|o
+Caerdeon Lodge|mh||||||13w|1in|o
+Craig Mynach|mh||||||zh|134|o
+Endeavour House|mh|||Rhodfa'r Môr|LL42 1NA||y3|13d|o
+Min-y-Mor Hotel|h|||Promenâd Abermaw|LL42 1HW||yu|123|o
+Mor Wyn|mh||||||yb|12n|o
+Plas Mynach|h||||||zw|124|o
+Sunray|mh||||||x1|14z|o
+Tal-y-don Hotel|h|||St Anne's Square 5|LL42 1DL||y0|14g|o
+The Fanny Talbot|h|||Stryd Fawr|LL42 1DS||xn|14x|o
+The Royal Hotel|h||||||y9|13v|o
+The Tilman|h|||Stryd Yr Eglwys|LL42 1EW||xf|14y|o
+Ty'r Graig Castle|h|||Llanaber Road|LL42 1YN||10a|11t|o
+Arianfryn Lodge|ch||||||zc|1au|mo
+Bryn Melyn|ap|||Panorama Road|LL42 1DQ||y1|175|mo
+Hôtel (nom non renseigné)|h||||||11a|10z|mo
+Hôtel (nom non renseigné)|h||||||105|12c|mo
+Wynnstay Holiday Apartments|ap||||||x4|153|mo

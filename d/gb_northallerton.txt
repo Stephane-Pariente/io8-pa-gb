@@ -1,0 +1,33 @@
+@gb_northallerton|54.1|-1.7|gb|Northallerton
+Cote Ghyll Mill Youth Hostel|ah||14||DL6 3AH||24s|35g|o
+Allerton Court Hotel|h||||||1wr|1zg|o
+Bankfoot|mh||||||1vf|28s|o
+Elmscott|mh|||Hatfield Road 10|DL7 8QX||1tc|21k|o
+Elstavale|mh||||||2br|2z3|o
+Hallikeld House|mh||||||21n|2bq|o
+Little Holtby|mh||||||1ph|xm|o
+Lovesome Hill Farm|mh||||DL6 2PB||294|1yc|o
+Park House B&B|mh||||||28c|320|o
+Porch House Guest House|mh|||High Street 68-70|DL7 8EG||1va|21f|o
+Queen Catherine Hotel|h|||West End 7|DL6 3AG||22k|335|o
+Solberge Hall Hotel|h||||||1il|1vx|o
+Somerset House Farm|mh||||||2as|2xp|o
+Swan House Bed & Breakfast|mh||||||2it|2xp|o
+Tatton Lodge|mh||||||1dp|1ap|o
+The Cleveland Tontine|h||||DL6 3JB||27x|2y5|o
+The Golden Lion|h|||High Street 114|DL7 8PP||1ug|225|o
+The Northallerton Inn|h|||High Street 72|DL7 8ES||1v8|21k|o
+The Old School B&B|h|||Mounstrall Lane|||266|1oa|o
+The Reubens|h|||Bedale Road 12|DL7 9AY||1kq|12i|o
+The White Swan|mh||||||26b|1ob|o
+The Roost Retreat|ap||3|Leeming Lane 5|DL7 9AT||1ku|136|mo
+Chalet (nom non renseigné)|ch||||||1eo|21f|mo
+Chequers Cottage|ch||||DL6 3QB||222|3bf|mo
+High Grange Holiday Cottages|ch||||||1c2|17l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21a|2th|mo
+Motel (nom non renseigné)|mo||||||20z|26z|mo
+Sedgewell Barn|ch||||DL7 9JY||1on|1nx|mo
+Swainby Country Park|ch||||||2e9|3df|mo
+The Byre|ch||||||25g|34d|mo
+The Granary|ch||||||25g|34c|mo
+Thief Hole Holiday Cottages|ch||||DL7 9EH||1hi|2cv|mo

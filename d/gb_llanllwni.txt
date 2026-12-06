@@ -1,0 +1,15 @@
+@gb_llanllwni|51.9|-4.3|gb|Llanllwni
+Nonni Barn|mh||3||SA39 9DS||129|td|o
+Black Lion Hotel|h||||||tx|27x|o
+Black Lion Hotel|h||||||1cl|12i|o
+Cross Hands Hotel|h||||||1ck|13j|o
+Evangelisa Bed & Breakfast|mh||||||1n9|1oo|o
+Grannell Hotel|h||||SA48 7JT||1ko|17l|o
+The Black Lion Hotel|h||||||1n5|1p0|o
+The Falcondale Hotel|h|4||Falcondale Drive|SA48 7RX||1pm|1kb|o
+Miller's Cottage|ch||4||||11m|xv|mo
+The Old Water Mill|ch||4||||11l|xu|mo
+Millpond Cottage|ch||3||||11n|xv|mo
+Mountain View Cottage|ch||2||||11n|xr|mo
+Sunset View Cottage|ch||2||||11o|xo|mo
+The Mill House|ch||2||||11l|xs|mo

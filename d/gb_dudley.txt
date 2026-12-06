@@ -1,0 +1,12 @@
+@gb_dudley|52.3|-2.3|gb|Dudley
+Premier Inn|h||80|Dudley Road|DY6 8WT||1jl|155|o
+Batham's Lamp Cottage B&B|mh||||||1lf|1m6|o
+Copthorne Hotel Merry Hill Dudley|h|||Level Street|DY5 1UR||1fe|1fa|o
+Premier Inn|h|||Castlegate Way|DY1 4RJ||1ne|1rc|o
+Quality Hotel|h|||Birmingham Road|DY1 4RN||1n3|1si|o
+Regal Hotel|h||||||1p1|xy|o
+Saram Lodge Dudley|h|||Kidderminster Road|DY6 0EN||1ju|wm|o
+The Station Hotel|h|||Castle Hill|DY1 4RA||1n7|1qc|o
+Travelodge|h||||||1im|yx|o
+Travelodge|h|||Tipton Road|DY1 4SQ||1oo|1qk|o
+Village Hotel|h|3||Castlegate Drive|DY1 4TB||1ne|1sc|o

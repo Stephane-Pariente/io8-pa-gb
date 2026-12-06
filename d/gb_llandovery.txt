@@ -1,0 +1,11 @@
+@gb_llandovery|51.8|-4.0|gb|Llandovery
+The King's Head|h||9|Market Square 1|SA20 0AB||1i0|1kl|o
+Castle Hotel|h||||||12d|wh|o
+Croes y Ceilog Inn|mh||||||1ak|ys|o
+Cwmgwyn Farm|mh||||SA20 0EQ||1bg|1b9|o
+Ty Newydd|mh||||||10e|t9|o
+Appartement touristique (nom non renseigné)|ap||||||1id|1kh|mo
+High Barn|ch||||SA20 0AX||1mk|2ds|mo
+Merlin Barn|ch||||||1mk|2dr|mo
+Merlin House|ch||||||1mj|2dp|mo
+The Drovers|ap||||||1hy|1kh|mo

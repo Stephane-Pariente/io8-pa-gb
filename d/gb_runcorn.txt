@@ -1,0 +1,7 @@
+@gb_runcorn|53.2|-2.9|gb|Runcorn
+Premier Inn Runcorn|h||88|Chester Road|WA7 3BA||vt|1th|o
+Campanile|h|||Lowlands Road|WA7 5TP||12r|197|o
+Holiday Inn Runcorn|h|||Wood Lane|WA7 3HA||uz|1l2|o
+Premier Inn|h||||||18q|1cp|o
+The Kingsway Hotel|h||||||18r|1a1|o
+Tomaria Bed & Breakfast|mh||||||16p|uu|o

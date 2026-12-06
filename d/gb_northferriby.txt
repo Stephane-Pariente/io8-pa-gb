@@ -1,0 +1,3 @@
+@gb_northferriby|53.5|-0.7|gb|North Ferriby
+Hull Humber View Hotel|h|||Ferriby High Road|HU14 3LG||1pb|1r7|o
+Winteringham Fields Hotel|h||||||1g6|uj|o

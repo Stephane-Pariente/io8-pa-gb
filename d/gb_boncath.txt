@@ -1,0 +1,10 @@
+@gb_boncath|51.9|-4.8|gb|Boncath
+Glyndwr|ch||4||SA37 0HS||xx|1bi|mo
+Madog|ch||3||SA37 0HS||xt|1bj|mo
+Taliesin|ch||3||SA37 0HS||xt|1bk|mo
+The Dairy|ch||3||SA37 0LA||ry|1hq|mo
+Aneirin|ch||2||SA37 0HS||xx|1bh|mo
+Felin Wen|ch||2||SA37 0JR||tn|1iq|mo
+Mryddin|ch||2||SA37 0HS||xt|1bh|mo
+The Stable|ch||2||SA37 0LA||s3|1ho|mo
+The Parlour|ch||1||SA37 0LA||rz|1hp|mo

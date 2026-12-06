@@ -1,0 +1,36 @@
+@gb_gloucester|51.6|-2.6|gb|Gloucester
+Bell Inn|mh|||The Green|GL2 7EP||1br|1tl|o
+Bowden Hall|h|||Bondend Road|GL4 8ED||1t4|36a|o
+Central Hotel|h|||Clarence Street 18|GL1 1DP||21h|2rd|o
+Cheltenham Chase Hotel|h|||Shurdington Road|GL3 4PB||1vr|3ig|o
+Dobs Hill Farm|mh|||Mill Lane|GL19 3PD||2yg|25j|o
+Edward Hotel|h||||||22k|2tz|o
+Gloucester Robinswood Hotel|h||||GL4 6EA||1tg|2xp|o
+Hatherley Manor Hotel|h|||Down Hatherley Lane|GL2 9QA||2c5|31c|o
+Hatton Court Hotel|h|||Upton Saint Leonards|GL4 8DE||1pu|30a|o
+Holiday Inn Barnwood|h||||GL4 3RX||21d|34u|o
+Holiday Inn Express South Gloucester|h|||Telford Way|GL2 2AB||1nq|2ha|o
+Hotel indigo|h||||||21t|2rn|o
+Ibis Gloucester|h|||Sawmills End|GL4 3DG||21l|302|o
+Malswick Mill B&B|mh||||||2h1|1vr|o
+Nicki's Hotel|h|||Westgate Street 99|||228|2p6|o
+Notley Guest House|mh||||||1yw|36s|o
+Premier Inn|h||||||22r|33s|o
+Premier Inn|h||||||1wl|3b2|o
+Premier Inn|h||||||1zv|2o2|o
+Premier Inn Gloucester (Little Witcombe) Hotel|h||||||1um|3k2|o
+Premier Inn Gloucester (Longford)|h|||Tewkesbury Road|GL2 9BE||262|2ru|o
+SULA Lightship|h|||Llanthony Road|GL2 5HH||208|2nr|o
+The Albert Hotel|h||||||22s|2rh|o
+The Beacon & Railway Hotel|h|||Haresfield|GL10 3DX||1g4|2iv|o
+The Little Thatch|h|||Bristol Road 141|GL2 4PQ||1rh|2i0|o
+The Mooringpost|h||||||24m|2k5|o
+The New County|h|||Southgate Street 42|||21g|2py|o
+The Oakwood Hotel|h|||Tewkesbury Road|GL2 9PG||29u|2up|o
+Travelodge|h|||St Ann Way|GL1 5SF||1zw|2ov|o
+Watersmeet|h||||||2jz|2cu|o
+Whitminster Inn|h||||GL2 7NY||1bf|24j|o
+Chalet (nom non renseigné)|ch||||||1gt|2qq|mo
+Chalet (nom non renseigné)|ch||||||2r9|1gk|mo
+Home|ap|||School Lane 53|||1qd|2g2|mo
+Shamba Barn|ch|||Bondend Lane Bond End Farm|GL4 8ED||1tb|35k|mo

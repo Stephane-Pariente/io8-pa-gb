@@ -1,0 +1,4 @@
+@gb_bingley|53.7|-2.0|gb|Bingley
+Bankfield Hotel|h|3||Bradford Road|BD16 1TU||11d|1f6|o
+Oakwood Hall|h|||Lady Lane|BD16 4AW||18d|1al|o
+Premier Inn|h||||||19v|142|o

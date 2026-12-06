@@ -1,0 +1,6 @@
+@gb_letchworthgardencity|51.8|-0.4|gb|Letchworth Garden City
+Premier Inn|h|||Station Road|SG6 3BG||1dz|1c4|o
+The Broadway Hotel|h||||SG6 3NZ||1dq|1b6|o
+Travelodge Letchworth Garden City|h|||Avenue One 2|SG6 2HB||1dj|1h9|o
+Wymondley Wood Scout and Guide Centre|ah||||||15o|1a3|o
+voco|h|||Letchworth Lane|SG6 3NP||195|1bb|o

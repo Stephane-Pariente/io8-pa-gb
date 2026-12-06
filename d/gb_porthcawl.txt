@@ -1,0 +1,8 @@
+@gb_porthcawl|51.3|-3.9|gb|Porthcawl
+Seabank Hotel|h||91|Esplanade|CF36 3LU||1d2|1h8|o
+Atlantic Hotel|h|||West Drive 6|CF36 3LT||1d6|1gs|o
+Fairways|h|||West Drive|CF36 3LS||1d8|1gm|o
+Rose and Crown|h|||Heol y Capel|CF36 3ST||1gx|1j1|o
+Teach Eireann|mh||||||1e5|1kw|o
+Marine Flatlets|ap|||Esplanade 24|CF36 3YR||1cy|1ie|mo
+The Penthouse at Percy House|ap|||Lias Road 18a|CF36 3AH||1dr|1i5|mo

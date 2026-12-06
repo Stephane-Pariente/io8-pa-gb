@@ -1,0 +1,6 @@
+@gb_levens|54.1|-3.0|gb|Levens
+Gilpin Bridge Inn|h|||Bridge End|LA8 8EP||18y|1fv|o
+Hare & Hounds|h||||LA8 8PN||19i|1lg|o
+Lane House|mh|||Hutton Lane|LA8 8PA||1bm|1mf|o
+Heaves Wood Cottages & Woodland Cabins|ch||||||1ca|1qh|mo
+The Loft|ch||||LA8 8DX||1c8|1qi|mo

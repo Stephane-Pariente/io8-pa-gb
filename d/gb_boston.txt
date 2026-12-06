@@ -1,0 +1,21 @@
+@gb_boston|52.8|-0.3|gb|Boston
+Boston Lodge|mh|||Browns Drove|PE20 3PX||1bj|vb|o
+Boston West Hotel|h||||||1dc|1gj|o
+Bramley House|mh|||Sleaford Road|PE21 7PQ||1c2|1ve|o
+Fairfield Guest House|mh|||London Road 101|PE21 7EN||19n|22q|o
+Lochiel Guest House|mh|||Horncastle Road 69|PE21 9HY||1g1|25r|o
+Palethorpe House Bed & Breakfast|mh||||||1fy|28i|o
+Plummer's Hotel|h|||Shore Road|PE22 0LY||18g|2wx|o
+Premier Inn Boston|h|||Wainfleet Road|PE21 9RW||1g7|2a7|o
+Quayside Hotel and Bar|h|||London Road 6|PE21 8AG||1be|242|o
+Sunset House|mh|||Main Road|PE22 8QS||1zj|3ql|o
+Supreme Inn|h|||Donington Road|PE20 3AN||10h|13i|o
+The Limes|mh|||Horncastle Road|PE22 7AY||1kt|25i|o
+The New England Hotel|h|||Wide Bargate 49|PE21 6SH||1e0|260|o
+The Poachers Country Hotel|h|||Swineshead Road|PE20 1SQ||19p|1dy|o
+The Tower, Frisky|h||||||20l|44z|o
+The White Hart Hotel|h|||High Street 1-5|PE21 8SH||1d7|24d|o
+Travelodge|h|||Scott Drive|PE21 7NH||17h|22o|o
+Westwood Lodge Bed And Breakfast|mh||||||17b|1y7|o
+Earlscroft Farm Holiday Cottage|ch|||Sibsey Road|PE22 0RL||1k2|297|mo
+Westwood Lakes|ch||||||17l|1wg|mo

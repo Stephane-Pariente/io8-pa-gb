@@ -1,0 +1,6 @@
+@gb_stowmarket|52.0|0.7|gb|Stowmarket
+Copinger Hall|h|||Brettenham Road|IP14 3DJ||1ec|1rj|o
+The Cedars|h|||Needham Road|IP14 2AJ||1d9|2dx|o
+The Verandah House|mh|||Ipswich Road 29|IP14 1BD||1f9|2ba|o
+Travelodge|h||||IP14 3PY||1nc|21d|o
+Kettles Farm Glamping|ch||1||||1dc|1f0|mo

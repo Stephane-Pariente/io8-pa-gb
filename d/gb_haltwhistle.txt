@@ -1,0 +1,11 @@
+@gb_haltwhistle|54.8|-2.6|gb|Haltwhistle
+Bridge House B&B|mh||||NE49 9NW||1fy|16c|o
+Broomshaw Hill Farm|mh||||NE49 9NP||1dl|128|o
+Centre of Britain|h|||Main Street|NE49 0BH||1bh|13f|o
+Hall Meadows|mh|||Main Street|NE49 0AZ||1bg|12w|o
+Manor House Inn|h|||Main Street|NE49 0BS||1bd|13g|o
+Wydon Farm B&B|mh||||NE49 0LG||18x|w5|o
+Hadrian 's Retreat|ap||||||1bd|12z|mo
+Sycamore Gap Apartment|ap||||||1bd|13e|mo
+The Old Drapery|ap||||||1bf|13c|mo
+Vindolanda Apartment|ap||||||1be|13e|mo

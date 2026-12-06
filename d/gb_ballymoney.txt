@@ -1,0 +1,9 @@
+@gb_ballymoney|54.9|-6.8|gb|Ballymoney
+Airbnb|mh||||||1b3|24s|o
+Brown Trout Golf and Country Inn|h|||Agivey Road 209|BT51 4AD||124|1iu|o
+Glenlodge Bed and Breakfast|mh||||||15g|2tf|o
+Harmony Hill Country House|h||||||18z|1tp|o
+Ken Mar House|mh||||||1bi|287|o
+Manor Hotel|h|||Main Street 69|BT53 6AN||1ar|26z|o
+Morning Calm|mh||||||1db|24y|o
+Pinetrees|mh|||Ishlan Court 1|BT53 6QG||1ar|24n|o

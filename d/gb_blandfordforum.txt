@@ -1,0 +1,7 @@
+@gb_blandfordforum|50.6|-2.4|gb|Blandford Forum
+Park Lodge Bungalows B&B|mh||2||DT11 7BN||206|1ss|o
+Abbots Court House|h|||East Street|DT11 9BH||1ea|1n5|o
+Heathcote House|mh||||||1de|wd|o
+The Crown Hotel|h|||West Street|DT11 7AJ||1z2|1so|o
+Woodland views B&B|mh|||Catherines Well|DT11 0AS||1oo|zt|o
+Appartement touristique (nom non renseigné)|ap||||||1t6|204|mo

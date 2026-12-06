@@ -1,0 +1,9 @@
+@gb_brandon|52.2|0.4|gb|Brandon
+Brandon Lodge|h|||Market Hill 14|IP27 0AA||1wn|1q3|o
+Bridge Hotel|mh|||High Street 79|IP27 0AX||1xv|1pw|o
+Cobden House|h|||High Street|IP27 9JX||1or|wp|o
+Great Eastern Hotel|h|||High Street|IP27 0AX||1yf|1pw|o
+Liberty Lodge Reception|h||||IP7 9PN||1hv|15d|o
+Ram Hotel|mh||||IP27 0AX||1y0|1pt|o
+Shakespeare Lodge|h|||Back Street 7|IP27 9HF||1o2|xp|o
+Valbri|mo||||IP27 0LZ||1uh|1ld|o

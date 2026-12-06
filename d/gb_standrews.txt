@@ -1,0 +1,61 @@
+@gb_standrews|56.1|-3.1|gb|St Andrews
+Marine & Lawn Rusacks|h|5|123|Pilmour Links|KY16 9JQ||1ve|2a4|o
+The Kithmore Hotel|h||44|Playfair Terrace 2|KY16 9HX||1v9|2b2|o
+Seaton House|h|5|42|The Scores 76|KY16 9BB||1vg|2ay|o
+Hamilton Grand|h||10|Golf Place 21|KY16 9JA||1vh|2at|o
+Brownlees Guest House|mh||7|Murray Place 7|KY16 9AP||1vd|2bm|o
+No. 5|mh||7|Pilmour Place 5|KY16 9HZ||1va|2au|o
+Cleveden House|mh||6|Murray Place 3|KY16 9AP||1vd|2bo|o
+Haar|mh||6|Golf Place 1|KY16 9JA||1vb|2ar|o
+Doune Guest House|mh||5|Murray Place 5|KY16 9AP||1vd|2bn|o
+The Dunvegan Hotel|h||5|Pilmour Place 7|KY16 9HZ||1va|2ar|o
+The Vintage|mh||3|Gillespie Wynd 5|KY16 9AU||1vf|2ba|o
+Amberside Guest House|mh|||Murray Park 4|KY16 9AW||1v9|2bs|o
+Annandale|mh|||Murray Park 23|KY16 9AW||1vd|2bv|o
+Arran House|mh|||Murray Park 5|KY16 9AW||1v8|2bu|o
+Aslar House|mh|||North Street 120|KY16 9AF||1v1|2c8|o
+Balmungo Cottage|mh||||KY16 8LW||1pl|2hw|o
+Bellcraig Guest House|mh|||Murray Park 8|KY16 9AW||1va|2bs|o
+Burness House|mh|||Murray Park 1|KY16 9AW||1v7|2bu|o
+Cambo House|mh||||KY16 8QD||1hh|3g2|o
+Cambo House|mh||||||1hy|3j7|o
+Cameron Guest House|mh|||Murray Park 11|KY16 9AW||1va|2bu|o
+Craigmore Guest House|mh|||Murray Park 3|KY16 9AW||1v8|2bu|o
+Fairmont|h||||KY16 8PN||1p8|2uk|o
+Glenderran Guest House|mh|||Murray Park 9|KY16 9AW||1va|2bu|o
+Greyfriars Bar|h||||||1v7|2bn|o
+Hazelbank Hotel|h|3||The Scores 28|KY16 9AS||1vg|2bq|o
+Hôtel du Vin & Bistro|h|4||The Scores 40|KY16 9AS||1vf|2bj|o
+Kingsbarns Bed and Breakfast|mh|||Main Street 3|KY16 8SL||1jo|3eb|o
+Lorimer House|mh|||Murray Park|KY16 9AW||1vc|2bv|o
+Montague House|mh|||Murray Park 21|KY16 9AW||1vd|2bv|o
+Nethan House|mh|||Murray Park 17|KY16 9AW||1vc|2bu|o
+Ogstons|h||||||1v6|2bq|o
+Old Course Hotel|h|||Old Station Road|KY16 9SP||1vz|281|o
+Old Station Guest House|mh||||||1ml|2n4|o
+Premier Inn|h|||Largo Road 23|KY16 8NH||1s9|2a1|o
+Rufflets Country House|h||||||1sw|204|o
+Russell Hotel|h|||The Scores 26|KY16 9AS||1vg|2bs|o
+Shandon House|mh|||Murray Place 10|KY16 9AP||1va|2bn|o
+Six Murray Park|mh|||Murray Park 6|KY16 9AW||1va|2bs|o
+St Andrews Tourist Hostel|ah|||St Marys Place|KY16 9UY||1up|2be|o
+Village Green AirBnB, Kingsbarns|mh|||Station Road 24|||1ja|3dr|o
+Waldon House|mh|||The Links 16|KY16 9JB||1vf|2a8|o
+Wester Dura Farmhouse Bed And Breakfast|mh|||Pitscottie Road|KY15 5SY||1nu|10m|o
+1 Links Crescent|ap|||Links Crescent 1|KY16 9HR||1vc|299|mo
+12 Howard Place|ch|||Howard Place 12|KY16 9HL||1uz|2at|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1un|2bf|mo
+Chalet (nom non renseigné)|ch||||||1rr|2ic|mo
+Chalet (nom non renseigné)|ch||||KY16 8PX||1s3|2ip|mo
+Chalet (nom non renseigné)|ch||||||1s2|2hv|mo
+Chalet (nom non renseigné)|ch||||||1sg|2hv|mo
+Chalet (nom non renseigné)|ch||||||1sc|2j8|mo
+Chalet (nom non renseigné)|ch||||||1s1|2jo|mo
+Chalet (nom non renseigné)|ch||||||1y1|1s4|mo
+Chalet (nom non renseigné)|ch||||KY16 9SH||1y8|1st|mo
+Chalet (nom non renseigné)|ch||||KY16 8PX||1rp|2j1|mo
+Chalet (nom non renseigné)|ch||||||1tn|1j6|mo
+Chalet (nom non renseigné)|ch||||||1tm|1jv|mo
+St Andrews Forest Lodges|ch||||||1y2|1sh|mo
+Stravithie Barn|ch||||||1gy|2nh|mo
+Swilken View|ap|||Links Crescent 3|KY16 9HR||1vb|297|mo

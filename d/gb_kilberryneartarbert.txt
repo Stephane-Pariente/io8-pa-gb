@@ -1,0 +1,3 @@
+@gb_kilberryneartarbert|55.7|-5.8|gb|Kilberry, near Tarbert
+Kilberry Inn|h||||||wf|15s|o
+Kilberry Castle Cottage|ch||||PA29 6YD||w8|12a|mo

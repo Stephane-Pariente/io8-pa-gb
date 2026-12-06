@@ -1,0 +1,25 @@
+@gb_enniskillen|54.1|-8.0|gb|Enniskillen
+Arch House B&B|mh||||||18r|1yf|o
+Ashwood House|mh|||Sligo Road 211|BT74 7JY||1qy|2hx|o
+Belmore Court & Motel|mo|||Tempo Road|BT74 6HX||1vd|2vj|o
+Carrybridge Hotel and Marina|h|||Inishmore Road 171|BT94 5NF||1fb|3hb|o
+Customs House Inn|h|||Main Street 25-27|BT93 5FB||1if|zi|o
+Drumcoo House B&B|mh|||Cherryville 32|BT74 4FY||20b|2t7|o
+Killyhevlin Hotel|h|||Dublin Road 209|BT74 6RW||1s0|2xk|o
+Knockninny Country House & Marina|h|||Knockninny Road 104|BT92 9JU||106|3ab|o
+Lackaboy Farm|mh|||Old Tempo Road 51|BT74 4RL||1ya|323|o
+Lough Erne Golf Resort|h|5|||||2ap|2d8|o
+Manor House Hotel|h|||Killadeas Road|BT94 1NY||2jm|2h1|o
+The Enniskillen Hotel|h|||Forthill Street 72|BT74 6AJ||1wg|2uh|o
+The White House|mh|||Drumkeen Road 7|BT92 2FD||1r1|2l4|o
+Westville Hotel|h||||||1vj|2vl|o
+Willowbank House|mh|||Belview Road 66|BT74 4JH||1kt|2ue|o
+enniskellin Airbnb|h||||||133|2wy|o
+millwood|mh||||||1o7|3vk|o
+Butler's Apartments|ap||||||17r|22p|mo
+Chalet (nom non renseigné)|ch||||||1in|480|mo
+Hôtel (nom non renseigné)|h||||||1my|3je|mo
+Hôtel (nom non renseigné)|h||||||1l3|2ql|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tu|2p6|mo
+Motel (nom non renseigné)|mo||||||1ve|2vp|mo
+Rose Cottage|ch||||||18r|230|mo

@@ -1,0 +1,12 @@
+@gb_camberley|51.2|-0.9|gb|Camberley
+Deepcut Lodge|mh||||||ua|1ik|o
+Frimley Hall Hotel|h|||Lime Avenue|GU15 2BG||12p|1cm|o
+Lakeside International Hotel|h||||||sv|1dm|o
+Meadowcroft Guest House|h||||||111|13c|o
+Pennyhill Park|h|5|||||16y|1hi|o
+Premier Inn|h||||||1ay|1mp|o
+Premier Inn Camberley|h|||Park Street 10|GU15 3PL||12l|162|o
+Rsvp|h||||||12u|16y|o
+Travelodge|h|||London Road 507-537|GU15 3JE||112|10c|o
+Travelodge|h||||||11u|16y|o
+Travelodge|h|||Portsmouth Road 114|||yx|1a6|o

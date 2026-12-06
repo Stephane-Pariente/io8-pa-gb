@@ -1,0 +1,26 @@
+@gb_hounslow|51.3|-0.6|gb|Hounslow
+Atrium Hotel Heathrow|h||573||||1a9|1dp|o
+Moxy London Heathrow Airport|h||437|Bath Road 803-834|TW5 9UH||1e3|1fg|o
+Hilton Garden Inn London Heathrow Airport|h|4|364|Eastern Perimeter Road, Hatton Cross|TW6 2SQ||1as|1eb|o
+DoubleTree by Hilton Hotel London Heathrow Airport|h|4|200|Bath Road 745|TW5 9QE||1e2|1gg|o
+Cottage Guest House|mh||||||1fo|1hu|o
+Crowne Plaza London Heathrow T4|h|||Swindon Road|TW6 3FJ||187|17j|o
+Heathrow Palace|h|||Haslemere Avenue 17-19|TW5 9UT||1cq|1jj|o
+Heston Hyde Hotel|h||||||1g1|1o8|o
+Hilton London Heathrow Airport|h|||Terminal 4|TW6 3AF||183|180|o
+Holiday Inn Express London Heathrow T4|h|||Swindon Road 1|TW6 3FJ||187|17g|o
+Homestay|h|||Bulstrode Road 2|TW3 3AT||1b4|1sj|o
+Hounslow Central Hotel|h|||Staines Road 61-63|TW3 3HW||1aj|1s7|o
+Ibis|h|||Staines Road 20-28|TW3 3JS||1ah|1sp|o
+Ibis Styles - London Heathrow East|h||||||1di|1qz|o
+Imperial Guest House|mh|||Bulstrode Road 28|TW3 3AP||1b4|1s1|o
+Park Grand London Heathrow|h|||Great West Road 449|TW5 0BU||1dn|1to|o
+Premier Inn London Heathrow Airport T2 & T3 (Bath Road)|h|||Bath Road 15|TW6 2AB||1e2|1cr|o
+Premier Inn London Heathrow Airport Terminal 4|h|||Sheffield Road|TW6 3AF||18d|18h|o
+Renaissance London Heathrow Hotel|h|||Bath Road|TW6 2AQ||1e4|16u|o
+Skylark Guest House|mh||||||1br|1oh|o
+Travelodge|h||||TW5 9NA||1gc|1mx|o
+Travelodge|h||||TW5 9NB||1g9|1kg|o
+Travelodge|h||||||1b7|1so|o
+ibis budget London Heathrow Central|h|||Bath Road 700|TW5 9TW||1dp|1gy|o
+Charles Hope Apartments|ap|||High Street 98|TW3 1NH||1b9|1v6|mo

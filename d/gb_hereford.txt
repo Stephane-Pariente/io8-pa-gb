@@ -1,0 +1,30 @@
+@gb_hereford|51.8|-2.9|gb|Hereford
+Aylestone Court Hotel|h|||Aylestone Hill 2|HR1 1HS||209|1ia|o
+Bay Horse Inn (accomodation)|mh||||||22b|12d|o
+Brandon Lodge|mh|||Ross Road (Red Hill)|HR2 8BH||1sz|1d6|o
+Castle House|h|||Castle Street|HR1 2NR||1yf|1g6|o
+Charades Guest House|h||||||203|1j2|o
+England's Gate|mh||||HR1 3HU||2rc|1s6|o
+Gwynne House|mh||||||1yd|1ej|o
+Holly Tree Guest House|mh|||Barton Road 21|HR4 0AY||1yi|1dd|o
+Holme Lacy House|h||||||1mp|1x6|o
+Little Oak|mh||||||2a9|1ba|o
+Longworth Hall Hotel|h||||||1yh|20y|o
+Merton Hotel|h||||||1zw|1gp|o
+Pilgrim Hotel|h||||||1ca|1bg|o
+Premier Inn|h|||Holmer Road 41|HR4 9RS||247|1da|o
+Premier Inn|h||||||207|1ey|o
+Sink Green Farm|mh||||||1tc|1s5|o
+Somerville House|h|||Bodenham Road 12|HR1 2TS||1zj|1jm|o
+Somerville House|h||||||1zw|1ja|o
+The Forge|mh||||||2qy|1oj|o
+The Godwins|h||||||22b|1zh|o
+The Green Dragon|h|||Broad Street|HR4 9BG||1z0|1el|o
+The Green Man|mh||||||1lj|270|o
+The Old Vicarage|mh||||||1to|xe|o
+The Olivers Guest House|mh||||||1zt|1bp|o
+The Tan House|mh||||HR1 4NJ||1ls|26o|o
+Travelodge|h|||Pomona Place|HR4 0EF||1z0|1cb|o
+Travelodge|h||||||1pk|1c0|o
+Chalet (nom non renseigné)|ch||||||2rp|1ab|mo
+The Lookout|ch||||||2s1|1a3|mo

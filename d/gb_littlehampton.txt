@@ -1,0 +1,8 @@
+@gb_littlehampton|50.7|-0.7|gb|Littlehampton
+Berry House|mh|||Berry Lane|BN17 5HD||tv|1bt|o
+East Beach Guest House|mh|||South Terrace 71|BN17 5LQ||t2|18k|o
+Leeside|mh|||Rope Walk|BN17 5DE||u8|15e|o
+The Little Lookout|mh||||||sg|186|o
+Travelodge|h||||||xg|1cb|o
+Victoria Hotel|h|||New Road 59|BN17 5AU||u2|18d|o
+YHA Littlehampton|ah||||||u3|170|o

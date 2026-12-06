@@ -1,0 +1,25 @@
+@gb_cardigan|51.9|-4.9|gb|Cardigan
+Black Lion Hotel|h||14|High Street|SA43 1HJ||1er|1ud|o
+Highbury Guest House|mh||10|Pendre|SA43 1JU||1fn|1uy|o
+Llety Teifi|mh||10|Pendre|SA43 1JU||1fm|1uw|o
+Caemorgan Mansion|mh||5|Caemorgan Road|SA43 1QU||1ig|216|o
+The Old Vicarage|mh||5||SA43 3BN||1ai|189|o
+Red Lion Inn|h||4|St Mary Street|SA43 1DH||1er|1v9|o
+Tŷ Castell|mh||3|Green Street 3|SA43 1JA||1eg|1ud|o
+Coed Y Bryn B&B|mh||2|Tenby Road|SA43 3AH||1dj|1vb|o
+Angel Hotel|h|||St. Mary Street 36-37|SA43 1ET||1en|1ux|o
+Brynhyfryd Guest House|mh|||Gwbert Road 2, Park Placee|SA43 1AE||1g9|1w0|o
+Croeso Cottage|mh|||Moylegrove|||1ai|18e|o
+Gwbert Hotel|h||||||1o6|1nf|o
+Y Clinc|ah|||Priory Street|SA43 1BU||1ex|1uu|o
+Aelybryn|ch||5||SA43 1QY||1hj|219|mo
+Y Dorlan|ch||5||SA43 2LD||1e4|1zk|mo
+Maenayron|ch||4|Napier Street|SA43 1ED||1fc|1vc|mo
+East Wing|ch||3|Green Street|SA43 1JA||1ej|1ul|mo
+Chalet (nom non renseigné)|ch||2||||1e4|1zn|mo
+Gardener's Cottage|ch||1||||1ek|1ul|mo
+The Old Granary|ch||1|Ffordd Felin Newydd|SA43 1QT||1iq|1yg|mo
+Chalet (nom non renseigné)|ch|||Church Street 1|SA43 1DJ||1eq|1va|mo
+Coach House|ch|||Green Street|SA43 1HA||1em|1un|mo
+Granary Lofts|ch|||Castle Street|SA43 3AA||1e3|1ua|mo
+Quay Street Studios|ap|||Quay Street 23|SA43 1HU||1ek|1u6|mo

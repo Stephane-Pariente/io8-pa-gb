@@ -1,0 +1,8 @@
+@gb_halldunnerdale|54.2|-3.4|gb|Hall Dunnerdale
+Bird How Holiday Cottage|mh||||||1jc|1cg|o
+Newfield Inn|mh||||||16n|1mf|o
+Wha House Farm|mh||||||1il|1ae|o
+Browside|ap||||LA20 6EF||1dh|1q5|mo
+High Bridge End Cottage|ap||||LA20 6EA||154|1g1|mo
+The Birks|ch||||LA20 6EF||1eh|1nd|mo
+Wallabarrow Camping Barn|ch||||||17j|1je|mo

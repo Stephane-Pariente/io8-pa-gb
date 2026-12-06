@@ -1,0 +1,11 @@
+@gb_bodmin|50.3|-4.9|gb|Bodmin
+Lanhydrock View|h||1|College Green 37|||18g|1eo|o
+Bodmin Jail|h||||||1ck|1bh|o
+Premier Inn|h|||Forth An Hellier|PL31 2RW||1ch|1i4|o
+St Benet’s Abbey|h||||||12u|11q|o
+The White Hart Inn|mh|||Pool Street|PL31 2HA||1bx|1e9|o
+Tredethy House|h||||||1nc|19p|o
+Trehellas House Hotel|h||||PL30 3AD||1i6|10o|o
+Westberry Hotel and Restaurant|h||||||1bw|1ed|o
+Chalet (nom non renseigné)|ch||||PL30 4QG||1qt|1mm|mo
+Deviock Barns|ch||||||1fc|1sc|mo

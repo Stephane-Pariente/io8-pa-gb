@@ -1,0 +1,4 @@
+@gb_ecclefechan|54.9|-3.4|gb|Ecclefechan
+Cressfield Hotel|h||||||17k|12v|o
+Ecclefechan Hotel|h|||High Street|DG11 3DF||18f|11g|o
+Chalet (nom non renseigné)|ch||||||10p|1nh|mo

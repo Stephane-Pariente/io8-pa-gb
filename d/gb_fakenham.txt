@@ -1,0 +1,7 @@
+@gb_fakenham|52.7|0.7|gb|Fakenham
+Barsham Barns|ah||||||1db|13t|o
+Loose box|ah||||||1df|13r|o
+Sculthorpe Mill|h|||Lynn Road|NR21 9QG||122|u1|o
+The Blue Boar Inn|mh|||Station Road 31|NR21 0DX||tx|1m5|o
+The Crown Fakenham|h|||Market Place 6|NR21 9BG||102|156|o
+Wensum Lodge Hotel|h|||Bridge Street|NR21 9AY||zg|154|o

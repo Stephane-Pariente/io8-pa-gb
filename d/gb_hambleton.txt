@@ -1,0 +1,4 @@
+@gb_hambleton|53.6|-1.3|gb|Hambleton
+Kellington Manor|h||||||va|10i|o
+The Owl|h|||Main Road|YO8 9JH||1b8|10o|o
+The Retreat|mh||||||y7|tg|o

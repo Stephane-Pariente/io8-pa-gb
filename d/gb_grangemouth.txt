@@ -1,0 +1,8 @@
+@gb_grangemouth|55.9|-3.9|gb|Grangemouth
+Helix hotel|h||39|Kerse Road 35|FK3 8HY||wn|1d9|o
+Leapark Hotel|h|||Bo'ness Road 130|FK3 9BX||wk|1g5|o
+Oxgang Hotel|h|||Oxgang Road 15-17|FK3 9BY||w5|1h5|o
+Powfowlis Manor|h||||||166|18v|o
+Premier Inn|h||||FK2 8PJ||16u|139|o
+The Grange Manor|h|||Glensburgh Road|FK3 8XJ||w1|16l|o
+Alexandra Apartments Grangemouth|ap||||||xe|1d6|mo

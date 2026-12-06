@@ -1,0 +1,21 @@
+@gb_hughtown|49.8|-6.5|gb|Hugh Town
+Atlantic Hotel|h||||TR21 0PL||w2|1er|o
+Bell Rock Hotel|h|||Church Street|TR21 0JT||vt|1g3|o
+Belmont|mh|||Church Road|TR21 0NA||vh|1h5|o
+Hell Bay Hotel|h||||||164|13m|o
+Lyonesse Guest House|mh||||TR21 0PS||vw|1fr|o
+Mincarlo Guest House|mh|||Strand|TR21 0PT||wb|1gg|o
+Saint Mary's Hall Hotel|h|||Church Street|TR21 0JR||w2|1gc|o
+Schooners Hotel|h||||||vy|1fd|o
+Star Castle|h||||TR21 0JA||w2|1dq|o
+The Lookout|mh||||TR21 0JQ||vn|1g5|o
+The Wheelhouse|mh|||Little Porth|TR21 0JG||vp|1f3|o
+Tregarthen's Hotel|h|||Garrison Hill|TR21 0HY||w6|1ed|o
+Westford House B&B|h|||Church Street|TR21 0JT||vt|1ft|o
+Albany Flats|ap|||Church Street|TR21 0JT||vt|1fv|mo
+Altamira|ap||||||y6|1ht|mo
+Chalet (nom non renseigné)|ch|||The Garrison|TR21 0LS||vn|1e8|mo
+Chalet (nom non renseigné)|ch||||||y2|1hi|mo
+Fairview|ap||||||w0|1ee|mo
+Peninnis Farm Lodges|ch||||||v5|1he|mo
+Spanish Ledge Self Catering|ap|||The Parade|TR21 0LP||vt|1f9|mo

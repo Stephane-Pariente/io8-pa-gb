@@ -1,0 +1,11 @@
+@gb_stmarys|49.8|-6.5|gb|St Marys
+The Inn|mh||2||KW17 2RT||1y6h|rmu|o
+Country Guesthouse|mh|||High Lane|||z7|1jy|o
+Funchsia Cottage|mh||||TR25 0QN||1a8|1kq|o
+Hanjague|mh|||Rocky Hill Lane TR21 0NW|||xg|1ji|o
+Karma St Martin's|h||||||1a8|1ik|o
+Middletown House|mh||||TR25 0QN||1a9|1kj|o
+Appartement touristique (nom non renseigné)|ap||||||16u|196|mo
+Bothy|ap||||||16o|199|mo
+Maison d'hôtes (nom non renseigné)|mh|||High Lane|TR21 0NW||z2|1kq|mo
+Sail Loft|ch||||||16i|192|mo

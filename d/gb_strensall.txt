@@ -1,0 +1,5 @@
+@gb_strensall|53.9|-1.2|gb|Strensall
+Sandburn Hall Hotel|h||||||12r|1u6|o
+Griffon Forest Holiday Lodges|ch|||Scotchman Lane|YO60 7RG||12v|1rc|mo
+Shepards Hut AirBnB|ch||||||1g6|1ia|mo
+Vale of York Caravan Park|ch||||YO32 5TL||15k|1a2|mo

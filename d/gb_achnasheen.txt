@@ -1,0 +1,17 @@
+@gb_achnasheen|57.4|-5.8|gb|Achnasheen
+Loch Maree Hotel|h||18|Talladale|IV22 2HL||24h|2bq|o
+Aultbea Hotel|h||||IV22 2HX||3dy|1nx|o
+Ferroch|mh||||IV22 2EU||10u|27q|o
+Ledgowan Lodge Hotel|h||||IV22 2EJ||1cd|5jk|o
+Loch Maree Hotel (Ghillies Cottage)|h||||||24i|2bn|o
+Mellon Croft|mh||||||3jh|1bn|o
+Pool House|mh|||Poolewe|IV22 2LD||2tt|1is|o
+Rivendell|mh||||||xo|158|o
+The Old Mill Highland Lodge|mh||||||240|2c1|o
+The Torridon Hotel|h||||||zr|23h|o
+The Torridon Inn|h||||||zk|23q|o
+Tigh an Eilean Hotel|h||||||xu|15a|o
+Achnasheen Lodge|ch||||||1dj|5fl|mo
+Boat House|ch||||||104|20z|mo
+Chalet (nom non renseigné)|ch||||||10c|1nh|mo
+Chalet (nom non renseigné)|ch||||||103|1le|mo

@@ -1,0 +1,4 @@
+@gb_blaenavon|51.6|-3.2|gb|Blaenavon
+Oakfield B&B|mh||||||1b2|w5|o
+Pwll-Du Bunkhouse|ah||||||1j6|td|o
+The Lion Hotel & Restaurant|h|||Broad Street 41|NP4 9NH||1cg|w9|o

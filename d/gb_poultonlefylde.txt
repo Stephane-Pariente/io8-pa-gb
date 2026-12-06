@@ -1,0 +1,5 @@
+@gb_poultonlefylde|53.7|-3.1|gb|Poulton-le-Fylde
+Singleton Lodge|h||||FY6 8LT||13y|16f|o
+Chalet (nom non renseigné)|ch||||FY6 0JG||1jq|un|mo
+Dolphin Lodge|ch|||Coniston Avenue 71|FY6 0DR||1ru|wf|mo
+Mains Hall|ap||||FY6 7LE||17k|132|mo

@@ -1,0 +1,12 @@
+@gb_tenterden|50.9|0.5|gb|Tenterden
+Barclay Farmhouse|mh|||Benenden Road|TN27 8BQ||1l5|13n|o
+Cottage Garden Yurt|mh|||High Halden Road|TN26 3HR||1mp|1e4|o
+Little Dane Court B & B|mh|||Ashford Road 1|TN30 6AB||1bc|1gu|o
+Little Silver Country Hotel|h|||Ashford Road|TN30 6SP||1h0|1go|o
+London Beach Golf Club|h|||Ashford Road|TN30 6HX||1h0|1ge|o
+Maytham Cottage Bed and Breakfast|mh|||Frogs Lane|TN17 4NH||13e|12e|o
+Ramsly Barn|mh||||||1l7|1og|o
+Signal Cottage Bed & Breakfast|mh|||Rogersmead 3|TN30 6LF||1b5|1f6|o
+The White Lion|h|||High Street 57|TN30 6BD||1am|1fv|o
+Tudor Cottage B & B|mh|||High Street 25|TN27 8AL||1nr|13e|o
+Hôtel (nom non renseigné)|h||||||1h4|1gp|mo

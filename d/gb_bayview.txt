@@ -1,0 +1,158 @@
+@gb_bayview|51.2|0.8|gb|Bay View
+1|ch||||||1ib|ye|mo
+1|ch||||||1ht|yo|mo
+10|ch||||||1hz|yh|mo
+100|ch||||||1ib|yd|mo
+101|ch||||||1i8|yd|mo
+102|ch||||||1i8|ye|mo
+103|ch||||||1i9|yf|mo
+104|ch||||||1i9|yf|mo
+105|ch||||||1ia|yg|mo
+106|ch||||||1ib|yh|mo
+107|ch||||||1ib|yi|mo
+108|ch||||||1ic|yi|mo
+109|ch||||||1ic|yj|mo
+11|ch||||||1i0|yg|mo
+110|ch||||||1id|yk|mo
+111|ch||||||1id|yk|mo
+112|ch||||||1ic|ym|mo
+113|ch||||||1ic|yl|mo
+114|ch||||||1ib|yk|mo
+115|ch||||||1ib|yk|mo
+116|ch||||||1ia|yj|mo
+118|ch||||||1i9|yk|mo
+119|ch||||||1i9|yl|mo
+12|ch||||||1hx|yr|mo
+120|ch||||||1ia|ym|mo
+121|ch||||||1ib|ym|mo
+122|ch||||||1ib|yn|mo
+123|ch||||||1ic|yn|mo
+124|ch||||||1id|yn|mo
+125|ch||||||1ie|ym|mo
+126|ch||||||1ie|ym|mo
+13|ch||||||1i1|ye|mo
+14|ch||||||1hz|yt|mo
+15|ch||||||1hz|yu|mo
+16|ch||||||1hv|yp|mo
+17|ch||||||1i4|yb|mo
+17|ch||||||1i3|z1|mo
+18|ch||||||1i2|z3|mo
+19|ch||||||1i2|z2|mo
+2|ch||||||1ic|yf|mo
+2|ch||||||1hu|yn|mo
+20|ch||||||1i2|z5|mo
+21|ch||||||1i3|z4|mo
+22|ch||||||1hw|ym|mo
+23|ch||||||1hx|ym|mo
+23a|ch||||||1hy|yp|mo
+24|ch||||||1hz|yr|mo
+25|ch||||||1hy|yk|mo
+26|ch||||||1i0|yt|mo
+27|ch||||||1i0|yj|mo
+28|ch||||||1i0|yi|mo
+29|ch||||||1i2|yv|mo
+3|ch||||||1ic|yg|mo
+3|ch||||||1hv|ym|mo
+30|ch||||||1i2|yw|mo
+31|ch||||||1i2|yf|mo
+32|ch||||||1i2|ys|mo
+33|ch||||||1i2|yt|mo
+34|ch||||||1i3|yu|mo
+35|ch||||||1i3|yv|mo
+36|ch||||||1hv|yq|mo
+36|ch||||||1i5|yb|mo
+37|ch||||||1i4|yw|mo
+38|ch||||||1i5|yx|mo
+39|ch||||||1i5|z0|mo
+4|ch||||||1id|yh|mo
+4|ch||||||1hw|yl|mo
+40|ch||||||1i6|yy|mo
+41|ch||||||1hx|yn|mo
+42|ch||||||1i6|yv|mo
+43|ch||||||1hz|ym|mo
+44|ch||||||1i5|yu|mo
+45|ch||||||1i0|yk|mo
+46|ch||||||1i4|ys|mo
+47|ch||||||1i3|yr|mo
+47a|ch||||||1i3|yr|mo
+48|ch||||||1i2|ys|mo
+49|ch||||||1i2|yq|mo
+5|ch||||||1hz|yx|mo
+50|ch||||||1i3|yg|mo
+51|ch||||||1i3|yp|mo
+52|ch||||||1i3|yo|mo
+53|ch||||||1i4|yn|mo
+54|ch||||||1i6|yd|mo
+55|ch||||||1i5|ym|mo
+56|ch||||||1i6|yl|mo
+57|ch||||||1i6|yk|mo
+58|ch||||||1i7|yk|mo
+59|ch||||||1i7|yj|mo
+6|ch||||||1hy|yw|mo
+60|ch||||||1i8|yi|mo
+61|ch||||||1i8|yi|mo
+62|ch||||||1i9|yh|mo
+63|ch||||||1i8|yg|mo
+64|ch||||||1i7|yg|mo
+65|ch||||||1i7|yh|mo
+66|ch||||||1i6|yi|mo
+67|ch||||||1i6|yi|mo
+68|ch||||||1i5|yj|mo
+69|ch||||||1i4|yk|mo
+7|ch||||||1hx|yv|mo
+70|ch||||||1i4|yk|mo
+71|ch||||||1i3|yl|mo
+72|ch||||||1i3|ym|mo
+73|ch||||||1i2|yn|mo
+74|ch||||||1i1|yn|mo
+75|ch||||||1i1|yo|mo
+76|ch||||||1i0|yp|mo
+77|ch||||||1i0|yp|mo
+78|ch||||||1hz|yo|mo
+79|ch||||||1i0|yn|mo
+7a|ch||||||1hx|yu|mo
+8|ch||||||1hy|yi|mo
+80|ch||||||1i0|ym|mo
+81|ch||||||1i1|yl|mo
+82|ch||||||1i2|yl|mo
+83|ch||||||1i2|yk|mo
+84|ch||||||1i3|yj|mo
+85|ch||||||1i3|yj|mo
+86|ch||||||1i4|yi|mo
+87|ch||||||1i5|yh|mo
+88|ch||||||1i5|yg|mo
+89|ch||||||1i6|yg|mo
+9|ch||||||1hy|yi|mo
+90|ch||||||1i6|yf|mo
+91|ch||||||1i7|ye|mo
+92|ch||||||1i7|yc|mo
+93|ch||||||1i6|y9|mo
+94|ch||||||1i7|ya|mo
+97|ch||||||1i8|yb|mo
+98|ch||||||1i9|yc|mo
+99|ch||||||1ia|yd|mo
+A|ch||||||1hr|yq|mo
+B|ch||||||1hs|yq|mo
+C|ch||||||1ht|yp|mo
+Chalet (nom non renseigné)|ch|||148|||1ib|vo|mo
+Chalet (nom non renseigné)|ch|||232|||1jr|th|mo
+Chalet (nom non renseigné)|ch||||||1k5|um|mo
+Chalet (nom non renseigné)|ch|||49|||1hz|y2|mo
+Chalet (nom non renseigné)|ch|||Coronation Drive|||1je|rz|mo
+Chalet (nom non renseigné)|ch||||||1ir|wr|mo
+Chalet (nom non renseigné)|ch||||||1iz|wa|mo
+Chalet (nom non renseigné)|ch|||84|||1hh|yk|mo
+Chalet (nom non renseigné)|ch|||22|||1jp|ue|mo
+Chalet (nom non renseigné)|ch||||||1in|w1|mo
+Chalet (nom non renseigné)|ch||||||1j4|x3|mo
+Chalet (nom non renseigné)|ch||||||1jd|tj|mo
+Chalet (nom non renseigné)|ch||||||1jq|vf|mo
+Chalet (nom non renseigné)|ch|||219|||1je|ur|mo
+Chalet (nom non renseigné)|ch||||||1kb|tk|mo
+Chalet (nom non renseigné)|ch||||||1k5|sr|mo
+D|ch||||||1hs|ys|mo
+E|ch||||||1ht|yr|mo
+F|ch||||||1hu|yq|mo
+G|ch||||||1ht|yt|mo
+H|ch||||||1hu|yt|mo
+J|ch||||||1hv|ys|mo

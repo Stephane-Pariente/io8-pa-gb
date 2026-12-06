@@ -1,0 +1,9 @@
+@gb_rochdale|53.4|-2.3|gb|Rochdale
+Broadfield Park Hotel|h|4|29|Sparrow Hill|OL16 1AF||1nk|12j|o
+Brownhill Hotel|h|||Heights Lane 19|OL12 0PX||1pg|12i|o
+Hampton|h|||New Baillie Street|OL16 1EU||1or|14i|o
+Norton Grange Hotel|h|4||Manchester Road|OL11 2XZ||1e4|yn|o
+Our House|mh|||Perry Close 11|||1l6|10e|o
+Premier Inn|h|||Newhey Road|||1kf|1i9|o
+Travelodge Rochdale|h|||Sandbrook Way|OL11 1RY||1ju|11m|o
+Hôtel (nom non renseigné)|h||||||1j3|x9|mo

@@ -1,0 +1,18 @@
+@gb_gateshead|54.8|-1.8|gb|Gateshead
+Hilton Newcastle Gateshead|h|4|254|Bottle Bank|NE8 2AR||1a5|1hv|o
+Delta Hotels Newcastle Gateshead|h||150|Marconi Way|NE11 9XF||17u|y3|o
+Ravensedene Lodge Hotel|h||37|Consett Road 55|NE11 0AN||11u|17s|o
+Bewick Hotel|h||||||174|1iv|o
+Embassy Newcastle|h|||Lobley Hill Road 0|NE11 9NA||132|1bh|o
+Eslington Villa|h|||Station Road 8|NE9 6DR||11q|1h5|o
+Hotel Express|h|||Cuthbert Street|NE8 1AF||17c|1fk|o
+Hottub Hideaway|mh||||||ve|1i4|o
+Park Farm|mh|||Banesley Lane|NE11 0HS||x2|1a5|o
+Premier Inn|h|||Kingsway North|NE11 0NU||13r|1d6|o
+Ramada Encore by Wyndham Newcastle-Gateshead|h|||Hawks Road|NE8 3AD||1ao|1kl|o
+Ravensworth Arms Hotel|h|||Greenford Lane|NE11 0ER||vj|1gs|o
+Rivers Hotel|h|3||Green Lane|NE10 0SB||19h|1s8|o
+Rowers Hotel|h|||St Omers Road|NE11 9EJ||17v|15o|o
+Sutherlands Bistro Lounge hotel|h|||Stone Street|||139|1qk|o
+The Stables Lodge|mh|||Lamesley Road|NE11 0ET||vd|1i7|o
+Travelodge|h|||Whitemare Pool|NE10 8YB||14y|271|o

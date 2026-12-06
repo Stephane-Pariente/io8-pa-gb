@@ -1,0 +1,5 @@
+@gb_laurencekirk|56.6|-2.7|gb|Laurencekirk
+Marykirik Hotel|h|||Kirktonhill Road|AB30 1UT||1ef|1fc|o
+Royal Hotel|h|||Conveth Place 1|AB30 1AD||1t7|1tm|o
+The Turret, Drumtochty Castle Stables|mh||||||2e1|1k3|o
+Western Inn|mh||||||1rb|1r0|o

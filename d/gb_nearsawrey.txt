@@ -1,0 +1,7 @@
+@gb_nearsawrey|54.2|-3.1|gb|Near Sawrey
+Belle Green|mh||||LA22 0LF||16j|102|o
+Buckle Yeat Guest House|mh||||LA22 0LF||169|zz|o
+Ees Wyke Country House|mh||||LA22 0JZ||16j|yu|o
+Sawrey House Hotel|h||||LA22 0LF||168|zp|o
+Beechmount|ch||||LA22 0JZ||16j|z9|mo
+Lowfold Cottages|ch||||LA22 0JY||16p|yt|mo

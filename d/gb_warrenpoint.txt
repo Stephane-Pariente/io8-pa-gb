@@ -1,0 +1,4 @@
+@gb_warrenpoint|53.9|-6.4|gb|Warrenpoint
+Bay Guest Lodge|mh|||Seaview|||1jc|166|o
+Whistledown Hotel|h|||Seaview 6|BT34 3NH||1j7|15u|o
+Narrow Water Castle|ap||||||1nm|wj|mo

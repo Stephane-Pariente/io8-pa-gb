@@ -1,0 +1,18 @@
+@gb_maidenhead|51.4|-1.0|gb|Maidenhead
+The Inn On The Green|h||9||SL6 9NZ||18e|1yj|o
+B & B|h||||||yf|2bb|o
+Bel and the Dragon|h||||SL6 9SQ||18h|298|o
+Cliveden House|h|5||Cliveden Road|SL6 0JF||181|2ej|o
+Fredrick's|h|||Shoppenhangers Road|SL6 2PZ||v6|23q|o
+Holiday Inn|h|||Manor Lane|SL6 2RA||u6|22d|o
+Hurley House Hotel|h|||Henley Road|SL6 5LH||11g|1m0|o
+Monkey Island Hotel|h|||Monkey Island Lane|SL6 2EE||sp|2fz|o
+Norfolk House Hotel|h|||Bath Road|SL6 0AP||y7|2c6|o
+Premier Inn|h|||Kidwells Park Drive|SL6 8AQ||yf|25g|o
+Taplow House Hotel|h||||SL6 0DA||zt|2dv|o
+Thames Hotel|h||||SL6 8NR||z8|2al|o
+Thames Riviera Hotel|h||||SL6 8DW||yd|2ai|o
+The Chequers Inn|h||||||1cg|2eq|o
+The Olde Bell|h|||High Street|SL6 5LX||14m|1gu|o
+Thieves Garden|mh|||Boyn Hill Road 6|SL6 4JB||xj|20x|o
+Travelodge|h|||King Street 99|SL6 1DP||x7|25f|o

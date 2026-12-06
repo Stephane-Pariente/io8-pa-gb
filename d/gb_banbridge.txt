@@ -1,0 +1,3 @@
+@gb_banbridge|54.2|-6.4|gb|Banbridge
+The Bannville Hotel|h||20||||1d8|t4|o
+The Downshire Arms Hotel|h|||Newry Street 95|BT32 3EF||14q|zi|o

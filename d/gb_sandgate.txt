@@ -1,0 +1,4 @@
+@gb_sandgate|50.9|1.0|gb|Sandgate
+The Royal Norfolk Hotel|h|||Sandgate High Street 7|CT20 3BD||1cb|15b|o
+The Sandgate Hotel|h|||Wellington Terrace 8 - 9|||1bx|11g|o
+Maison d'hôtes (nom non renseigné)|mh|||Granville Parade|CT20 3AL||1c6|14e|mo

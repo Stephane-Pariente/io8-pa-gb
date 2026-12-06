@@ -1,0 +1,10 @@
+@gb_thirsk|54.1|-1.5|gb|Thirsk
+Four Ways Guest House|mh|||Station Road|YO7 1PY||10d|16r|o
+Kirkgate House|h|||Kirkgate 35|YO7 1PL||115|16z|o
+White Horse Lodge Hotel|h|||Sutton Road|YO7 2ER||10r|1k0|o
+Chalet (nom non renseigné)|ch||||||xe|1rc|mo
+Hollin Barn Farm Cottages|ch|||Sutton Road|YO7 2ER||10r|1jx|mo
+Honeysuckle Cottage|ch|||Sutton Road 1|YO7 2ER||10q|1jw|mo
+Mowbray Cottages and Glamping|ch||||YO7 2NL||145|17k|mo
+Rose Cottage|ch|||Sutton Road 3|YO7 2ER||10r|1jx|mo
+Sutton Hall Resort|ch||||||123|1ui|mo

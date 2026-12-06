@@ -1,0 +1,7 @@
+@gb_sevenoaks|51.0|0.0|gb|Sevenoaks
+Donington Manor Hotel|h|3|||||2bz|18k|o
+Hever Castle Luxury Bed & Breakfast|h||||||1g3|vg|o
+Hever Hotel|h|||Hever Road|TN8 7NP||1it|vb|o
+Premier Inn - Sevenoaks|h||||||255|1ev|o
+The Royal Oak Hotel|h|||High Street|TN13 1HY||21y|1hq|o
+Hôtel (nom non renseigné)|h||||||2bz|18q|mo

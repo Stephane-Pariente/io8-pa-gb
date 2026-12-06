@@ -1,0 +1,7 @@
+@gb_bathgate|55.7|-3.8|gb|Bathgate
+Cairn Hotel Bathgate|h||||||1g0|1cw|o
+Hilcroft Hotel|h||||EH47 0JU||1ai|zm|o
+Kaim Park Hotel|h|||Edinburgh Road|EH48 1EP||1i6|1dh|o
+Osprey Guest House|mh||||||1bk|1d3|o
+Premier Inn Livingston (Bathgate)|h||||EH48 1LL||1ie|1iu|o
+Simpson Hotel|h|||Whitburn Road 69|||1j8|170|o

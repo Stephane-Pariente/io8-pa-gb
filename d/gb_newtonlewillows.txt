@@ -1,0 +1,5 @@
+@gb_newtonlewillows|53.3|-2.8|gb|Newton-le-Willows
+Good Night Inns|h||||||1ew|192|o
+Holiday Inn Haydock M6 J23|h|||Lodge Lane|WA12 0JG||1dd|19x|o
+Kirkfield Hotel|h|||Church Street 2 - 4|WA12 9SU||17c|1fc|o
+The Pied Bull Hotel|h|||High Street 54|WA12 9SH||17q|1eh|o

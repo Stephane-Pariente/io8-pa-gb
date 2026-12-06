@@ -1,0 +1,12 @@
+@gb_aberaeron|52.1|-4.4|gb|Aberaeron
+Arosfa Guesthouse|mh||||||13u|12l|o
+Coedmor|mh||||||13p|12e|o
+Gwesty Feathers Hotel|h|||Alban Square|||13a|13w|o
+Harbourmaster Hotel|h|||Quay Parade 1|SA46 0BT||||o
+Hazeldene|mh|4||South Road 4|SA46 0DP||130|13j|o
+Townhouse by Hive|h||||||13o|12d|o
+Victoria Hotel|h|||Victory Street 19|SA46 0DA||13r|131|o
+Y Seler|h||||||13n|12v|o
+Appartement touristique (nom non renseigné)|ap|||Vicarage Hill|SA46 0DY||11z|138|mo
+Maison d'hôtes (nom non renseigné)|mh|5|||||13t|122|mo
+Maison d'hôtes (nom non renseigné)|mh||||||130|13j|mo

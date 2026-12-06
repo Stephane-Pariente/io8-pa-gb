@@ -1,0 +1,9 @@
+@gb_devizes|51.2|-2.2|gb|Devizes
+The Bear Hotel|h|||The Market Place|SN10 1HS||169|1km|o
+The Castle Hotel|h|||New Park Street|SN10 1DS||16k|1lh|o
+The Peppermill Hotel|h|||St. John's Street|SN10 1BL||167|1kr|o
+The Vine Cottage|mh|||Bunnies Lane 26|SN10 2QB||19o|19y|o
+Travelodge|h|||London Road|SN10 2HL||18i|1pm|o
+Chalet (nom non renseigné)|ch||||||18y|1tl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ym|1fr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yr|1iv|mo

@@ -1,0 +1,23 @@
+@gb_kettering|52.2|-1.0|gb|Kettering
+The Ritz Complex|h||36|Station Road 7-9|NN14 2RL||1v9|1dx|o
+Barton Hall|h|||Barton Road|NN15 6RS||1fw|2c1|o
+Dairy Farm Guest House|mh|||St Andrew's Lane|NN14 4AQ||1fs|2ql|o
+Hawthorn Guest House|h|||Hawthorn Road 2|NN15 7HS||1hf|25b|o
+Holiday Inn Express|h|||Weekley Wood Avenue|NN14 1QG||1q0|23t|o
+Homefield Grange Retreat|mh|||Manor Road|NN14 1RH||1tq|1v9|o
+Kettering Park Hotel|h|||Kettering Parkway|NN15 6XT||1c1|284|o
+Manor Farm Guesthouse|mh|||Station Road|NN14 1RL||1u5|1tp|o
+Naseby Hotel|h|||Sheep Street|NN16 0AN||1im|23h|o
+Parkholm Bed And Breakfast|mh|||Sudborough Road 9|NN14 3HP||1z4|30z|o
+Peartree Farm|mh|||Main Street 31|NN14 3EL||1q6|3p7|o
+Premier Inn|h|||Rothwell Road|NN16 8FX||1ll|1x7|o
+Rothwell Hotel & Restaurant|h|||Bridge Street 12a|NN14 6JW||1q0|1j2|o
+Royal Hotel|h|||Market Place|NN16 0AJ||1ix|23i|o
+Rushton Hall Hotel & Spa|h|||Desborough Road|NN14 1RR||1ts|1rl|o
+Styles Lodge|mh|||Rushton Road|NN14 6HN||1rn|1ns|o
+The Blue Bell Hotel|h|||Bell Hill|NN14 6BP||1px|1k2|o
+The Bridge Hotel|h|||Bridge Street|NN14 4JP||1ir|3jj|o
+The Court House Inn|h|||Huntingdon Road|NN14 4NF||1il|3l7|o
+Travel Plaza|h|||Harborough Road|NN14 2UG||1zo|19m|o
+Travelodge|h|||A14 Eastbound|NN14 4UR||1ha|3nl|o
+Travelodge|h|||A14 Westbound|NN14 1RW||1e6|22r|o

@@ -1,0 +1,4 @@
+@gb_eye|52.2|1.0|gb|Eye
+Brome Grange Hotel|h|||Norwich Road|IP23 8AP||14c|10g|o
+Oaksmere|h|||Rectory Road|IP23 8AJ||145|12d|o
+Pecks Farmhouse|ch||||||13p|1a5|mo

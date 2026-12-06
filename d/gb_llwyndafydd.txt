@@ -1,0 +1,4 @@
+@gb_llwyndafydd|52.0|-4.5|gb|Llwyndafydd
+Caerllan|ch||3||SA44 6LH||1h4|sp|mo
+Pendre Farmhouse|ch||3||SA44 6BX||1ca|wt|mo
+Ysbytty|ch||3||SA44 6LF||1ck|uo|mo

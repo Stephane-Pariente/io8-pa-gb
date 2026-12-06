@@ -1,0 +1,13 @@
+@gb_diss|52.1|0.8|gb|Diss
+Cobwebs Bed and Breakfast|mh|||Riverside 6|IP22 4BE||23l|2b6|o
+Half Moon|h|||The Street|IP21 4QD||2b1|3bn|o
+Kingfisher Nook holiday cottage|h||||||1yn|36u|o
+Kingfisher Nook holiday cottage|h||||||1xs|37o|o
+Pansthorne B&B|mh|||Redgrave Road|IP22 2HL||295|1jy|o
+Scole Inn Hotel|h|||The Street|IP21 4DR||21w|2qr|o
+The Bell Inn|h|||The Street|IP22 1BN||1v5|1kf|o
+The Suffolk Barn Bed and Breakfast|mh|||Bury Road|IP22 1ND||1tp|18y|o
+White House Bed & Breakfast|mh|||Low Road|IP22 2AG||27s|1td|o
+Oak Farm Lodges|ch||||||22r|28j|mo
+Oakhall Lodge|ch|||The Street|IP21 4JB||23g|3a9|mo
+Stable End Holiday Cottage|ch|||Crownland Road|||1hf|16z|mo

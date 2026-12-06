@@ -1,0 +1,5 @@
+@gb_leatherhead|51.1|-0.6|gb|Leatherhead
+Horsley Park|h||||||19q|1bs|o
+Thatcher's Hotel|h|||Guildford Road|KT24 6TB||18y|1b5|o
+Travelodge|h|||High Street 9-11|KT22 8AA||1ia|238|o
+East Lodge|ap||||||1iz|25u|mo

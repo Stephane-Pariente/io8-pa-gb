@@ -1,0 +1,5 @@
+@gb_ferryside|51.6|-4.5|gb|Ferryside
+Pantyratho International Hostel|ah||||||1id|10i|o
+Three Rivers Hotel|h|||Llys Holcwm|SA17 5TU||18e|zo|o
+White Lion Hotel|h||||||1al|10c|o
+The Courtyard|ch||||||165|13o|mo

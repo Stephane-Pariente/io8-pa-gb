@@ -1,0 +1,15 @@
+@gb_wigan|53.3|-2.9|gb|Wigan
+Brittania Hotel|h|||Almond Brook Road|WN6 0SR||28f|1o3|o
+Five Acres|mh|||Kenyon Lane|||198|2lo|o
+Holland Hall|h||||||1wj|1e4|o
+Kilhey Court|h|||Chorley Road|WN1 2XN||299|21o|o
+Mount Hotel|h|||Orrell Road|WN5 8HQ||1um|1k3|o
+Premier Inn|h|||Warrington Road|WN3 6XB||1o4|1wh|o
+Premier Inn|h|||Harrogate Street|WN1 1BL||1vn|23r|o
+Premier Inn|h|||Almond Brook Road|WN6 0SS||285|1om|o
+The Brocket Arms|h|||Mesnes Road 38|WN1 2DD||1ze|21p|o
+Wigan Oak Hotel|h|||Orchard Street|WN1 3SS||1x0|241|o
+Wrightington Hotel|h|||Moss Lane|WN6 9PB||29r|1it|o
+Chalet (nom non renseigné)|ch||||||21k|16c|mo
+Chalet (nom non renseigné)|ch|||Lees Lane|||26d|11t|mo
+Sky Lark Lodge|ch||||||21l|17y|mo

@@ -1,0 +1,11 @@
+@gb_montrose|56.6|-2.6|gb|Montrose
+George Hotel|h|||George Street 22|DD10 8EW||uc|10t|o
+Grey Harlings|h||||||w8|14o|o
+Links Hotel|h||||||va|11t|o
+Park Hotel|h|||John Street 61|DD10 8QY||vg|11w|o
+Salutation Hotel|h|||King Street|DD10 0RG||1w2|2h7|o
+St Cyrus Village Inn|h|||Main Road|DD10 0BE||1ch|1es|o
+Star Hotel|h|||New Wynd 7|DD10 8RB||v7|10v|o
+The Crown Hotel|h|||King Street 10|DD10 0RG||1w4|2ha|o
+Puffin Cottage|ch|||Beach Road 6|DD10 0EP||1ie|23f|mo
+Seashore House|ch|||Beach Road|DD10 0EP||1ia|232|mo

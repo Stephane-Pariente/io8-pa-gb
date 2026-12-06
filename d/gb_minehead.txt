@@ -1,0 +1,79 @@
+@gb_minehead|51.0|-4.0|gb|Minehead
+Bossington Hall|mh||9||||1ob|3ar|o
+Exmoor House|mh||6|West Street 12|TA24 6SN||1el|49q|o
+Higher Riscombe Farm B&B|mh||3|B3223|TA24 7JY||12z|2hc|o
+Bournestream|mh||1|Station Road|TA24 6HB||191|4og|o
+Alcombe House Hotel|h|||Bircham Road|TA24 6BG||1ig|44t|o
+Ash Farm|mh|||Yearnor Mill Lane|TA24 8JN||1oi|2mn|o
+Beach Hotel|h|||The Avenue 60|TA24 5AP||1lj|435|o
+Bethany Guest House|h|||Townsend Road 10|||1ke|414|o
+Bluesky by Butlins|h||||||1lo|46p|o
+Buttercross|mh|||St Georges Street 36|TA24 6RS||1fc|494|o
+Candlelight B and B|mh|||Tregonwell Road 3|TA24 5DT||1l5|42t|o
+Cedar House|mh||||TA24 6HH||19z|4sw|o
+Channel House|h|||Church Path|TA24 5QG||1mm|41s|o
+Court Place Farm|mh|||Porlock Weir Road|TA24 8NR||1m8|32x|o
+Cross Lane House|mh||||||1mg|3bu|o
+Crown Hotel|h||||||116|2s2|o
+Dunkery Beacon Country House|h||||TA24 8RH||1e3|3od|o
+Edgcott Bed & Breakfast|mh|||Edgcott Cottages 2|TA24 7QG||11q|2q2|o
+Edgcott House|mh|||Edgcott Road|TA24 7QG||11u|2pt|o
+Exford Youth Hostel|ah||||TA24 7PU||10u|2rr|o
+Exmoor House|mh|||Minehead Road|TA24 8EY||1m5|36t|o
+Exmoor House|h||||TA24 7DU||12e|3k3|o
+Exmoor Lodge|mh|||Chapel Street|TA24 7PY||110|2rw|o
+Foxes Hotel and Academy|h|||The Esplanade|TA24 5QP||1lm|42u|o
+Gascony Hotel|ah|||The Avenue 50|TA24 5BB||1lg|42p|o
+Glendower|mh|||Tregonwell Road 30-32|TA24 5DU||1kq|42w|o
+HF Holidays Holnicote House|h|||Minehead Road|TA24 8TJ||1l6|3dn|o
+Higher Orchard|mh|||St Georges Street 30|TA24 6RS||1f9|49e|o
+Kenella House|mh|||Tregonwell Road 7|TA24 5DT||1l3|42u|o
+Kildare Lodge|h|||Townsend Road|TA24 5RQ||1k4|41b|o
+Kings Farm|mh||||||tp|2qp|o
+Kingsway Guest House|mh|||Ponsford Road 36|TA24 5DY||1jw|42z|o
+Lorna Doone|mh|||Tregonwell Road 26|TA24 5DU||1ks|42u|o
+Lorna Doone Farm Cafe & B&B|mh||||||1n0|26k|o
+Lorna Doone Hotel & Restaurant|h|||High Street|TA24 8PS||1m5|34h|o
+Marston Lodge|h|||St Michaels Road|TA24 5JP||1mn|40w|o
+Mill Lane House|mh|||Mill Lane|TA24 7NS||13s|2pk|o
+Millstream Cottage B&B|mh|||Mill Lane 2|TA24 6SW||1ed|49m|o
+Montrose|mh|||Tregonwell Road 14|TA24 5DU||1kz|42r|o
+Myrtle Cottage|mh|||High Street|TA24 8PU||1m3|33q|o
+New Place|mh|||Bossington Lane|TA24 8ET||1mt|35u|o
+Oaks Hotel|h|||Dunster Steep|TA24 8ES||1m7|355|o
+Overstream|mh|||Parsons Street|TA24 8QJ||1lw|347|o
+Pinkery Farm (Expedition Centre)|ah||||||174|1bv|o
+Porlock Wier Hotel|h|||Porlock Weir|TA24 8PB||1ou|2vb|o
+Premier Inn|h|||Luttrell Way|TA24 6DF||1jm|45i|o
+Reines House|mh|||Parsons Street|TA24 8QJ||1lt|347|o
+Rose Bank|mh|||High Street|TA24 8PY||1m2|33o|o
+Sea View|mh||||||1m4|33f|o
+Selworthy Farm|mh||||||1m5|3gi|o
+Simonsbath House Hotel|h||||TA24 7SH||12n|1vo|o
+Sparkhayes House|mh|||Sparkhayes Lane|TA24 8NE||1m7|34d|o
+Spears Cross Hotel|mh||||||1en|49w|o
+Stags Head Inn|mh||||||1em|49r|o
+Steps Farmhouse Bed and Breakfast|mh||||||18d|4qj|o
+Stockleigh Lodge|mh||||TA24 7PZ||10x|2pj|o
+Sundial House|mh|||Cutcombe Hill|TA24 7DP||12g|3k2|o
+Sunfield|mh|||Summerland Avenue 83|TA24 5BW||1l7|42l|o
+The Cottage|mh|||High Street|TA24 8PU||1m0|342|o
+The Dunster Castle Hotel|h|||High Street 5|TA24 6SF||1f0|4ae|o
+The Gables|mh|||Doverhay|TA24 8LG||1lz|34v|o
+The Langbury|mh|||Carhampton Road|TA24 6LB||1ea|4m3|o
+The Northfield Hotel|h||||||1m7|41s|o
+The Olde House|mh||||||1f5|4ac|o
+The Parks Guest House|mh|||The Parks 26|TA24 8BT||1l7|3zt|o
+Tranmere|mh|||Tregonwell Road 24|TA24 5DU||1kt|42u|o
+Tregonwell|mh|||Tregonwell Road 1|TA24 5DT||1l7|42t|o
+Tudor Cottage|mh|||Bossington Lane 16|TA24 8HQ||1oy|394|o
+Upcott Farm House|mh|||Upcott Lane|TA24 7HW||v9|3fn|o
+Waverley|mh|||Tregonwell Road 10|TA24 5DT||1l2|42q|o
+YHA Minehead|ah|||Manor Road|TA24 6EW||1g6|42y|o
+Yarn Market Hotel|h|||High Street 25-31|TA24 6SF||1fb|4ab|o
+Grange|ch||6||TA24 7LD||wl|1ny|mo
+Maison d'hôtes (nom non renseigné)|mh||2||||190|4oe|mo
+Linhay|ch||1||||wl|1nv|mo
+Anchor Drop|ap||||||1er|4r1|mo
+Chalet (nom non renseigné)|ch||||||110|2s0|mo
+Saint George's cottage|ch|||Church Road 20|TA24 6SH||1eu|49u|mo

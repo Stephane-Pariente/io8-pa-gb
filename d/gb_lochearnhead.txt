@@ -1,0 +1,8 @@
+@gb_lochearnhead|56.2|-4.5|gb|Lochearnhead
+Clachan Cottage Hotel|h||||||1fm|1qs|o
+Lochearnhead Hotel|h||||||1fm|1qa|o
+Lochernhead House|mh||||||1fi|1my|o
+Mansewood Country Guest House|mh||||||1d9|1nf|o
+The Golden Larches|mh||||FK19 8NX||18i|1gn|o
+Tigh Na Crich|mh||||FK19 8PR||1fg|1n1|o
+Lochside Chalets|ch||||||1fm|1q2|mo

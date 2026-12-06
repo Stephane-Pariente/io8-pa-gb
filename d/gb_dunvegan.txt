@@ -1,0 +1,20 @@
+@gb_dunvegan|57.2|-6.8|gb|Dunvegan
+Ardmorn Holiday Accommodation|mh||||IV55 8ZD||1nr|234|o
+Argyll House B & B|mh||||||1nj|21b|o
+Atholl House Skye|h||||||1so|1qp|o
+Babas Rooms|mh||||||1rn|1s8|o
+Dunvegan Hotel|h||||IV55 8WA||1tp|1om|o
+Hame of Skye|h||||IV55 8GZ||1n4|1zz|o
+Millburn|mh||||||1rw|1rr|o
+The House Over-By|h|5|||IV55 8ZT||1vp|17s|o
+The Tables Guest House|mh|2|||IV55 8WA||1tp|1ov|o
+Beacarrie House|ch||||IV55 8ZB||1hc|1sn|mo
+Chalet (nom non renseigné)|ch||||||1ux|1ka|mo
+Chalet (nom non renseigné)|ch||||||1km|1z9|mo
+Chalet (nom non renseigné)|ch||||||1r7|1sl|mo
+Chalet (nom non renseigné)|ch||||||1j6|1sv|mo
+Dunvegan Camping Pods|ch||||IV55 8WA||1sj|1qk|mo
+Herebost Holiday Homes|ch||||||1n0|22f|mo
+Minimorn|ch||||||1ns|235|mo
+Pigeons Pods|ch||||||1ls|1yy|mo
+Spimming Wheel Pod|ch||||||1tv|1rf|mo

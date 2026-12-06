@@ -1,0 +1,9 @@
+@gb_harlech|52.7|-4.3|gb|Harlech
+The Noddfa Country House|mh||8||||17v|1ge|o
+Byrdir House|mh|||Stryd Fawr|LL46 2YA||17s|1hf|o
+Cae Besi|mh||||||16p|1g1|o
+Cae Nest Hall|h||||||yo|1jw|o
+Castle Cottage Inn|mh|5||Ffordd Pen Llech|LL46 2YL||18c|1hh|o
+Morlyn Guest House|mh|||Llandanwg|LL46 2SB||127|1d2|o
+Ty Mawr Hotel|h||||||xs|1js|o
+Maison d'hôtes (nom non renseigné)|mh||||||10p|1s9|mo

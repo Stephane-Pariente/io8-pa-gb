@@ -1,0 +1,18 @@
+@gb_hartlepool|54.5|-1.5|gb|Hartlepool
+Altonlea Lodge Guest House|mh||11|The Green 19|TS25 1AT||192|2em|o
+Arrondale Hotel|h|||Station Lane 46-48|TS25 1BG||18s|2dc|o
+Douglass Hotel|h|||Grange Road 2|TS26 8JA||1fk|25q|o
+Durham Hotel|h|||The Front 38-39|TS25 1DA||180|2ex|o
+Hardwicke Hall Manor Hotel|h|||Hesleden Road|TS27 4PA||1w9|1j7|o
+Premier Inn Hartlepool Marina|h||||TS24 0YG||1gt|2az|o
+Seaton Hotel|h|||The Front|TS25 1BS||182|2ev|o
+The Best Western Grand Hotel, Hartlepool|h|||Swainson Street|TS24 8AA||1fl|27n|o
+The Hillcarter|h||||TS24 7DH||1fo|29a|o
+The Marine|h|||The Front|||18o|2ep|o
+The Norton Hotel|h||||||19f|2en|o
+The Oakroyd Hotel|h||||||1en|25i|o
+The Rothbury|mh||||||19q|2ek|o
+Travelodge|h|||The Lanyard|TS24 0XS||1g4|29s|o
+Trinity Guest House|mh|||Church Street 5|TS25 1BX||181|2ep|o
+Crimdon Dene Holiday Park|ch||||TS27 4BN||1sb|1v6|mo
+The Castle|ch||||TS27 4SL||1vd|195|mo

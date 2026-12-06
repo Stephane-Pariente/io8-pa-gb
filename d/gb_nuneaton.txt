@@ -1,0 +1,14 @@
+@gb_nuneaton|52.3|-1.7|gb|Nuneaton
+Hampton by Hilton Nuneaton|h||145|Abbey Street 29|CV11 5BU||1q9|1rf|o
+Abbey Grange Hotel|h||||||1qh|1pk|o
+Days Inn|h||||||1bb|16p|o
+Holiday Inn Express|h|||St Davids Way|CV10 7SD||1iq|1q0|o
+Manor Court Care Home|ah||||||1qm|1ph|o
+Premier Inn|h|||Coventry Road|CV10 7PJ||1im|1qp|o
+The Chase|h||||||1s2|1wi|o
+The Manor Hotel|h||||||1r6|1q6|o
+Travelodge|h|||Griff Way|CV10 7TF||1ly|1qq|o
+Travelodge|h|||St Nicolas Park Drive|CV11 6EN||1rm|20q|o
+Weston Hall Hotel|h|||Weston Lane|||1er|220|o
+Astley Castle|ap|||Church Lane 1|CV10 7QN||1k7|17t|mo
+Bedworth Water Tower|ap||||||1cw|1pa|mo

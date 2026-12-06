@@ -1,0 +1,4 @@
+@gb_clydebank|55.7|-4.6|gb|Clydebank
+Douglas Hotel|h|||North Douglas Street 1|G81 1NQ||1ip|1kb|o
+Hardgate House Hotel|h|||Glasgow Road 17|G81 5PJ||1qg|1j3|o
+West Park Hotel|h|||Great Western Road|G81 6DB||1pi|1fz|o

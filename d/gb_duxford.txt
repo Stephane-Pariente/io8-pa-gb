@@ -1,0 +1,4 @@
+@gb_duxford|51.9|0.0|gb|Duxford
+John Barleycorn Hotel|h||4||||1i0|182|o
+Duxford Lodge|h|||Ickleton Road|CB22 4RT||1gr|176|o
+The Lodge Duxford|h|||Ickleton Road|CB22 4RT||1gt|176|o

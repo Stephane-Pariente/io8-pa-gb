@@ -1,0 +1,6 @@
+@gb_avebury|51.3|-2.0|gb|Avebury
+Avebury Life B&B|mh||||||yw|116|o
+Dorwyn Manor B&B|mh|||Swindon Road|SN8 1RH||11p|14e|o
+Isobel Cottage|mh||||||x1|zm|o
+Manor Farm|mh||||||zn|140|o
+The Lodge|mh||||||zq|148|o

@@ -1,0 +1,15 @@
+@gb_launceston|50.4|-4.7|gb|Launceston
+Apple Cottage Tregadillet|mh||||||1vq|281|o
+Eagle House|h|||Castle Street 3|PL15 8BA||1u4|2lr|o
+Wheatley Farm B&B|mh||||PL15 8LY||2dx|1n7|o
+White Hart|h||||||1tp|2m9|o
+Hornbeam|ch||1||||1rf|1fl|mo
+Rowan|ch||1||||1rh|1fj|mo
+Appartement touristique (nom non renseigné)|ap||||||1fc|1wm|mo
+Hilton Woods Park|ch||||||2tu|1p5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1s2|2lm|mo
+Railway Cottage|ch||||||1ut|2l6|mo
+Swallows Nest Higher Witheven Farm|ch||||PL15 8UW||2d1|1fj|mo
+Trenannick Farmhouse and Cottages|ch||||||2bz|12m|mo
+Trevadlock Manor|ap||||||1fd|1wq|mo
+West Roose Farmhouse|ch||||||26w|ui|mo

@@ -1,0 +1,18 @@
+@gb_auchterarder|56.1|-4.0|gb|Auchterarder
+Bodgehil Cottage|mh||||||1o7|1e5|o
+Cairn Lodge Hotel|h|||Tullibardine Road|PH3 1LX||1h5|24y|o
+Craigrossie Hotel|h|||High Street 1|PH3 1DF||1j2|2bb|o
+Duchally House Hotel|h|||Duchally Road|PH3 1PW||1an|26h|o
+Gleneagles Hotel|h||||PH3 1NF||1ey|1ws|o
+Star Hotel|h|||High Street 113|PH3 1AA||1ii|29c|o
+Chalet (nom non renseigné)|ch|||711|||1ah|26o|mo
+Chalet (nom non renseigné)|ch|||501|||1at|272|mo
+Chalet (nom non renseigné)|ch|||601|||1ax|269|mo
+Courtyard Cottages|ch||||||1av|26s|mo
+Garden Cottages|ch||||||1an|26u|mo
+Maison d'hôtes (nom non renseigné)|mh|||High Street 111|PH3 1AA||1il|299|mo
+Orchard Cottages|ch||||||1aq|26t|mo
+Pond Cottages|ch||||||1ap|270|mo
+Railway Cottage|ap||||||1j3|2ke|mo
+The Meadows|ch||||||1at|26f|mo
+The Steadings|ch||||||1aw|273|mo

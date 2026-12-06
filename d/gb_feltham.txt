@@ -1,0 +1,4 @@
+@gb_feltham|51.3|-0.6|gb|Feltham
+Sleeplicity London Heathrow|h|||Hanworth Road 10|TW13 5AB||14x|1hn|o
+St Giles Hotel|h|||Hounslow Road 4|TW14 9AD||15i|1ho|o
+Travelodge|h|||High Street|TW13 4GU||14u|1gd|o

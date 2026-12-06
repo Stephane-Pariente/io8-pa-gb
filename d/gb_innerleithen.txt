@@ -1,0 +1,9 @@
+@gb_innerleithen|55.3|-3.3|gb|Innerleithen
+Gordon Arms Hotel|h||7||||1n6|1k8|o
+Caddon View|h||||||2gz|1uu|o
+Capperkirk|mh||||TD7 5LG||1ii|rt|o
+Glede Knowe Guest House|mh||||||2gx|1sg|o
+Traquair Arms Hotel|h||||||2g7|1t5|o
+Traquair House|mh||||EH44 6PW||2do|1tk|o
+Cleikum Mill Lodge|ap||||||2gg|1t3|mo
+Studio @ Pirn Haugh|ap||||||2fx|1vo|mo

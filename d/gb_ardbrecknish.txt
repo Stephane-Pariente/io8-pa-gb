@@ -1,0 +1,11 @@
+@gb_ardbrecknish|56.1|-5.4|gb|Ardbrecknish
+Ardanaiseig Hotel|h|5|||||252|2c5|o
+Brander Lodge Hotel|h||||||2fj|1nr|o
+Kilchrenan Inn|h||||||1zd|1q7|o
+Portsonachan Hotel|h||||PA33 1BJ||1ui|1uq|o
+Taychreggan Hotel|h||||||1vy|1uk|o
+Ardbrecknish House|ch|||West Drive|||1vp|248|mo
+Ballimore Farm Estate|ch||||||26x|1w5|mo
+Chalet (nom non renseigné)|ch||||||1hw|1e4|mo
+Chalet (nom non renseigné)|ch||||||1ib|1e6|mo
+Chalet (nom non renseigné)|ch||||||1sv|1pd|mo

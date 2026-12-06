@@ -1,0 +1,15 @@
+@gb_lymeregis|50.6|-3.1|gb|Lyme Regis
+Alexandria|h||||||yn|199|o
+Ambleside Annexe B&B|mh|||Axminster Road|DT6 6NY||12q|1hi|o
+Bay Hotel|h||||||yd|19k|o
+Dorset House|h|||Pound Road|DT7 3HX||z9|18g|o
+Fernhill Hotel|h||||||13g|1dz|o
+Hensleigh house|mh||||||121|1jh|o
+Higher Pound Farm Cottages|mh||||||1cq|18z|o
+Mariners Hotel|h|||Silver Street|DT7 3HS||zb|18g|o
+Monkton Wyld Court|mh||||||199|18d|o
+The Retreat|ch||1||||12m|1hx|mo
+Chalet (nom non renseigné)|ch||||||12w|1jy|mo
+Champernhayes Luxury Living|ch|||Champernhayes Lane|DT6 6DF||18w|1ei|mo
+LUCY House|ap||||||12g|1jl|mo
+Motel (nom non renseigné)|mo||||||12g|1mb|mo

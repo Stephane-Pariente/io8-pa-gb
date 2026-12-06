@@ -1,0 +1,12 @@
+@gb_highwycombe|51.5|-1.0|gb|High Wycombe
+Hampton by Hilton High Wycombe|h|3|150|Marlow Hill|HP11 1UP||vk|1tb|o
+Buckingham Hotel|h|||West Wycombe Road 156|HP12 3AE||11z|1ry|o
+Chris's Cafe & Motel|mo|||Wycombe Road|HP14 3XB||15j|13c|o
+High Wycombe Central Travelodge|h|||Octagon Parade|HP11 2DQ||109|1wf|o
+Holiday Inn|h|||Crest Road|HP11 1TL||ve|1ro|o
+Jasmine|h|||West Wycombe Road 160|HP12 3AE||121|1ru|o
+Premier Inn|h|||Premier Way|HP13 5FX||10r|1wg|o
+Premier Inn High Wycombe Beaconsfield|h||||HP10 9YL||tx|2d0|o
+Wendover Arms Hotel|h|||Desborough Avenue|HP11 2SU||z6|1t7|o
+Ymca|ah|||Crest Road|HP11 1UD||ve|1pl|o
+Airbnb|ap||||||1co|1cy|mo

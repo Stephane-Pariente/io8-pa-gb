@@ -1,0 +1,32 @@
+@gb_saltburnbythesea|54.4|-1.2|gb|Saltburn-by-the-Sea
+Cliffemount Hotel|h||||TS13 5HU||119|3gf|o
+Gisborough Hall Hotel|h|4|||TS14 6PT||12h|19m|o
+Grinkle Park Hotel|h||||||y3|2nn|o
+Hunley Hotel & Golf Club|h||||||1cb|22q|o
+Roraima House|mh|||Staithes Lane 40|TS13 5AD||16x|34m|o
+Rushpool Hall|h||||||1ct|1rb|o
+Saltburn House|mh|||Marine Parade|TS12 1BX||1f6|1pk|o
+Seaton Hall|mh||||TS13 5AT||15k|34x|o
+Spa Hotel|h|||Saltburn Bank|TS12 1HH||1f9|1rx|o
+The Captain Cook Inn|mh|||Staithes Lane 60|TS13 5AD||175|34q|o
+The Firs|mh|||Hinderwell Lane 26|TS13 5HR||11b|3f5|o
+The Jack & Jill Tearoom & Hotel|h||||TS13 4TP||t5|2nl|o
+The Marine|h|||Marine Parade 43|||1fk|1qx|o
+York Cottage|mh||||TS13 5HT||111|3gs|o
+Bluebell|ap||||||1cs|1rm|mo
+Bugle|ap|||Rushpool Hall Rushpool Hall|||1co|1ro|mo
+Chalet (nom non renseigné)|ch|||Marine Parade 47|||1fl|1qt|mo
+Cowslip|ap||||||1cm|1rk|mo
+Daffodil|ap||||||1cn|1rf|mo
+Foxglove|ap||||||1cq|1rh|mo
+Hôtel (nom non renseigné)|h||||||1cc|258|mo
+Keel Lodges|ch|||Staithes Lane 80|TS13 5AD||17f|35d|mo
+Lavender|ap|||Rushpool Hall Rushpool Hall|||1cn|1rn|mo
+Orchid|ap||||||1cp|1rg|mo
+Palmers|ch||||TS13 5LD||14i|3a4|mo
+Primrose|ap||||||1cr|1rl|mo
+Ramson|ap||||||1cm|1rl|mo
+Rosedale Holiday Cottages|ch||||TS13 5LD||14k|3a3|mo
+Rushpool Holiday Lodges|ap||||||1cq|1rn|mo
+Snowdrop|ap||||||1cq|1rj|mo
+Violet|ap||||||1ct|1ro|mo

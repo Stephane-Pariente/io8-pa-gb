@@ -1,0 +1,8 @@
+@gb_losgaintir|57.7|-7.1|gb|Losgaintir
+Luskentyre Lodge|mh|||3|||1f8|17a|o
+Maclennan No.4 B&B|mh|||4|||1ff|172|o
+Atlantic Cottage|ch||||||1fe|168|mo
+Luskentyre Holidays|ch|||2|||1en|17z|mo
+Rosamol|ch|||3|||1fb|179|mo
+Seaside House|ch||||||1f2|186|mo
+Shore Cottage|ch||||||1eo|18l|mo

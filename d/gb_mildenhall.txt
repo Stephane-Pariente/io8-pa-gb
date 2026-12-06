@@ -1,0 +1,3 @@
+@gb_mildenhall|52.2|0.3|gb|Mildenhall
+Gateway Inn Reception|h||||||1bk|1c6|o
+Shakespeare Lodge|ap||||||1bx|1dv|mo

@@ -1,0 +1,4 @@
+@gb_knockbain|57.4|-4.5|gb|Knockbain
+Eilean Dubh|mh||1||IV8 8PG||1b3|1fs|o
+Inbhir-Nis|mh||1||IV8 8PG||1b3|1fq|o
+Rosehaugh|mh||1||IV8 8PG||1b2|1ft|o

@@ -1,0 +1,4 @@
+@gb_bluedolphinholidaypark|54.1|-0.5|gb|Blue Dolphin Holiday Park
+Chalet (nom non renseigné)|ch|||Dolphin Way 43|||108|1d2|mo
+Chalet (nom non renseigné)|ch|||Dolphin Way 9|||10d|1ce|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11e|x4|mo

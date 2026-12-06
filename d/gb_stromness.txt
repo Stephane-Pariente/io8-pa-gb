@@ -1,0 +1,18 @@
+@gb_stromness|58.6|-3.5|gb|Stromness
+Brinkies Guest House|mh||4|Brownstown Road|KW16 3JN||2tl|1hh|o
+Anderson's Holiday Cottages|mh|||Alfred Street 36/40|KW16 3DF||2rf|1jb|o
+Browns Hostel|ah|||Victoria Street 47|KW16 3BS||2ss|1ju|o
+Harbouraide Guest House|h|||John Street 7|KW16 3AD||2t3|1k9|o
+Orca Hotel|mh|||Victoria Street 76|KW16 3BS||2sp|1jv|o
+Pooles|mh||||||1k7|2nz|o
+Rackwick Hostel|ah||||||253|un|o
+Royal Hotel|h|||Victoria Street 55|KW16 3BS||2sr|1jt|o
+Stenigar|mh|||Ness|KW16 3DW||2q3|1jr|o
+Stromabank Hotel|h||||||1gu|2fk|o
+The Hoy Hotel|h||||KW16 3NT||1sg|29c|o
+The Stromness Hotel|h|||The Pierhead 15|KW16 3AA||2sy|1jy|o
+YMCA Longhope|ah||||||1ji|2dr|o
+Hôtel (nom non renseigné)|h|||Back Road|KW16 3AW||2t5|1ji|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g0|2ud|mo
+Maraquoy Chalets 1-3|ch||||||2w9|1qd|mo
+Orkney Lux Lodges|ch|||Back Road|KW16 3DU||2rw|1ii|mo

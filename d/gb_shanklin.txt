@@ -1,0 +1,87 @@
+@gb_shanklin|50.5|-1.3|gb|Shanklin
+Ocean View Hotel|h||100|Park Road 1,3,5|PO37 6BB||106|z1|o
+Daish's Hotel|h||72|High Street 81|PO37 6NP||z8|xg|o
+Palm Court Hotel|h||18|Culver Road 5|PO37 6ER||11b|za|o
+Bedford Lodge|mh||14|Chine Avenue 4|PO37 6AQ||z8|y3|o
+St George's House|h||8|St Georges Road 2|PO37 6BA||103|y9|o
+The Royson|mh||8|Littlestairs Road 26|PO37 6HS||12k|zx|o
+Appley|h|4||Queen's Road 13|PO37 6AW||105|yp|o
+Bourne Hall Country House Hotel|h|||Luccombe Road 11|PO37 6RR||xi|xy|o
+Brooke House|h|||Saint Pauls Avenue 2|PO37 7AL||10y|xo|o
+Carlton Hotel|h|||Park Road 9|PO37 6AY||10c|z5|o
+Channel View Hotel|h|||Hope Road 24|PO37 6EH||111|zo|o
+Chine Side|mh|||Church Road 14|PO37 6NU||yk|xm|o
+Claremont Guest House|mh|||East Mount Road 4|PO37 6DN||10k|yx|o
+Clarence House|mh|||Clarence Gardens 2|PO37 6HA||11r|z3|o
+Curraghmore Hotel|h|||Hope Road 22|PO37 6EA||111|zg|o
+Dove Court|mh|||Crescent Road 2|PO37 6DH||10t|yu|o
+Eastmount Hall Hotel|h|||East Mount Road 10|PO37 6DN||10q|z0|o
+Ferncliff Guest House|h|||Esplanade 21|PO37 6BG||zv|z8|o
+Fernhurst Holiday Apartments|mh|||Western Road 42|PO37 7NF||10c|xd|o
+Foxhills of Shanklin|mh|5||Victoria Avenue 30|PO37 6LS||zd|w0|o
+Grange Bank House|mh|4||Grange Road 3|PO37 6NN||z1|xh|o
+Hambledon Hotel|h|||Queen's Road 11|PO37 6AW||103|yp|o
+Harrow Lodge|h|||Palmerston Road 31|PO37 6BD||101|z1|o
+Haven Hall|h|5||Howard Road 5|PO37 6HD||11y|100|o
+Hayes Barton|mh|||Highfield Road 7|PO37 6PP||z0|wk|o
+Holly House B&B|mh|||Green Lane 6|PO37 7JH||11p|xe|o
+Keats Green Hotel|h|||Queen's Road 3|PO37 6AN||zj|yx|o
+Knight's Rest|mh|||Queen's Road 20|PO37 6AW||108|yj|o
+Langham Court|h|||Atherley Road 48|PO37 7AU||113|yn|o
+Luccombe Hall|h|||Luccombe Road 8|PO37 6RL||yc|yd|o
+Luccombe Manor|h|||Popham Road|PO37 6RG||yh|yh|o
+Lyon Court|mh|||Westhill Road|PO37 6PZ||z6|v6|o
+Marlborough Hotel|h|||Queen's Road 16|PO37 6AN||zy|yf|o
+Mayfair Hotel|h|||Hope Road 29|PO37 6ED||10s|zj|o
+Medehamstede Hotel|h|||Queen's Road 9|PO37 6AR||zz|yo|o
+Mount House|h|||Arthurs Hill 20|PO37 6EE||11h|yu|o
+Number 29|mh|||Saint Pauls Crescent 29|PO37 7AN||10y|y7|o
+Palmerston Grange|mh|||Palmerston Road 16A|PO37 6AS||103|yi|o
+Rosemary Bed And Breakfast|mh|||Victoria Avenue 87|PO37 6QN||zk|sz|o
+Ryedale B & B|mh|||Atherley Road 3|PO37 7AT||111|xr|o
+Rylstone Manor Hotel|h|3||Popham Road 10|PO37 6RG||yz|yk|o
+Shanklin Beach Hotel|h|||Esplanade 35|PO37 6BJ||109|zi|o
+Shanklin Hotel|h|3||Clarendon Road|PO37 6DP||10m|z4|o
+Shanklin Villa|mh|||Chine Avenue 6|PO37 6AG||zf|yl|o
+Shoreside Inn|h|||Esplanade 39|PO37 6BG||10c|zl|o
+Snowdon Hotel|h|4||Queen's Road 19|PO37 6AW||10a|yt|o
+Somerton Lodge Hotel|h|||Victoria Avenue 43|PO37 6LT||zg|vm|o
+Sunny Beach|h|||Esplanade 31|PO37 6BG||103|zf|o
+Sunrise Hotel|h|||Hope Road 25-27|PO37 6ED||10v|zi|o
+Swiss Cottage|h|4||St Georges Road 10|PO37 6BA||108|yd|o
+The Avenue|mh|||Avenue Road 6|PO37 7BG||11b|yd|o
+The Belmont|h|4||Queen's Road 8|PO37 6AN||zo|yj|o
+The Birkdale|mh|4||Grange Road 5|PO37 6NN||z0|xf|o
+The Braemar|h|||Grange Road 1|PO37 6NN||z2|xk|o
+The Brunswick Hotel|h|3||Queen's Road 5|PO37 6AN||zm|yw|o
+The Chestnuts|mh|||Hope Road 4|PO37 6EA||112|yv|o
+The Cliff Hall|h|||Crescent Road 16|PO37 6DJ||10h|za|o
+The Clifton|h|||Queen's Road 1|PO37 6AN||zg|yx|o
+The Edgecliff|mh|||Clarence Gardens 7|PO37 6HA||11n|zb|o
+The Fawley|mh|4||Hope Road 12|PO37 6EA||112|z3|o
+The Fernbank|h|4||Highfield Road 6|PO37 6PP||yy|ws|o
+The Fig Tree Hotel|h|||Queen's Road 10|PO37 6AN||zr|yh|o
+The Grange|h|4||Eastcliff Road 9|PO37 6AA||zc|y4|o
+The Havelock|h|||Queen's Road 2|PO37 6AN||zh|yl|o
+The Kenbury|h|||Clarence Road|PO37 7BH||11f|y5|o
+The Miclaran|mh|||Littlestairs Road 37|PO37 6HS||12l|103|o
+The Osborne Hotel|h|||Esplanade 20|PO37 6BN||zv|zb|o
+The Q Hotel|h|||Queen's Road 12|PO37 6AN||zt|yg|o
+The Queen's Road Hotel|h|||Queen's Road 4-6|PO37 6AN||zl|yj|o
+The Richmond|mh|||Palmerston Road 23|PO37 6AS||zw|y4|o
+The Rowborough|h|4||Arthurs Hill 32|PO37 6EX||11v|yy|o
+The Seascape|mh|||Luccombe Road|PO37 6RR||xg|yb|o
+The St Leonards|h|||Queen's Road 22|PO37 6AW||109|ym|o
+The Villa Mentone Hotel|h|||Park Road 11|PO37 6AY||10e|z6|o
+The Waterfront|h|||Esplanade 19|PO37 6BN||zt|zb|o
+Upper Chine Holiday Cottages|h|||Church Road|PO37 6QR||y0|ww|o
+Victoria Lodge Hotel|h|||Alexandra Road 5|PO37 6AF||zo|y8|o
+Westbury Lodge|mh|||Queen's Road 25|PO37 6AW||10e|yu|o
+Winchester House|h|||Sandown Road|PO37 6HT||12z|106|o
+Woodpeckers|mh|||Westhill Road|PO37 6PT||yt|wa|o
+Hartlands|ap|||Victoria Avenue 41|PO37 6LT||zg|vr|mo
+Landguard Holiday Park|ch|||Landguard Manor Road|PO37 7PJ||12s|wn|mo
+Lower Hyde Holiday Park|ch|||Landguard Road|PO37 7LL||11k|vl|mo
+Luccombe Villa|ap||||||yd|y4|mo
+Spring Gardens|ap|||Spring Gardens 11|PO37 7AQ||10m|y8|mo
+The Napier Holiday Apartments|ap||||||zn|z9|mo

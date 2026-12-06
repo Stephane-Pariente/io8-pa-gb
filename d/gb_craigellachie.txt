@@ -1,0 +1,10 @@
+@gb_craigellachie|57.3|-3.4|gb|Craigellachie
+Craigellachie Hotel|h|3||Victoria Street|AB38 9SR||1gj|1m8|o
+Craigellachie Lodge|mh||||AB38 9ST||1gg|1mi|o
+Eastbank Hotel|h|||High Street 11-17|AB38 7AU||1r0|1hd|o
+Fiddichside Inn|h||||AB38 9RR||1h1|1p1|o
+Haselwood House|mh||||||1en|216|o
+Seafield Arms Hotel|h|||New Street 73|AB38 7BJ||1rv|1hd|o
+Speybank B&B|h|||Leslie Terrace|AB38 9SX||1h2|1nj|o
+Strathspey B&B|mh||||||1gs|1mt|o
+The Whiskey Room|mh||||||1go|1n4|o

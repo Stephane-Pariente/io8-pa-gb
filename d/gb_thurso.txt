@@ -1,0 +1,30 @@
+@gb_thurso|58.3|-4.2|gb|Thurso
+Muthu Royal Hotel|h|3|103|Traill Street|KW14 8EH||29l|58m|o
+Auld Post Office|mh||3|Threipland Place|||1al|5yf|o
+Armadale House|mh||||||1w1|x7|o
+Bed and Breakfast @4|mh||||||29w|58k|o
+Braehead House|mh||||||2al|5a7|o
+Canfield House B&B|mh||||||28f|57d|o
+Castletown Hotel|h||||||29f|68h|o
+Central Hotel|h|||Traill Street|KW14 8EG||29v|58q|o
+Commercial Hotel|h||||||1ne|5fp|o
+Commercial hotel|mh|||Princes Street 1|KW14 7BQ||29x|58i|o
+Holborn Hotel|h|||Princes Street 16|KW14 7BQ||29t|58e|o
+Inn @ Y-Not|h||||||29y|596|o
+Manor House|mh|||Janet Street 6|KW14 7AR||295|58b|o
+Melvich Hotel|h||||||201|22m|o
+Pennyland House B&B|mh||||||2aq|550|o
+Pentland Hotel|h|||Princes Street|KW14 7AA||29l|57w|o
+Premier Inn|h|||Ormlie Road|KW14 7DL||28k|56h|o
+Sandra's Backpackers|ah||||||29p|58b|o
+Sengas B&B|mh||||||1o2|5fy|o
+Sharvedda|mh|4|||||264|1eu|o
+St Clair Hotel|h|||Sinclair Street|KW14 7AJ||29e|583|o
+Station Hotel|h|3||Princes Street 54|KW14 7DH||292|57e|o
+Strathy Inn|h|3|||||20x|1gm|o
+The Ferry Inn|h||||KW14 7UJ||2en|50m|o
+The Weigh Inn|mo||||||2az|53p|o
+Ulbster Arms Hotel|h|||Bridge Street|KW12 6XY||1nm|5fl|o
+Valleyview B&B|mh||||||29d|5r3|o
+Aultivullin House Annexe|ch|||Aultivullin Road|||26i|18v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2a9|57g|mo

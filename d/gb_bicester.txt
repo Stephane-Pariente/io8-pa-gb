@@ -1,0 +1,10 @@
+@gb_bicester|51.7|-1.3|gb|Bicester
+Almond Tree Hotel|h|||Murdock Road|OX26 4PP||1jt|18c|o
+Ava House|mh|||Churchill Road 23|OX26 4TR||1lg|16t|o
+Bignell Park|h||||||1hn|ux|o
+Holiday Inn Express & Suites|h||||||1fs|10l|o
+Littlebury Hotel|h|||King's End|OX26 6DR||1iq|13y|o
+Premier Inn|h|||Oxford Road|OX26 1AN||1h5|11l|o
+The Winston Guesthouse|mh|||Churchill Road 25|OX26 4TR||1lf|16w|o
+Travelodge|h|||Manorsfield Road|OX26 6JU||1je|14n|o
+Hôtel (nom non renseigné)|h||||||1ho|uz|mo

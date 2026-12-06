@@ -1,0 +1,6 @@
+@gb_kington|52.1|-3.2|gb|Kington
+Burton Hotel|h|||Mill Street|HR5 3BQ||sl|1au|o
+Kington Youth Hostel|ah|||Victoria Road|||t7|1cl|o
+Royal Oak Inn|h|||Church Street|||sw|1ad|o
+Swan on the Square|h||||||sx|1ag|o
+Auberge de jeunesse (nom non renseigné)|ah||||||x7|11m|mo

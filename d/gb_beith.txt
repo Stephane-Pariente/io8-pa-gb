@@ -1,0 +1,4 @@
+@gb_beith|55.6|-4.8|gb|Beith
+Roebank Hotel|h|||Roebank Road|KA15 2BE||16v|1bn|o
+Auberge de jeunesse (nom non renseigné)|ah||||KA15 1HD||14w|1dk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||152|1cz|mo

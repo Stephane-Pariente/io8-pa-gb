@@ -1,0 +1,5 @@
+@gb_ironbridge|52.5|-2.6|gb|Ironbridge
+Riverside bed & breakfast|mh||||||zu|uq|o
+The Bakehouse|mh||||||zw|uh|o
+Wharfage Cottage|mh|||The Wharfage 17|||zu|um|o
+YHA Coalbrookdale|ah||||||11n|uz|o

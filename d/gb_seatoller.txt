@@ -1,0 +1,4 @@
+@gb_seatoller|54.4|-3.3|gb|Seatoller
+Glaramara House|h||||CA12 5XQ||vn|11s|o
+Seatoller Farm B&B|mh||||CA12 5XN||vl|10s|o
+Seatoller House B&B|mh||||CA12 5XN||vj|10o|o

@@ -1,0 +1,24 @@
+@gb_wakefield|53.5|-1.8|gb|Wakefield
+Holiday Inn Express|h||81|Queen Street|WF1 1JU||1ek|2bh|o
+Marygate Aparthotel|h||3|Silver Street 9|WF1 1UY||1er|2be|o
+Bank House Hotel|h|2||Bank Street 11|WF1 1EH||1eh|2aw|o
+Bretton Hall Hotel|h|||Huddersfield Road|WF4 4JX||uv|1r3|o
+Campanile Hotel|h|||Monckton Road|WF2 7AL||19v|291|o
+Cedar Court Hotel|h|||Denby Dale Road|WF4 3QZ||15f|22k|o
+Foxwood B&B|mh|||Carr Lane|WF3 3RT||1us|2ff|o
+Hotel St Pierre|h|3||Barnsley Road 833|WF2 6QG||11f|2aj|o
+Premier Inn|h|||Denby Dale Road|WF4 3BB||16j|25f|o
+Premier Inn Wakefield City North|h|3||Herriot Way|WF1 2UJ||1j4|291|o
+Redbeck Motel|mo||||||19q|2pv|o
+Saville Guest House|mh|||Saville Street 78|WF1 3LN||1g3|2bq|o
+Stanley View Hotel & Guest House|mh|||Stanley Road 226-228|WF1 4AE||1gs|2f1|o
+Travelodge|h|||Lower Warrengate 15|WF1 1SA||1f1|2d9|o
+Travelodge|h||||WF4 4LQ||xt|1yu|o
+Travelodge|h||||||xq|1xi|o
+Urban House|mh||||||1f2|291|o
+Wakefield Limes Hotel|h|||Leeds Road 188|WF3 3LS||1ri|2cl|o
+Waterton Park Hotel|h|||The Balk|WF2 6PW||13n|2p2|o
+York House Hotel|h|||Drury Lane 10|WF1 2TE||1eq|2ai|o
+Courtyard Mews|ap||||||1gj|29y|mo
+Flockton Water Tower|ch||||||103|1hk|mo
+Sardar UK|ap||||||1eg|26h|mo

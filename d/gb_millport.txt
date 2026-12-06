@@ -1,0 +1,3 @@
+@gb_millport|55.6|-5.1|gb|Millport
+Millport Pier Hotel|h|||Quayhead Street 1|KA28 0AP||15w|1ak|o
+Westbourne House|h||||||154|16n|o

@@ -1,0 +1,13 @@
+@gb_largoward|56.1|-3.1|gb|Largoward
+Redbryers B&B|mh||2|St Andrews Road 9|KY9 1HZ||17d|1tz|o
+Meldrum's Hotel|h|2||Main Street 56|KY15 5NA||1hs|z4|o
+Tarskavaig Bed And Breakfast|mh||||KY15 5LN||1d1|1sq|o
+Chalet (nom non renseigné)|ch||||||yb|1ts|mo
+Chalet (nom non renseigné)|ch||||||w6|25w|mo
+Chalet (nom non renseigné)|ch||||||vs|25e|mo
+Chalet (nom non renseigné)|ch||||||vi|25u|mo
+Chalet (nom non renseigné)|ch||||||vg|26n|mo
+Chalet (nom non renseigné)|ch||||||v2|26w|mo
+Chalet (nom non renseigné)|ch||||||1gd|21n|mo
+Chalet (nom non renseigné)|ch||||||1ga|22f|mo
+Chalet (nom non renseigné)|ch||||||1g9|20z|mo

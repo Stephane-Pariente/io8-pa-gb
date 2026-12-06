@@ -1,0 +1,22 @@
+@gb_stocktonontees|54.4|-1.6|gb|Stockton-on-Tees
+Hampton by Hilton Stockton on Tees|h|3|128|Church Road|TS18 1TW||1ad|291|o
+Bridge House Hostel|ah|||Bridge Road 50-56|TS18 3AX||182|28j|o
+Hardwick Hall Hotel|h||||TS21 2EH||1zm|11e|o
+Kingswood Hotel|h|||Norton Road 379|TS20 2PJ||1ew|287|o
+Metro Inns|mo||||TS18 2RT||1c9|2it|o
+Newtown Guest House|mh|||Londonderry Road 68|TS19 0ES||1c1|24w|o
+Parkmore Hotel and Hideaway Spa|h|||Yarm Road 636|TS16 0DH||yq|1x2|o
+Premier Inn Stockton on Tees West|h||||||14j|22b|o
+Premier Inn Stockton on Tees/Middlesbrough|h|||Whitewater Way|TS17 6QB||1ah|2fi|o
+Rosedene House B&B|h||||TS20 1PQ||1lq|234|o
+Sunnyside Hotel|h||||||zw|1y1|o
+The Hardwick Arms|h|||North End 1|TS21 2AZ||1yk|155|o
+The Mayo Hotel|h|||Oxbridge Lane 88,90|TS18 4HN||18v|228|o
+The Pickled Parson|h|||High Street 1-2|TS21 2AB||1yc|15l|o
+Thorpe Thewles Lodge|mh|||Durham Road|TS21 3JB||1i2|1ug|o
+Travelodge|h|||Stockton Road|TS21 2JX||1ws|18g|o
+Appartement touristique (nom non renseigné)|ap||||||xg|1vi|mo
+Appartement touristique (nom non renseigné)|ap||||||1c6|1xh|mo
+Durham House|ch|||West End 8|TS21 2BS||1y3|157|mo
+The Granary|ch||||||208|1b6|mo
+The Stables|ch||||||209|1b6|mo

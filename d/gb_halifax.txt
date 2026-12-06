@@ -1,0 +1,10 @@
+@gb_halifax|53.5|-2.0|gb|Halifax
+Imperial Crown Hotel|h||56|Horton Street 42-46|HX1 1QE||1ph|143|o
+Wool Merchant Hotel|h|3|55|Multcture Hall Road 5|HX1 1SP||1q9|14k|o
+Holdsworth House Hotel|h|||Holdsworth Road|HX2 9TG||1zn|yp|o
+Premier Inn|h||||||1jz|149|o
+Premier Inn Halifax Town Centre|h||||||1qk|12h|o
+Shay Guest House|h||||||1og|13l|o
+The Rock Hotel|h|||Broad Carr Lane 22|HX4 9BS||1ch|130|o
+The White Swan Hotel|h|||Princess Street|HX1 1TS||1q5|12o|o
+Travelodge|h||||||1rp|10q|o

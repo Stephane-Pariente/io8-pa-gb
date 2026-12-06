@@ -1,0 +1,97 @@
+@gb_leeds|53.6|-1.9|gb|Leeds
+DoubleTree by Hilton Leeds City Centre|h|4|333|Wharf Approach 2|LS1 4GS||1hp|2pc|o
+Leonardo Hotels|h||248|Brewery Place 9|LS10 1NE||1hq|2sk|o
+Marriott|h||236|Trevelyan Square 4|LS1 6ET||1ib|2r3|o
+Hilton Leeds City|h|4|208|Neville Street|LS1 4BX||1ht|2pz|o
+Ibis Leeds Centre|h||169|Marlborough Street 23|LS1 4PB||1j8|2mb|o
+Radisson Blu|h||147|The Headrow 1|LS1 8TL||1jl|2q4|o
+Premier Inn Leeds City Centre|h||140|Wellington Bridge Street|LS3 1LW||1iy|2lw|o
+Holiday Inn Express Leeds City Centre - Armouries|h||130|Armouries Drive|LS10 1LE||1h4|2ug|o
+Holiday Inn Express Leeds - City Centre|h||112|Cavendish Street|LS3 1LY||1jm|2l2|o
+Ramada Leeds East|h|4|101|Lakeside Way 20|LS9 0AS||1bz|3ax|o
+Dakota Deluxe|h||97|Russell Street 8|LS1 5RN||1j2|2pm|o
+42 The Calls|h|4|41|The Calls 42|LS2 7EW||1i3|2si|o
+Briggate Hotel|h||20|Briggate 10|LS1 6ER||1i6|2r9|o
+The Bells Serviced Apartments|h||8|Church Row 6|LS2 7HD||1i6|2sv|o
+Art Hostel|ah|||Saint Mary's Street|LS9 7EH||1jd|2uv|o
+Avalon|mh|||Woodsley Road 132|LS2 9LZ||1li|2lk|o
+Beechwood Hotel|h|||Street Lane 32-34|LS8 2ET||1vj|31q|o
+Best Western Plus Milford Hotel|h|3||Great North Road|||1dn|4jr|o
+Boundary Hotel|h|||Cardigan Road 42|LS6 3AG||1oj|2h1|o
+Bridge Farm Hotel|h|||Wakefield Road|LS26 8PZ||18n|3l1|o
+Britannia Hotel|h|||Mill Green View (ring road)|LS14 5QF||1pp|3fh|o
+Britannia Leeds Bradford Airport Hotel & Spa|h|||Leeds Road|LS16 9JJ||27z|25m|o
+Butlers Hotel|h|||Cardigan Road 40|LS6 3AG||1oj|2h0|o
+Clayton Hotel|h|||City Walk 7|LS11 9AT||1gc|2q5|o
+Corn Mill Lodge|h|||Pudsey Road|LS13 4JA||1iz|240|o
+Crescent Private Hotel|h|||Dewsbury Road 274|LS11 6JT||1cb|2q7|o
+Crowne Plaza Leeds|h|||Wellington Street|LS1 4DL||1im|2n1|o
+De Vere Village Hotel|h|||Capitol Boulevard|LS27 0TS||110|2fb|o
+Discovery Inn|h|||Bishopgate Street 15|LS1 5DY||1i9|2qc|o
+Haley's|h|||Shire Oak Road 6-10|LS6 2DE||1p4|2iq|o
+Hampton by Hilton Leeds City Centre|h|3||Gower Street 1|LS2 7BP||1jo|2tb|o
+Harewood Arms Hotel|ah|||Harrogate Road|LS17 9LH||2bq|2zw|o
+Headingley Lodge Hotel|h||||||1oe|2gq|o
+High Bank Hotel|h|||Harehills Lane 83|LS7 4HA||1po|2wu|o
+Holiday Inn|h|||Wakefield Road|LS25 1LH||1fe|3tl|o
+Holiday Inn Express|h|||Aberford Road 2|LS26 8EJ||14g|3gl|o
+Hotel Indigo|h|||Lower Briggate 2|LS1 4AE||1i0|2ra|o
+Hotel Indigo Leeds by IHG|h|||Lower Briggate 2|LS1 4AE||1i2|2rc|o
+Hudsons Arms|mh|||Mill Lane|LS20 8PQ||22h|10d|o
+Hyatt House Leeds|h|4||Sovereign Square 2|LS1 4DA||1hy|2qf|o
+Hyatt Place Leeds|h|4||Sovereign Square 2|LS1 4DA||1hx|2ql|o
+Ibis Budget Leeds Centre|h|||Crown Point Road 2|LS9 8BZ||1i6|2ty|o
+Ibis Styles|h||||||1k0|2r5|o
+Ibis Styles Leeds City Centre Arena|h|||Wade Lane|LS2 8NH||1k0|2r5|o
+Innkeeper's Collection|h||||||1qs|1p1|o
+Jubilee Hotel|h||||||1jf|2pd|o
+Malmaison Hotel|h|||Swinegate 1|LS1 4AG||1hy|2rb|o
+Mercure Leeds Centre|h|||York Place 23-25a|LS1 2EY||1it|2o5|o
+Mercure Parkway Leeds|h|||Otley Road|LS16 8AG||22f|2dj|o
+Monk Fryston Hall|h||||||196|552|o
+Myrtle House B And B|mh|||Wakefield Road 31|LS25 1AN||1ib|3xd|o
+Nite Inn B And B|mh|||Dewsbury Road 281-283|LS11 5HN||1c8|2q9|o
+Novotel|h|||Whitehall Quay 4|LS1 4HR||1i9|2og|o
+Oak Villa Hotel|h|||Cardigan Road 55-57|LS6 1DW||1nn|2i5|o
+Oulton Hall Hotel|h|4||Rothwell Lane|LS26 8HN||148|3el|o
+Park House Bed & Breakfast|h|||Dewsbury Road 348|LS11 7BD||1aq|2o7|o
+Park Plaza Hotel|h|||Boar Lane|LS1 5NS||1ii|2q5|o
+Peasehill House|h|||Harrogate Road 24-26|LS19 6HJ||1yj|1ny|o
+Premier Inn|h|||Clay Pit Lane|LS2 8BQ||1kq|2qw|o
+Premier Inn|h|||The Boulevard|LS12 6LX||1d8|2gs|o
+Premier Inn|h|||Selby Road|LS15 7AY||1j3|3gw|o
+Premier Inn|h|||Bayton Lane|LS19 7AW||216|1rn|o
+Premier Inn|h|||Otley Road|LS6 2UU||1pv|2h8|o
+Premier Inn Leeds City Centre (Whitehall Road)|h|||Whitehall Riverside 1|LS1 4AW||1i7|2o6|o
+Quebecs Hotel|h|||Quebec Street 9|LS1 2HA||1in|2pf|o
+Roomzzz Aparthotel|h||||||1ms|2ev|o
+Roomzzz Leeds City|h|||Swinegate 10|LS1 4AG||1hz|2r6|o
+Roomzzz Leeds City West|h|||Burley Road 2|LS3 1JR||1k6|2l4|o
+Southend Guest House|mh||||LS13 2BS||1l7|251|o
+St John's Hostel|ah|||Hyde Park Road 259-263|LS6 1AG||1ng|2ln|o
+The Avenue Hotel|h|||Harehills Avenue 87-89|LS8 4ET||1or|2xy|o
+The Brookfield Hotel|h|||Brookfield Street|LS10 1JX||1fy|2tu|o
+The Clock Hotel|h|||Roundhay Road 317-319|LS8 4HT||1ot|2yx|o
+The Glengarth|mh|||Woodsley Road 162|LS2 9LZ||1lb|2m9|o
+The Kingston Hotel|h|||Kingston Terrace 5|LS2 9BW||1m9|2oc|o
+The Met Hotel|h|||King Street|LS1 2HQ||1in|2p8|o
+The Old Vicarage Hotel|h|||Bruntcliffe Road|||12u|26s|o
+The Queens Hotel|h|||City Square|LS1 1PJ||1id|2pv|o
+Thorpe Park Hotel|h|||Century Way|LS15 8ZB||1hx|3nf|o
+Travelodge|h|||Vicar Lane 97|LS1 6PJ||1jg|2s0|o
+Travelodge|h|||Blayds Yard 14|LS1 4AD||1i1|2qy|o
+Travelodge|h|||Stile Hill Way|LS15 9JH||1h3|3m4|o
+Travelodge Leeds Bradford Airport|h|||Whitehouse Lane|LS19 7UE||235|1we|o
+Travelodge Leeds Morley|h|||Bruntcliffe Road|LS27 0LY||14b|24z|o
+Village Hotel Leeds North|h|||Otley Road 186|LS16 5PR||1t4|2e8|o
+Voujon|h|||Otley Road 126-128|LS16 5JX||1rp|2fq|o
+Weetwood Hall|h|4||Otley Road|LS16 5PS||1u4|2dj|o
+Woodlands Hotel & Restaurant|h|||Gelderd Road|LS27 7LY||17y|27c|o
+Woodville Lodge|mh|||East Grange Drive 7|LS10 3EH||1ax|2v0|o
+Yorkskhire Gateway Hotel|h||||LS25 5LF||1a3|4pe|o
+easyHotel|h|||Lands Lane 18|LS1 6LB||1j1|2r5|o
+Appartement touristique (nom non renseigné)|ap|||Kidacre Park|||1fy|2rg|mo
+Luxury Glamping Chalet|ch||||||29w|232|mo
+Maison d'hôtes (nom non renseigné)|mh|||Talbot Court 9|||1uu|2yq|mo
+Rose Cottage Oulton|ch|||Calverley Road 4|LS26 8JQ||15j|3fq|mo
+The Headrow|ap||||||1je|2qa|mo

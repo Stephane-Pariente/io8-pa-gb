@@ -1,0 +1,13 @@
+@gb_peterhead|57.3|-2.2|gb|Peterhead
+Aden House|mh|||Abbey Street 19|AB42 5LN||1oz|18k|o
+Albert Hotel|h|||Queen Street 75|AB42 1TU||1lq|37r|o
+Alexanders Guest House|mh|||South Road|AB42 0YX||1gc|34y|o
+Clerkhill Inn|h|||Baylands Crescent|AB42 2YA||1jt|32z|o
+Crawfords Guest House|mh|||Queen Street 61|AB42 1TU||1lo|37x|o
+Old Bank House|mh|||Abbey Street|AB42 5LN||1oz|18z|o
+Saplinbrae House Hotel|h||||||1ql|16h|o
+The Harbour Spring|h||||AB42 3GT||1fs|31k|o
+The Old Shooting Lodge|mh||||||1qr|16c|o
+Waterside Inn|h||||||1pu|2yu|o
+waverleyhotelpeterhead.uk|h|||Merchant Street 10|AB42 1BU||1kr|399|o
+Hôtel (nom non renseigné)|h||||||1l8|384|mo

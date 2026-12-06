@@ -1,0 +1,4 @@
+@gb_peterlee|54.6|-1.5|gb|Peterlee
+Peterlee Lodge Hotel|h|||Bede Way|SR8 1BU||187|19b|o
+The Bell|mh|||Sunderland Road|SR8 4PF||1al|1dl|o
+The White House|h|||Eden Lane|SR8 5DL||1ag|1af|o

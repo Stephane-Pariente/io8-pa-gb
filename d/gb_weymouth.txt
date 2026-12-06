@@ -1,0 +1,102 @@
+@gb_weymouth|50.4|-2.6|gb|Weymouth
+Young Men's Christian Association|ah||10||||14s|18d|o
+35|mh||||||14s|19j|o
+A Maiden Rest B&B|mh|||The Esplanade 117|DT4 7EH||1nv|14x|o
+Aaran House|mh||||||1lw|15n|o
+Alessandria|mh||||||13u|1aq|o
+Alexandra Hotel Weymouth|h|||The Esplanade 27 - 28|DT4 8DN||1ly|14z|o
+Angove B&B|mh|||The Esplanade 121|DT4 7ER||1ny|14z|o
+Bay View Hotel|h|||The Esplanade 35|DT4 8DH||1m4|14v|o
+Beach View|mh|||4|||1lw|15m|o
+Berkeley Hotel|h|||The Esplanade 127-129|DT4 7EY||1o2|151|o
+Calm Sea Guesthouse|mh|||Lennox Street 6|DT4 7HD||1ok|14x|o
+Carlton Hotel|h|||The Esplanade 132-133|DT4 7NE||1o6|153|o
+Cavendish House|mh|||6|||1lw|15k|o
+Chapter One|mh|||The Esplanade 68|DT4 7AA||1mu|14h|o
+Clarence Hotel|mh|||The Esplanade 20|DT4 8DN||1lu|151|o
+Clifton Hotel|h||||||1nr|14n|o
+Crown Hotel|h|||St Thomas Street 51-53|DT4 8EQ||1lr|144|o
+Cumberland|mh|||The Esplanade 95|||1nh|14r|o
+Edenhurst|mh|||The Esplanade 122|DT4 7ER||1ny|14z|o
+Esplanade Hotel|h|||The Esplanade 141|DT4 7NJ||1oe|157|o
+Fairhaven Hotel|h|||The Esplanade 37-38|DT4 8DH||1m6|14t|o
+Flintstones B & B|mh|||Carlton Road South 10|DT4 7PJ||1p3|14x|o
+Green Gables|mh|||Carlton Road South 14|DT4 7PJ||1p3|14u|o
+Harbour Lights|mh|||Buxton Road 20|DT4 9PJ||1jq|120|o
+Horizon Guest House|mh|||Brunswick Terrace 16|DT4 7RW||1om|15j|o
+Hotel Central|h|||Maiden Street 16-19|DT4 8BB||1m4|14o|o
+Hotel Norfolk|h|||The Esplanade 125-126|DT4 7ES||1o1|150|o
+Hotel Prince Regent|h|||The Esplanade 139|DT4 7NR||1oc|155|o
+Hotel Rembrandt|h|||Dorchester Road 12-18|DT4 7JU||1po|14u|o
+Hotel Rex|h|||The Esplanade 29 - 30|DT4 8DN||1lz|14z|o
+Lacey's Guest House|mh|||Holland Road 12|DT4 0AL||1n3|12f|o
+Langham Hotel|h|||The Esplanade 130|DT4 7EX||1o4|151|o
+Lantana|mh|||13|||1lu|15f|o
+Laurence of Arabia Hotel|h|||The Esplanade 116|DT4 7EJ||1nv|14x|o
+Lilac Villa B & B|mh|||Dorchester Road 124|DT4 7LG||1r1|13b|o
+Lyndale|mh|||Brunswick Terrace 17|DT4 7SD||1on|15k|o
+Marina Court Hotel|h|||The Esplanade 142|DT4 7PB||1of|157|o
+Mayfair B&B|mh|||The Esplanade 99|||1nk|14t|o
+No98 Boutique Hotel|mh|||The Esplanade 98|||1nj|14s|o
+Penn House Hotel|h|||Brunswick Terrace 21|DT4 7RW||1op|15l|o
+Philbeach Guest House|mh|||Waterloo Place 11|DT4 7PD||1on|15d|o
+Portland Lodge B&B|mh|||Easton Lane|DT5 1BW||16j|190|o
+Portland Spa Hotel|h|4|||||zr|14z|o
+Premier Inn|h||||||1qf|16k|o
+Premier Inn|h|||Mercery Road|DT3 5FA||1t0|12v|o
+Redcliff|mh|||Brunswick Terrace 18-19|DT4 7RW||1oo|15k|o
+Regency House Hotel|mh|||Brunswick Terrace 13|DT4 7RW||1ol|15i|o
+Rosefield Guest House|mh|||Dorchester Road 20|DT4 7JU||1pp|14p|o
+Royal Breakwater|h|||Castletown|DT5 1BD||1ap|17i|o
+Royal Hotel|h|||The Esplanade 90-91|DT4 7AT||1nd|14o|o
+Russell Hotel|h|||The Esplanade 135-138|DT4 7NG||1o9|153|o
+Seascape|mh|||11|||1lv|15g|o
+Seasons|mh|||Brunswick Terrace 11|DT4 7RW||1ok|15h|o
+Seaways Guest House|mh||||||1n8|14d|o
+Sleepers Guest House|mh||||||1o0|14h|o
+Southville|mh|||Dorchester Road 5|DT4 7JR||1ot|15c|o
+St.John's Guest House|mh|||Dorchester Road 7|DT4 7JR||1ou|15c|o
+Stone's Throw Guest House|mh|||Gloucester Street 15|DT4 7AP||1n6|14e|o
+Sunbay|mh|||Brunswick Terrace 12|DT4 7RW||1ol|15i|o
+Sunnyside|mh||||||1om|15j|o
+Tamarisk Hotel Apartments|h||||||1mo|12r|o
+The Anchorage|mh|||7|||1lw|15j|o
+The Aqua|h|||Castletown|DT5 1BD||1at|17j|o
+The Beaufort|mh||||||1lw|151|o
+The Bedford Guest House|mh|||The Esplanade 17|DT4 8DT||1ls|15a|o
+The Bourneville|h||||||1m1|14z|o
+The Cavendale|mh|||10|||1lv|15h|o
+The Chandlers B & B|mh||||||1p6|15j|o
+The Chatsworth Hotel|h|||14|||1lu|15e|o
+The Cottage B & B|mh|||Puddledock Lane|DT3 6LZ||1xl|1do|o
+The George Hotel|h|||Dorchester Road 65|DT4 7JX||1pr|14d|o
+The Gresham|mh|||The Esplanade 120|DT4 7EW||1nx|14z|o
+The Heights|h|||Yeates Road|DT5 2EN||177|183|o
+The Jubilee Hotel|h|||The Esplanade 143-146|DT4 7NN||1og|158|o
+The Leam Hotel|h|||The Esplanade 103|DT4 7ED||1nn|14u|o
+The Ocean|mh|||15|||1lt|15d|o
+The Old Castle Hotel|h|||Sudan Road 5|DT4 9LB||1j7|12k|o
+The Round House|mh|||The Esplanade 1|DT4 8EA||1lv|15p|o
+The Sandcombe|mh|||8|||1lw|15i|o
+The Warwick|mh|||9|||1lv|15i|o
+The Windsor Hotel|h|||Brunswick Terrace 22|DT4 7RW||1op|15m|o
+Warwick Court Guest House|mh|||Abbotsbury Road 20|DT4 0AE||1mx|12g|o
+Weymouth Bay Hotel|h|||The Esplanade 107|DT4 7EA||1np|14v|o
+Weymouth Beach B&B|mh|||The Esplanade 93|||1ng|14r|o
+Weymouth Sands|mh|||The Esplanade 5|DT4 8EA||1lw|15l|o
+Weyside House|mh||||||1mu|12c|o
+Wilton Guest House|mh|||Gloucester Street 5|DT4 7AP||1n5|14c|o
+A1|ch|||Camp Road 90|DT4 9HF||1id|vm|mo
+A9|ch|||Camp Road 90|DT4 9HF||1ih|vt|mo
+Brackenbury House|ch||||||184|189|mo
+Chalet (nom non renseigné)|ch||||||1qg|17e|mo
+Cove Chalet Park|ch||||||128|1b1|mo
+Hôtel (nom non renseigné)|h||||||zz|14x|mo
+Hôtel (nom non renseigné)|h||||||1ts|1eh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||182|18e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ok|14w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1r2|13c|mo
+Portland House|ch||||||1jq|14o|mo
+Seaview Holiday Park|ch||||||1w0|1fh|mo
+Townbridge House|ap||||||1lp|142|mo
+Whitesands Apartments|ap||||||1lv|151|mo

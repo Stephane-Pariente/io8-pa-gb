@@ -1,0 +1,7 @@
+@gb_lympne|50.9|0.8|gb|Lympne
+Bear Lodge|h||||||1cy|1mg|o
+Port Lympne Mansion|h||||||1cu|1jh|o
+Chalet (nom non renseigné)|ch|||Stone Street|CT21 4JW||1ej|1sh|mo
+Danehurst Cottage|ch|||Aldington Road|CT21 4PD||1dr|1ld|mo
+Hop Cottage (Moorstock Oast)|ch|||Moorstock Lane|TN25 6LA||1mc|1ju|mo
+The Lookout Bubble|ch||||||1bp|1kf|mo

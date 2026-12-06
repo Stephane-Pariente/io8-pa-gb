@@ -1,0 +1,14 @@
+@gb_brizenorton|51.6|-1.7|gb|Brize Norton
+Caswell House|h||16|Caswell Lane|OX18 3NJ||1bq|19h|o
+Carpenters|mh||||||18p|11w|o
+Witney Lakes Resort|h||||OX29 0SY||1fz|1ad|o
+The Manor Barn|ch||||||16w|1e7|mo
+The Manor Byre|ch||||||16u|1e5|mo
+The Manor Cottage|ch||||||16x|1e5|mo
+The Manor Court|ch||||||16v|1dx|mo
+The Manor Grange|ch||||||16v|1e0|mo
+The Manor Hall|ch||||||16y|1e1|mo
+The Manor House|ch||||||16u|1e3|mo
+The Manor Lodge|ch||||||17e|1dx|mo
+The Manor Stables|ch||||||17f|1du|mo
+The Manor Vineyard|ch||||||17g|1dr|mo

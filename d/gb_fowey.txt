@@ -1,0 +1,16 @@
+@gb_fowey|50.2|-4.8|gb|Fowey
+Castaway Lodge|mh||||||172|zv|o
+Coombe Farm|mh||||||101|140|o
+Cormorant Hotel|h||||PL23 1LL||18w|18a|o
+Fowey Hall Hotel|h|||Hanson Drive|PL23 1ET||11c|186|o
+Fowey Harbour Hotel|h|||Esplanade|PL23 1HX||10y|18o|o
+Golant YHA|ah||||||1bd|16b|o
+King of Prussia|h|||Town Quay 3|PL23 1AT||11l|19y|o
+The Galleon Inn|h||||||11o|19x|o
+The Old Quay House Hotel|h|||Fore Street 28|PL23 1AQ||11s|1a3|o
+Trenython Manor Hotel and Country Club|h||||||17f|zo|o
+Byre Cottage|ch||||||120|16c|mo
+Chalet (nom non renseigné)|ch||||||11z|16f|mo
+Cider Press Cottage|ch||||||11y|16f|mo
+Guinevere|ch|4|||||11i|19r|mo
+Haybarn Cottage|ch||||||11z|16f|mo

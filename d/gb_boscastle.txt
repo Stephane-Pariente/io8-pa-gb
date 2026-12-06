@@ -1,0 +1,8 @@
+@gb_boscastle|50.5|-4.8|gb|Boscastle
+Bottreaux House|mh||||||1f4|u8|o
+Old Coach House Bed and Breakfast|mh|||Tintagel Road|PL35 0AS||1f2|t5|o
+Old Dairy Rental Property|mh||||||1in|14h|o
+Penrose Rental Property|mh||||||1f4|st|o
+The Old Rectory, St. Juliot|mh||||||1hr|13r|o
+Wideacres Rental Property|mh||||||1io|13p|o
+Maison d'hôtes (nom non renseigné)|mh|||Penally Hill|PL35 0HH||1hd|vt|mo

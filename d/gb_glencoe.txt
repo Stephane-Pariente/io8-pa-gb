@@ -1,0 +1,22 @@
+@gb_glencoe|56.5|-5.3|gb|Glencoe
+Beechwood Cottage|mh|||Old Glencoe Road|PH49 4HS||1ex|1j6|o
+Clachaig Inn|h||||PH49 4HX||19p|1vm|o
+Corrour Station House|mh||||||20a|4pe|o
+Glencoe House|h||||||1fz|1jn|o
+Glencoe Independent Hostel|ah||||||1bu|1qc|o
+Hostelling Scotland|ah||||PH49 4HX||1bu|1qu|o
+Kingshouse Hotel|h|||Glencoe|PH49 4HY||163|3jf|o
+Lios Mhoire B&B|mh||||||1ea|1gz|o
+Moor of Rannoch|h||||PH17 2QA||1ff|5l7|o
+Signal Box|mh||||||208|4pc|o
+Strath Lodge Glencoe|h||||PH49 4HX||1e7|1n2|o
+The Glencoe Inn|h||||||1eb|1hs|o
+Bidean Lodge|ch||||||1e2|1no|mo
+Bunk Room|ch||||||1an|1sk|mo
+East Cottage|ch||||||1aj|1sg|mo
+Glencoe Cottage|ap||||||1fv|1ir|mo
+Glencoe Mountain Cottages|ch||||||15v|1pp|mo
+Signal Rock Cottage|ch||||||1aj|1sq|mo
+Signal Rock Glencoe Cottages|ch||||||1am|1si|mo
+South Cottage|ch||||||1am|1sh|mo
+West Cottage|ch||||||1an|1sh|mo

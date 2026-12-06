@@ -1,0 +1,8 @@
+@gb_wetherby|53.8|-1.6|gb|Wetherby
+Days Inn|h||||||14z|1s8|o
+Four Gables|mh|||Oaks Lane|LS23 6DS||tf|1wr|o
+Heuthwaite House Bed And Breakfast|mh|||Parsons Green|LS22 6RQ||z6|1oc|o
+Mercure Wetherby Hotel|h|||Leeds Road|LS22 5HE||yl|1n2|o
+The Royal Oak|mh|||North Street 60|LS22 6NR||10c|1nx|o
+Wharfe House Bed And Breakfast|mh|||Westgate 25|LS22 6NH||zw|1mi|o
+Wood Hall Hotel and Spa|h|||Trip Lane|LS22 4JA||wa|18c|o

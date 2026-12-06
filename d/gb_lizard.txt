@@ -1,0 +1,5 @@
+@gb_lizard|49.8|-5.4|gb|Lizard
+Haelarcher Farmhouse|mh||||||1am|1i1|o
+Heathersfield|mh||||||1bk|1ih|o
+The Caerthillian|mh|||The Square|TR12 7NQ||1aq|1ia|o
+The Top House Inn|mh||||||1at|1ie|o

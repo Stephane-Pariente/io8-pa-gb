@@ -1,0 +1,14 @@
+@gb_arrochar|56.0|-4.9|gb|Arrochar
+Rowantreebank Bed & Breakfast|mh||6|Main Street|G83 7AA||1jr|16z|o
+Ardgartan Hotel|h||||||1ft|w6|o
+Argyll View B&B|mh||||||1jv|172|o
+Arrochar Hotel|h||||G83 7AU||1ji|16s|o
+Claymore Hotel|h||||||1iu|16g|o
+Fascadail|mh||||||1ia|16g|o
+Greenbank guest house|mh||||||1k7|173|o
+Loch Long Hotel|h||||||1ks|17m|o
+Lochside guest house|mh||||||1k6|173|o
+The Village Inn|mh|||Shore Road|G83 7AX||1hm|157|o
+Argyll Forest Holidays|ch||||||1gk|wt|mo
+Hôtel (nom non renseigné)|h|||Church Road 7AB|||1i6|16c|mo
+Maison d'hôtes (nom non renseigné)|mh|||An Corr|||1i1|15t|mo

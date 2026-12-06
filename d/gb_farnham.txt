@@ -1,0 +1,11 @@
+@gb_farnham|51.1|-1.0|gb|Farnham
+The Bush Hotel|h||94|The Borough|GU9 7NN||vv|1ka|o
+Premier Inn|h||61|Guildford Road|GU9 9QJ||x1|1ob|o
+Sarai Nasir|mh||6|Beam Hollow 29|GU9 0NA||126|1lh|o
+1 Park Row B&B|mh|||Park Row 1B|GU9 7JH||wg|1jl|o
+Christmas Pie Barns|h|||Tongham Road|||yq|1x4|o
+Farnham House Hotel|h||||||sz|19k|o
+Hotel de Vie|h|||Firgrove Hill 22|GU9 8LQ||u7|1km|o
+The Mulberry|ah|||Station Hill|GU9 8AD||v7|1lf|o
+Hôtel (nom non renseigné)|h||||||xo|1t6|mo
+Hôtel (nom non renseigné)|h||||||z9|1ne|mo

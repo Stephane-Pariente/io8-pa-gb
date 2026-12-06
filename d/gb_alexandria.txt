@@ -1,0 +1,26 @@
+@gb_alexandria|55.8|-4.8|gb|Alexandria
+Anchorage|mh|||Balloch Road|G83 8SS||1kd|1nw|o
+Arbor travel lodge|mh|||Luss Road|G83 8QW||1ju|1m1|o
+Balloch House|h|||Balloch Road|G83 8LQ||1kn|1ox|o
+Cameron House on Loch Lomond|h|5|||||1n9|1hh|o
+Duck Bay Hotel|h|||Auchendennan Road|G83 8QZ||1o3|1gn|o
+Dumbain Farm|h|||Dumbain Crescent|G83 8DS||1kx|1va|o
+Glenfern Guest House|mh||||||1k0|1ml|o
+Gowanlea|mh|||Drymen Road|G83 8HN||1kx|1qs|o
+Inchmurrin Hotel|h||||||1vk|1hv|o
+Lomond Park Hotel|h|||Balloch Road|G83 8SR||1k8|1nn|o
+Marston's Inns|h|||Old Luss Road|||1k6|1m0|o
+Norwood Guesthouse|mh||||||1kq|1pq|o
+Sunnyside B+B|h|||Main Street 35|G83 9JX||1gl|1rd|o
+Time out|ah|||Balloch Road 24|G83 8LE||1km|1p3|o
+Walhala|mh||||||1k8|1o2|o
+Chalet (nom non renseigné)|ch||||||1lu|1ii|mo
+Chalet (nom non renseigné)|ch||||||1m2|1hw|mo
+Chalet (nom non renseigné)|ch||||||1me|1hg|mo
+Chalet (nom non renseigné)|ch||||||1m8|1io|mo
+Chalet (nom non renseigné)|ch||||||1ky|1jw|mo
+Chalet (nom non renseigné)|ch||||||1pj|1d2|mo
+Chalet (nom non renseigné)|ch||||||1ps|1ch|mo
+Chalet (nom non renseigné)|ch||||||1ob|1fs|mo
+Hôtel (nom non renseigné)|h||||||1pj|1cg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kp|1pr|mo

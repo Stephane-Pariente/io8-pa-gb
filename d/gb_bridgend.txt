@@ -1,0 +1,17 @@
+@gb_bridgend|51.3|-3.9|gb|Bridgend
+The Wyndham Arms|h||26|Dunraven Place|CF31 1JE||1lf|2h2|o
+Barn B&B at Tyn Cellar Farm|mh||||||1tx|1ce|o
+Best Western Heronston Hotel & Spa|h|||Ewenny Road|CF35 5AW||1hh|2hr|o
+Cae Court|h|||Merthyrmawr Road North 12|CF31 3NH||1ki|2h0|o
+Coed y Mwstwr Hotel|h||||||1no|2wi|o
+Court Colman Manor|h||||CF31 4NG||1qh|28a|o
+Days Inn|h||||CF32 9SY||1t4|2gw|o
+Ewenny Farm Guest House|mh|||St. Brides Road|||1f8|2gk|o
+Hazelwood House|mh|||Tondu Road|CF31 4LJ||1oq|2er|o
+New Inn Guest House|mh||||||1i2|2ht|o
+Premier Inn|h||||CF35 5HY||1ng|34o|o
+Premier Inn|h||||||1sc|2iz|o
+Tanglwyst Farm|h||||||1nh|1jp|o
+The Green Acre|mo|||Heol Fach 111|CF33 4LH||1q9|1h5|o
+Travelodge|h||||||1pt|37q|o
+Tremains Guest House|mh|||Tremains Road 25-27|CF31 1TZ||1ko|2jp|o

@@ -1,0 +1,19 @@
+@gb_tewkesbury|51.8|-2.4|gb|Tewkesbury
+Hilton Puckrup Hall Hotel & Golf Club, Tewkesbury|h|4|112|Puckrup Lane|GL20 6EL||1r1|1st|o
+Tudor House Hotel|h||25|High Street 51-53|GL20 5BH||1ie|1vn|o
+Abbey Antiques B&B|mh|||Church Street|GL20 5RZ||1h3|1uc|o
+Abbey Hotel|mh|||Church Street 67-68|GL20 5RX||1h5|1uj|o
+Bank Cottage B&B|mh|||Hardwick Bank Road|GL20 7ED||1nj|23k|o
+Barton House B&B|mh|||Barton Road 5|GL20 5QG||1hn|1wo|o
+Corner Cottage Bed&Breakfast|mh|||Stow Road|GL20 8NH||1hp|31l|o
+Days Inn|mo||||||21r|1vi|o
+Jessop House|mh|||Church Street 65|GL20 5RZ||1h4|1uf|o
+Premier Inn|h||||||1iv|23k|o
+Talbot Head Hotel|h||||||215|1er|o
+The Bell|h|||Church Street|GL20 5SA||1h1|1u4|o
+Travelodge|h|||Shannon Way|GL20 8ND||1j2|24h|o
+White Lion Hotel|h||||||217|1er|o
+Alstone Fields Cottage|ch|||Alstone Fields|GL20 8NG||1k2|2tt|mo
+Chalet (nom non renseigné)|ch||||||1ri|1zv|mo
+Chalet (nom non renseigné)|ch||||||1s0|210|mo
+Chalet (nom non renseigné)|ch||||||1r6|1u3|mo

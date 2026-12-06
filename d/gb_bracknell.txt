@@ -1,0 +1,15 @@
+@gb_bracknell|51.2|-0.9|gb|Bracknell
+The Admirals Inn Guest House|mh||9|Stoney Road 27|RG42 1YP||1pa|12i|o
+Clinton's Green B&B|mh|||Clintons Green 10|RG42 1YL||1op|12r|o
+Coppid Beech Hotel|h|||John Nike Way|RG12 8TF||1ns|um|o
+Coppid Hill Guest House|mh|||London Road|RG42 4BS||1nm|tu|o
+Elizabeth and Victoria House|mh|||Wokingham Road|RG42 1PB||1ox|zp|o
+Holly House|mh||||RG12 2JR||1q3|17x|o
+Premier Inn|h|||Wokingham Road|RG42 1NA||1og|142|o
+Premier Inn|h|||Downshire Way|RG12 7AA||1mv|138|o
+Stirrups Country Hotel|h||||RG42 6LD||1ve|1fx|o
+The Admiral Cunningham|h|||Priestwood Court Road|RG42 1TU||1pe|11s|o
+The Winning Post|h||||||1wj|1i3|o
+Travelodge|h|||London Road|RG12 2UT||1o2|18l|o
+Village Hotel Bracknell|h|||Bagshot Road|RG12 0QJ||1i0|17p|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ow|zt|mo

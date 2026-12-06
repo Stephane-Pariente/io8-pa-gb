@@ -1,0 +1,52 @@
+@gb_acharacle|56.5|-6.4|gb|Acharacle
+Heatherbank Guest House|mh||6||PH36 4JB||1nu|6fw|o
+The Strontian Hotel|h||6||PH36 4HZ||1hk|6f2|o
+Uircheann Righ|mh||3|28|PH36 4JA||1lv|6fb|o
+Otterburn|mh||2||||1gb|6h7|o
+Ardshealach Lodge|mh||||||1ux|4s2|o
+Ariundle Centre|ah||||PH36 4JA||1lt|6h3|o
+Ben View Pheonix Hotel|h|||Longrigg Road|PH36 4HY||1hu|67u|o
+Craig na Shee B&B|mh||||PH36 4JA||1lo|6fc|o
+Kilcamb Lodge Hotel|h||||||1hg|6d2|o
+Kilchoan House Hotel|h||||PH36 4LH||1iz|2b2|o
+Loch Shiel Hotel|h||||PH36 4JL||1v4|4q4|o
+Salen Hotel|h||||||1ob|4ta|o
+Sonachan Farmhouse B&B|mh||||||1p2|1td|o
+Sonachan Hotel|h||||||1p2|1ti|o
+Appartement touristique (nom non renseigné)|ap||||||1kh|6du|mo
+Benmore|ch||||||1j7|29h|mo
+Bluebell Lodge|ch||||||1jg|29i|mo
+Borve House|ch||||||1sp|1mm|mo
+Caber Feidh|ch||||||1j9|29u|mo
+Captain's Cabin|ch||||||1gk|22i|mo
+Chalet (nom non renseigné)|ch||||||1ia|24j|mo
+Chalet (nom non renseigné)|ch||||||1rt|1hc|mo
+Colin's Caravan|ch||||||1t9|1l8|mo
+Comraich|ch||||||1jc|29y|mo
+Dondie's House|ch||||||1so|1mj|mo
+Eilean Feoir|ch||||||1t3|1lf|mo
+Eilean Shona House|ch||||||28b|4bb|mo
+Glashven|ch||||||1j3|29o|mo
+Grigadale|ch||||||1qk|1jz|mo
+Honeysuckle House - Bluebell Croft|ch|||15|PH36 4JA||1kh|6e2|mo
+Ian's Lodge|ch||||||1jj|2a0|mo
+Jack's Ranch|ch||||||1j8|29p|mo
+Keeper's West|ch||||||1r2|1ce|mo
+Oran na Mara|ch||||||1i7|24c|mo
+Red Cottage|ch||||||29o|4bq|mo
+Resipole Farm Holiday Park|ch||||||1mw|58c|mo
+Rudh Dubh|ch||||PH36 4LN||1te|1nh|mo
+Sail Loft|ch||||||28f|4bq|mo
+Sawmill Cottage|ch||||||2ag|4cq|mo
+Shepherd's Cottage|ch||||||2cn|47c|mo
+Smithy House|ch||||||1jn|277|mo
+South Shore Cottage|ch||||||28y|446|mo
+Strathconon|ch||||||1jn|29v|mo
+The Bungalow|ch||||||1t2|1mw|mo
+The Byre|ch||||||1j0|29c|mo
+The Chalet|ch||||||1iz|291|mo
+The Old Schoohouse|ch||||||2cl|47p|mo
+The Saltings|ch||||||1j5|29e|mo
+Timber Cottage|ch||||||28z|4bz|mo
+Tioram Cottage|ch||||||28s|4ca|mo
+Whalebone Bothy|ch||||||1gq|22b|mo

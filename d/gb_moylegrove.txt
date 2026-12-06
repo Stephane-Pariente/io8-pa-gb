@@ -1,0 +1,26 @@
+@gb_moylegrove|51.9|-4.9|gb|Moylegrove
+Y Caban|mh|||St. Dogmaels|||1cj|1jr|o
+Holiday Cottage|ch||5||SA43 3BX||1d9|17e|mo
+Bwthyn Derw|ch||4||SA43 3BJ||1aq|1ip|mo
+Bron y Felin|ch||3||SA43 3BX||1e6|16t|mo
+Cnwc y Wylan|ch||3||SA43 3BU||1ck|11w|mo
+Tŷ Mawr|ch||3||SA43 3BJ||1as|1ij|mo
+Y Fagal|ch||3|Ceibwr Lane|SA43 3BU||1ct|12y|mo
+Badger Banc Cottage|ch||2||SA43 3BP||1a2|151|mo
+Bwthyn Castan|ch||2||SA43 3BJ||1ap|1in|mo
+Bwthyn Onnen|ch||2||SA43 3BJ||1aq|1io|mo
+Crug y Felin|ch||2||SA43 3BU||1bd|13w|mo
+Fron Haul|ch||2||SA43 3BX||1e7|16q|mo
+Ger y Llyn|ch||2||SA43 3BX||1e7|16s|mo
+Long House|ch||2|Ceibwr Lane|SA43 3BU||1cn|14b|mo
+The Granary|ch||2||SA43 3BU||1ah|12f|mo
+Tregwynt|ch||2||SA43 3BS||19i|12l|mo
+Tŷ Canol|ch||2||SA43 3BJ||1as|1il|mo
+Tŷ Cwtch|ch||2||SA43 3BX||1e6|16w|mo
+Yr Ffald|ch||2||SA43 3BX||1e7|16x|mo
+Yr Ydlan|ch||2||SA43 3BX||1e7|16t|mo
+Banc Cottage|ch||1||SA43 3BP||1a4|150|mo
+Tŷ Twt|ch||1||SA43 3BJ||1at|1im|mo
+Tŷ Twt|ch||1||SA43 3BX||1e6|16v|mo
+Yoga Hall|ch||1||SA43 3BX||1e9|16p|mo
+Parcglas Bach|ch||||SA43 3BP||19x|14c|mo

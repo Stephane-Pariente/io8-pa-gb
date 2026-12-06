@@ -1,0 +1,3 @@
+@gb_banknock|55.8|-4.1|gb|Banknock
+Castlecary Hotel|h|||Castlecary Road|G68 0HD||1e1|16d|o
+Glenskirlie Castle Hotel|h|||Kilsyth Road|FK4 1UF||1gu|11t|o

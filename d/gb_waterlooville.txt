@@ -1,0 +1,5 @@
+@gb_waterlooville|50.7|-1.2|gb|Waterlooville
+Corner House|mh|||London Road 9|PO7 5AT||17h|15d|o
+Newhaven|mh|||London Road 193|PO7 7RN||1fy|1cb|o
+Premier Inn - Portsmouth (Horndean)|h||||||1n5|1k7|o
+The Grange|ah||||||1aa|1b0|o

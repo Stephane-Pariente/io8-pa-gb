@@ -1,0 +1,16 @@
+@gb_sedbergh|54.2|-2.7|gb|Sedbergh
+Ash Hining Farm B&B|mh||||LA10 5HU||106|13u|o
+Daleslea|mh|||Station Road|LA10 5DL||yb|1ao|o
+Fell End Bunk House|mh||||||1dw|23h|o
+HF Holidays Thorns Hall|h|||Cautley Road|LA10 5LE||yf|1eg|o
+Hebblethwaite Hall Farm B&B|mh||||LA10 5LX||11e|1qh|o
+Longrigg Centre|ah||||||wo|1g4|o
+St Marks Stays|mh||||LA10 5LZ||14b|1pu|o
+The Black Bull|h|||Main Street 44|LA10 5BL||ye|1bw|o
+Chalet (nom non renseigné)|ch||||LA10 5NA||16s|1sp|mo
+Howgills Hideaway|ch||||||19j|116|mo
+Howgills House|ch|||Garsdale Road|LA10 5JN||xa|1j7|mo
+Monkey Puzzle Cottage|ch|||3|LA10 5HP||xq|166|mo
+Primrose Cottage|ch|||Back Lane 17|||ya|1ch|mo
+Whernside View|ch||||LA10 5HU||106|13r|mo
+Wuthering Heights|ch|||Finkle Street 6|LA10 5BZ||y7|1bt|mo

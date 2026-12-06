@@ -1,0 +1,15 @@
+@gb_applebyinwestmorland|54.4|-2.7|gb|Appleby-In-Westmorland
+Appleby Manor Country Hotel|h|||Roman Road|||1dp|1q4|o
+Bongate House|mh|||Bongate|CA16 6UE||1cy|1nu|o
+Broom House|mh||||||1m5|1ei|o
+Coney Garth|mh||||||1qt|1mj|o
+Hollies|h|||Roman Road|||1f9|1ni|o
+Midland Hotel|h|||Clifford Street 25|CA16 6TS||1e4|1n2|o
+Redstones Hotel|h||||CA16 6DB||1p2|1ny|o
+Tufton Arms|h|||Boroughgate|CA16 6XA||1dc|1lx|o
+Ford Cottage|ch||||CA16 6ES||121|1lh|mo
+Lady Anne’s Cottage no 1: Coleridge Cottage|ch||||||1c9|1mw|mo
+Lady Anne’s Cottage no 2: Wordsworth Cottage|ch||||||1c9|1mv|mo
+Lady Anne’s Cottage no 3: Nightingale Cottage|ch||||||1c9|1mu|mo
+Rutter Mill|ch||||CA16 6ES||11y|1lh|mo
+The Old Byre|ch||||||130|259|mo

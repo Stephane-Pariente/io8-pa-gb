@@ -1,0 +1,2 @@
+@gb_jamestown|0|0|gb|Jamestown
+Hotel St Helena|h|4|30|Main Street|||||o

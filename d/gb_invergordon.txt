@@ -1,0 +1,7 @@
+@gb_invergordon|57.5|-4.3|gb|Invergordon
+The Ship Inn|h||13|Shore Road 33|IV18 0ER||1fw|104|o
+Tuckers Inn|h||12|Saltburn Road 11|IV18 0HH||1gr|13c|o
+Kincraig Castle Hotel|h|4|||IV18 0LF||1m4|si|o
+Marine Hotel|h|||High Street 19|IV18 0EZ||1gb|za|o
+Newhall Mains|h||||||18s|v1|o
+Delny Highland Lodges|ch||||||1v3|153|mo

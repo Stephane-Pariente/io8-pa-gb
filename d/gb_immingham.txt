@@ -1,0 +1,4 @@
+@gb_immingham|53.5|-0.4|gb|Immingham
+The Amethyst Hotel|h|3||Townside|DN40 3NS||173|y8|o
+The Habrough|h||||||v8|13u|o
+The Old Chapel Hotel|h|||Station Road 50|DN40 3AY||uk|12y|o

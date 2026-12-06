@@ -1,0 +1,19 @@
+@gb_bedford|51.8|-0.6|gb|Bedford
+The Swan|h||113|High Street 1|MK40 1RW||2l1|11c|o
+The Pilgrim's Progress|h||31|Midland Road 42|MK40 1QB||2la|zn|o
+The Embankment|h||20|The Embankment 6|MK40 3PD||2l2|12u|o
+Bedford Park House|h|||De Parys Avenue 59|MK40 2TR||2ni|115|o
+Bethany House|h|||Warwick Avenue 101|MK40 2DH||2nj|x7|o
+De Parys Guest House|mh|||De Parys Avenue 48|MK40 2TP||2nc|10u|o
+Hertford House Hotel|h|||De Parys Avenue 57|MK40 2TP||2ng|114|o
+Mercure Hotel|h|||St Mary's Street 2|MK42 0AR||2kr|11d|o
+Premier Inn Bedford (Priory Marina)|h|||Barkers Lane|MK41 9DJ||2kc|19e|o
+Premier Inn Bedford Riverside|h|||Riverside Square|MK40 1AS||2kx|104|o
+Tennyson House Hotel|h|||Shakespeare Road 36|MK40 2ED||2n4|ww|o
+The Bull Hotel|h|4||Bedford Road 77|MK45 4LL||1al|1bz|o
+The Elms guest house|mh|||De Parys Avenue 24|MK40 2TW||2my|10w|o
+The Kingfisher Hotel and Restuarant|h|||Cardington Road|MK44 3SA||2if|1b5|o
+Travelodge|h|||Goldington Road 403|MK41 0DS||2n8|1c4|o
+Travelodge|h|||Brickhill Drive|MK41 7PU||2pk|z8|o
+Verve Hotel|h|||Shakespeare Road 27|MK40 2DX||2my|x7|o
+Victoria guest house|mh|||De Parys Avenue 26|MK40 2TW||2mz|10w|o

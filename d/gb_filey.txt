@@ -1,0 +1,10 @@
+@gb_filey|54.0|-0.4|gb|Filey
+White Lodge Hotel|h||21|The Crescent|YO14 9JX||1ks|vh|o
+Seascape Villa|mh||6|Rutland Street 7|YO14 9JA||1lr|v0|o
+Daffodil Guest House|mh||||YO14 9AR||1mi|u1|o
+Downcliffe House Hotel|h|||The Beach Road 6|YO14 9LA||1lb|vy|o
+The Landings|mh|||The Beach Road 7-8|YO14 9LA||1le|vz|o
+Chalet (nom non renseigné)|ch||||YO14 9RF||1gq|wp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lq|v7|mo
+Poppy’s Retreat|ch|||Brooklands 14|YO14 9BA||1lk|v4|mo
+The Old Coach House|ch|||Melville Terrace|YO14 9JT||1l3|ve|mo

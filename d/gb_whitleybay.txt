@@ -1,0 +1,32 @@
+@gb_whitleybay|54.9|-1.6|gb|Whitley Bay
+Windsor Hotel|h||69|South Parade|NE26 2RF||13w|17u|o
+York House Hotel|mh||18|Park Avenue 106-110|NE26 1DN||146|16e|o
+AABBA Guest House|mh|||Percy Road 32|NE26 2AY||13n|18h|o
+Aald Northville Hotel|h|||South Parade|NE26 2RE||13p|17m|o
+Alcatraz|mh|||North Parade 3|NE26 1NU||13t|17b|o
+Caprice Hotel|h|||South Parade 14-16|NE26 2RG||13s|17h|o
+Cara Guest House|mh|||The Links 9|NE26 1PS||156|15t|o
+Dunes Hotel|h|||South Parade|||13l|17g|o
+Esplanade Lodge|mh|||Lindon Terrace 1|NE26 2AA||13i|17w|o
+Hotel 52|h|||South Parade 52|NE26 2RQ||142|17q|o
+Lighthouse|mh|||North Parade 20|NE26 1PA||13z|17c|o
+Lindsay Guest House|mh|||Victoria Road 50|NE26 2BA||13m|18u|o
+Marlborough Hotel|h|||Promenade 20|NE26 1AP||14k|179|o
+Melrose|mh|||Esplanade 45|NE26 2AR||13q|183|o
+Park Lodge Hotel|mh|||Park Avenue 158-160|NE26 1AU||14m|16t|o
+Premier Inn|h|||Spanish City Plaza 9|NE26 1BG||14z|16n|o
+Sandsbrook|mh|||Brook Street|||14h|16z|o
+Sandsides|mh|||Park Avenue 122|NE26 1AY||14c|16i|o
+Santilena Guest House|mh|||Esplanade|||13s|18a|o
+Seafront Holiday Apartments|mh||||||117|1ae|o
+Shangrila|mh|||Esplanade 29|NE26 2AL||13v|18d|o
+Southcliff Holiday Apartments|mh|||Southcliff 4|NE26 2PB||12d|1am|o
+The Arden Grange|mh|||Esplanade 14|NE26 2AH||13l|184|o
+The Chedburg|mh|||Esplanade 12|NE26 2AH||13k|183|o
+The Metropolitan|mh|||Esplanade 13|NE26 2AH||13l|183|o
+The Northumbria|mh||||||13o|18v|o
+The Pines|mh||||||142|17j|o
+The Royal Hotel|h|||Promenade 13-17|NE26 1AP||14i|17c|o
+Valmar Hotel|mh||||||13u|185|o
+Waterford Arms|h|||Collywell Bay Road|NE26 4QZ||1ez|za|o
+No. 15|ap|||Esplanade 15|NE26 2AH||13m|184|mo

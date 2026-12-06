@@ -1,0 +1,141 @@
+@gb_windermere|54.2|-3.1|gb|Windermere
+Applegarth Villa|h|5|15|College Road|LA23 1BU||1dr|1hh|o
+Holly Lodge|mh|4|9|College Road 6|LA23 1BX||1df|1hj|o
+Rayrigg Villa|mh||7|Ellerthwaite Square|LA23 1DP||1d6|1hn|o
+1 Park Road|mh|||Park Road 1|LA23 2AW||1cq|1ik|o
+Abacus Guest House|mh|||Upper Oak Street 11|LA23 2LB||1cy|1ix|o
+Adam Place|mh|||Park Avenue 1|LA23 2AR||1ci|1i4|o
+All Seasons|mh|||High Street 3|LA23 1AF||1dz|1hx|o
+All Seasons Rest|mh|||High Street 5|LA23 1AF||1dz|1hx|o
+Autumn Leaves|mh|||Broad Street 29|LA23 2AB||1d4|1i8|o
+Beaumont House|mh|||Holly Road|LA23 2AF||1cq|1i8|o
+Beckside Bed & Breakfast|mh|||Rayrigg Road|LA23 1EY||1el|1eq|o
+Beech Hill Hotel & Spa|h|||Newby Bridge Road|LA23 3LR||xo|18c|o
+Beechwood|mh|||Beresford Road|LA23 2JG||1ap|1fr|o
+Briery Wood Country House Hotel|h||||LA23 1LN||1lf|17d|o
+Briscoe Lodge|mh|||Ellerthwaite Road 26|LA23 2AH||1cl|1hy|o
+Broadlands|mh|||Broad Street 19|LA23 2AB||1d5|1i6|o
+Broadview|mh|||Woodland Road 7|LA23 2AE||1cs|1in|o
+Brook House|mh|||Ellerthwaite Road 30|LA23 2AH||1ck|1hy|o
+Cambridge House|mh|||Oak Street 9|LA23 1EN||1de|1i5|o
+Cedar Manor|h|||Ambleside Road|LA23 1AX||1ee|1gd|o
+Clifton House|mh|||Ellerthwaite Road 28|LA23 2AH||1ck|1hy|o
+College House|mh|4||College Road 15|LA23 1BU||1dp|1hm|o
+Cragwood Country House Hotel|h||||LA23 1LQ||1ix|18d|o
+Craig Manor Hotel|h|||Lake Road|LA23 2JF||1aw|1fj|o
+Dalecote|mh|||Upper Oak Street 13|LA23 2LB||1cx|1iy|o
+Dene Crest|mh|||Woodland Road 13|LA23 2AE||1cr|1il|o
+Denehurst|mh|||Queen's Drive 40|LA23 2EL||1bq|1ha|o
+Dunvegan|mh|||Broad Street|LA23 2AB||1cw|1ik|o
+Elim House|mh|||Biskey Howe Road|LA23 2JP||1ae|1fc|o
+Ellerbrook House|mh|||Park Avenue 3|LA23 2AR||1ci|1i5|o
+Fell View|mh|||Craig Walk 38|LA23 2JT||1ai|1g9|o
+Fir Trees|mh|||Lake Road|LA23 2EQ||1bo|1gm|o
+Firgarth|mh|||Ambleside Road|LA23 1EU||1fg|1fq|o
+Gilpin Lake Guest House|h||||||13g|1oo|o
+Gilpin Lodge Hotel|h|||Crook Road|LA23 3NE||177|1oy|o
+Glen Wynne|mh|||Broad Street|LA23 2AB||1cv|1ik|o
+Glencree|mh|||Lake Road|LA23 2EQ||1bv|1gn|o
+Glenville House|mh|||Lake Road|LA23 2EQ||1br|1gg|o
+Greenriggs|mh|||Upper Oak Street 8|LA23 2LB||1cw|1iu|o
+Haisthorpe House|mh|||Holly Road|LA23 2AF||1cp|1ib|o
+Hawksmoor|mh|||Lake Road|LA23 2EQ||1bv|1gl|o
+Hillthwaite|h|||Thornbarrow Road|LA23 2DF||1be|1ho|o
+Hilton House|mh|||New Road|LA23 2EE||1ca|1h1|o
+Holbeck Ghyll Country Park Hotel|h|||Holbeck Lane|LA23 1LU||1mt|18s|o
+Invergarry Guest House|mh|||Thornbarrow Road 3|LA23 2EW||1bc|1gl|o
+Ivy Bank|mh|||Holly Road|LA23 2AF||1cq|1ia|o
+Ivythwaite Lodge|mh|||Prince's Road|LA23 2DD||1bx|1ha|o
+Jerichos|mh|4||College Road|LA23 1BX||1dh|1hi|o
+Kays Cottage|mh|||Broad Street 7|LA23 2AB||1d8|1i2|o
+Kenilworth|mh|||Holly Road|LA23 2AF||1cp|1id|o
+Kirkwood Guest House|mh|||Prince's Road|LA23 2DD||1br|1hb|o
+Lakes Boutique Hostel|ah|||High Street|LA23 1AF||1e4|1hx|o
+Langdale Chase Hotel|h||||LA23 1LW||1lh|16m|o
+Lindeth Fell Country House|mh|||Kendal Road|LA23 3JP||15o|1eo|o
+Lindisfarne Guest House|mh|||Sunny Bank Road|LA23 2EN||1bo|1hg|o
+Lingmoor|mh|||High Street 7|LA23 1AF||1dy|1hw|o
+Linthwaite House Hotel|h|||Crook Road|LA23 3JA||16b|1fw|o
+Low Wood Bay Resort & Spa|h|||Ambleside Road|LA23 1LP||1mf|16a|o
+Lynwood|mh|||Broad Street|LA23 2AB||1cv|1il|o
+Meadfoot|mh|||New Road|LA23 2LA||1cw|1he|o
+Merewood Country House Hotel|h||||LA23 1LH||1kl|18z|o
+Montfort Cottage|mh|||Prince's Road|LA23 2DD||1bq|1hc|o
+Newstead|mh|||New Road|LA23 2EE||1cc|1h1|o
+Number 80|mh|||Craig Walk 80|LA23 2JS||1aa|1fm|o
+Oakfold House|mh|||Beresford Road|LA23 2JG||1ao|1fr|o
+Oakleigh|mh|||Lake Road|LA23 2JA||1bb|1gg|o
+Oldfield House|mh|||Oldfield Road|LA23 2BY||1c7|1hq|o
+Outrun Nook Barn|mh||||||19n|1ro|o
+Quarry Garth|h||||LA23 1LF||1j0|1at|o
+Rocklea|mh|||Lake Road|LA23 2BX||1cb|1hs|o
+Rum Doodle B&B|mh|||Sunny Bank Road|LA23 2EN||1bm|1hb|o
+Sandown & Kempton Guest Houses|mh|||Lake Road|LA23 2JF||1aq|1fc|o
+South View|mh|||Cross Street 27|LA23 1AE||1ds|1ic|o
+St John's Lodge|mh|||Lake Road|LA23 2EQ||1bk|1gl|o
+Station Lodge|ah|||High Street 2B|LA23 1AF||1e5|1i0|o
+Stock Ghyll Cottage|mh|||Rayrigg Road|LA23 1BN||1bb|1dx|o
+The Archway Guest House|mh|||College Road 13|LA23 1BU||1dp|1hm|o
+The Boundary|mh|||Lake Road|LA23 2EQ||1bl|1gl|o
+The Coach House|mh|||Lake Road|LA23 2EQ||1bs|1gi|o
+The Coppice|mh|||Brook Road|LA23 2ED||1ce|1h3|o
+The Cottage|mh|||Elleray Road|LA23 1AG||1e2|1ht|o
+The Dozy Deer|mh|||Woodland Road 11|LA23 2AE||1cr|1im|o
+The Glenburn Hotel|h|||New Road|LA23 2EE||1c8|1h0|o
+The Haven|mh||||||1dk|1i8|o
+The Hideaway Hotel|h|||Phoenix Way|LA23 1DB||1dy|1gv|o
+The Howbeck|mh|||New Road|LA23 2LA||1cu|1hk|o
+The Penn|mh|||Church Street 25|LA23 1AQ||1e6|1hq|o
+The Ravensworth|mh|||Ambleside Road|LA23 1BA||1e8|1h9|o
+The Samling|h|||Ambleside Road|LA23 1LR||1nm|15g|o
+The Willowsmere|h|||Ambleside Road|LA23 1ES||1f2|1fz|o
+The Windermere Suites|mh|||New Road|LA23 2LA||1cr|1hh|o
+Thornbank|mh|||Thornbarrow Road 4|LA23 2EW||1bc|1gn|o
+Thornleigh House|mh|||Thornbarrow Road|LA23 2EW||1bg|1h1|o
+Westbourne|mh|||Biskey Howe Road|LA23 2JR||1a9|1fs|o
+Westbury House|mh|||Broad Street 27|LA23 2AB||1d4|1i8|o
+Wheatlands Lodge|mh|5||Old College Lane|LA23 1BY||1d7|1hi|o
+White Rose|mh|||Broad Street|LA23 2AB||1cw|1ik|o
+Wild Boar Estate|h|||Crook Road|LA23 3NF||15y|1rt|o
+Windermere Bed & Breakfast|mh|||High Street 1|LA23 1AF||1e0|1hy|o
+Windermere Boutique Hotel|mh|||Lake Road|LA23 2EQ||1bi|1gk|o
+Windermere Guest House and Hostel|mh|||Church Street 17|LA23 1AQ||1e7|1hu|o
+Windermere Manor Hotel|h|||Rayrigg Road|LA23 1JF||1fb|1f5|o
+Windermere Park|mh|||New Road|LA23 2LA||1cy|1hn|o
+Woodlands|mh|||New Road|LA23 2EE||1c7|1gz|o
+48 Oak Street|ch|||Oak Street 48|LA23 1EN||1d5|1if|mo
+Alice Howe|ch|||The Terrace 3|LA23 1AJ||1e2|1it|mo
+Ashleigh House|ch|||College Road 11|LA23 1BU||1dq|1hm|mo
+Aspen Cottage|ch|||Havelock Road 6|LA23 1EH||1df|1ia|mo
+Bannerrigg|ch|||The Terrace 5|LA23 1AJ||1e1|1iw|mo
+Beckmead|ch|||Park Avenue 5|LA23 2AR||1ch|1i5|mo
+Boston House|ch|||The Terrace 4|LA23 1AJ||1e2|1iu|mo
+Ecclerigg Garth|ch||||LA23 1LJ||1jm|18z|mo
+Ecclerigg Old Farm|ch||||LA23 1LJ||1jl|192|mo
+Hayloft|ap|||Alexandra Road|||1c7|1ht|mo
+Kotel|ap|||Oldfield Road|LA23 2BY||1c6|1hi|mo
+Lake District Loft Apartments|ap|||Queens Yard 1|LA23 1AN||1dr|1i0|mo
+Little Herdwick|ch|||Oak Street 27|LA23 1EN||1da|1ib|mo
+Mrs Puddleducks|ch|||Oak Street 20|LA23 1EN||1d9|1i9|mo
+Number One|ch|||The Terrace 1|LA23 1AJ||1e3|1ip|mo
+Nutkin Cottage|ch|||Oak Street 13|LA23 1EN||1dd|1i8|mo
+Oakdene|ch|||Oak Street 98|LA23 1EN||1d0|1io|mo
+Old Droomer|ch|||Lickbarrow Road|LA23 2NG||1bd|1l7|mo
+Orrest Head Cottage|ch|||Kendal Road|LA23 1JG||1e5|1j5|mo
+Orrest Head House|ch|||Kendal Road|LA23 1JG||1e5|1ja|mo
+Parkgate|ch|||Upper Oak Street 6|LA23 2LB||1cx|1it|mo
+Pottergill|ch|||Oak Street 16|LA23 1EN||1da|1i8|mo
+Raybarrow|ch|||Upper Oak Street|LA23 2LB||1cx|1j4|mo
+Rosemount|ch|||Lake Road|LA23 2EQ||1bm|1gk|mo
+Snowflake Cottage|ch|||Oak Street 15|LA23 1EN||1dd|1i8|mo
+St. Mary's Cottage|ch|||Havelock Road 11|LA23 1EH||1di|1ic|mo
+The Burrow|ch|||Oak Street 8|LA23 1EN||1db|1i6|mo
+The Governance|ap|||Holly Road|LA23 2AF||1cx|1i6|mo
+The Holly Wood|ch|||Holly Road|LA23 2AF||1cp|1ie|mo
+Tizzie Whizie Cottage|ch|||Havelock Road 32|LA23 1EH||1di|1if|mo
+Upper Oaks|ch|||Oak Street|LA23 1EP||1d3|1ij|mo
+Walkers Rest|ch|||Havelock Road 21|LA23 1EH||1dj|1ie|mo
+White Moss|ch|||The Terrace 2|LA23 1AJ||1e2|1ir|mo
+Windermere Cottage|ch|||Upper Oak Street|LA23 2LB||1cy|1j2|mo
+Woodland Park|ch|||Oak Street 11|LA23 1EN||1dd|1i7|mo
+Yew - Woodland Cottage|ch|||Crook Lane|LA23 3JA||15u|1g5|mo

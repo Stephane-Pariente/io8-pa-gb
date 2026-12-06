@@ -1,0 +1,4 @@
+@gb_cardenden|56.0|-3.5|gb|Cardenden
+The Queens Hotel|h|||Derran Drive 1 - 3|KY5 0JG||14v|1tx|o
+Chalet (nom non renseigné)|ch||||||1io|1nk|mo
+Loch Leven Lodges|ch||||||1dh|18w|mo

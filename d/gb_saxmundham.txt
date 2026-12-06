@@ -1,0 +1,22 @@
+@gb_saxmundham|52.0|1.2|gb|Saxmundham
+Satis House|h||12|Station Road|IP17 3EX||21k|2ey|o
+Colston Hall|mh|||Wood Road|IP13 8LB||1ym|1hj|o
+Dingle March Barns|mh||||||25o|39z|o
+Ebenezer B&B|mh||||||245|1zp|o
+Milestone House Bed and Breakfast|mh||||||22i|2d7|o
+Mill Cottage|h||||||20l|2de|o
+My Suffolk Holiday Cottages|mh||||||23b|1xs|o
+New Inn|mh||||||23v|1yx|o
+Oak Tree Farm|mh||||||23p|29v|o
+Rosehip Cottage Bed & Breakfast|mh||||||23y|2ax|o
+The Bell Hotel|h|||High Street 31|IP17 1AF||1np|296|o
+The Farmhouse Bed And Breakfast|mh||||||1x3|29q|o
+The Woodshed|mh||||||1jh|27c|o
+Touchwood Bed & Breakfast|mh||||||1r8|29l|o
+Trustans Barn|h||||||22m|2jj|o
+White House Farm|mh|||Main Road|IP17 3PP||25e|2jz|o
+Wilderness Reserve|h||||||24l|275|o
+Bella Vista Hoilday Cottage|ch||||||21w|2db|mo
+Chalet (nom non renseigné)|ch||||||1zp|2do|mo
+Hôtel (nom non renseigné)|h||||||23i|2ka|mo
+The Coach House|ch|||Beach Road|IP17 3DS||256|3c1|mo

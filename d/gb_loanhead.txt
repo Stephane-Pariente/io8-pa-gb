@@ -1,0 +1,4 @@
+@gb_loanhead|55.7|-3.3|gb|Loanhead
+Aaron Glen|h|||Niven's Knowe Road 7|EH20 9AU||1cl|zq|o
+Roslin Cottage|mh||||||155|11b|o
+The Original Rosslyn Inn|h|||Main Street|EH25 9LE||17n|11u|o

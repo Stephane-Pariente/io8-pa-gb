@@ -1,0 +1,7 @@
+@gb_pettistree|52.0|1.2|gb|Pettistree
+Chequers|mh||||||17v|1au|o
+Crown Hotel|h|||Market Hill|IP13 9AP||1pi|140|o
+Five Mill Lane, Wickham Market|mh||||||162|1a1|o
+Little Willows Loft|mh||||||180|1b8|o
+Three Tuns|ap||9|Main Road|IP13 0HW||13l|18u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||185|1hx|mo

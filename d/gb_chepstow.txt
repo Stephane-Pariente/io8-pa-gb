@@ -1,0 +1,13 @@
+@gb_chepstow|51.5|-2.9|gb|Chepstow
+St Pierre Country Club|h|4|148||NP16 6YA||uu|1j6|o
+Racecourse Guest House|mh||5|Edmond Locard CT|||14f|1m3|o
+Castle View Hotel|h||||||145|1r6|o
+Court Park Barn|mh||||||18u|214|o
+Parkfield|mh||||||19u|1kd|o
+Parva Farmhouse|mh||||||1kn|1p7|o
+The Beaufort Hotel|h|||Beaufort Square|NP16 5EP||13i|1qp|o
+The Wild Hare|h|||Main Road|NP16 6SF||1j1|1oj|o
+Tintern Old Rectory B&B|mh||||||1kn|1ok|o
+Two Rivers Hotel|mo|||Newport Road|NP16 5PR||121|1o8|o
+Woodfield Arms|mh||||||145|1r6|o
+Wye Valley Hotel|h||||||1kq|1p3|o

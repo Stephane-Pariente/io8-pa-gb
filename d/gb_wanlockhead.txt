@@ -1,0 +1,4 @@
+@gb_wanlockhead|55.2|-3.9|gb|Wanlockhead
+Braeside Holiday Cottage|ch||||||1j3|wm|mo
+Dialknowe Holiday Cottage|ch|||Dialknowe 3|||1j5|wp|mo
+Old Store Cottage|ch|||Gardendyke 3|||1j1|wm|mo

@@ -1,0 +1,8 @@
+@gb_uig|57.4|-6.5|gb|Uig
+Pod 1 Isle of Iona|ch||||||1ge|wq|mo
+Pod 2 Loch Katrine|ch||||||1gd|wr|mo
+Pod 3 Morven Peninsula|ch||||||1gc|ws|mo
+Pod 4 Crinan|ch||||||1gg|x1|mo
+Pod 5 Ascrib|ch||||||1gf|x2|mo
+Pod 6 Staffa|ch||||||1ge|wz|mo
+The Croft Chalet Pods|ch|||Idrigill 18|IV51 9XU||1gf|wx|mo

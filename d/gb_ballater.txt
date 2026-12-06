@@ -1,0 +1,29 @@
+@gb_ballater|56.8|-3.6|gb|Ballater
+Ballater Hostel|ah||6|Bridge Square|AB35 5QJ||1wx|4c5|o
+Cranford Guest House|mh||5|Glenshee Road 15|AB35 5YQ||1kl|1l1|o
+The Gordon Guest House|mh||4|Station Square|AB35 5QB||1xe|4bf|o
+Alexandra Hotel|h|||Bridge Square 12|AB35 5QJ||1wr|4c3|o
+Balmoral Arms|h||||||1wu|4bj|o
+Braemar Youth Hostel|ah|||Glenshee Road 21|AB35 5YQ||1kb|1ll|o
+Callater Lodge|h||||||1ku|1kt|o
+Cambus o' May Hotel|h||||AB35 5SE||22b|4yw|o
+Celicall Guesthouse|mh|||Braemar Road 3|AB35 5RL||1xd|4b6|o
+Crannach House Bed & Breakfast|h||||||22s|4r5|o
+Creag Meggan|mh||||||1zw|40h|o
+Darroch Learg|h|||Braemar Road 56|AB35 5UX||1xu|483|o
+Gairnshiel Lodge|h|4|||||296|3cj|o
+Glascorrie House|mh||||||20m|4pe|o
+Glen Lui Hotel|h||||||1x3|48y|o
+Glenaden Hotel|h|||6|AB35 5NE||1x2|4b9|o
+Hilton Grand Vacations Club Craigendarroch Suites Royal Deeside|h|||Braemar Road|AB35 5XA||1zh|46u|o
+Inchgeal Lodge|mh||||||1x7|4ci|o
+Inver Lodge|h||||||1qk|2jt|o
+Netherly House|mh||||||1xd|4bl|o
+No 45|mh|||Braemar Road 45|AB35 5RQ||1xi|48y|o
+Rucksacks Braemar|ah|||Mar Road 15|AB35 5YL||1l4|1j3|o
+The Auld Kirk|mh|||Braemar Road 31|AB35 5RQ||1xk|49x|o
+The Green Inn|h||||||1wx|4bo|o
+The Monaltrie|h||||||1wu|4cg|o
+Appartement touristique (nom non renseigné)|ap||||||1wh|4ai|mo
+Hôtel (nom non renseigné)|h||||||1x5|48p|mo
+Mar Lodge|ap||||||1h9|ux|mo

@@ -1,0 +1,13 @@
+@gb_woodhallspa|53.0|-0.5|gb|Woodhall Spa
+Claremont Guest House|mh|||Witham Road 9/11|LN10 6RW||15z|262|o
+Clfton House|mh||||||us|1c6|o
+Dower House|h|||Manor Estate|LN10 6PY||16v|28d|o
+Gables End|mh|||Spa Road 9|LN10 6PZ||16m|27l|o
+Oglee|mh|||Stanhope Avenue 16|LN10 6SP||15p|27v|o
+Old Manor House|h|||Manor Estate|LN10 6PY||17g|29n|o
+Petwood Hotel|h|3||Stixwould Road|LN10 6QG||17w|267|o
+The Golf Hotel|h|||The Broadway|LN10 6SG||16o|28g|o
+The Inn at Woodhall Spa|h|||The Broadway|LN10 6ST||166|27e|o
+The Vale|mh|||Tor-O-Moor Road 50|LN10 6SB||169|2a2|o
+The Village Limits|mh|||Stixwould Road|LN10 6UJ||19d|251|o
+Maison d'hôtes (nom non renseigné)|mh|||Witham Road 18|LN10 6RW||15v|25j|mo

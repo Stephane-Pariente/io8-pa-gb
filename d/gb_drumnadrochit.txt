@@ -1,0 +1,23 @@
+@gb_drumnadrochit|57.1|-4.6|gb|Drumnadrochit
+Drumnadrochit Hotel|h||29||IV63 6TU||1ty|xs|o
+Ancarraig Lodges|mh||||IV63 6XG||1gk|s0|o
+Aslaich|h||||IV63 6UJ||1rv|104|o
+Benleva Hotel|h|||Kilmore Road|IV63 6UH||1sh|zu|o
+Bridgend House|mh|4||Village Green|||1tr|xc|o
+Clunebeg Lodge|mh||||IV63 6US||1pc|vo|o
+Craigmonie Cottage|mh||||||1ra|yz|o
+Drumbuie Farm|mh||||||1u7|11a|o
+Fiddler's Rest B&B|mh||||||1tg|xa|o
+Grantville B&B|mh||||||1tb|xf|o
+Greenlea B&B|mh|3||The Village Green|IV63 6TX||1tr|xe|o
+Kilmore Farmhouse|mh|4|||IV63 6UF||1sg|101|o
+Loch Ness Backpackers Lodge|ah||||||1rq|zn|o
+Loch Ness Inn|h||||||1r6|yz|o
+Loch Ness Lodge Hotel|h|3|||IV63 6TU||1u4|x3|o
+Seilebost|h|||7|IV63 6WU||1q1|vn|o
+The Glen B&B|mh||||IV63 6TX||1tb|xg|o
+Urquhartbay B&B|mh||||IV63 6XL||1r2|16d|o
+Woodlands Bed & Breakfast|mh||||||1rx|108|o
+Drumnadrochit Lodges|ch||||||1vp|v1|mo
+Glen View Lodge|ch||||||1vh|ux|mo
+Strone House|ch||||||1r8|16f|mo

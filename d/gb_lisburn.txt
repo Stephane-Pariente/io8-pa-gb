@@ -1,0 +1,6 @@
+@gb_lisburn|54.3|-6.2|gb|Lisburn
+Annahilt Guest House|mh||||||12k|1ih|o
+Circular Lodge|h||||||1nl|157|o
+Haslem Hotel|h|||Lisburn Square 15|BT28 1TS||1me|16a|o
+Lisnoe Old Farmhouse|mh|||Lisnoe Road 7|BT27 5LT||1fv|1by|o
+Overdale House|mh|||Belsize Road 150|BT27 4DR||1s9|17x|o

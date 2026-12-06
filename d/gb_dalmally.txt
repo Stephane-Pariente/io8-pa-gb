@@ -1,0 +1,9 @@
+@gb_dalmally|56.3|-5.2|gb|Dalmally
+Dalmally Station Airbnb|mh||5|Dalmally Village Loop Road|PA33 1AA||s3|1o7|o
+Craig Villa Guest House|mh||||PA33 1AX||sc|1rw|o
+Dalmally Hotel|h||||||sb|1rh|o
+Glenorchy Lodge|h||||||s9|1pz|o
+Inverstrae B&B|mh||||||xd|1iw|o
+Orchy Bank House|mh||||||tc|1qi|o
+Starthorchy Bed & Breakfast|mh||||||t3|1h2|o
+Craig Lodge|ch||||||tp|1wp|mo

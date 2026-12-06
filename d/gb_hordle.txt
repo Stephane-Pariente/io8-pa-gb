@@ -1,0 +1,4 @@
+@gb_hordle|50.6|-1.7|gb|Hordle
+Passford House Hotel|h||||||1dl|yo|o
+The Old Mill|h|||Silver Street|SO41 6DJ||19p|vb|o
+The Old Chapel|ap||||||1f4|ta|mo

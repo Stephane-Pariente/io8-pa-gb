@@ -1,0 +1,6 @@
+@gb_dronfield|53.1|-1.7|gb|Dronfield
+Manor House|h||11|High Street 10-14|S18 1PY||1k5|1qq|o
+Horsleygate Hall|mh||3|Horsleygate Lane|S18 7WD||1ge|178|o
+The Chantry Hotel|h||||||1jz|1r3|o
+Chalet (nom non renseigné)|ch|||Valley Road 23|S18 7SG||1cf|1kv|mo
+Chalet (nom non renseigné)|ch||||||1ap|1nw|mo

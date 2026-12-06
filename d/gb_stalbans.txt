@@ -1,0 +1,16 @@
+@gb_stalbans|51.6|-0.6|gb|St Albans
+Ardmore House Hotel|h|3||Lemsford Road 54|AL1 3PR||17j|248|o
+Holiday Inn|h|||London Road|AL3 8HH||1rm|178|o
+Holiday Inn Express|h||||||wg|2gx|o
+Mercure Noke Hotel St Albans|h|||Watford Road|AL2 3DS||xp|1t8|o
+Premier Inn|h||||||1pl|1d5|o
+Premier Inn|h|||Adelaide Street 1|AL3 5BH||16x|210|o
+Premier Inn|h||||||u6|21e|o
+Rose Cottage|mh|||Park Street 82|AL2 2JR||xw|20m|o
+Sopwell House|h||||AL1 2HQ||11g|23t|o
+St Michael's Manor|h||||||16m|1xk|o
+The Samuel Ryder Hotel|h|||Holywell Hill 27|AL1 1HG||15l|205|o
+The White Hart Hotel|h|||Holywell Hill 23-25|AL1 1EZ||15m|207|o
+Travelodge St Albans|h|||St Peter's Street 51-57|AL1 3DY||16q|20t|o
+Wren Lodge|mh||||||166|23i|o
+Ridgmont Plaza|ap|||Ridgmont Road 36|AL1 3AB||156|23k|mo

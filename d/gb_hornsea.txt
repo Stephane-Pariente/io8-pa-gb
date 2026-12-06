@@ -1,0 +1,7 @@
+@gb_hornsea|53.7|-0.5|gb|Hornsea
+The Hayloft|mh||1|Westgate 23|HU18 1BP||1ml|2hh|o
+Acorn Lodge|mh||||||1n5|2l9|o
+Admiralty Guest House|mh|||Marine Drive 7|HU18 1NJ||1ni|2m2|o
+Burton Lodge Hotel|h||||||1ld|1h0|o
+Wentworth House Hotel|h||||||102|30h|o
+West Carlton Country Guest House|mh||||||10u|2sp|o

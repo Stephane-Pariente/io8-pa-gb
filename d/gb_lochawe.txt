@@ -1,0 +1,6 @@
+@gb_lochawe|56.3|-5.2|gb|Lochawe
+Ben Cruachan Inn|h||||PA33 1AQ||s9|178|o
+Carraig Thura|h||||||sx|191|o
+Carraig Thura Kilchurn Suites|mh||||||t0|194|o
+Loch Awe Hotel|h|3||A85|PA33 1AQ||sa|17o|o
+Chalet (nom non renseigné)|ch||||||s7|17w|mo

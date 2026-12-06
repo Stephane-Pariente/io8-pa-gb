@@ -1,0 +1,4 @@
+@gb_nortonstphilip|51.2|-2.5|gb|Norton St. Philip
+Burlington Bath Castle|h|||A36|||t4|1i1|o
+The George Inn|h|||High Street|BA2 7LH||s6|1ch|o
+The Corn House|ch||||BA2 7NZ||rx|1bb|mo

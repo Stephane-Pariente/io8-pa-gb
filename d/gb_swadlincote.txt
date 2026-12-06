@@ -1,0 +1,17 @@
+@gb_swadlincote|52.5|-1.8|gb|Swadlincote
+Appleby Inn|h|||Atherstone Road 11|DE12 7AP||1db|1yn|o
+Appleby Park Hotel|h|||Atherstone Road|DE12 8AA||1ge|1yo|o
+Harlaston Post Office Bed & Breakfast|mh||||||1ib|wg|o
+Manor Farm|mh|||Lullington Road|DE12 8EP||1sm|18v|o
+YHA National Forest|ah|||Bath Lane|DE12 6BD||1u4|1xt|o
+Birch|ch||||||1oa|24d|mo
+Bluebell|ch||||||1o9|24g|mo
+Buttercup|ch||||||1oc|24l|mo
+Hazel|ch||||||1oa|248|mo
+Juniper|ch||||||1o9|24e|mo
+Maple|ch||||||1o8|24b|mo
+Oak|ch||||||1o9|24a|mo
+Rowan|ch||||||1ob|24b|mo
+Serenity|ch||||||1o9|24k|mo
+Solace|ch||||||1o9|24m|mo
+Spindle|ch||||||1o8|24c|mo

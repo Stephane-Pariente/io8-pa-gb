@@ -1,0 +1,7 @@
+@gb_llandrindodwells|52.1|-3.5|gb|Llandrindod Wells
+Hampton Hotel|h|||Temple Street|||13a|y1|o
+Highland Moors|mh|||Wellington Road|LD1 5ND||zf|vt|o
+Hotel Commodore|h||||||12s|xa|o
+Red House B&B|mh||||||xx|sr|o
+The Metropole Hotel|h|||Temple Street|LD1 5DY||12w|y5|o
+The Montpellier Hotel|h||||||123|xl|o

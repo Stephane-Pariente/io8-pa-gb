@@ -1,0 +1,12 @@
+@gb_wells|51.1|-2.9|gb|Wells
+Beryl|h||||||wz|235|o
+Carden Cottage Rental Property|mh|||Saint Thomas Street 52|BA5 2UZ||v6|20e|o
+Chapter House Rental Property|mh|||St Thomas Mews 3|BA5 2TL||vk|20y|o
+Mews Cottage Rental Property|mh|||Lorne Place 3|BA5 2XF||v5|20c|o
+Premier Inn Wells|h|||Rowdens Road|BA5 1UA||sn|1xq|o
+Stable Cottage Rental Property|mh|||Saint Thomas Street 42|BA5 2UZ||v6|20c|o
+Swan Hotel|h|||Sadler Street 11|BA5 2RX||ug|1yg|o
+Swan Hotel Beer Garden|h||||||uh|1yj|o
+The Crown|h|||Market Place|BA5 2RP||ua|1yq|o
+Wookey Hole Hotel|h||||||yy|1r1|o
+Hôtel (nom non renseigné)|h||||||t0|1hw|mo

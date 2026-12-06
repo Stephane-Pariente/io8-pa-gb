@@ -1,0 +1,14 @@
+@gb_woodstock|51.7|-1.5|gb|Woodstock
+Blenheim Buttery|h|||Market Place 7|OX20 1SY||14y|141|o
+Burleigh Farm|mh||||||vj|15z|o
+Park House|mh||||||101|15d|o
+Premier Inn|h||||||103|1g8|o
+The Bear Hotel|h|||Park Street|OX20 1SZ||14z|13v|o
+The Churcill Court|h||||||z0|10a|o
+The Feathers|h|||Market Street 16-20|OX20 1SX||150|14c|o
+The Highwayman Hotel|mh||||||10h|1j9|o
+The Kings Arms Hotel|h|||Market Street 19|OX20 1SU||153|14e|o
+The Marlborough Arms|h|||Oxford Street 26|OX20 1TS||150|14m|o
+Woodstock's Own|mh||||||158|147|o
+Appartement touristique (nom non renseigné)|ap||||||15w|151|mo
+Blenheim Palace Lodge Retreat|ch||||||12j|17y|mo

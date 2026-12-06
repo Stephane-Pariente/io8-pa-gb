@@ -1,0 +1,6 @@
+@gb_wrotham|51.1|0.2|gb|Wrotham
+Holiday Inn Maidstone|h|||London Road|||1jo|12i|o
+Premier Inn|h||||||1iw|13o|o
+Pretty Maid House B&B|mh|||London Road|TN15 7RU||1j5|14o|o
+The Bull Hotel|h|||Bull Lane|TN15 7RF||1lw|v0|o
+Hôtel (nom non renseigné)|h||||||1jn|12f|mo

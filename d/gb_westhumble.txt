@@ -1,0 +1,7 @@
+@gb_westhumble|51.1|-0.5|gb|Westhumble
+Burford Bridge Hotel|h|||London Road|RH5 6BX||16x|1dj|o
+Fairdene Guest House|mh|||Moore's Road|RH4 2BG||113|1c7|o
+The Vineyard hotel|mh|||Bradley Lane|||14z|1ad|o
+Travelodge Dorking|h|||Reigate Road|RH4 1QB||11u|1eq|o
+Chalet (nom non renseigné)|ch||||||1ac|1d0|mo
+Hôtel (nom non renseigné)|h||||||10q|1b9|mo

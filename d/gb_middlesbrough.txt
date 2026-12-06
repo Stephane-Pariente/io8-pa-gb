@@ -1,0 +1,21 @@
+@gb_middlesbrough|54.2|-1.4|gb|Middlesbrough
+Baltimore Hotel|h|3|32|Marton Road 250|TS4 2EZ||2tx|1d5|o
+Cambridge Hotel|h||11|Cambridge Road 161|TS5 5HL||2qf|12f|o
+Blue Bell Lodge|h||||||2kh|18e|o
+Bridge Guest House|mh||||||289|1zx|o
+Holiday Inn Express|h|||Albert Road 93-127|TS1 2PA||2w3|19r|o
+Leonardo Hotel|h|||Fry Street|TS1 1JH||2wn|1av|o
+Longlands Hotel|h|||Marton Road 293-295|TS4 2HF||2tr|1cy|o
+Premier Inn|h||||||2wo|1b2|o
+Premier Inn Middlesbrough Central South|h|||Marton Road|TS4 3BS||2pn|1dy|o
+Shepherds Hut Bilsdale|mh|||Coniser Farm|TS9 7JU||16h|22f|o
+The Highfield|h|||Marton Road|TS4 2PA||2sf|1cq|o
+The Royal Oak Hotel|h|||High Street 123|TS9 6BW||285|226|o
+The Station|mh||||TS2 1SE||2zb|1cw|o
+The Wainstones Hotel|h||||TS9 7EW||1xq|1v6|o
+Travelodge Middlesbrough|h|||Newport Road|TS1 5JF||2w7|17j|o
+Chalet (nom non renseigné)|ch||||||2k6|23u|mo
+Chalet (nom non renseigné)|ch||||||2kh|248|mo
+Clay Bank Huts|ch||||||1sx|285|mo
+Hôtel (nom non renseigné)|h||||||2g0|1e2|mo
+Hôtel (nom non renseigné)|h||||||2it|1lb|mo

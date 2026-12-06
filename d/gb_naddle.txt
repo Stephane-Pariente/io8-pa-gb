@@ -1,0 +1,4 @@
+@gb_naddle|54.4|-3.2|gb|Naddle
+Brackenrigg|mh||||CA12 4TF||1dp|va|o
+St John's in the Vale Centre|ah||||CA12 4UB||1hm|yw|o
+The Old Vicarage|mh||||CA12 4TF||1fi|ub|o

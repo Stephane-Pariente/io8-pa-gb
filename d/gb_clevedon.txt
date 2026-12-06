@@ -1,0 +1,3 @@
+@gb_clevedon|51.3|-3.0|gb|Clevedon
+Cavell House|mh|||Elton Road 1|BS21 7RA||12y|13f|o
+Walton Park Hotel|h|3||Wellington Terrace|BS21 7BL||159|144|o

@@ -1,0 +1,16 @@
+@gb_pooleybridge|54.5|-3.0|gb|Pooley Bridge
+Barn End Cottage|ch||||CA10 2NG||wz|1ew|mo
+Barnstead|ch||||CA10 2NN||v8|1e9|mo
+Captain's Cottage|ch|||Finkle Street 1|CA10 2NW||vb|1dp|mo
+Coach House|ch||||||v8|1e1|mo
+Duke of Portland Boat House|ch||||CA11 0JF||um|19v|mo
+Elder Howe|ch||||CA10 2NH||v1|1f4|mo
+Holly House|ch||||CA10 2NN||vc|1eb|mo
+Lake View Self Catering|ch||||CA11 0JF||vi|198|mo
+Mews Cottage|ch||||CA10 2NN||v7|1e8|mo
+Mill Moor Cottage|ch||||||x9|1h5|mo
+Riverbank Cottage|ch||||CA10 2NG||wz|1eu|mo
+Stable Cottage|ch||||||v9|1e1|mo
+Tigh-Na-Mara|ch||||CA11 0LL||ux|1cu|mo
+Ullswater House|ch||||CA10 2NN||vb|1dw|mo
+Windy Nook|ch||||||vb|1dr|mo

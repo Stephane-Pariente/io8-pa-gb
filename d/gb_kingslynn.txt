@@ -1,0 +1,41 @@
+@gb_kingslynn|52.4|0.2|gb|King's Lynn
+Globe Hotel|h||37|King Street|PE30 1EZ||2qt|1hp|o
+Deepdale Camping & Rooms|ah||12|Deepdale Granary 1|PE31 8DD||4cz|3qo|o
+Bank House Hotel|h|||Kings Staithe Square|PE30 1RD||2q3|1hn|o
+Bedingfeld Arms|h|||The Green|PE33 9PS||1ev|2vu|o
+Congham Hall Hotel|h||||||2wj|2l3|o
+Dragonfly Hotel King's Lynn|h|||Beveridge Way|PE30 4NB||2l7|1nj|o
+Fairlight B&B|h|||Goodwins Road 79|PE30 5PE||2op|1ls|o
+Ffolkes|h||||||339|2o4|o
+Foen Ridge|mh|||Hill Road|PE32 1RW||2ht|1zh|o
+Glebe Barn B&B|mh||||||32p|2tq|o
+Knights Hill Hotel and Spa|h|||Grimston Road|PE30 3HQ||2wv|22o|o
+Maranatha Guest House|mh|||Gaywood Road 115-117|PE30 2PU||2rc|1n5|o
+Pencob House|mh|||Hill Road 56|PE31 6NZ||3lf|2cj|o
+Premier Inn|h||||||2n4|1er|o
+Rose Cottage|mh||||||1px|23r|o
+Tall Trees|mh|||Centre Vale 7|PE31 6JR||3fg|2cv|o
+The Andel|h|||Lynn Road 48|PE33 0RH||27b|1pj|o
+The Beeches|mh|||Guanock Terrace 2|PE30 5QT||2op|1kw|o
+The Briarfields Hotel|h|||Main Street|PE31 8BB||4c6|37j|o
+The Crown Inn|h|||The Green|PE31 8RD||38s|3xw|o
+The Duke's Head|h|||Tuesday Market Place 5-6|PE30 1JS||2qx|1ic|o
+The Grange Hotel|h|||Willow Park|PE30 3BP||2v1|1s0|o
+The Hoste|h|||Market Place 14|PE31 8HE||47j|41l|o
+The Kings Head|h||||PE31 6RJ||3jf|39q|o
+The Lodge|mh|||Goodwins Road 17|PE30 5QX||2ok|1l1|o
+The Old Bell|h|||Gayton Road 1|PE32 1BG||2vb|2p0|o
+The White House|mh|||Hunstanton Road 44|PE31 6HQ||3gh|2c5|o
+Timbers|h|||Lynn Road|PE33 9HE||1sg|25z|o
+Travelodge|h|||Nar Ouse Way|PE30 5DG||2nf|1k7|o
+Twitchers Retreat|mh|||Beach Road 9|PE31 7RA||3nq|208|o
+Whitehall Farm B&B|mh||||||44g|4cz|o
+Willow Tree Farm|mh|||Fakenham Road|PE31 6DL||33u|2xz|o
+Appartement touristique (nom non renseigné)|ap||||||2u8|55c|mo
+Chalet (nom non renseigné)|ch||||||4c5|37e|mo
+Chalet (nom non renseigné)|ch||||||2h7|1tk|mo
+Godwick Hall|ch||||PE32 2RJ||2tl|4sc|mo
+Hôtel (nom non renseigné)|h||||||471|43e|mo
+Mill Farm Barn|ch||||||2qc|5cb|mo
+Norfolk Woods Resort & Spa|ch||||||2ao|2wb|mo
+Woodlakes Park|ch|||Downham Road|PE34 3PX||1v9|1fc|mo

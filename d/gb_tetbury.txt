@@ -1,0 +1,20 @@
+@gb_tetbury|51.5|-2.4|gb|Tetbury
+Avon Cottage|mh|||Gumstool Hill 6|GL8 8DG||122|1v5|o
+Calcot Manor Hotel|h||||||16l|1an|o
+The Close Hotel|h|||Long Street 8|GL8 8AQ||123|1un|o
+The Hare & Hounds Hotel|h||||GL8 8QL||v8|1jj|o
+The Ormond|h|||Long Street 23|GL8 8AA||128|1um|o
+The Snooty Fox|h|||Market Place|GL8 8DD||123|1uy|o
+Court House|ch||||||1f0|u9|mo
+Elephant Cottage|ch||||||11p|1ve|mo
+Grist Mill|ch||||GL11 5BZ||1ey|up|mo
+Kingscote Park House|ch||||GL8 8YA||197|10c|mo
+Manor Farm|ch||||||1fa|v1|mo
+Marling's End|ch||||||1fm|w2|mo
+Over Court|ch||||||1fa|v2|mo
+Peter's Nest|ch||||||1fn|w6|mo
+Summerfield Cottage|ch||||||1ei|tw|mo
+The Honeymoon Lodge|ap||||||19c|10d|mo
+The Zen Rooms|ap||||||199|108|mo
+Turnpike Cottage|ch||||||11j|1vw|mo
+Woodwells Farm|ch||||||1f5|tv|mo

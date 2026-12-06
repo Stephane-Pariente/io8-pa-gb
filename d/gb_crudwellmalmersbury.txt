@@ -1,0 +1,5 @@
+@gb_crudwellmalmersbury|51.5|-2.2|gb|Crudwell, Malmersbury
+Crudwell House|mh||3|The Street|SN16 9EW||11p|113|o
+Pettifers Freehouse Hotel|h||||||11a|10h|o
+The Rectory Hotel|h||||SN16 9EP||11l|11e|o
+Gardener's Cottage|ch||||||141|178|mo

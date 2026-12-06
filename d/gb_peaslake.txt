@@ -1,0 +1,5 @@
+@gb_peaslake|51.0|-0.6|gb|Peaslake
+Hurtwood Hotel|h|||Walking Botttom|GU5 9RR||1hc|16g|o
+Long Copse B&B|h||||||1al|14c|o
+Sayers Croft|ah||||||15n|16i|o
+Auberge de jeunesse (nom non renseigné)|ah||||||160|172|mo

@@ -1,0 +1,42 @@
+@gb_morecambe|53.9|-3.0|gb|Morecambe
+Bay Roomz|h|||Marine Road East 400|LA4 5AW||1d4|152|o
+Clarendon Hotel|h|||Marine Road West 74-76|LA4 4EP||1ae|xl|o
+Clifton Hotel|h|||Marine Road West 43-46|LA3 1BZ||1a3|x2|o
+Devonia B&B|mh|||Skipton Street|||1bu|10i|o
+Glenthorn Hotel|h|||West End Road 24-26|LA4 4DL||1ai|y5|o
+Lothersdale Hotel|h|||Marine Road Central 320-323|LA4 5AA||1cl|127|o
+Shaftsbury Hotel|h|||Skipton Street|||1bt|10i|o
+St. Winifreds Hotel|h|||Marine Road East|LA4 5AR||1d3|15o|o
+Strathmore Hotel|h|||Marine Road East|LA4 5AP||1d3|15s|o
+The Ashley|mh|||Marine Road East|||1d7|13s|o
+The Auckland Hotel|h|||Marine Road Central 313-315|LA4 5AA||1ci|121|o
+The Balmoral|mh|||Marine Road West 34|LA3 1BZ||19y|wv|o
+The Beach Mount|mh|||Marine Road East 395|LA4 5AN||1d6|14s|o
+The Berkeley|mh|||Marine Road West 39|LA3 1BZ||1a1|wz|o
+The Broadwater|mh|||Marine Road East 356|LA4 5AQ||1d3|13c|o
+The Channings|h|||Marine Road East 455|LA4 6AD||1dj|17v|o
+The Craggs|h|||Marine Road East|||1dj|17w|o
+The Craigwell|mh|||Marine Road East|||1d8|13u|o
+The Crown Hotel|h|||Marine Road Central|||1bx|10k|o
+The Golden Ball|h||||LA3 3ER||14v|17k|o
+The Kerswell|mh|||Marine Road West 36|LA3 1BZ||19z|wx|o
+The Midland Hotel|h|||Marine Road Central|LA4 4DB||1bu|yn|o
+The Morecambe Bay Hotel|h|||Marine Road Central 317-318|LA4 5AA||1cj|123|o
+The Sanderling|h|||West End Road 20|LA4 4DL||1ai|y3|o
+The Sea Crest|h|||West End Road 9;11;13|LA4 4DJ||1ag|xu|o
+The Sea Lynn|mh|||West End Road 29|LA4 4DJ||1ae|y2|o
+The Shipping Lanes Hotel|h|||Marine Road East 363|LA4 5AQ||1d5|13k|o
+The Trevelyan|mh|||West End Road 27|LA4 4DJ||1ae|y1|o
+Travelodge|h|||Euston Road 57|LA4 5DG||1br|11o|o
+Westleigh|mh|||Marine Road West 9|LA3 1BS||19r|w4|o
+Winsley Hotel|h|||Skipton Street 12|LA4 4AR||1bs|10k|o
+Yacht Bay View|mh|||Marine Road East 359|LA4 5AQ||1d4|13h|o
+Eden Escapes|ap|||Marine Road Central|||1cl|127|mo
+Eden View|ap|||Marine Road Central|||1bw|10b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marine Road East 450|||1dh|17n|mo
+Rydal Mount Holiday Flats|ap|||Marine Road East|||1d5|13j|mo
+St. Ives Holiday Flats|ap|||Marine Road East|||1d5|13i|mo
+Stud Farm Holiday Park|ch|||Oxcliffe Road|||17p|zn|mo
+The Golden Ball Cottages|ap||||||14x|17g|mo
+The Hazelmere Apartments|ap|||Marine Road East|||1d6|14q|mo
+The Wellington|ap|||Marine Road West 92|LA4 4DQ||1ak|xt|mo

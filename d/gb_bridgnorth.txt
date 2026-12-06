@@ -1,0 +1,11 @@
+@gb_bridgnorth|52.3|-2.6|gb|Bridgnorth
+Big Mose bunkhouse|ah||||||1lq|1uy|o
+Parlors Hall Hotel|h|||Mill Street|WV15 5AL||1ta|1fx|o
+Patshull Park Hotel|h||||||29p|2ck|o
+Stoneway Guest House|mh|||Stoneway Steps|WV16 4BD||1t1|1ep|o
+The Croft B&B|mh||||||1tc|1dn|o
+The Dinney|mh|||Chelmarsh|WV16 6AU||1hu|1l8|o
+The Dinney Holiday Cottages and B&B|h||||||1gu|1iw|o
+The Old Vicarage Hotel|h||||WV15 5JZ||20g|1uf|o
+Whitburn Grange Hotel|h|||Salop Street|WV16 5BH||1tb|1cu|o
+The Dinney|ch||||||1gr|1iy|mo

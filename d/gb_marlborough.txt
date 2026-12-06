@@ -1,0 +1,13 @@
+@gb_marlborough|51.2|-1.9|gb|Marlborough
+The Bear|h|2|7|High Street 1|SN8 1AA||1ph|1bd|o
+The Sanctuary|mh||3||SN8 1SQ||21t|1gs|o
+Ramsbury B&B|mh||2|High Street 33|SN8 2QN||1v8|296|o
+Castle & Ball Hotel|h|||High Street 118|||1p7|1an|o
+Days Inn|h||||||262|2n0|o
+Littlecote House Hotel|h||||||1s9|2m1|o
+Merlin Hotel|h|||High Street 36-39|SN8 1LW||1ox|1aj|o
+Parklands Hotel|h||||||224|1gm|o
+Premier Inn|h|||Salisbury Road|SN8 4AE||1nw|1d5|o
+Taffrail|mh||||||1lc|vp|o
+The Royal Oak|mh|||Forest Road|SN8 4NQ||1ar|1ek|o
+The Well|h||||||225|1h1|o

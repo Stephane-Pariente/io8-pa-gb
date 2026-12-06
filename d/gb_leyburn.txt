@@ -1,0 +1,23 @@
+@gb_leyburn|54.1|-2.2|gb|Leyburn
+Eastfield Lodge|mh||8|St Matthews Terrace 1|DL8 5EL||1ly|2w1|o
+Aysgarth Falls Hotel|h||||||1gy|1ny|o
+Black Swan Hotel|h|||Market Place 28|DL8 5AS||1md|2uy|o
+Braithwaite Hall|mh||||||1aj|2x6|o
+Ellerton Abbey House|mh||||||239|2gl|o
+Grinton Lodge|ah||||||242|23s|o
+Grove House|mh|||Grove Square 8|DL8 5AE||1mp|2uj|o
+The Old Star|mh||||DL8 4LU||1h7|29d|o
+The Old Vicarage|mh|||Main Street|DL8 4LX||1h4|2a5|o
+The Priory|mh||||DL8 4QG||1fd|310|o
+The Street Head Inn|mh||||||1b2|1ib|o
+The Wensleydale Heifer|h||||DL8 4LS||1h6|28h|o
+The Wensleydale Hotel|h|||Market Place|DL8 4PE||1fk|31k|o
+Fell view cottage|ap||2|Braithwaite Lane 41|DL8 4SL||1b4|37p|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1bk|1jm|mo
+Castle Hill Cottage|ch||||||1fc|31b|mo
+Foxtor House|ch||||||1fe|31e|mo
+Grove Square House|ch||||||1ml|2uk|mo
+Ivy Cottage|ch||||DL8 5BB||1m6|2vb|mo
+Lavender Cottage|ch||||||1mk|2uk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ha|1kb|mo
+The Bolthole|ch||||DL8 5BB||1m6|2va|mo

@@ -1,0 +1,7 @@
+@gb_northconnel|56.3|-5.6|gb|North Connel
+Lochnell Arms|h||10||PA37 1RP||17y|1km|o
+Barcaldine Castle|mh|4|5||PA37 1SA||1mh|1j4|o
+Ronebhal Guest House|mh||4||||16k|1kv|o
+An Struan|mh||||||1gr|1ih|o
+Hawthorn B&B|mh||||||1ix|1hc|o
+Mactalla|mh||||||169|1kj|o

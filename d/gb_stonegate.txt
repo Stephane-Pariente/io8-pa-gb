@@ -1,0 +1,11 @@
+@gb_stonegate|50.8|0.1|gb|Stonegate
+Battenhurst Meadow Bed and Breakfast|mh|||Battenhurst Road|TN5 7DU||1pp|28j|o
+Forest Edge Motel|mo|||London Road|||1zk|2oc|o
+Shoyswell Cottage|mh||||||1qb|2er|o
+T&J Motel|mo||||||234|2jd|o
+The Bear Inn Motel|mo||||||1ip|26w|o
+The Middle House|h||||TN20 6AQ||1p7|18v|o
+Westerns Farm|h||||||1ct|1cb|o
+Fair Oak Farm|ap||||||1my|1mw|mo
+Hôtel (nom non renseigné)|h||||||233|2j9|mo
+Motel (nom non renseigné)|mo||||||1y6|2qp|mo

@@ -1,0 +1,7 @@
+@gb_basildon|51.4|0.3|gb|Basildon
+Campanile|h||97|Burches|SS14 3AE||1f8|13m|o
+239 Rectory Road|ah||||||1dj|1mm|o
+Holiday Inn|h|||Cranes Farm Road|SS14 3DG||1f0|18n|o
+Premier Inn|h|||East Mayne|SS13 1BW||1e3|1io|o
+Premier Inn|h|||Pipps Hill Road South|SS14 3WB||1g7|18q|o
+Travelodge|h|||Festival Way|SS14 3TJ||1fg|19q|o

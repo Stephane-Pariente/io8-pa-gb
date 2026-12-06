@@ -1,0 +1,39 @@
+@gb_colchester|51.7|0.6|gb|Colchester
+Greyfriars|h|5|26|High Street|CO1 1UG||1gt|2cz|o
+Milsoms|h||15|Stratford Road|CO7 6HW||20f|2vn|o
+A Hideaway Retreat|mh|4|2|Anthony Close 53|CO4 0LD||1l8|2ko|o
+Best Western The Rose & Crown|h|||East Street|CO1 2TZ||1gy|2gf|o
+Colchester Boutique Hotel|h|||North Hill 4-6|CO1 1DZ||1gy|2ae|o
+Delta Hotels Colchester|h|||London Road|CO6 1DU||1eb|1gv|o
+Dragonfly Hotel Colchester|h|||Old Ipswich Road|CO7 7QY||1q1|2ln|o
+East Gate Inn|mh|||Harwich Road 6|CO4 3BN||1gx|2gv|o
+Globe Hotel|h|||North Station Road 71|CO1 1RQ||1ig|2a7|o
+Greenview Hoise B&B|mh||||||1fr|2bg|o
+Holiday Inn Colchester|h||||||1hf|1qe|o
+Holiday Inn Express Colchester|h||||||1va|2r6|o
+Home|mh||||||1li|2ib|o
+Live & Let Live|mh|||Alma Street|||170|2s1|o
+Nayland Lodge|mh|||Nayland Road 44-46|CO4 5EN||1nh|28s|o
+Park Cottage|mh||||CO7 7SJ||1m9|30o|o
+Premier Inn|h|||Cowdray Avenue|CO1 1UT||1ix|2ae|o
+Premier Inn (Castle)|h|2||St. Peters Street 30|CO1 1EW||1hn|2bd|o
+Premier Inn Colchester (A12)|h|||Ipswich Road|CO4 9WP||1oz|2ka|o
+Railway Sleeper Lodge|h|||Bergholt Road 172|CO4 5AJ||1kp|27v|o
+Red Lion Hotel|h|||High Street 43|CO1 1DJ||1go|2bf|o
+Riverside Hotel|h|||North Station Road 2|CO1 1RB||1hw|2a5|o
+Rosemary|mh|||Rectory Hill|CO7 6TH||235|37h|o
+St Nicholas Hotel|h|||High Street|CO1 1DN||1gn|2bv|o
+Star Anglia Hotel|h|||North Station Road 75|CO1 1SB||1ih|2a7|o
+The Copse|ah||||||1do|2mh|o
+The George|h|||High Street 116|CO1 1TD||1gt|2bn|o
+The Granary|h||||||202|390|o
+The North Hill Hotel|h|||North Hill 51|CO1 1PY||1h3|2aa|o
+The Red House|mh|||Wimpole Road 29|CO1 2DL||1er|2f3|o
+The Sun Inn|h|||High Street|CO7 6DF||1zz|30z|o
+Travelodge|h||||CO4 5UP||1px|2by|o
+Wivenhoe House Hotel|h||||||1dn|2pq|o
+Birds Farm|ch||||CO7 7EY||1av|301|mo
+Chalet (nom non renseigné)|ch|||St Mary's Road|CO7 8NJ||12l|3n8|mo
+Chalet (nom non renseigné)|ch||||CO7 7QA||1ru|2y0|mo
+Kingfisher's Nest|ch||||||1qe|zb|mo
+Westgate Lodge|ch|||High Street|CO7 6HL||1zh|306|mo

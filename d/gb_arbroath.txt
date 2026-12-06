@@ -1,0 +1,17 @@
+@gb_arbroath|56.4|-2.8|gb|Arbroath
+Balnabrechan Lodge Bed and Breakfast|mh||||DD11 5SS||1vv|24r|o
+Brucefield Boutique B & B|mh|||Cliffburn Road|DD11 5BS||19h|1st|o
+Coach House and Stables|mh||||||1nf|1ln|o
+Ethie Castle|h||||||1n1|28b|o
+Harbour Nights|mh|||Shore 4|DD11 1PB||17g|1nw|o
+Kinblethmont House|mh||||||1nf|1ma|o
+Maulesbank Guest House|mh|||Maule Street 11|DD11 1JJ||18r|1nn|o
+Osborne Guest House|mh|||Osborne Terrace 4|DD11 1QP||178|1mf|o
+The Chauffeur's Cottage|mh||||||1ni|1m9|o
+The Lucken|mh|||27|DD11 5SQ||1gu|25i|o
+The Studio|mh||||||1nh|1m7|o
+The Townhouse Hotel|h||||||182|1os|o
+West Lodge|mh||||DD11 4RJ||1kb|1jh|o
+Chalet (nom non renseigné)|ch||||||1hw|175|mo
+Colliston Castle|ch||||||1lr|1af|mo
+Fishermens' Bothy|ch||||||1xf|28l|mo

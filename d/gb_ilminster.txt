@@ -1,0 +1,4 @@
+@gb_ilminster|50.8|-3.1|gb|Ilminster
+The Shrubbery|h|3|25|Station Road|TA19 9AR||zp|1ek|o
+Woodleigh|h||4|Station Road 18|TA19 9BD||zs|1f0|o
+Travelodge|h|||A358|TA19 9PT||119|190|o

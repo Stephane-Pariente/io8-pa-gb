@@ -1,0 +1,4 @@
+@gb_shepperton|51.2|-0.6|gb|Shepperton
+Holiday Inn Shepperton|h||185|Felix Lane|TW17 8NP||1ha|1cr|o
+Blakesley Lodge|mh||||TW16 6RN||1kq|1g3|o
+Warren Lodge|h|||Church Square|TW17 9JZ||1g6|14n|o

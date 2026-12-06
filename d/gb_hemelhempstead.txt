@@ -1,0 +1,15 @@
+@gb_hemelhempstead|51.6|-0.7|gb|Hemel Hempstead
+Alexandra Guest House|mh|||Alexandra Road 40-42|HP2 5BP||17d|1rq|o
+Aubrey Park Hotel|h||||||1g5|27f|o
+Best Western|h|||London Road|HP1 2RH||14p|1dk|o
+Boxmoor Lodge Hotel|h|||London Road|HP1 2RA||13g|1ke|o
+Holiday Inn|h||||HP2 4UA||176|23d|o
+Holiday Inn Express|h|||Stationers Place|HP3 9RS||10w|1u9|o
+Premier Inn|h|||6|HP1 1BT||152|1qp|o
+Premier Inn|h|||Stoney Lane|HP1 2SB||13c|1bc|o
+Rockview|mh||||||10a|1ux|o
+Shendish Manor Hotel|h|||London Road|HP3 0AA||zj|1rx|o
+Southville Private Hotel|h||||||159|1py|o
+Travelodge|h|||Wolsey Road|HP2 4TU||15h|1rq|o
+Travelodge|h|||Maylands Avenue|HP2 4FQ||16o|20y|o
+Maison d'hôtes (nom non renseigné)|mh||||||15l|19h|mo

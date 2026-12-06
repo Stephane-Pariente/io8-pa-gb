@@ -1,0 +1,4 @@
+@gb_derrylondonderry|54.8|-7.5|gb|Derry / Londonderry
+Chamberlain House|h|||Chamberlain Street 29|BT48 6LR||1ip|1cz|o
+Maldron Hotel Derry|h|4||Butcher Street 17-19|BT48 6HL||1ih|1da|o
+Shipquay Hotel|h|||Shipquay Street 15-17|BT48 6DJ||1ig|1du|o

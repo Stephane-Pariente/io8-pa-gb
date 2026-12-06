@@ -1,0 +1,17 @@
+@gb_crewe|52.9|-2.7|gb|Crewe
+Ibis Styles|h||112|Emperor Way|CW1 6BD||1ha|25w|o
+Crown Hotel, Bar & Grill|h|2|18|High Street|CW5 5AS||1ah|1d8|o
+Alexandra Guest House|mh||||||1k5|22t|o
+Belvilla Crewe City Centre|h|||Macon Way|CW1 6DR||1hd|22z|o
+Crewe Arms Hotel|h|||Nantwich Road|CW2 6DN||1gv|229|o
+Crewe Hall|h||||CW1 6UZ||1et|2b7|o
+Crewe YMCA|ah|||Gresty Road 189|CW2 6EL||1ez|21m|o
+De Vere Wychwood Park|h||||CW2 5GP||16k|2e5|o
+No57 Mirion House|h|||Earle Street 57|CW1 2AS||1j2|21d|o
+Premier Inn|h|||Weston Road|CW1 6FX||1g5|232|o
+Premier Inn|h|||Coppenhall Lane|CW2 8SD||1if|1nt|o
+Premier Inn|h||||||1b1|1kd|o
+Rookery Hall|h|||Main Road|CW5 6DQ||1ja|1gw|o
+Royal Hotel [Closed]|h|||Nantwich Road 7|CW2 6AG||1gm|218|o
+The Waverley Hotel|h|3||Pedley Street 9|||1gu|20s|o
+Travelodge Crewe|h|||Beswick Drive|CW1 5NP||1hi|27d|o

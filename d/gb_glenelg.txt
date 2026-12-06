@@ -1,0 +1,8 @@
+@gb_glenelg|56.9|-5.8|gb|Glenelg
+Duntrodden House|mh||4||IV40 8JX||29q|1ml|o
+Chalet (nom non renseigné)|ch||||||1e1|27q|mo
+Corrary Farmhouse|ch||||||29p|1mz|mo
+House On The Brae|ch||||||2i2|108|mo
+Kirkfield House|ch||||||2ep|1d0|mo
+Seaview|ch||||IV40 8JT||2e3|1bp|mo
+The Whitehouse|ch||||||1cg|272|mo

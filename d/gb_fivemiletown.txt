@@ -1,0 +1,4 @@
+@gb_fivemiletown|54.2|-7.6|gb|Fivemiletown
+Blessingbourne Estate|mh||||||1fa|28e|o
+Norfolk House|mh|||Killykeeran Road 7|BT94 4AQ||td|198|o
+The Valley Hotel|h|||Main Street 60|BT75 0PW||1df|27a|o

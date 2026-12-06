@@ -1,0 +1,11 @@
+@gb_hythe|50.9|0.9|gb|Hythe
+Ferne Lodge Guesthouse|h|||Seabrook Road 87|CT21 5QP||1bw|1mg|o
+Froggies|mh||||CT21 4EH||1gh|1cb|o
+Hythe Imperial Hotel|h|||Princes Parade|CT21 6AE||1aq|1i4|o
+Oyo|h|||Stade Street|CT21 6DT||1a3|1f9|o
+Seabrook House B & B|h|||Seabrook Road 81|CT21 5QP||1bw|1m5|o
+The Swan Hotel|h|||High Street 59|CT21 5AD||1bo|1ez|o
+Beachborough B&B|ap||||CT18 8BW||1jv|1ij|mo
+Chalet (nom non renseigné)|ch|||Bartholomew Street|CT21 5BY||1bs|1e4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Station Road 3|CT21 5PN||1c4|1gr|mo
+Maison d'hôtes (nom non renseigné)|mh|||High Street 5|CT21 5AB||1bn|1e8|mo

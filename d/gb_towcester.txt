@@ -1,0 +1,18 @@
+@gb_towcester|51.9|-1.3|gb|Towcester
+Bairstows Lodge|mh||3|Watling Street|NN12 8ET||1w4|2b3|o
+B&B Christacorn House|mh|||Main Street|NN12 8RX||1u4|1j3|o
+Brave Old Oak|h|||Watling Street 104-106|NN12 6BT||1sm|2ee|o
+Highcroft House B&B|mh|||Watling Street 157|NN12 6BX||1s9|2eo|o
+Homeside|mh|||Buckingham Road|NN12 8TJ||1eu|22v|o
+Kendal House B&B|mh|||High Street 7|NN12 8RE||1wc|1ms|o
+Pembury House B&B|mh|||Brackley Road 6|NN12 8UA||1fq|245|o
+Plum Park Hotel|h|||Watling Street|NN12 6LQ||1lo|2py|o
+The Coach House B&B|mh|||Gayton Road|NN12 8NG||25i|29g|o
+The Saracen's Head|h|||Watling Street 219|NN12 6BX||1su|2dy|o
+Travelodge Towcester Sliverstone|h|1||Brackley Road|NN12 6TQ||1r4|2a1|o
+Waterways Cottage B&B|mh|||Bridge Road|NN12 7SD||1v5|2yu|o
+Whittlebury Hall|h|||High Street|NN12 8QH||1e3|2bt|o
+Appartement touristique (nom non renseigné)|ap||||||1c6|28z|mo
+Appartement touristique (nom non renseigné)|ap||||||1ce|29j|mo
+Appartement touristique (nom non renseigné)|ap||||||1cl|28y|mo
+Appartement touristique (nom non renseigné)|ap||||||1d0|28n|mo

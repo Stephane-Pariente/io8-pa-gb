@@ -1,0 +1,51 @@
+@gb_alnwick|55.2|-2.2|gb|Alnwick
+Newton Haven B&B|mh||4|The Square|NE66 3EL||2f6|4hb|o
+Aydon House Bed & Breakfast|mh|||Aydon Gardens 1|NE66 2NT||1m7|3vu|o
+Bailiffgate Hotel|h|||Bailiffgate 2-8|NE66 1LX||1nz|3sm|o
+Blue Bell Inn|mh|||Stead Road|NE66 3UP||2a8|4da|o
+Bridge of Aln Hotel|h||||NE66 4RW||1kb|2lz|o
+Castle Gate B&B|mh|||Bondgate Without 23|NE66 1PR||1mv|3u8|o
+Chatton Park House|mh||||NE66 5RA||2pt|2dc|o
+Chestnut Tree House|mh|||Crowlea Road 7|NE66 3AN||1ru|4il|o
+Cheviot Holiday Cottages|mh||||NE66 4LT||1uo|1rq|o
+Dirty Bottles Hotel|h||||||1no|3si|o
+Dunstanburgh Castle Hotel|h|||Front Street|NE66 3UN||2ag|4cv|o
+Georgian Guest House|mh|||Hotspur Street 3-5|NE66 1QE||1my|3tu|o
+HF Holidays Nether Grange|h|||Pease's Lane|NE66 2RZ||1g5|4jh|o
+Hogshead Inn|h|||Hawfinch Drive|NE66 2BF||1iz|3wj|o
+Holly Lodge|mh|||The Avenue|NE66 1UL||1mc|3tg|o
+Low Steads Cottage|mh||||NE66 3AL||1sn|4lq|o
+Newton Hall|h||||NE66 3DZ||2ga|4d5|o
+Old Manse Bed and Breakfast|mh|||New Road|NE66 5PU||2p4|28i|o
+Old Rectory|mh||||NE66 3LE||1y1|4ns|o
+Old Rectory, Holiday Cottages - reception|mh||||||1ur|1r4|o
+Redfoot Lea B&B|mh||||NE66 2HH||1hz|3vc|o
+Seahaven|mh|||Dunstanburgh Road 37|NE66 3TT||245|4oh|o
+Stone Guard Guest House|mh|||Aydon Gardens 2|NE66 2NT||1m6|3vs|o
+The Coach House|h||||||22x|4l9|o
+The Cookie Jar|h|||Bailiffgate 12|NE66 1LX||1o2|3se|o
+The Cottage Inn|h||||NE66 3SZ||23g|4k9|o
+The Mill House|mh||||NE66 5RB||2pn|2ef|o
+The Oaks Hotel|h|||South Road|NE66 2PN||1lv|3wp|o
+The Old Ale House|h||||||23u|4ku|o
+The White Swan Hotel|h|||Bondgate Within 16|NE66 1TD||1n9|3tp|o
+YHA Alnwick|ah|||Green Batt 34-38|NE66 1TU||1mt|3t7|o
+Appartement touristique (nom non renseigné)|ap|||Courtyard Cottages 3|NE66 3DT||29j|4hx|mo
+Barbican View|ch||||||1nw|3sg|mo
+Castle Retreat|ch||||||1nw|3sh|mo
+Castle View|ch|||Bailiffgate 1B|NE66 1LZ||1nv|3sg|mo
+Chalet (nom non renseigné)|ch||||||1bw|3wm|mo
+Chalet (nom non renseigné)|ch||||||2ad|4d0|mo
+Holiday Cottage|ch||||||2bl|44e|mo
+Hôtel (nom non renseigné)|h||||||1o2|3sn|mo
+Leaholme Cottage|ch||||||2gl|4ek|mo
+Lionsgate View|ch||||||1nw|3sg|mo
+Maison d'hôtes (nom non renseigné)|mh||||NE66 4TN||1gw|1h0|mo
+Oronsay|ap|||Bondgate Without 18|NE66 1PP||1mt|3uh|mo
+Sentry Cottage|ch|||Bondgate Without 27|NE66 1PR||1mw|3u6|mo
+Shoreside Camping Huts|ch||||||1ib|4n3|mo
+Sunset Point|ch|||Estuary Drive|NE66 2SH||1fz|4j3|mo
+Tate House|ap|||Bondgate Without 11|NE66 1PR||1ms|3ud|mo
+The Bondgate Boutique|ap|||Bondgate Without 22|NE66 1PN||1mv|3ue|mo
+The Coaching Rooms|ch||||||2iz|29h|mo
+The Sea Chest|ch|||Estuary Drive|NE66 2SH||1fz|4j3|mo

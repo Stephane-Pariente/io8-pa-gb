@@ -1,0 +1,19 @@
+@gb_huddersfield|53.4|-2.0|gb|Huddersfield
+Travelodge|h||62|Leeds Road|HD1 6NW||1yz|1q2|o
+315 Bar and Restaurant|h|5||Wakefield Road 315|HD8 0LX||1sq|2ee|o
+Bagden Hall Hotel|h|||Wakefield Road|HD8 9LE||1es|2uf|o
+Briar Court Hotel|h|||Halifax Road|HD3 3NT||21x|1d5|o
+Cambridge Lodge|h||||||1y5|1nj|o
+Cedar Court Hotel|h|||Lindley Moor Road|HD3 3RH||237|1bi|o
+Fortune Hotel|h|||New Hey Road|HD2 2EA||23s|1c8|o
+Griffin Lodge|mh|||Manchester Road 273|HD4 5AG||1uk|1j9|o
+Manor Mill Cottage|mh||||||1p3|2cw|o
+Pennine Manor Hotel|h|||Nettleton Hill Road|HD7 4NH||1wx|108|o
+Premier Inn Huddersfield Central|h||||||1w1|1qt|o
+Spinning Mill House|mh|||New Street 3|HD7 5AB||1q2|xm|o
+The Edge|h|||Longwood Edge Road|HD3 4ZX||1xq|184|o
+The Edgerton Hotel|h|||New North Road 86|HD1 5NE||1y5|1l4|o
+The Huddersfield Hotel|h||||||1wp|1p9|o
+The Manor House|h||||||202|1d5|o
+The Old Golf House Hotel|h|||New Hey Road|HD3 3YL||1zl|zz|o
+Hôtel (nom non renseigné)|h||||||1sr|2ed|mo

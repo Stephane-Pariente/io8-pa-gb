@@ -1,0 +1,15 @@
+@gb_dartmouth|50.2|-3.8|gb|Dartmouth
+Kingswear Park|h||11|Redoubt Hill, Kingswear|TQ6 0DA||15c|1ss|o
+B+Bistro|mh|||Anzac Street 2|TQ6 9DL||162|1p8|o
+Browns|h|||Victoria Road 27-29|TQ6 9RT||160|1ow|o
+Camelot|mh|||Victoria Road 61|TQ6 9RX||15v|1oc|o
+Capritia|mh|||Victoria Road 69|TQ6 9RX||15u|1o8|o
+Cherub's Nest|mh|||Higher Street 15|TQ6 9RB||15r|1ph|o
+Downton Lodge Country Bed & Breakfast|mh||||||1ad|1fz|o
+Royal Castle Hotel|h|||The Quay 11|TQ6 9PS||163|1ph|o
+Stoke Lodge Hotel|h|||Cinders Lane|TQ6 0RA||z0|1jn|o
+The Venus Hotel|mh|||Victoria Road 73|TQ6 9RX||15u|1o6|o
+Townstal Farm House Hotel|h|||Townstal Road|TQ6 9HY||16i|1mb|o
+Appartement touristique (nom non renseigné)|ap|||Warfleet Creek Road|||13h|1qr|mo
+Ferryman's Drift|ap|||Newcomen Road 19|||15g|1pi|mo
+Hôtel (nom non renseigné)|h||||||15s|1fg|mo

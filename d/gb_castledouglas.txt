@@ -1,0 +1,8 @@
+@gb_castledouglas|54.8|-4.1|gb|Castle Douglas
+Airds Farm B&B|mh||||||1g4|vs|o
+Imperial Hotel|h|||King Street 35|DG7 1AA||13h|1br|o
+Market Inn Hotel|h|||Queen Street 7|DG7 1HX||13t|1ck|o
+The Crown|h|||King Street 17|DG7 1AA||13m|1bx|o
+The Douglas Arms|h||||||12o|1ao|o
+West Barmoffity Farm B&B|mh||||||1oe|1hn|o
+Appartement touristique (nom non renseigné)|ap||||||sv|1h0|mo

@@ -1,0 +1,3 @@
+@gb_prestbury|53.1|-2.3|gb|Prestbury
+The Bridge Hotel|h||23|The Village|SK10 4DQ||1gp|15l|o
+The White House Manor Hotel|h|||New Road|SK10 4HP||1h5|16b|o

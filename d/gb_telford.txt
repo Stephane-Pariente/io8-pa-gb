@@ -1,0 +1,32 @@
+@gb_telford|52.5|-2.7|gb|Telford
+Buckatree Hall Hotel|h||62|Ercall Lane|TF6 5AL||1f6|1a4|o
+Best Western Valley Hotel|h|||Buildwas Road|TF8 7DW||10d|1ka|o
+Bridge View|mh|||Tontine Hill 10|TF8 7AL||zi|1nj|o
+Calcutts House|mh|||Calcutts Road|TF8 7LH||yh|1sr|o
+Clairmont Guest House|mh|4|||||1j2|1cf|o
+Coalport YHA|ah|||Coalport High Street|TF8 7HT||x1|1xa|o
+Furnace House Bed & Breakfast|mh||||||1nl|1yv|o
+Grove House Guest House|mh|||Stafford Street 1|TF2 9JQ||1i0|21e|o
+Grove House Hotel|h||||||1lf|1eg|o
+Hadley Park House Hotel|h|||Hadley Park East|TF1 6QJ||1og|1ox|o
+Holiday Inn Telford Ironbridge|h|||St Quentin Gate|TF3 4EH||1bb|1zf|o
+Madeley Court Hotel|h|||Castlefields Way|TF7 5DW||13q|1x3|o
+Mercure Telford Centre Hotel|h||||||1ec|1ye|o
+Premier Inn|h||||||22s|2m8|o
+Premier Inn|h||||TF2 8JY||1qd|21p|o
+Premier Inn (Telford Central)|h|3||Euston Way|TF3 4LY||1e9|20j|o
+Premier Inn (Telford International Centre)|h|||Southwater Way|TF3 4DE||1c8|1y7|o
+Ramada by Wyndham Telford Ironbridge|h||||TF3 4NA||1e2|1xq|o
+Telford Golf & Spa Hotel|h|||Great Hay Drive|TF7 4DT||yd|1xn|o
+Telford Whitehouse|h|||Watling Street|TF1 2NJ||1il|1j3|o
+The Hundred House Hotel|h||||||rv|2am|o
+The International Hotel Telford|h|||St Quentin Gate|TF3 4EA||1bl|1zj|o
+The Library House|mh|||Severn Bank 11|TF8 7AN||zj|1nd|o
+The Limes|mh|||Vineyard Drive|TF1 1SE||1kj|1dg|o
+The White Hart|mh|||The Wharfage 10|TF8 7AW||zm|1n1|o
+The White House Hotel|h|||Wellington Road|TF2 8NG||1qp|23c|o
+Tontine Hotel|h|||Tontine Hill|TF8 7AL||zj|1no|o
+Travelodge|h|3||Whitchurch Drive|TF1 3QA||1o9|1cx|o
+Travelodge - Telford Southwater|h|||Park Avenue|TF3 4BF||1c3|1ye|o
+Fishermans Cabin|ch||||||12c|19u|mo
+Hôtel (nom non renseigné)|h|||Hadley Park East|TF1 6QJ||1od|1q4|mo

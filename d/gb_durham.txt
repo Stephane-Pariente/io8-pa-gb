@@ -1,0 +1,61 @@
+@gb_durham|54.6|-1.9|gb|Durham
+Hayat Express Hotel|h||7|Front Street|DH6 2LT||199|3zf|o
+La Fattoria|mh||3||DH7 7JJ||1am|204|o
+Bowburn Hall Hotel|h|||Bowburn Hall Road|DH6 5NH||134|2xp|o
+Broom Farm Guest House|mh|||Front Street|DH7 7QX||1bf|259|o
+Burnhopeside Hall|mh||||DH7 0TL||1me|1gi|o
+Castle View Guest House|mh||||DH1 4PS||1cv|2gq|o
+Durham Marriott Hotel Royal County|h||||DH1 3JN||1ct|2j9|o
+Farnley Tower|mh|||The Avenue|DH1 4DX||1c5|2e4|o
+Forty Winks Guest House|mh|||South Street 40|DH1 4QP||1ca|2gs|o
+Franny Keay's B&B|mh|||Neville Square 9|DH1 3PY||1a5|2d1|o
+Hallgarth Manor|h|||Hallgarth|DH6 1AB||1g3|35n|o
+Hotel Bannatyne|h|||Eden Terrace|DH1 2HJ||1fd|2tm|o
+Hotel Indigo Durham|h||||DH1 3HL||1cm|2jm|o
+Kingslodge Inn|h|||Waddington Street|DH1 4BG||1dm|2ey|o
+Moor End B&B|mh|||Belmont Road 8|DH1 1BJ||1fp|2uo|o
+My Way Guesthouse|mh||||||1bi|24c|o
+Oak Cottage|mh||||DH7 6EX||1t5|1ty|o
+Premier Inn Durham North|h||||DH1 5GB||1li|2fh|o
+Premier Inn, Durham City Centre (Walkergate)|h|||Freemans Place|DH1 1SQ||1dr|2i5|o
+Premier Inn, Durham East|h|||Belmont Industrial Estate|DH1 1HP||1fy|2r5|o
+Prince Bishop's Guest House|mh||||||10v|2wr|o
+Radisson Blu|h|||Framwellgate Waterside|DH1 5TA||1e5|2ho|o
+Ramside Hall Hotel, Golf & Spa|h||||DH1 1TD||1i6|2yw|o
+Super 8|mo|||Tursdale Road|DH6 5NP||zw|2wu|o
+The Georgian Town House|mh|||Crossgate 11|DH1 4PS||1cu|2gi|o
+The Honest Lawyer|h||||DH1 3SP||122|2ev|o
+The Old Mill Hotel|h|||Thinford Road|DH6 5NX||ul|2um|o
+The Old Post Office|mh|||Front Street 27|DH7 0LA||1pw|178|o
+The Ramside Farmhouse|mh||||||1jl|30u|o
+Travelodge|h||||DH1 1LJ||1du|2lr|o
+Woodland Barn B&B|mh|||Darlington Road|DH1 3ST||150|2f7|o
+York House|mh|||Front Street|DH6 1PZ||1f4|3ag|o
+21 Neville Street|ch|||Neville Street 21|DH1 4EY||1cy|2gh|mo
+52 Old Elvet|ap|||Old Elvet 52|DH1 3HN||1cr|2jl|mo
+Chalet (nom non renseigné)|ch|||The Sands|DH1 1JY||1eg|2jw|mo
+Chalet (nom non renseigné)|ch||||DH7 9RP||1jp|1gb|mo
+Chalet (nom non renseigné)|ch|||Newbiggen Lane 2 & 3|DH7 0NT||1pv|16u|mo
+Chalet (nom non renseigné)|ch||||||1rh|12w|mo
+Dairy Cottage|ch||||||w9|37d|mo
+Durham Riverside Apartments|ch|||St Andrew's Court 3 & 5|DH1 3AH||1co|2iv|mo
+Erin's Cottage|ch|||Hett Lane 5|DH6 5HB||10z|2fi|mo
+Fern Cottage|ch|||Gilesgate 129|DH1 1QG||1dn|2n4|mo
+Garden Gate Appartment|ch||||||1ek|2ik|mo
+Harry's House|ch|||High Street 42|DH1 1AS||1gp|2vk|mo
+Hill Top Stables Cottage|ch||||DH7 9RN||1i8|1tg|mo
+Laburnum Cottage|ch|||Front Street 24|DH7 0ER||1pr|17b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ga|1uh|mo
+Maison d'hôtes (nom non renseigné)|mh||||DH1 3RY||19s|2b3|mo
+Moonlight Apartment|ch|||St Andrew's Court 32|DH1 3AH||1co|2j1|mo
+Regatta Place Student Accomodation|ap|||Regatta Place 1-63|DH1 2GS||1d4|2qq|mo
+Rose Cottage|ch|||Gilesgate 127|DH1 1QG||1do|2n4|mo
+Sanctuary Knocker|ap|||Court Lane|DH1 3AW||1cb|2jp|mo
+The Beehive|ch||||DH6 5JL||11h|2hw|mo
+The Byre|ch||||DH6 4EN||un|31f|mo
+The Funky Monk|ap|||Victoria Terrace 1|DH1 4RW||1du|2ff|mo
+The Manse|ch||||DH6 4DX||vh|314|mo
+The Old House Annexe|ch||||||1fq|1dh|mo
+The Porter's Lodge|ch||||||1pf|16x|mo
+The Shed|ch||||DH6 4SW||uo|31b|mo
+West Hall Glamping|ch||||DH7 6TS||1od|1v7|mo

@@ -1,0 +1,17 @@
+@gb_farnborough|51.1|-1.0|gb|Farnborough
+Holiday Inn Farnborough|h||142|Lynchford Road|GU14 6AZ||1cd|1vt|o
+Park Lodge Guest House|mh||10||GU14 6LU||1dj|20r|o
+Touch and Go Bed & Breakfast|mh||2|Haskins Drive 21|GU14 9FP||1it|1n6|o
+Annie's Guest House|mh||||||1f0|1wr|o
+Aviator Hotel|h|||Farnborough Road 55|GU14 6EL||1dt|1w3|o
+Colebrook Guest House|mh|||Netley Street 56|GU14 6AT||1cx|1wg|o
+Falcon Hotel|h|||Farnborough Road 68|GU14 6TH||1ei|1wp|o
+Netley House|mh|||Netley Street 54|GU14 6AT||1cx|1wi|o
+Potter's Inn|h||||||1fn|25m|o
+Premier Inn|h||||||1gk|1pj|o
+Premier Inn Farnborough Town Centre|h|||Kingsmead 3|GU14 7SJ||1hs|1w4|o
+The Oak Tree Guest House|mh||||||1f5|1wt|o
+Travelodge|h||||GU51 2SH||1hr|1ii|o
+Travelodge|h|||Victoria Road 2|GU14 7GL||1hq|1vo|o
+Village Hotel, Farnborough|h||||GU14 7BF||1fw|1uq|o
+Hôtel (nom non renseigné)|h||||||1k9|257|mo

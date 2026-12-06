@@ -1,0 +1,25 @@
+@gb_lochaline|56.3|-6.1|gb|Lochaline
+Highland Basecamp|ah||12||PA80 5XT||1td|2hk|o
+Glenforsa Hotel|h||||||1nz|1fy|o
+Lochaline Hotel|h||||PA80 5XT||1sy|2g8|o
+The Salen Hotel|h||||PA72 6JE||1oc|16l|o
+Tigh an Solas|mh||||||1nw|1f1|o
+Ardtornish House self catering apartments|ap|||Ardtornish Argyll PA80 5UZ|||216|2s4|mo
+Barra|ap||||||1dw|tf|mo
+Chalet (nom non renseigné)|ch||||||1qc|18p|mo
+Coll|ap||||||1dx|td|mo
+Glenview|ch||||PA72 6JL||1ph|18d|mo
+Gruline Estate|ch||||||1eo|y0|mo
+Harris|ap||||||1dx|tc|mo
+Haven|ap||||||1ql|18p|mo
+Iona|ap||||||1dy|tb|mo
+Jura|ap||||||1dz|ta|mo
+Lunga|ap||||||1e1|t9|mo
+Pier Point|ap||||||1ql|18r|mo
+Salen Pier Apartment|ap||||||1qd|18j|mo
+Salen Pier Lodge|ch||||||1qc|18r|mo
+Scotts Cottage|ch||||||1p5|18k|mo
+Seil|ap||||||1e2|t9|mo
+Staffa|ap||||||1e4|td|mo
+Tiree|ap||||||1e3|t9|mo
+Ulva|ap||||||1e4|t9|mo

@@ -1,0 +1,6 @@
+@gb_chard|50.7|-3.2|gb|Chard
+The Phoenix Hotel|h||14|Fore St|TA20 1PH||1c3|1tb|o
+Cricket St. Thomas Hotel|h||||||1ca|2di|o
+The Belfry|h||||||1aw|yw|o
+The Lordleaze Hotel|h||||||1au|1xs|o
+Chalet (nom non renseigné)|ch||||||188|21f|mo

@@ -1,0 +1,46 @@
+@gb_lincoln|53.0|-1.0|gb|Lincoln
+DoubleTree by Hilton Lincoln|h|4|160|Brayford Wharf North|LN1 1YW||1ry|3hw|o
+Old Stables Nocton|mh||1||||1ab|4iq|o
+Admiral Guest House|mh|||Nelson Street|LN1 1PJ||1se|3gu|o
+Bail House Hotel|h|||Bailgate 34|LN1 3AP||1tn|3k5|o
+Branston Hall|h||||||1hz|3zt|o
+Castle Hotel & Reform|h|||Westgate|LN1 3AS||1tk|3jy|o
+Castle Lodge|mh|||Sleaford Road 11|LN4 4LR||sh|68o|o
+Cathedral View Guest House|mh|||Eastgate 6|LN2 1QA||1tc|3kf|o
+Damons Motel|mo||||||1li|2yi|o
+Doughty's Court|ah|||Waterside South|||1rb|3kw|o
+Garner Hotel Lincoln|h||||||1jr|2yo|o
+Halfway House Motel|mo|||Newark Road|LN6 9HN||17a|2in|o
+Holiday Inn|h|||Brayford Wharf North|LN1 1YW||1rt|3i0|o
+Holiday Inn|h||||LN6 7DB||1qr|3gp|o
+Langdale Lakes|mh||||||23j|4h6|o
+Lincoln Digs|ah||||||1sd|3gl|o
+Longdale House B&B|mh||||||1vy|3l0|o
+Norton Lodge|h||||LN6 9JR||yc|2dh|o
+Old Rectory|mh||||LN1 3DQ||1u6|3k5|o
+Premier Inn|h||||||1rs|3kv|o
+Premier inn Lincoln (Canwick)|h||||||1mo|3oi|o
+Pywipe|mo||||||1ut|390|o
+Redhouse Farm|mh||||||1ip|2pm|o
+The Bentley Hotel|h||||||1dl|2wd|o
+The Blackbirds Guest House and Restaurant|mh||||||260|4og|o
+The Hollies Guest House|mh|||Carholme Road 65|LN1 1RT||1sc|3gp|o
+The Lincoln Hotel|h|||Eastgate|LN2 1PN||1ti|3l4|o
+The Loudor|mh|||Newark Road 37|LN6 8RB||1i4|388|o
+The Old England Hotel|h||||||1f9|1hq|o
+The Old Palace Hotel|h||||LN2 1PU||1su|3km|o
+The Old Palace Lodge|h|||Christs Hospital Terrace|LN2 1LY||1ss|3ke|o
+The Rest|h|||Steep Hill 55a|LN2 1LR||1sq|3kb|o
+The Windmill Farm|h||||||1jw|2y9|o
+Tower Hotel|h|||Westgate 38|LN1 3BD||1tm|3jk|o
+Travelodge|h||||||1db|2vr|o
+Travelodge|h|||Tentercroft Street 16|LN5 7DB||1qm|3jl|o
+Washingborough Hall|h|||Church Hill|LN4 1EH||1pt|41k|o
+Westlyn Guest House|mh|||Carholme Road 67|LN1 1RT||1sd|3go|o
+White Hart Hotel|h|||Bailgate 91|LN1 3AR||1t7|3kc|o
+Ymca|ah||||||1rl|3lm|o
+Ashlin Farm Barns|ch|||Ashing Lane|LN2 3BY||2b9|47s|mo
+Filly Green Cottage|ch|||The Stable Yard, The Green 8|LN2 2NR||21z|3y7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1yk|41x|mo
+Museum Court|ap|||Grantham Street 8-18|LN2 1JB||1sb|3k7|mo
+Rural Roosts Holiday Lodges|ch||||||1un|50u|mo

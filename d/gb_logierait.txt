@@ -1,0 +1,7 @@
+@gb_logierait|56.5|-3.8|gb|Logierait
+Ballinluig Hotel|h||||PH9 0LG||16t|10a|o
+Logierait Inn|h||||PH9 0LJ||14z|wp|o
+Tulliemet House|h||||||1ae|18o|o
+Chalet (nom non renseigné)|ch||||||1al|19x|mo
+Chalet (nom non renseigné)|ch||||||14y|wg|mo
+Chalet (nom non renseigné)|ch||||||14d|wh|mo

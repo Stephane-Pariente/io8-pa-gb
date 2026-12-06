@@ -1,0 +1,6 @@
+@gb_henleyinarden|52.1|-2.0|gb|Henley-in-Arden
+Bridge House Hotel|h|||Stratford Road 289|B95 5DH||1g4|1p0|o
+Oldberrow House|mh||||||1h9|1cl|o
+White Swan Hotel|h||||||1hf|1oy|o
+Wooton Park|mh||||B95 6HJ||192|1ld|o
+Wotton Park Pods|ch||||||191|1lq|mo

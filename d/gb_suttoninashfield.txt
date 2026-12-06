@@ -1,0 +1,6 @@
+@gb_suttoninashfield|52.9|-1.4|gb|Sutton-in-Ashfield
+Ashfield Bed and Breakfast|mh|||Calladine Close 43|NG17 1NQ||1oy|z9|o
+Central Hotel|h|||Station Road 1|NG17 5FF||1qa|13e|o
+Dalestorth Guest House|mh||||||1uo|17m|o
+Sherwood Cottage|mh||||||1jc|zw|o
+Travelodge|h|||Lakeside View|NG17 4HW||1sk|18g|o

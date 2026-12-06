@@ -1,0 +1,27 @@
+@gb_buxton|53.0|-2.1|gb|Buxton
+Bank House|mh|||Market Place|SK17 0AL||135|28q|o
+Biggin Hall Hotel|h|||Main Street|SK17 0DH||10z|2ie|o
+Braemar|mh||||||1xw|1g7|o
+Buckingham|h||||||1zj|1dk|o
+Buxton Crescent Hotel and Spa|h|||The Crescent|SK17 6BH||1zx|1fi|o
+Buxton Lodge|mh||||||1y4|1ft|o
+Charles Cotton Hotel|h|||Market Place|SK17 0AL||131|28d|o
+Griff House|mh||||||1y2|1f9|o
+Hartington Hall Youth Hostel|ah|||Hall Bank|SK17 0AT||12y|2a2|o
+Old Hall Hotel|h|||The Square|SK17 6BD||1zr|1fa|o
+Palace Hotel|h|||Palace Road|SK17 6AG||20j|1fa|o
+Portland Hotel|h|||St John's Road 32|SK17 6XQ||1zn|1dq|o
+Premier Inn|h|||London Road 131|SK17 9NW||1xh|1gl|o
+Queen's Head|mh|||High Street|SK17 6EU||1ys|1f7|o
+Roseleigh|h|||Broadwalk 19|SK17 6JR||1yr|1eg|o
+Sheen Bunkhouse|ah||||||158|21u|o
+The Kings at Ivy House|mh||||||10m|2o0|o
+The Lee Wood Hotel|h|||Manchester Road 13|SK17 6TQ||20n|1ds|o
+The Smithy|mh||||||10k|2nj|o
+YHA Ravenstor|ah||||SK17 8SS||1z7|2iw|o
+Blackberry Croft Cottage|ch||||||12x|28y|mo
+Chalet (nom non renseigné)|ch||||||1k5|z8|mo
+Glen's Cottage|ch|||Newtown. Longnor|SK17 0NG||1bh|1jj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1y0|1fj|mo
+The Bothy|ch|||Higg Lane 1|SK17 0LH||15k|1va|mo
+Thirkelow Cottage|ch||||SK17 0RR||1oe|1c1|mo

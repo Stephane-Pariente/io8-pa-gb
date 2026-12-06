@@ -1,0 +1,4 @@
+@gb_crossinn|52.0|-4.5|gb|Cross Inn
+The Chapel|ch||3||SA44 6NG||1gy|13p|mo
+The Cwtch|ch||1||SA44 6LR||1dm|ze|mo
+The Little Chapel House|ch||1||SA44 6NG||1gz|13o|mo

@@ -1,0 +1,26 @@
+@gb_isleofarran|55.4|-5.5|gb|Isle of Arran
+Dunvegan House|mh||9||KA27 8AJ||1d4|2q9|o
+Altachorvie|h||||KA27 8LQ||13v|2z9|o
+Auchrannie House Hotel|h||||||1co|2mi|o
+Auchrannie Spa Resort|h||||||1d2|2m6|o
+Brodick Bunkhouse|ah|||Alma Road|||1ct|2rk|o
+Glenisle Hotel|h|||Shore road|KA27 8LY||116|2vf|o
+Hunters Guest House|mh||||||1d8|2pp|o
+Invercloy Guest House|mh||||||1da|2pf|o
+Lilybank|mh|4|||KA27 8LS||118|2vj|o
+Lochranza Country Inn|h||||KA27 8HL||2cu|1k8|o
+Lochranza Youth Hostel|ah||||KA27 8HL||2c4|1mt|o
+Ormidale hotel|h||||||1cm|2nr|o
+Sannox Bay Hotel|h||||||20a|2o8|o
+Shore Lodge|ah||||||1hc|2ob|o
+Skipness House|h||||||2u3|18x|o
+The Belvedere Guesthouse|mh||||||1ct|2py|o
+The Corrie Hotel|h||||||1vl|2s7|o
+The Douglas Hotel|h|||Shore Road|KA27 8AW||1cu|2rm|o
+The Glenartney|mh|||Mid Mayish|KA27 8BX||1ct|2pl|o
+Chalet (nom non renseigné)|ch||||KA27 8DX||12x|18z|mo
+Chalet (nom non renseigné)|ch||||KA27 8JP||1v5|2s2|mo
+Hamilton Cottages|ch||||KA27 8EW||xg|1i1|mo
+Kings Caves Glamping|ch||||KA27 8DX||12a|19r|mo
+Oakbank Farm|ch||||||14c|31j|mo
+Sandmartin Cottage|ap||||||1dc|16w|mo

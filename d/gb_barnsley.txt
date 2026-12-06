@@ -1,0 +1,10 @@
+@gb_barnsley|53.4|-1.7|gb|Barnsley
+Holiday Inn Barnsley|h|||Barnsley Road|S75 3JT||14e|1de|o
+Hotel Nineteen|h|||Elmhirst Lane|S75 4LS||14q|19h|o
+Ibis Styles|h|||Whinby Road|S75 3TX||15h|1em|o
+Keel Inn and Motel|mo||||||18c|1qb|o
+Premier Inn|h|||Sackville Street|S70 2RD||16j|1n5|o
+Premier Inn Barnsley|h||||S73 0UN||w9|2hj|o
+Squires & Churchills Hotel|h||||||xs|2c1|o
+Travelodge Barnsley|h|||Doncaster Road 520|S70 3PE||14m|203|o
+Maison d'hôtes (nom non renseigné)|mh||||||15k|1qs|mo

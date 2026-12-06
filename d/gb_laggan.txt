@@ -1,0 +1,12 @@
+@gb_laggan|56.8|-4.5|gb|Laggan
+Laggan Gaskmore Hotel|h||||PH20 1BS||1ox|1tx|o
+Pottery Bunkhouse|ah||||||1nd|1qt|o
+The Rumblie|mh||||PH20 1AH||1p5|1n5|o
+Tigh an Each|mh||||||1p1|1z6|o
+Gallovie Farmhouse|ch||||||1b8|wi|mo
+Galovie Cottage|ch||||||1ax|wu|mo
+Gergask Cottage|ch||||||1p8|1n5|mo
+Laggan Glamping|ch||||||1p1|1z1|mo
+Rowan Brae|ch||||||1b1|ws|mo
+Sherramore Lodge|ch||||||1my|vi|mo
+The Monarch|ch||||||1ni|1ot|mo

@@ -1,0 +1,118 @@
+@gb_newcastleupontyne|54.7|-2.6|gb|Newcastle upon Tyne
+Maldron Hotel Newcastle|h|4|265|Newgate Street 17|NE1 5RE||23g|7l8|o
+DoubleTree by Hilton Newcastle International Airport|h|4|189|Woolsington|NE13 8BZ||2lh|6uk|o
+Hampton by Hilton Newcastle|h|3|160|Neville Street 4|NE1 5EN||22v|7lb|o
+Copthorne Hotel|h||156|Close|NE1 3RT||21y|7m8|o
+Hotel Indigo|h||148|Fenkle Street 2-8|NE1 5XN||236|7kt|o
+Holiday Inn Express|h||134|Clasper Way|NE16 3BE||213|738|o
+Staybridge Suites|h||128|Buxton Street|NE1 6NL||23x|7pv|o
+Malmaison|h||122|Quayside 104|NE1 3DX||237|7po|o
+Holiday Inn|h||119|Jesmond Road|NE2 1PR||26s|7p1|o
+Four Points Flex|h||98|Westgate Road 15|NE1 1SE||22r|7m6|o
+Hotel du Vin|h|4|42|City Road|NE1 2BE||23l|7sf|o
+Redesdale Arms|h||10||NE19 1TA||4d3|2qg|o
+Adelphi|mh|||Fern Avenue 63|NE2 2QU||28f|7pf|o
+Albatross Hostel|ah|||Grainger Street 51|NE1 5JE||239|7lc|o
+Avenue Guest House|mh|||Manor House Road 2|NE2 2LU||27y|7q4|o
+Beamish Park Hotel|h|||Beamishburn Road|NE16 5EG||1jp|749|o
+Britannia Hotel Newcastle Airport|h||||NE13 8DJ||2m3|6u3|o
+Budget Hostel|ah|||Shields Road 90|NE6 1DP||24v|7uh|o
+Butterchurn Guest House|mh||||NE19 1NP||43r|38a|o
+Cairn Hotel|h|||Osborne Road 97-103|||29c|7oq|o
+Caledonian Hotel|h|||Osborne Road 64-78|NE2 2AT||28u|7op|o
+Carlton Hotel|h|||Osborne Road 82-86|NE2 2AP||292|7os|o
+City Apartments|h||||||24c|7mh|o
+Clifton Mount Hotel|h|||Grainger Park Road 76|NE4 8SA||233|7ch|o
+Close House|h|4|||||27s|65f|o
+County Aparthotel|ap|||Westgate Road|||232|7ki|o
+Crockets Hotel|h|||Mitchell Street|NE6 3PR||242|86g|o
+Crowne Plaza Newcastle|h|||Forth Street|NE1 3SA||225|7kv|o
+Dene House|h|||Grosvenor Road 36-42|NE2 2RP||28z|7q3|o
+Dunns Houses|mh||||NE19 1LB||435|309|o
+Dunns Houses|mh||||NE19 1LB||45i|2xy|o
+Exchange Buildings|h|||Lombard Street|NE1 3AE||22q|7o2|o
+Ghouse|mh||||||3if|4k3|o
+Gibside Hotel|h|||Front Street|NE16 4JG||1wd|73j|o
+Grainger Apartments|h||||||24e|7cb|o
+Grainger Hotel|h|||Westgate Road 1 - 3|NE4 6UJ||243|7ea|o
+Grainger House Hotel|h||||||23q|76h|o
+Grand Hotel Gosforth Park Newcastle|h||||NE3 5HN||2l6|7jn|o
+Grey Street Hotel|h|||Grey Street 2-12|NE1 6EE||23a|7mv|o
+Hadrian’s Barn|mh||||NE15 0EZ||29q|65d|o
+Hedley Hall|h||||NE16 5EH||1jd|79y|o
+Heroes Bunkz|ah|||Grainger Street|NE1 5JE||23d|7lh|o
+Holiday Inn|h|||Fisher Lane|NE13 6BP||2u8|7ft|o
+Holiday Inn Express|h|||St James' Boulevard|NE1 4DN||22q|7jh|o
+Horncastle Farmhouse|mh||||||3is|4fo|o
+Horton Grange Country House Hotel|h||||NE13 6BU||2vs|716|o
+Hotel Gotham Newcastle|h|||Pilgrim Street|NE1 6SE||23t|7mt|o
+Houghton North Farm|mh||||NE15 0EZ||2a1|64j|o
+Huckleberry Cottage|mh||||||1hn|73o|o
+INNSiDE|h|||Close|NE1 3BE||227|7mq|o
+Iron Sign Farm B&B|mh||||||2ca|5ve|o
+Jesmond Dene House|h|4||Jesmond Dene Road|NE2 2EY||2b3|7ot|o
+Jesmond Park Guest House|mh|||Queens Road 74-76|NE2 2PR||28h|7q2|o
+Kabannas Newcastle|ah|||Carliol Square 17|NE1 6UQ||23w|7nj|o
+Keelman's Lodge|mh|||Grange Road|NE15 8ND||270|6jn|o
+Kensington House|h||||||26r|7om|o
+Knowesgate Inn|h||||NE19 2SH||3ld|4hg|o
+Leonardo Hotel Newcastle|h|||Saint James Gate|NE1 4AD||21v|7jj|o
+Matfen Hall|h||||||2mb|4zt|o
+Metro Inns|h|||Ponteland Road|NE3 3TY||2d7|76s|o
+Motel One Newcastle|h|||High Bridge 15-29|NE1 1EW||23h|7m7|o
+New Kent Hotel|h|||Osborne Road 125-127|NE2 2TB||29q|7oo|o
+Newcastle West Hotel|h||||||22m|7eo|o
+North Eastern YWCA Hostel|ah||||NE2 1UJ||27o|7oy|o
+Novotel|h||||NE3 3HZ||2di|770|o
+Old Red Row|mh||||||1hn|73s|o
+Osborne Hotel|h|||Osborne Road 13-15|NE2 2AE||284|7o6|o
+Otterburn Castle Country House Hotel|h||||NE19 1NS||43u|399|o
+Otterburn Hall Hotel|h||||||46u|37d|o
+Premier Inn|h|||Newgate Street 95|NE1 5RF||23w|7ks|o
+Premier Inn|h|||Ponteland Road|NE20 9DB||2la|6ud|o
+Premier Inn|h||||||2jf|6x4|o
+Premier Inn|h|||Derwenthaugh Road|NE16 3BL||20o|71k|o
+Premier Inn|h|||City Road|NE1 2AN||23n|7qz|o
+Premier Inn|h|||Edmund Road|NE27 0UN||2is|8b6|o
+Ramshope Cottage|mh||||||4u7|1e4|o
+Rooms Inn|h|||West Parade 40|NE4 7LB||22k|7gw|o
+Roomzzz Aparthotel|h|||Hanover Square|NE1 3NG||22g|7mf|o
+Royal Station Hotel|h|3||Neville Street|NE1 5DH||22s|7lj|o
+Ryokan Hotel|h|||Westgate Road 358|NE4 6NU||23r|7g8|o
+Sandman Signature Newcastle Hotel|h|||Gallowgate|NE1 4SD||240|7jo|o
+Stone Cottage|mh||||NE20 9BX||2mf|6sy|o
+Stonehaven Lodge|mh||||NE20 9BX||2mf|6sx|o
+Surtees|h|||Dean Street 12-20|NE1 1PG||230|7n6|o
+The Brighton|h|||Brighton Grove 47-51|NE4 5NS||24u|7ea|o
+The County Hotel|h|||Neville Street|NE1 5DF||22v|7l2|o
+The Forth Hotel|h|||Pink Lane 17-23|NE1 5DW||22w|7ko|o
+The George Hotel|h|||Osborne Road 88|NE2 2AP||293|7ou|o
+The Hawk|h|||A696, Higham Dykes|NE20 0DH||2wj|66n|o
+The Kenilworth|h|||Osborne Road 44|NE2 2AL||28m|7om|o
+The Mile Castle Hotel|h|||Westgate Road 52-54|||232|7l4|o
+The New Bridge Hotel|h|||New Bridge Street|NE1 8BS||24b|7nm|o
+The New Northumbria Hotel|h|||Osborne Road 61-73|NE2 2AN||28t|7oh|o
+The Village Newcastle|h|||The Silverlink North 10|NE27 0BY||2ig|8ee|o
+Travelodge|h|||Silver Fox Way|NE27 0QJ||2h8|8gq|o
+Travelodge|h|||Rotary Way|NE3 5EH||2la|7ig|o
+Travelodge|h|||Close|NE1 3BE||225|7mi|o
+Travelodge|h||||||2tn|7gj|o
+Travelodge|h|||Ponteland Road|NE3 3TY||2dc|76p|o
+Travelodge Gateshead|h|||Clasper Way|NE16 3BE||214|72i|o
+Travelodge Newcastle Central|h|||Forster Street|NE1 2NH||236|7ot|o
+Tyne Hotel|mh|||Elswick Road|||22q|7e2|o
+Vermont Aparthotel|ap|||Sandhill 10-15|NE1 3AF||22p|7nq|o
+Vermont Hotel|h|||Castle Garth|NE1 1RQ||22r|7n3|o
+Waterside Hotel|h||||||22l|7nc|o
+Whites Hotel|h|||Osborne Road 38-42|NE2 2AL||28k|7ok|o
+William de Percy|h||||NE19 1NR||43n|38p|o
+Woolaw Farm|mh||||||4h2|2fu|o
+easyHotel|h|||Side 23-29|NE1 3JL||22s|7ne|o
+Chalet (nom non renseigné)|ch|||20|NE19 1HE||470|36v|mo
+Chapel House Apartments|ch|||Causey Road|NE16 5EJ||1iz|735|mo
+Gibside Banqueting House|ch||||||1pp|6sz|mo
+Hedley Grange Apartments|ch||||||1kl|74u|mo
+Hôtel (nom non renseigné)|h|||Graingerville North 1-3|||243|7e9|mo
+Premier Suites Newcastle|ap||||||232|7k6|mo
+Shepherd's Hut|ch||||||1p6|6to|mo
+Yurt Village|ch||||||1ot|6sd|mo

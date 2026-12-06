@@ -1,0 +1,18 @@
+@gb_stockport|53.2|-2.4|gb|Stockport
+Bredbury Hall|h||148|Osborne Street|SK6 2DH||1nn|24n|o
+Travelodge Stockport|h||96|Heaton Lane|SK4 1BS||1mc|1tk|o
+Alma Lodge|h||||||1ht|1yg|o
+Britannia Hotel Stockport|h|||Dialstone Lane|SK2 6AG||1j9|21r|o
+Forge Bank Mill|mh|||Longhurst Lane 1|SK6 5AE||1jh|2oh|o
+Holiday Inn Express|h|||Station Road 11|SK3 9JD||1lc|1u4|o
+Innkeepers Collection|h|||Wellington Road North 271|SK4 5BP||1qi|1q4|o
+Oddfellows On The Park|h|||Bruntwood Park|SK8 1HX||1e3|1g5|o
+Premier Inn Stockport Central Hotel|h||||||1md|1wp|o
+Premier Inn Stockport South|h|||Buxton Road 73|SK2 6NB||1il|1xm|o
+The Wycliffe|h|||Edgeley Road 74|SK3 9NQ||1jj|1pv|o
+Trivelles Mayfair|h|||Wellington Road North 230|SK4 2QN||1pl|1r8|o
+Village Hotel Cheadle|h||||||1fs|1gj|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1gp|2ss|mo
+Chalet (nom non renseigné)|ch||||||1gl|2t9|mo
+Home At The Mill|ap|||Mowbray Street 5|SK1 3EJ||1l9|1wd|mo
+Hôtel (nom non renseigné)|h||||||1no|24y|mo

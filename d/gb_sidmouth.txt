@@ -1,0 +1,20 @@
+@gb_sidmouth|50.5|-3.4|gb|Sidmouth
+Bedford Hotel|h|||The Esplanade|EX10 8NR||1de|18h|o
+Belmont Hotel|h|||The Esplanade|EX10 8RX||1da|17k|o
+Dawes B&B|mh||||||1gj|1rf|o
+Elizabeth Hotel|h|||The Esplanade|EX10 8AT||1dh|18x|o
+Higher Coxes Farm|mh||||||1hw|1s3|o
+Hotel Riviera|h|||The Esplanade|EX10 8AY||1dg|18m|o
+Hunters Moon|h|||Sid Road|EX10 9AA||1fh|19z|o
+Mincombe Barn|mh|||Roncombe Hill|EX10 0QN||1um|1ku|o
+Mount Pleasant|h|||Hillside Road|EX10 8JA||1ey|19v|o
+Royal Glen Hotel|h||||||1dh|178|o
+Royal York & Faulkner Hotel|h|||The Esplanade|EX10 8AZ||1dk|19b|o
+Sidholme|h||||||1fl|18p|o
+Sidmouth Harbour Hotel|h|||Manor Road|EX10 8RU||1d2|16z|o
+The Kingswood Hotel|h|||The Esplanade|EX10 8AX||1dg|18s|o
+The Salty Monk|mh|||Church Street|EX10 9QP||1kd|1cy|o
+Victoria Hotel|h|||The Esplanade|EX10 8RY||1d6|17a|o
+Woodlands Hotel|h|||Station Road|EX10 8HG||1ei|17f|o
+Estate Lodge Sleeps 5 on The Jurassic Coast Devon|ap||||||1os|1d9|mo
+Woolbrook Reservoir|ch||||EX10 9EF||1ho|16z|mo

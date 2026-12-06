@@ -1,0 +1,13 @@
+@gb_portisaac|50.4|-5.0|gb|Port Isaac
+Hathaway Guest House|h||||||1hh|19r|o
+Kittywake|mh||||||1hb|1aq|o
+Port Gaverne Hotel|h||||PL29 3SQ||1hj|1df|o
+The Bay Hotel|h||||||1hv|1bo|o
+The Old School|h|||Fore Street|PL29 3RB||1hp|1am|o
+Trewtha Farm|h|||Trewtha|PL29 3RU||1fz|1e7|o
+Chalet (nom non renseigné)|ch||||||1hq|1b9|mo
+Myrtle Grove|ch||||||1ao|1c0|mo
+Penmarie|ch||||||1eb|1lx|mo
+Swallow Cottage|ch|||Lower Trefreock|PL29 3SR||1ft|19l|mo
+The Annexe|ch||||||1ec|1lz|mo
+Trevathan Farm Holiday Cottages|ch||||||19w|1bc|mo

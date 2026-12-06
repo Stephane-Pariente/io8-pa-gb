@@ -1,0 +1,20 @@
+@gb_hunstanton|52.7|0.3|gb|Hunstanton
+Ashleigh Lodge|mh|||Austin Street 14|PE36 6AL||1v7|1hb|o
+Burlington House|mh||||||1v3|1hk|o
+Caley Hall Hotel|h|||Old Hunstanton Road 89|PE36 6HH||1xw|1m9|o
+Ellinbrook House|mh|||Avenue Road 37|PE36 5HW||1u5|1gr|o
+Gate Lodge|mh|||Westgate 2|PE36 5AL||1tx|1g0|o
+Golden Lion Hotel|h|||The Green 1|PE36 6BQ||1us|1gc|o
+Le Strange Arms hotel|h|||Golf Course Road|PE36 6JJ||1ya|1k7|o
+Marine Hotel|h|||Saint Edmund's Terrace 10|PE36 5EH||1ug|1gk|o
+Miramar Guest House|mh|||Boston Square 7|PE36 6DT||1vb|1go|o
+Park View B & B|mh||||PE36 5LU||1jc|1vr|o
+Sunset Inn|mh|||Northgate 24|PE36 6AP||1v9|1gw|o
+The Burleigh|h|||Cliff Terrace 7|PE36 6DY||1v0|1gg|o
+The Gables|mh|||Austin Street 28|PE36 6AW||1v8|1gw|o
+The Richmond|mh|||Westgate 6-8|PE36 5AL||1tx|1g3|o
+Sandpiper Cottage|ap||2|Ringstead Road|PE36 6NN||1zx|24g|mo
+Brook Bungalow|ch|||Beach Road|||20z|1rl|mo
+Chalet (nom non renseigné)|ch|||11|||1s1|1fg|mo
+Coastguard Lookout|ch||||||1xi|1hz|mo
+The Old Lighhouse|ch||||||1xd|1hs|mo

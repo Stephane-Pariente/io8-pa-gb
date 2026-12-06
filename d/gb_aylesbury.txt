@@ -1,0 +1,10 @@
+@gb_aylesbury|51.6|-1.1|gb|Aylesbury
+Bel & The Dragon at the Red Lion|h|||High Street 9|HP22 6DU||194|2rd|o
+Best Western Garden Court|h|||Watermead|HP19 0FY||1s5|27i|o
+Holiday Inn Aylesbury|h|||New Road|HP22 5QT||1m1|2k5|o
+Olympic Lodge|h||||||1jx|2az|o
+Premier Inn|h||||||1hs|34y|o
+Premier Inn Aylesbury|h|||Buckingham Road|HP19 9QL||1rg|274|o
+The Five Arrows Hotel|h|||High Street 89|HP18 0JE||1w6|1cj|o
+Travelodge Aylesbury Hotel|h|||Exchange Street|HP20 1AL||1nl|292|o
+West Lodge Hotel|h|||London Road 45|HP22 5HL||1ji|2wg|o

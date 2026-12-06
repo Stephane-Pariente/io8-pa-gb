@@ -1,0 +1,3 @@
+@gb_snapemaltings|52.0|1.3|gb|Snape Maltings
+Travel Lodge Rooms|mo||||||1e1|1j7|o
+Chalet (nom non renseigné)|ch||||||19e|1ih|mo

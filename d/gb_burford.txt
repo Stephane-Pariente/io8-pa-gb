@@ -1,0 +1,15 @@
+@gb_burford|51.7|-1.8|gb|Burford
+Bull|h|||High Street 105-107|OX18 4RG||tu|19g|o
+Burford House|h|||High Street 99|OX18 4QA||tx|19g|o
+Burford Lodge|mh|||Oxford Road|OX18 4PH||sb|1a0|o
+Greyhounds Bed & Breakfast|mh||||||tv|18z|o
+Highway Burford|h|||High Street 117|OX18 4RG||tq|19e|o
+The Bay Tree|h|4||Sheep Street|OX18 4LW||u0|18v|o
+The Golden Pheasant Inn|h|||High Street 91|OX18 4QA||u0|19k|o
+The Lamb Inn|h|3||Sheep Street|OX18 4LR||u2|18m|o
+The Prince of Burford|h||||||ss|190|o
+The Priory|mh|||High Street 35-37|OX18 4QA||u9|19l|o
+The Swan|h||||OX18 4DY||t4|1lp|o
+Travelodge|h||||||sk|18q|o
+152 The Hill|ch|||High Street 152|OX18 4QU||to|195|mo
+Tawny Cottage|ch|||Beech Grove|OX18 4DE||vz|1d9|mo

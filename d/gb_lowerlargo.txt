@@ -1,0 +1,7 @@
+@gb_lowerlargo|56.1|-3.1|gb|Lower Largo
+Mill Cottage|mh||||||vi|17r|o
+Strathdee Bed & Breakfast|mh||||||vj|17v|o
+The Crusoe|h|||Main Street 2|KY8 6BT||v3|17z|o
+Castaway Cottage|ch||||||v5|186|mo
+Periwinkle Beach House|ch||||||uz|16p|mo
+Seashell Cottage|ch||||||v6|18c|mo

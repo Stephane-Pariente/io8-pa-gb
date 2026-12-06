@@ -1,0 +1,9 @@
+@gb_braithwaite|54.5|-3.4|gb|Braithwaite
+Fern Howe Guest House|mh||10||CA12 5SZ||t9|1m3|o
+Bisoi B&B Suites|mh||||CA12 5RY||tk|1ma|o
+Foresters Cottage|mh||||||ss|1mo|o
+Hermiston|mh||||CA12 5RY||tc|1mf|o
+Maple Bank Country Guest House|mh||||CA12 5RY||tv|1m6|o
+Spa Cottage|mh|||Main Street|CA12 5SX||s5|1lx|o
+The Cottage in the Wood|mh|||Whinlatter Pass|CA12 5TW||ub|1di|o
+Hpb|ap|||Braithwaite Court|||so|1ma|mo

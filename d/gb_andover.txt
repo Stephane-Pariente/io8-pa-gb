@@ -1,0 +1,11 @@
+@gb_andover|51.1|-1.7|gb|Andover
+Star and Garter Hotel|h||37|High Street 2|SP10 1PB||tm|1pf|o
+Andover Bed and Breakfast|mh|||Salisbury Road 99|SP10 2LN||s9|1jz|o
+Best Western Andover Hotel|h|||Micheldever Road|SP11 6LA||t2|1ta|o
+Binley House Farm Bed & Breakfast|mh||||SP11 6HA||1dl|2b3|o
+Esseborne Manor Hotel|h||||SP11 0ER||1gx|24g|o
+Peak House Farm Guest House|mh|||Cole Henley Road|RG28 7QJ||18h|2x0|o
+Premier Inn|h||||||v8|1es|o
+The Station Inn|mo|4||Bridge Street 63|SP10 1BY||td|1oc|o
+Travelodge|h||||||uq|1do|o
+Maison d'hôtes (nom non renseigné)|mh|||Fosbury 55|||1p1|188|mo

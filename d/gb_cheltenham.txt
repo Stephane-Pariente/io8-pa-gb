@@ -1,0 +1,94 @@
+@gb_cheltenham|51.7|-2.3|gb|Cheltenham
+DoubleTree by Hilton Cheltenham-Cotswolds|h|4|148|Cirencester Road|GL53 8EA||1cl|1wh|o
+George Hotel|h|3|46|Saint Georges Road 41-49|GL50 3DZ||1jd|1oo|o
+Rising Sun|h||24||GL52 3PX||1ua|237|o
+The Lodge at Winchcombe|h||11|Cheltenham Road|GL54 5NQ||1x7|2hz|o
+The Portland Guesthouse|mh||7|Portland Street 51|GL52 2NX||1km|1rj|o
+Badger Towers|mh||6|Hales Road 133|GL52 6ST||1jf|1vq|o
+Cheltenham Lawn|mh||6|Pittville Lawn 5|GL52 2BE||1ks|1s3|o
+81 The Prom|mh||||||1j8|1pk|o
+Abbey Hotel|h|||Bath Parade 14-16|||1im|1r5|o
+Alice Guesthouse|mh|||Swindon Road 141|||1ll|1o7|o
+Beaumount House|h|||Shurdington Road 56|GL53 0JE||1fe|1nt|o
+Blair House|mh|||Gretton Road 41|GL54 5EG||1zf|2k9|o
+Brennan Guest House|mh|||St Lukes Road 21|||1i3|1qw|o
+Broadlands|mh||||||1en|46g|o
+Burlington Guest House|mh|||Gloucester Road 418|||1ia|1gm|o
+Central Hotel|h|||Portland Street 7|GL52 2NZ||1k3|1r3|o
+Charlton Kings Hotel|h|3||London Road|GL52 6UU||1eb|210|o
+Chester House Hotel|h|||Victoria Street|GL54 2BU||1ey|46j|o
+Citrus Hotel|h|||Wellington Street|GL50 1XZ||1j1|1qy|o
+Clarence Court Hotel|h|||Clarence Square 45|GL50 4JR||1l1|1rd|o
+Corsham Field Farmhouse|mh|||Bledington Road|GL54 1JH||1q1|4qx|o
+Cotswold Cottage|mh|||Sheep Street|GL54 1AA||1rp|4fw|o
+Cotswold Grange Hotel|h||||||1kl|1tz|o
+Cotswold View|mh||||||1ea|4tv|o
+Crescent Place|h|||Crescent Place 1a|||1jq|1pr|o
+Crossways Guest House|mh|||Bath Road 57|||1ii|1qj|o
+Curb Properties|mh||||||1j6|1k0|o
+Detmore House|h|||London Road|GL52 6UT||1f1|216|o
+Dial House|h|||High Street|GL54 2AN||1fc|46w|o
+Ellenborough Park Hotel|h||||GL52 3NJ||1qy|1zr|o
+Grapevine Hotel|h|||Sheep Street|||1rm|4gp|o
+HF Holidays Harrington House|h|||Sherbourne Street|GL54 2BY||1f1|46b|o
+HF Holidays Jubilee Cottage|h||||||1f3|467|o
+HF Holidays Windrush Cottage|h||||||1f3|468|o
+Holiday Inn Express|h|||Dunalley Street|GL50 4AP||1kt|1q3|o
+Holmedale|mh|||Old Gloucester Road|||1ml|170|o
+Hope Orchard B&B|mh|||Gloucester Road|GL51 0TF||1jn|13l|o
+Hotel du Vin & Bistro|h|||Parabola Lane|GL50 3AH||1j4|1od|o
+Hyde House|h|||Fosse Way|GL54 1JX||1nv|4ex|o
+Kingsmuir Hotel|h|||Pittville Circus|||1ks|1t8|o
+Lansdowne Villa|mh|||High Street|GL54 2AR||1fx|45r|o
+Leonardo Hotels|h||||GL51 0TS||1id|1av|o
+Lower Slaughter Manor|h|4|||||1k1|462|o
+Lypiatt House Hotel|h|||Lypiatt Road|GL50 2QW||1hg|1nt|o
+Malmaison Cheltenham|h|4||Bayshill Road|GL50 3AS||1ii|1nx|o
+Manor Close B&B|mh|||High Street|GL54 2AP||1fk|465|o
+Mercure Cheltenham Queen's Hotel|h|||The Promenade|GL50 1NN||1ij|1p1|o
+No. 208 The High Street|mh||||||1k0|1q9|o
+No. 38 The Park|h|||Evesham Road 38|GL52 2AH||1l8|1rr|o
+No. 9|mh|||Park Street 9|||1rn|4h7|o
+Oaklands B&B|mh||||||1ze|2ke|o
+Pardon Hill Farm B&B|mh||||GL52 9RD||22a|241|o
+Poplin Peace|mh||||||1xa|1zd|o
+Premier Inn|h|3|||||1kb|1pv|o
+Premier Inn|h|||Gloucester Road 374|GL51 7AY||1hy|1hz|o
+Premier Inn|h|||Tewkesbury Road|GL51 9SL||1o2|1hy|o
+Ramada by Wyndham Cheltenham|h|||Gloucester Road|GL51 0ST||1jr|16v|o
+Stow Lodge Hotel|h|||The Square|GL54 1AB||1s0|4fz|o
+Strozzi Palace|h|||Saint Georges Place 55|GL50 3LA||1k0|1pi|o
+The Battledown B&B|mh|||Hales Road 125|||1ja|1vi|o
+The Greenway Hotel and Spa|h||||GL51 4UG||185|1em|o
+The Old Manse|h|||Victoria Street|GL54 2BX||1f7|46e|o
+The Porch House|h|||Digbeth Street|GL54 1BN||1rq|4gw|o
+The Red House|mh|||Station Road|||1ft|47o|o
+The Slaughters Country Inn|h|3|||||1ju|45l|o
+The Stag|h|||The Square|GL54 1AF||1s3|4gf|o
+Travelodge|h|||Hatherley Lane|GL51 6TA||1hx|1bn|o
+Upper Hill Farm B&B|mh||||||1o6|29c|o
+Victoria House|mh|||Sheep Street|||1ro|4gm|o
+White Hart Inn|h|||High Street|GL54 5LJ||1yb|2l8|o
+Wood Stanway Farmhouse B&B|mh||||||25o|305|o
+Woodhouse Guest House|mh||||||1uu|49s|o
+Wyck Hill House Hotel & Spa|h|||Burford Road A424|GL54 1HY||1j6|4is|o
+Ardenlea Cottage|ch|||Roman Way 34|GL54 2EW||1gg|489|mo
+Beaufort Suites|ap||||||1h8|1ub|mo
+Central Studio Rooms|ap||||||1ik|1j1|mo
+Chalet (nom non renseigné)|ch||||||1fb|46b|mo
+Chalet (nom non renseigné)|ch||||||1nw|4pk|mo
+Chalet (nom non renseigné)|ch|||Compton Abdale|GL54 4DS||14y|302|mo
+Cheltenham View Lodge|ap||||||18s|1ok|mo
+Darleydale|ap|||Rowanfield Road 35|||1j8|1ii|mo
+Devon House Cottage|ch|||Devon House Gardens|GL54 1DD||1s8|4hj|mo
+Jay Barn|ch||||||1oz|4s6|mo
+King's Cottage|ap|||Horsefair Street 56|GL53 8JH||1el|1wl|mo
+Lavender Lodge|ch||||||18t|1dj|mo
+Neptune Apartments|ap||||||1jh|1pv|mo
+The Chase|ap||||GL52 6PN||1h1|1yl|mo
+The Dairy|ch||||||1nu|4pm|mo
+The Dulwich Guesthouse|ap||||||1jl|1pf|mo
+The Fold|ch||||||1ns|4pn|mo
+The Oaks|ch||||||1ns|4pq|mo
+The Warren|ch||||||1nv|4pm|mo
+www.ramgrovelets.co.uk|ap||||||1gm|1ov|mo

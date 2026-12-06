@@ -1,0 +1,19 @@
+@gb_bognorregis|50.6|-0.8|gb|Bognor Regis
+Premier Inn|h||116|Clarence Road|PO21 1BL||1et|104|o
+Homestead Guest House|mh|||Aldwick Road 90|PO21 2PD||1ei|v5|o
+Navigator Too B&B|mh||||||1e0|vc|o
+Ocean Hotel|h|||Butlins Upper Bognor Road|PO21 1JJ||1ft|12p|o
+Premier Inn|h||||||1na|105|o
+Sea Crest Guest House|mh|||Nyewood Lane 19|PO21 2QB||1ea|v1|o
+Shoreline Hotel|h|||Butlins Upper Bognor Road|PO21 1JJ||1fb|12s|o
+The Aldwick B&B and Restuarant|mh|||Princess Avenue 25|PO21 2QU||1ek|ui|o
+The Coast House B&B|mh|||Vicarage Lane 16|PO22 7DZ||1ge|14n|o
+The Elmer|h|||Elmer Road 89|PO22 6HD||1hp|1gp|o
+The Gables Hotel|h||||||1fe|yc|o
+The Jubilee Guest House|mh|||Gloucester Road|||1f2|113|o
+The Navigator Hotel|h|||Marine Drive West 13 - 14|PO21 2QA||1dz|v9|o
+The Old Priory B&b|mh|||North Bersted Street 80|PO22 9AQ||1ks|vw|o
+The Royal Norfolk Hotel|h|||The Esplanade|PO21 2LH||1ef|xa|o
+Wave Hotel|h||||||1fo|11h|o
+White Horses Bed & Breakfast|mh|||Clyde Road|PO22 7AH||1fo|144|o
+Willow Rise|mh|||North Bersted Street 131|PO22 9AG||1l1|vq|o

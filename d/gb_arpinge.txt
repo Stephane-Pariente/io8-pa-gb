@@ -1,0 +1,5 @@
+@gb_arpinge|51.0|1.0|gb|Arpinge
+Pigeonwood House|mh||||||t5|12d|o
+Maison d'hôtes (nom non renseigné)|mh||||CT18 8AQ||tc|12j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vt|135|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u2|18f|mo

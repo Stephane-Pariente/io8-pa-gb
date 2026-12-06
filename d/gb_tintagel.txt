@@ -1,0 +1,18 @@
+@gb_tintagel|50.5|-4.9|gb|Tintagel
+Bosayne Guest House|mh||||||1a6|157|o
+Camelot Castle Hotel|h||||||1aq|144|o
+Dolphins Backpackers|ah||||||197|15j|o
+Gordon House B&B|mh||||||19b|15j|o
+Michael House|mh|||Trelake Lane|PL34 0EW||14y|15t|o
+Pendrin Guest House|mh||||||1a8|159|o
+The Avalon|mh|||Atlantic Road|PL34 0DD||19t|14p|o
+The Cottage Tea Shop|mh||||||195|160|o
+The Wootons Inn|h||||||19l|14p|o
+Tintagel Arms Hotel|h||||||199|15l|o
+Tintagel Youth Hostel|ah||||||18e|11r|o
+Trevenna Lodge|mh|||Castle Heights|||1a5|14g|o
+Appartement touristique (nom non renseigné)|ap|||Trenale Lane|PL34 0HR||15q|1b2|mo
+Beaver Cottages|ch|||B3263|PL34 0DY||16o|15e|mo
+Chalet (nom non renseigné)|ch|||Trenale Lane|PL34 0HR||15q|1b4|mo
+Gulls Cottage|ch||||||1a4|14i|mo
+Trenale Court Cottage|ch|||Trenale Lane|PL34 0HP||18o|1aq|mo

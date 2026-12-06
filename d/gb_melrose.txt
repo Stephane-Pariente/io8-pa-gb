@@ -1,0 +1,10 @@
+@gb_melrose|55.4|-2.9|gb|Melrose
+Braidwood|mh|||Buccleuch Street 8|TD6 9LD||1j6|1dz|o
+Burt's Hotel|h|||Market Square|TD6 9PL||1iu|1dz|o
+Dunfermline House|mh|||Buccleuch Street 3|||1j4|1dz|o
+Fiorlin|mh|||Abbey Street|TD6 9PX||1j0|1e3|o
+George and Abbotsford Hotel|h|2||High Street|TD6 9PD||1iy|1du|o
+Station Hotel|h|||Market Square 26|TD6 9PT||1iq|1e6|o
+The Old Bank House|mh|||Buccleuch Street 27|||1j4|1dn|o
+The Townhouse|h|||Market Square 3|TD6 9PQ||1ix|1e1|o
+Waverley Castle Hotel|h|||Skirmish Hill|TD6 9AA||1kh|17o|o

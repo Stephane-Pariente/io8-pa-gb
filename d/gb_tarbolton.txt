@@ -1,0 +1,4 @@
+@gb_tarbolton|55.4|-4.6|gb|Tarbolton
+Black Bull Hotel|h|||Montgomerie Street 2B|KA5 5PR||up|w8|o
+The Failford Inn|h||||||t2|18e|o
+The Pines|ch||||KA5 5TF||t4|18n|mo

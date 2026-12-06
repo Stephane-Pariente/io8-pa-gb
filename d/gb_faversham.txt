@@ -1,0 +1,6 @@
+@gb_faversham|51.2|0.7|gb|Faversham
+The Quay|h|4|8|Conduit Street|ME13 7DF||wt|1hc|o
+Judd's Folly Hotel|h|||London Road|ME13 0RH||vb|18e|o
+Premier Inn Faversham Hotel|h|||Tettenhall Way|ME13 8ZA||sy|1fx|o
+Travelodge Canterbury Whitstable|h|||Thanet Way|ME13 9EL||z4|27r|o
+Hôtel (nom non renseigné)|h||||||v7|1gu|mo

@@ -1,0 +1,43 @@
+@gb_peterborough|52.3|-0.6|gb|Peterborough
+Delta Hotels Peterborough|h||163|Peterborough Business Park, Lynchwood|PE2 6GB||1xh|24d|o
+Aragon House Hotel|h|||London Road 75-77|PE2 9BS||20j|2qk|o
+Ascot House Hotel|h||||PE2 6WZ||1yi|27f|o
+Bridge Cottage Bed & Breakfast|mh|||Oundle Road|PE8 5EB||1t5|z7|o
+Castle Farm Guest House|mh|||Castle Farm|PE8 5HZ||1qi|196|o
+Caudle House Guest House|mh|||High Street 43|PE6 8ED||2w1|27l|o
+Charlotte House Hotel|mh|||London Road 78|PE2 9BP||20o|2ql|o
+Clark's Guest House|mh|||Oundle Road 21|PE2 9PB||21v|2pu|o
+Da Rosalia Hotel|h|||Burghley Road 23-35|PE1 2QA||25u|2rs|o
+Days Inn|h||||||1sg|25v|o
+Holiday Inn Express Peterborough|h|||East Of England Way|PE2 6HE||1x1|24u|o
+Holiday Inn Peterborough West|h|||Thorpe Wood|PE3 6SG||21e|2ew|o
+Lower Farm Bed and Breakfast|mh|||Main Street|PE8 5PU||14c|13a|o
+Orton Hall Hotel & Spa|h|||The Village|PE2 7DN||1ym|2h6|o
+Oversley Lodge Farmhouse Bed and Breakfast|mh|||The Causeway|PE6 0QH||2gt|3nm|o
+Park Inn|h|3||Wentworth Street|PE1 1BA||238|2qk|o
+Premier Inn|h||||||2c3|2kq|o
+Premier Inn (Hampton)|h||||PE7 8BT||1ut|2n2|o
+Premier Inn Peterborough (Ferry Meadows)|h||||||1zg|2bw|o
+Premier Inn Peterborough City Centre|h|||Rivergate|PE1 1EN||22r|2rp|o
+Queens Walk Guest House|mh|||Queens Walk|PE2 9AW||212|2pr|o
+Queensgate Hotel|h|||Fletton Avenue 5-7|PE2 8AX||217|2ri|o
+R J Broughton - Bed & Breakfast|mh|||Halfleet 44|PE6 8DB||2xm|24x|o
+Relax Inn|h|||Thorpe Road 83|PE3 6JQ||23r|2mq|o
+Sibson Inn Hotel|h||||||21e|1o3|o
+Talbot Hotel|h|||New Street 7|PE8 4EA||1ed|109|o
+The Bell Inn|h||||||1gk|2eh|o
+The Bull Hotel|h|||Westgate|PE1 1RB||248|2r8|o
+The Deeping Stage|h|||Market Place 16|PE6 8EA||2w6|26s|o
+The Falcon Hotel|h||||||1yx|3mk|o
+The Haycock Hotel|h||||||25h|1fr|o
+The Milestone|h||||||1kq|2di|o
+The Pearl Hotel|h|||Lincoln Road 77|PE1 2SH||25g|2r8|o
+The Queen's Head|h|||Station Road 54|PE8 6QB||1z0|1cf|o
+The Stilton Lodge|h||||||1gx|2ed|o
+Travelodge|h|||Crowland Road|PE6 7SZ||2eu|36s|o
+Travelodge|h|||Great North Road|PE7 3UG||1w0|22x|o
+Travelodge Peterborough Central|h|||New Road 32|PE1 1FW||24h|2sm|o
+Appartement touristique (nom non renseigné)|ap||||||2r0|2cb|mo
+Appartement touristique (nom non renseigné)|ap|||Main Street|||22f|1ct|mo
+Chalet (nom non renseigné)|ch|||Chapel Lane Close 3|PE5 7DN||25d|1xj|mo
+Chapel Farmhouse|ch||||||1eu|16d|mo

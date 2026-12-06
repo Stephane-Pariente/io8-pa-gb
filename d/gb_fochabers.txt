@@ -1,0 +1,4 @@
+@gb_fochabers|57.5|-3.2|gb|Fochabers
+Gordon Arms Hotel|h|||High Street 80|IV32 7DH||vz|s0|o
+Grant Arms Hotel|h|||High Street 42|IV32 7DX||vl|t6|o
+The Mill House Hotel|h||||||12j|1al|o

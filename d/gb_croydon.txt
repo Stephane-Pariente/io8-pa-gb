@@ -1,0 +1,18 @@
+@gb_croydon|51.2|-0.3|gb|Croydon
+Leonardo Hotel London Croydon|h||240|Wellesley Road|CR0 9XY||1cx|1k8|o
+Hilton London Croydon|h|4|168|Waddon Way 101|CR9 4HH||17s|1f9|o
+Hampton by Hilton London Croydon|h|3|120|Dingwall Road 30|CR0 2NB||1de|1kn|o
+Atini Guesthouse|mh||||||1e3|1pk|o
+Croydon Park Hotel|h|||Altyre Road 7|CR9 5AA||1c2|1m2|o
+Golden Saphire|h||||||17c|1e3|o
+Holiday Inn Express London-Croydon|h|3||Priddy's Yard 1|CR0 1TS||1cf|1j1|o
+Kirkdale Hotel|h|||St. Peter's Road 22|CR0 1HD||1a0|1kn|o
+London Croydon Aerodrome Hotel, BW Signature Collection|h|4||Purley Way 680|CR9 4LT||17p|1es|o
+Premier Inn|h|||Lansdowne Road 6|CR0 2BX||1d1|1kn|o
+Premier Inn Croydon South|h|||Coombe Road 104|CR0 5RB||192|1rk|o
+Premier Inn Croydon West|h|||Purley Way 619|CR0 4RQ||17l|1fu|o
+Travelodge Croydon Central|h|||Wellesley Road|CR0 1LH||1cl|1kh|o
+Woodstock Guest House|mh|||Woodstock Road 30|CR0 1JR||1b1|1l8|o
+easyHotel Croydon Town Centre|h|||Addiscombe Road 22|CR0 5PE||1cl|1m8|o
+43 Cherry Orchard Road|ap||||||1di|1lz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Beckford Road 91|CR0 6HZ||1ga|1q2|mo

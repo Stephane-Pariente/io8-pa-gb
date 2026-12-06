@@ -1,0 +1,19 @@
+@gb_moffat|55.2|-3.7|gb|Moffat
+Buccleuch Arms Hotel|h|3|13|High Street|DG10 9ET||10t|1z2|o
+Elspinhope Cottage|mh||3||TD7 5JB||1n8|3tw|o
+29 Well Street|mh||||||111|1zj|o
+Annandale Arms Hotel|h|||High Street|||110|1yv|o
+Auchen Castle|h||||||ze|1pb|o
+Black Bull Inn & Hotel|h||||||10m|1z7|o
+Buchan Guest House|mh|||Beechgrove 13|DG10 9RS||127|1y8|o
+Hazel Bank|mh||||||11i|1yq|o
+Moffat House|h|||High Street|DG10 9HL||116|1yl|o
+Morlich House|mh||||||10j|22a|o
+Rivox Bunkhouse|ah||||||10w|1bl|o
+Stag Hotel|h|||High Street|DG10 9EF||11c|1yo|o
+The Balmoral Hotel & Restaurant|h|||High Street|DG10 9DL||113|1z3|o
+The Old Schoolhouse|mh||||||19h|2n2|o
+The Star Hotel|h|||High Street|DG10 9EF||10v|1z8|o
+Oaktree Apartments|ap||4|Well Street 32a|DG10 9DP||111|1zg|mo
+Hillend Guest Cottage|ch||||DG10 9LE||zc|27r|mo
+Hôtel (nom non renseigné)|h||||||ug|1wr|mo

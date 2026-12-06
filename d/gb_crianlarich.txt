@@ -1,0 +1,19 @@
+@gb_crianlarich|56.2|-4.9|gb|Crianlarich
+Glenadran House|mh||5||FK20 8QS||1hc|27g|o
+Ardlui|h||||||sw|1dv|o
+Ben More Lodge Hotel|h||||FK20 8QS||1gz|292|o
+Craigbank Guesthouse|mh||||||1hc|27d|o
+Crianlarich Youth Hostel|ah|||Station Road|FK20 8QN||1h6|26r|o
+Ewich Guest House  Bed & Breakfast|mh|||Strathfillan|FK20 8RU||1me|1vz|o
+Glenbruar B&B|mh|||Main Street|FK20 8QR||1hn|265|o
+Hillview Guesthouse|mh||||||1gm|264|o
+Innishewan Farmhouse|mh||||||1oo|3gs|o
+Inverardran Cottage|ah||||FK20 8QS||1gu|29i|o
+Inverardran House|mh||||FK20 8QS||1gj|29q|o
+Luib Hotel|mh||||FK20 8QT||1oy|3j0|o
+Rose Cottage|mh||||G83 7DX||zz|1db|o
+Suie Hunting Lodge Hotel|h||||FK20 8QT||1ox|3gb|o
+The Crianlarich Hotel|h||||||1hn|25y|o
+The Drovers Inn|h||||||zo|1di|o
+The Drovers Lodge|h||||||zq|1d6|o
+Portnellan|ch|5|||||1io|2ih|mo

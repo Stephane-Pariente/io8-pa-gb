@@ -1,0 +1,20 @@
+@gb_southshields|54.8|-1.6|gb|South Shields
+Annie's Guest House|mh|||Beach Road 106|NE33 2NE||1iu|1d5|o
+Atlantis|mh||||NE33 2JJ||1ji|1bq|o
+Beach Haven|mh|||Ocean Road 63|NE33 2JJ||1jj|1bu|o
+Beechwood|mh|||Ocean Road 119|NE33 2JL||1jq|1cq|o
+Croft House|mh|||Ocean Road 65|NE33 2JJ||1jj|1bv|o
+Elmswood|mh|||Ocean Road 77|NE33 2JJ||1jl|1c2|o
+Forest Guest House|mh|||Ocean Road 117|NE33 2JL||1jq|1cp|o
+Ocean Road Rooms|mh|||Ocean Road 95|NE33 2JL||1jn|1cb|o
+Pier|mh|||Ocean Road 73|NE33 2JJ||1jk|1bz|o
+Premier Inn - South Shields Port of Tyne|h|||Hobson Way 2|NE34 9PU||1ck|14n|o
+South Shore|mh|||Ocean Road 115|NE33 2JL||1jq|1co|o
+The Clifton|mh|||Ocean Road 101|NE33 2JL||1jo|1ch|o
+The Little Haven|h|||River Drive|NE33 1LH||1li|1c7|o
+The Magpie's Nest|mh|||Ocean Road 75|NE33 2JJ||1jl|1c1|o
+The Sea Hotel|h|||Sea Road|NE33 2LD||1jz|1e9|o
+Walkerville Guest House|mh|||Ocean Road 123|NE33 2JL||1jq|1cs|o
+Comfort House|ch|||Ocean Road 109|NE33 2JL||1jp|1ck|mo
+Sandhaven Chalets|ch|||Sea Road|NE33 2LD||1j7|1fw|mo
+Seaways|ch|||Ocean Road|NE33 2JL||1jn|1ca|mo

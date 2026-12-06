@@ -1,0 +1,29 @@
+@gb_kilmelford|56.1|-5.7|gb|Kilmelford
+Cuil Lodge|mh||||||18s|1qs|o
+Garbhein Bed and Breakfast|mh||||||18y|1qq|o
+Glenmore Bed and Breakfast|mh||||PA34 4XA||173|1qn|o
+The Cuilfail Hotel|h||||||18v|1ql|o
+Beechwood House|ch||||||1bx|1m0|mo
+Blacksmiths Cottage|ch||||||1bp|1mc|mo
+Boat House West|ch||||||1b9|1ix|mo
+Chalet (nom non renseigné)|ch||||||1b5|1ir|mo
+Coachmans Cottage|ch||||||1bv|1lz|mo
+Coachmans East|ch||||||1bu|1m2|mo
+Coachmans West|ch||||||1bv|1m1|mo
+Farm Cottage 1|ch||||||1b5|1ld|mo
+Farm Cottage 2|ch||||||1b5|1lc|mo
+Farm Cottage 3|ch||||||1b4|1lb|mo
+Garden Cottage|ch||||||1br|1ll|mo
+Haybarn Cottage|ch||||||1bv|1lw|mo
+Lower Cooperage|ch||||||1bt|1m4|mo
+Melfort Cottage|ch||||||1bu|1ls|mo
+Melfort Lodge|ch||||||1bu|1ls|mo
+Old Haybarn|ch||||||1bu|1lx|mo
+Pier House 1|ch||||||1bb|1ib|mo
+Pier House 2|ch||||||1bb|1id|mo
+Quarry Cottage|ch||||||1bw|1m6|mo
+Stables East|ch||||||1bv|1lv|mo
+Stables West|ch||||||1bv|1lt|mo
+Upper Cooperage|ch||||||1bt|1m4|mo
+Walled Garden|ap||||||1cf|1kq|mo
+Weighbridge Cottage|ch||||||1br|1lo|mo

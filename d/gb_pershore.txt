@@ -1,0 +1,8 @@
+@gb_pershore|51.9|-2.3|gb|Pershore
+Holiday Let|mh||3||||1lc|1o1|o
+Angel Inn|h|||High Street 9|WR10 1AF||1mf|1qp|o
+Arbour House|mh|||Main Road|WR10 2HU||1qp|1x2|o
+Cedar House|mh||||||1cd|1fa|o
+Victoria Hotel|h||||||1mu|1or|o
+Woodlands B&B|mh|||High Street 159|WR10 1EQ||1ni|1p4|o
+The Springs|ch||||||1oc|22v|mo

@@ -1,0 +1,11 @@
+@gb_kenilworth|52.2|-1.7|gb|Kenilworth
+Victoria Lodge|mh||11|Warwick Road 180|CV8 1HU||122|z2|o
+Chesford Grange|h||||CV8 2LD||yc|139|o
+Ferndale Guest House|mh||||||142|yv|o
+Holiday Inn Kenilworth|h|||Abbey End 212|CV8 1ED||140|x2|o
+Milsoms Hotel|h||||||15o|wv|o
+Stoneleigh Park Lodge|h||||||13a|1bz|o
+The Kenilworth Riverside|h|||Chesford Bridge|CV8 2LN||yq|144|o
+The Peacock|h|||Warwick Road 149|CV8 1HY||12g|yv|o
+The Warwickshire Golf & Country Club|h||||CV35 7QT||v7|xc|o
+copson hotel|h||||||10t|x2|o

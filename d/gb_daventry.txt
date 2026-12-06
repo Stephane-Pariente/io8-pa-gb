@@ -1,0 +1,10 @@
+@gb_daventry|52.0|-1.4|gb|Daventry
+Bell Lodge|mh|||Bell Lane 25|NN11 6US||1c6|15n|o
+Catesby Barn Farm B&B|mh|||Catesby Road|NN11 6LB||1u1|1dq|o
+Daventry Court Hotel and Spa|h|||Sedgemoor Way|NN11 0SG||257|1ti|o
+De Vere Staverton Park Hotel|h|||Daventry Road|NN11 6JT||1x4|1jf|o
+Fawsley Hall Hotel & Spa|h|4||Fawsley Road|NN11 3BU||1ld|1pf|o
+Glebe Farm|mh|||Church Street 61|NN11 6XN||1bx|18h|o
+Hellidon Lakes Hotel|h|||Priors Marston Road|NN11 6GG||1oc|12q|o
+The Homestead|mh|||Westhorpe Lane 19|NN11 6XB||1cj|14z|o
+Threeways House B&B|mh|||Newnham Road|NN11 3BL||1n6|21i|o

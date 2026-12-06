@@ -1,0 +1,7 @@
+@gb_gracebayhills|0|0|gb|Grace Bay Hills
+Fairway Villa|h|5|2|Kakeka Street 7|||||o
+Gardenia Villa|h|5|2|Gardenia Way 1|||||o
+Happy House Villa|h||2|June Plum Road 15|||||o
+Josy Villa|h|5|2|June Plum Road 9|||||o
+Carabas Villa|h|5||Hope Street 11|||||o
+Masters Villa|h|||Kakeka Street 9|||||o

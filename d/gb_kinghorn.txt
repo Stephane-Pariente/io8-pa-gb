@@ -1,0 +1,4 @@
+@gb_kinghorn|55.9|-3.3|gb|Kinghorn
+Cardinals Folly Guest House|mh|||Bruce Terrace|KY3 9TH||1c0|z8|o
+The Nethergate|mh|||Nethergate 32|||1b8|zd|o
+Kinghorn Town Hall|ap||||||1bq|z1|mo

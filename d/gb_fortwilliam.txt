@@ -1,0 +1,106 @@
+@gb_fortwilliam|56.5|-5.4|gb|Fort William
+Inverlochy Castle Hotel|h|5|6|Torlundy|||2no|2o4|o
+Aldourie B&B|mh|||Fassifern Road|PH33 6BD||2g8|290|o
+Alexandra Hotel|h|||The Parade|PH33 6AZ||2gp|29i|o
+Alltonside Guest House|mh|||Achintore Road|PH33 6RW||2bd|21c|o
+Anagrae B&B|mh||||||2ga|28q|o
+Ardblair B&B|mh|||Fassifern Road|PH33 6LJ||2fx|28i|o
+Ardlinnhe B&B|mh|||Achintore Road|PH33 6RQ||2eh|25a|o
+Ardmory B&B|mh||||||2ga|29m|o
+Ashburn House B&B|mh|5||Achintore Road|PH33 6RQ||2ed|252|o
+Avilon|mh||||||2ob|2qg|o
+B&b|ah|||Alma Road 21|||2gd|2ad|o
+Bank Street Lodge|ah|||Bank Street|PH33 6JB||2gd|290|o
+Ben Nevis Guesthouse|mh|||Nevis Bridge|PH33 6PF||2h7|2e6|o
+Ben Nevis Hotel and Leisure Club|h|||North Road|PH33 6TG||2it|2f3|o
+Ben View Guest House|mh||||||2h1|2ao|o
+Berkeley|mh|||Belford Road|PH33 6BT||2gx|2am|o
+Best Western Imperial Hotel|h|3||Fraser Square|PH33 6DW||2gk|28d|o
+Braeburn B&B|ah|||Badabrie|PH33 7LX||2o0|29m|o
+Braemar Guesthouse|h|||Lundy Gardens|PH33 6PD||2ih|2e8|o
+Braeside House|mh|||Argyll Road|PH33 6LF||2fe|283|o
+Buccleuch B&B|mh||||||2ej|25d|o
+Burnlea B&B|mh|||Achintore Road|PH33 6RN||2cq|22u|o
+Caberfeidh Lodge|mh||||||2gd|292|o
+Caberfeidh n°1 B&B|mh||||||2gc|291|o
+Caledonian Hotel|h||||||29c|1z3|o
+Camdale|mh|||Caithness Place 2|PH33 6JP||2dj|265|o
+Campfield|mh||||||25m|1tj|o
+Chase The Wild Goose|ah||||PH33 7LZ||2ob|2c6|o
+Chenderoh B&B|mh|||Achintore Road|PH33 6RQ||2dy|24i|o
+Clan MacDuff Hotel|h|3|||PH33 6RW||2a0|203|o
+Constantia B&B|mh||||||2ga|294|o
+Corran Bunkhouse|ah||||||1pe|1a6|o
+Craig Nevis|mh|||Belford Road|PH33 6BU||2h0|2aw|o
+Creag Mhor Lodge|h||||||1jq|1lk|o
+Croit Anna Hotel|h|||Achintore Road|PH33 6RR||28f|1xl|o
+Crolinnhe Guest House|h|||Grange Road 37|PH33 6JF||2eb|25j|o
+Cruachan Hotel|h|||Achintore Road|PH33 6RQ||2ew|264|o
+Cuil Na Sithe|mh|||Kilmallie Road|PH33 7QF||2l1|2ep|o
+Dalchreggan B&B|mh|||Achintore Road|PH33 6RQ||2em|25i|o
+Dalcomera|mh||||||36c|344|o
+Factor's Cottage|mh||||||2oe|2pn|o
+Factor's Inn|mh||||||2ob|2px|o
+Fassfern Guest House|mh|||Achintore Road|PH33 6RQ||2f5|26d|o
+Fort William Backpackers|ah|||Alma Road|PH33 6HB||2gs|2b3|o
+Gara Ni B&B|mh||||||2gg|299|o
+Glen Loy Lodge|mh||||||30s|2q8|o
+Glen Nevis Youth Hostel|ah||||PH33 6SY||2b9|2kc|o
+Glen Shiel Guest House|mh|||Achintore Road|PH33 6RW||2ay|210|o
+Glenmoidart B&B|mh||||||2fz|28m|o
+Glentower Lower Observatory|mh|4||Achintore Road|PH33 6RQ||2f1|268|o
+Gowan Brae House|mh|||Union Road|PH33 6RB||2ff|27f|o
+Guisachan Guesthouse|mh|||Alma Road|PH33 6HA||2gv|2ax|o
+HF Holidays Alltshellach|h||||PH33 6SA||1hl|1qm|o
+Heatherlie B&B|mh||||||2fm|28p|o
+Highland Hotel|h|||Union Road|PH33 6QY||2fm|27x|o
+Hill View Guest House|mh|||Achintore Road 22,24|PH33 6RW||2aj|20k|o
+Hotel Alba B&B|mh|||Achintore Road|PH33 6RN||2dq|248|o
+Innseagan House Hotel|h|||Achintore Road 21|PH33 6RW||2bj|21i|o
+Lawriestone Guesthouse|mh|||Achintore Road|||2e9|24x|o
+Lime Tree Hotel|h||||||2fe|26s|o
+Loch Linnhe House|mh|||Achintore Road|PH33 6RW||2bk|21l|o
+Lochiel Villa|mh|||Achintore Road|PH33 6RQ||2f3|26a|o
+Lochview House|mh|||Heathercroft Road|PH33 6EZ||2eu|27p|o
+Lyngrove B&B|mh||||||2b0|211|o
+MacLean Guest House|mh||||||2gy|2ap|o
+Mansefield House|mh|||Hillview Drive|PH33 7LS||2nk|26i|o
+Melantee b&b|mh||||||2bf|21d|o
+Melrose|mh|||Argyll Road 5|PH33 6LF||2fl|28m|o
+Minaig B&B|mh|||Achintore Road|PH33 6RN||2cf|22e|o
+Morvich B&B|mh|4||Achintore Road|PH33 6RN||2d4|23b|o
+Myrtle Bank Guest House|mh|||Achintore Road|PH33 6RQ||2ew|25x|o
+Nevis Bank Inn|h|||Belford Road|PH33 6PF||2ha|2cl|o
+Nevis Range Basecamp Hotel|h||||||2pw|33b|o
+Ossians|h|||High Street 65|PH33 6DH||2g8|281|o
+Premier Inn|h|||An Aird|PH33 6AN||2hs|2a8|o
+Ronaldsvoe B&B|mh|||Achintore Road|PH33 6RW||2ah|20i|o
+Saint Andrew's Guest House|mh||||||2gc|29d|o
+Shelbeck|mh||||||2kn|2i2|o
+St Anthonys B&B|mh|||Argyll Road|PH33 6LF||2fj|28g|o
+Stobahn B&B|mh||||||2g7|28y|o
+Strathavon B&B|mh||||||2e6|25n|o
+Stronchreggan View Guest House|mh|||Achintore Road|PH33 6RW||2bv|21u|o
+The Brevins Guesthouse|mh||||||2h6|2ep|o
+The Gantocks B&B|mh|5||Achintore Road|PH33 6RN||2cz|233|o
+The Garrison|h|||High Street|PH33 6EE||2fm|277|o
+The Moorings|h||||||2o5|2cq|o
+The Willows Guest House|mh|||Achintore Road|PH33 6RQ||2dz|24k|o
+Torlinnhe|mh|4||Achintore Road|PH33 6RW||2by|21w|o
+Travelodge|h|||Gordon Square|PH33 6DX||2fw|27j|o
+Valtos Bed and Breakfast|mh||||||2h0|2aj|o
+West End Hotel|h|||Achintore Road|PH33 6ED||2fj|26y|o
+Westcourt B&B|mh|||Achintore Road|PH33 6RQ||2eg|258|o
+Alt An Lodge|ch||||||2cp|22q|mo
+Birchbrae Highland Lodges|ch||||PH33 6SE||1pe|1bg|mo
+Chalet (nom non renseigné)|ch||||||2oe|1u2|mo
+Chalet (nom non renseigné)|ch||||||2o1|1u6|mo
+Chalet (nom non renseigné)|ch||||||2nn|1u1|mo
+Fassfern Cottage|ch||||||2re|16f|mo
+Fassfern House|ch||||||2re|16d|mo
+Glenlochy Nevis Bridge Apartments|ch|||North Road|PH33 6LP||2hh|2de|mo
+Hollybank Lochside Self Catering|ch|||Achintore Road|PH33 6RP||28z|1yc|mo
+Lochaber Lodges|ap||||PH33 7PD||34o|2zc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2es|25s|mo
+Suileag Cottage|ch||||||2ru|167|mo
+The Old Byre|ch||||PH33 6SZ||27f|267|mo

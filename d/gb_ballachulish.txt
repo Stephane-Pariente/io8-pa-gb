@@ -1,0 +1,19 @@
+@gb_ballachulish|56.5|-5.4|gb|Ballachulish
+Ballachulish Hotel & Restaurant|h||||PH49 4JY||1g4|1nt|o
+Cuilcheanna House|mh||||||1kx|19g|o
+Fern Villa Guest House|mh||||PH49 4JE||1cu|22f|o
+Isles of Glencoe Hotel & Leisure Centre|h||||PH49 4HL||1e0|22w|o
+Loch Leven Hotel|h||||||1gr|1p9|o
+Lodge on the Loch by OYO|h||||||1jy|1jp|o
+Lothlorien B&B|mh||||||1nl|1cm|o
+Onich Hotel|h||||PH33 6RY||1k9|1f4|o
+Onich Hotel Glamping Pods|ch||||||1ka|1ep|o
+Parkview Bed and Breakfast|mh||||||1cw|21y|o
+Roam West|mo||||||1ok|1ar|o
+Strathassynt Guest House|mh||||||1df|22y|o
+The Inn at Ardgour|h||||||1pu|17d|o
+Ardgour House|ch||||||1py|xz|mo
+Bluebell Cottage|ch||||PH49 4JZ||1f6|1lb|mo
+Camus House|ap||||||1kf|1ec|mo
+Hôtel (nom non renseigné)|h||||||1k4|1ix|mo
+Quarry Cottages|ch||||||1cv|229|mo

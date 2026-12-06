@@ -1,0 +1,6 @@
+@gb_gatwick|51.0|-0.3|gb|Gatwick
+Hilton London Gatwick Airport|h|4|821|Eastway|RH6 0LL||17g|13k|o
+Bloc Hotel|h||||||17h|122|o
+Marriott Courtyard Hotel|h||||||17i|14v|o
+Oak Tree Lodge|mh|||Effingham Road|RH6 9RP||167|1h5|o
+Yotel|h||||||17o|122|o

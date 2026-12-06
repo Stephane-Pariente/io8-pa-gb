@@ -1,0 +1,4 @@
+@gb_bridgeoforchy|56.4|-5.0|gb|Bridge of Orchy
+Bridge of Orchy Hotel|h||||PA36 4AD||wn|1s1|o
+Inveroran|h||||||10x|1hi|o
+West Highland Way Sleeper|ah|||Station Road|PA36 4AD||w9|1ti|o

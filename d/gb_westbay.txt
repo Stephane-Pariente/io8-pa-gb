@@ -1,0 +1,23 @@
+@gb_westbay|0|0|gb|West Bay
+Bonnie's Arch|h|||Northwest Point Road|||||o
+Coral Stone Club|h|||West Bay Road|||||o
+Crescent Point|mh|||West Bay Road 319|||||o
+Dolphin Cove|h|||Garvin Road|||||o
+Dolphin Point|h|||Northwest Point Road|||||o
+Foster Bay Villas|h|||Esterley Tibbetts Highway|||||o
+Heritage Club|h|||West Bay Road|||||o
+Hyatt Regency Grand Cayman Beach Suites|h|||West Bay Road|||||o
+Kimpton Seafire Resort and Spa|h|||West Bay Road|||||o
+London House|h|||West Bay Road 1907|||||o
+Sea Breeze, Luxury Condo Rental|h|||West Bay Road, Grand Cayman 2187|||||o
+Shangri La Bed and Breakfast|mh|||Sticky Toffee Lane|||||o
+Sundowner|h|||West Bay Road 1759|||||o
+The Anchorage|h|||West Bay Road|||||o
+The Beachcomber|h|||West Bay Road 933|||||o
+The Cristopher Columbus|h|||West Bay Road|||||o
+The Discovery Point Club|h|||West Bay Road|||||o
+The Great House|h|||West Bay Road|||||o
+The Palms|h|||West Bay Road|||||o
+The Ritz-Carlton|h|||West Bay Road|||||o
+White Sands|h|||West Bay Road|||||o
+Hôtel (nom non renseigné)|h|||West Bay Road|||||mo

@@ -1,0 +1,4 @@
+@gb_witham|51.6|0.5|gb|Witham
+White Hart Hotel|h||18|Newland Street|CM8 2AF||1ji|132|o
+Rivenhall Hotel|h||||||1o5|1af|o
+Hôtel (nom non renseigné)|h||||||1o5|1ai|mo

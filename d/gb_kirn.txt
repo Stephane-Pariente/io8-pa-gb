@@ -1,0 +1,11 @@
+@gb_kirn|55.8|-5.1|gb|Kirn
+Rosscairn Group Accommodation|mh||10|Hunter Street 51|PA23 8JR||19g|1fc|o
+Ardenslate House Hotel|h||||||1a9|1gm|o
+Ardtully Hotel|h|||Marine Parade 297|PA23 8HN||1c0|1g6|o
+Cot House Hotel|h||||||1kq|127|o
+Dhailling Lodge Guest House|mh|||Alexandra Parade 155|PA23 8AW||17e|1f3|o
+Douglas Park Guest House|mh|||Marine Parade 101|PA23 8HH||19c|1go|o
+Foxbank Guest House|mh|||Marine Parade 141|PA23 8HJ||1a6|1gy|o
+Royal Marine Hotel|h|||Marine Parade 251|PA23 8HJ||1ba|1gm|o
+The Anchorage|mh||||||1ea|1ay|o
+Undercliff Bed & Breakfast|mh|||Marine Parade 275|PA23 8HN||1bv|1gh|o

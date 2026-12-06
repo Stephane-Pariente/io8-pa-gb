@@ -1,0 +1,103 @@
+@gb_paignton|50.3|-3.7|gb|Paignton
+Adelphi Hotel|mh||||||116|12a|o
+Avonmoor|mh||||||12o|12n|o
+Baildon Royal|mh||||||13c|132|o
+Barbican Hotel|mh||||||11y|12d|o
+Barclay Guest House|mh||||||121|12e|o
+Bay Cottage|mh||||||11y|12e|o
+Bayside|h|||Marine Drive|TQ3 2NJ||13e|137|o
+Beach House|mh||||||123|12f|o
+Beachcomber Bay|mh||||TQ4 6EB||116|12p|o
+Beaches B&B|mh||||||13n|136|o
+Bella Vista|mh||||TQ4 6AZ||11u|12g|o
+Belle Dene|mh||||||125|129|o
+Beresford Hotel|mh||||||117|12c|o
+Blue Waters|mh||||||12i|12c|o
+Blueberry House|mh||||||121|12h|o
+Braedene Lodge|mh|||Manor Road 22|TQ3 2HR||140|12e|o
+Brampton Guest House|mh||||||11y|128|o
+Bredon Guest House|mh||||||12o|126|o
+Bronte|mh||||||13f|130|o
+Cambria Hotel|h||||TQ4 6BL||12l|12w|o
+Castleton Hotel|mh||||||13c|136|o
+Channel View Hotel|h|||Marine Parade|TQ3 2NU||14l|142|o
+Charnwood House|mh||||||111|127|o
+Cherry Tree Hotel|h||||TQ4 6EB||115|12p|o
+Clifton Hotel|mh||||TQ4 6BA||11r|12b|o
+Dalehurst Guest House|mh||||TQ4 6AZ||11v|12g|o
+Dalmary Guest House|mh||||||125|129|o
+Devon House Hotel|mh||||||121|12a|o
+Esplanade Hotel|h||||TQ4 6EE||10z|12q|o
+Garfield Lodge|mh||||||121|12f|o
+Great Western Hotel|h||||||10t|12m|o
+Hotel Bonair|h||||TQ4 6BL||12n|12x|o
+Ibis Styles Hotel|h|||26 Esplanade Road|TQ4 6BQ||124|12n|o
+Jacaranda Hotel|mh||||||11y|12b|o
+KindaPlace Hotel|h|||Marine Parade|TQ3 2NU||14m|143|o
+Kingswinford Guest House|mh||||||121|12g|o
+Lyndhurst Hotel|h||||||12p|12s|o
+Marine Hotel|h||||||11a|12p|o
+Marine Park|mh||||||13c|134|o
+Mayfield Hotel|mh||||||112|129|o
+Mercure Hotel|h|||Esplanade Road|TQ4 6BQ||120|12m|o
+Ocean Haze Guest House|mh||||||12l|12q|o
+Paignton Court Hotel|h||||||10x|120|o
+Park Lodge|mh||||TQ4 6AW||11a|12d|o
+Park View|mh||||||126|128|o
+Parkholm Hotel|mh||||||11q|125|o
+Premier Inn|h|||Tanners Road|TQ4 6LP||yt|12y|o
+Premier Inn|h||||TQ4 7AZ||vo|xk|o
+Redcliffe Hotel|h||||||135|13g|o
+Redcliffe Lodge|h|||Marine Drive|TQ3 2NJ||12z|139|o
+Redlynch|mh||||||11y|12a|o
+Richmond Guest House|mh||||||12p|12o|o
+Rock View Guest House|mh||||TQ4 6AT||113|125|o
+Rosemead Guest House|mh||||||121|12b|o
+Russell Hotel|h||||TQ4 6BL||12k|12w|o
+Sampaga Guest House|mh||||||123|12e|o
+Sea Spray|mh||||||11y|12i|o
+Seacroft|mh||||||10y|12k|o
+Seaford Hotel|h||||||110|11z|o
+Seahaven|mh||||||11y|12g|o
+Sealawn Hotel|h||||TQ4 6BE||11v|12n|o
+Seaways|mh||||TQ4 6EJ||10u|12v|o
+Sefton Lodge|h||||TQ4 6BL||12j|12v|o
+South Lodge Guest House|mh||||||124|12b|o
+St. Edmunds House|mh||||TQ4 6EG||10x|126|o
+St. Weonards Hotel|mh|||Kernou Road 12|TQ4 6BA||11r|129|o
+Sundale|mh||||||113|129|o
+The Ambassador|mh||||TQ4 6EG||10x|125|o
+The Ashleigh Hotel|mh||||TQ4 6AT||114|125|o
+The Berry Hotel|h||||TQ4 6AZ||11t|12g|o
+The Birklands|mh||||||124|12c|o
+The Briars|h||||TQ4 6EJ||10u|12s|o
+The Carrington Hotel|mh||||||11y|129|o
+The Cherwood|mh||||||121|12d|o
+The Cliveden|mh||||||124|12a|o
+The Commodore|mh||||TQ4 6EB||117|12p|o
+The Florida|mh||||TQ3 2NR||13g|12x|o
+The Haldon|mh||||||11y|12d|o
+The Paignton Cosmopolitan|mh||||TQ4 6BA||11r|12i|o
+The Palace Hotel|h||||TQ4 6BJ||12f|12m|o
+The Queen's Hotel|h||||||110|12a|o
+The Ratcliffe Guest House|mh||||||11t|127|o
+The Roslyn|mh||||||11y|12c|o
+The Rosslyn|mh||||||13j|12u|o
+The Sands|h||||||10u|12w|o
+The Torland|h||||||10u|12q|o
+The Waverley|mh||||||12n|125|o
+Three Palms Hotel|h||||||10x|123|o
+Torbay Court Hotel|h||||||12j|127|o
+Torbay Sands Hotel|h|||Marine Parade|TQ3 2NU||14p|145|o
+Travelodge|h|||Marine Drive 3|TQ3 2NJ||131|135|o
+Trentham Guest House|mh||||||12k|12p|o
+Twenty9 Hotel|h||||TQ4 6BL||12i|12v|o
+Valdene Hotel|mh||||||114|129|o
+Villa Bonair|mh|||Marine Drive|TQ3 2NS||13w|13f|o
+Villa Marina|mh|||Marine Drive|TQ3 2NJ||12z|13e|o
+Wilfruna Hotel|h||||TQ4 6EB||113|12q|o
+All Seasons Holiday Apartments|ap||||||122|127|mo
+Beachfield|ap||||||11y|12f|mo
+Beachway|ap||||TQ4 6BA||11r|12a|mo
+Laverna Palms|ap||||TQ4 6BA||11r|12f|mo
+Sea Vista|ap||||TQ4 6BA||11r|12e|mo

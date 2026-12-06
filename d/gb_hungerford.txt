@@ -1,0 +1,6 @@
+@gb_hungerford|51.2|-1.7|gb|Hungerford
+The Bear|h||41|Charnham Street 41|RG17 0EL||1ol|1ft|o
+The Three Swans Hotel|h|3|26|High Street 117|RG17 0LU||1no|1fc|o
+The Pheasant Inn|h|4|11|Ermin Street|RG17 7AA||1zq|1p0|o
+The Crown & Garter|h||||||1by|1v7|o
+The Retreat at Elcot Park|h||||||1pa|23h|o

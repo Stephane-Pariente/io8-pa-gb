@@ -1,0 +1,3 @@
+@gb_burgesshill|50.8|-0.3|gb|Burgess Hill
+Lantern Cottage|mh||3|The Crescent 19|||y3|1bk|o
+Premier Inn|h|||Charles Avenue|RH15 9AL||162|15e|o

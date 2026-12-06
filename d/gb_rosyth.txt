@@ -1,0 +1,5 @@
+@gb_rosyth|55.9|-3.6|gb|Rosyth
+Backmarch House|mh|||Norval Place 54A|KY11 2RJ||122|1e3|o
+Caledonia Hotel|h|||Hilton Road|KY11 2BA||zr|194|o
+Elderlea|mh|||Queensferry Road 189|KY11 2JH||13l|1cx|o
+Hillpark Hotel|h|||Heath Road 10|KY11 2BT||11c|1ds|o

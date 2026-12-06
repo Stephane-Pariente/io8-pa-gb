@@ -1,0 +1,191 @@
+@gb_inverness|57.0|-5.1|gb|Inverness
+Leonardo Hotel Inverness|h||118|Millburn Road|IV2 3TR||3q2|6yr|o
+Travelodge Inverness City Centre|h||54|Academy Street 84|IV1 1LU||3pf|6qm|o
+Bunchrew House Hotel|h|4|16||IV3 8TA||3q0|662|o
+City Hostel|ah||10|High Street 23a|IV1 1HY||3or|6r6|o
+Corunna Guest House and Garden Cottage|mh||4|Glenurquhart Road 16|IV3 5NU||3ng|6ob|o
+The Ness Guest House|mh||4|Union Road 48|IV2 3JY||3oc|6td|o
+The Steading Highland Glen Lodge|mh||4||IV63 6TN||2lq|3q3|o
+Wimberley House|mh||4|Wimberley Way 1|IV2 3XJ||3nj|6xe|o
+AC Hotel by Marriott Inverness|h|||Glebe Street|IV1 1RF||3ps|6p5|o
+Aberfeldy Lodge|mh|||Southside Road 11|IV2 3BG||3nu|6tb|o
+Abermar|mh|3||Fairfield Road 25|IV3 5QD||3on|6ns|o
+Acer Glen B&B|mh|||Greig Street 34|||3or|6p0|o
+Acorn House|mh|4||Bruce Gardens 2a|IV3 5EN||3nv|6of|o
+Ailigean|mh|||Fairfield Road|IV3 5LL||3p7|6l2|o
+Amulree|mh|||Fairfield Road 40|IV3 5QD||3oq|6nq|o
+An Airidh|mh|||Fairfield Road 65|IV3 5LH||3ow|6lq|o
+An Spiris|mh||||IV63 7YJ||1h9|2k0|o
+Ardconnel Guest House|mh|4||Ardconnel Street 21|IV2 3EU||3of|6rq|o
+Ardentorrie Town House|mh|||Gordon Terrace 2|IV2 3HD||3o2|6r9|o
+Ardgarry|mh|||Fairfield Road 3|||3on|6op|o
+Ardlair|mh|||Fairfield Road 54|IV3 5QW||3oq|6n4|o
+Ardross Glencairn|mh|||Ardross Street 18|IV3 5NS||3nw|6oz|o
+Atherstone|mh|||Fairfield Road 42|IV3 5QD||3oq|6nn|o
+Atholdene|mh|3||Southside Road 20|IV2 3BG||3nx|6t4|o
+Aye Stay|mh|||Bishops Road 15|IV3 5SB||3n5|6om|o
+B&B Hotel Inverness|h|||Academy Street 63|IV1 1LU||3pc|6qk|o
+Ballifeary Guest House|mh|||Ballifeary Road 10|IV3 5PJ||3my|6oe|o
+Bazpackers Hostel|ah|||Culduthel Road 4|IV2 4AB||3nw|6r1|o
+Bearnock Country Centre|ah||||||2l0|3l0|o
+Beau Rivage B&B|mh||||IV2 5BP||3mj|7gt|o
+Beaufort Hotel|h|||Culduthel Road 11|IV2 4AG||3nb|6rg|o
+Black Isle Hostel|ah||||||3pb|6qp|o
+Bosta B&B|mh|||Glenurquhart Road 27|IV3 5NZ||3mx|6o1|o
+Bracadale|mh||||IV63 7YA||1oj|3mk|o
+Braehead|mh|||Crown Circus 5|IV2 3NH||3p2|6ti|o
+Braeside|mh|||Crown Circus 12|IV2 3NX||3oo|6t8|o
+Briar Cottage|mh|||Culcabock Road 30|IV2 3XQ||3nf|6xu|o
+Budget Rooms|mh||||||3oa|6rh|o
+Carisbrooke Guest House|mh|||Kenneth Street 81|IV3 5QQ||3p5|6nx|o
+Castle Stuart|h||||||40o|7oz|o
+Castle Viewpoint B&B|mh||||||3oe|6rl|o
+Ceannacroc Lodge|mh||||||17z|1as|o
+Cedar Villa|mh|||Kenneth Street|||3ok|6ow|o
+Charden Villa|mh|||Fairfield Road 11|IV3 5QA||3on|6oj|o
+Chieftan Hotel|h|||Millburn Road 2|IV2 3PS||3pw|6v9|o
+Clanfield Guest House|mh|||Ardross Street 11|IV3 5NS||3nx|6pj|o
+Columba Hotel|h|||Ness Walk 7|IV3 5NF||3oc|6q5|o
+Corran Guest House|mh|||Montague Row 9|IV3 5DX||3nz|6ol|o
+Corriegarth Hotel|h|||Heathmount Road 5|IV2 3JU||3o3|6td|o
+Craig Villa Guest House|mh|||Kenneth Street 42|IV3 5DH||3om|6p0|o
+Craigmonie Hotel|h|3||Annfield Road 9|IV2 3HX||3na|6u9|o
+Craignay Guest House|mh|||Ardross Street 16|IV3 5NS||3nw|6p5|o
+Craigside Lodge|mh|||Gordon Terrace 4|IV2 3HD||3o1|6r8|o
+Craik Na Dav|mh||||IV63 7YA||1nr|3qj|o
+Creag Mhor|mh|4|||||2lw|447|o
+Crown Court Hotel|h|||Southside Road 25|IV2 3BG||3nf|6t4|o
+Crown Hotel Guest House|mh|||Ardconnel Street 19|IV2 3EU||3og|6rq|o
+Culcabock House|mh|||Culcabock Road 3|IV2 3XW||3nj|6x4|o
+Culloden House|h|||Barn Church Road|IV2 7BZ||3s9|7g0|o
+Dalmore Guest House|mh|||Kenneth Street 101|IV3 5QQ||3pb|6nm|o
+Darroch View|mh||||IV63 7YA||1nm|3qs|o
+Daviot Lodge|h||||||3fd|7i5|o
+Dionard Guest House|mh|4||Old Edinburgh Road 37,37a,39|IV2 3HJ||3ni|6sw|o
+Drakies Cottage|mh|||Old Perth Road|IV2 3UP||3ng|6yq|o
+Drumdevan Country House|h||||||3eq|6mc|o
+Drumossie Hotel|h|||Old Perth Road|IV2 5BE||3j2|795|o
+Dunalan|mh||||||3oq|6ol|o
+Duncraig Villa|mh|||Fairfield Road 23|IV3 5QD||3on|6nw|o
+Dunhallin House|mh|||Culduthel Road 164|IV2 4BH||3ib|6se|o
+Dunskaith Villa|h|||Greig Street 33|IV3 5PX||3ot|6ox|o
+Eastdene|mh|||Ballifeary Road 6|||3n0|6oc|o
+Eskdale Guest House|mh|||Greig Street 41|IV3 5PX||3oq|6or|o
+Fairfield Lodge|mh|||Fairfield Road 39|IV3 5QD||3on|6n8|o
+Fairfield Villa|mh|||Fairfield Road 34|IV3 5QD||3oq|6nu|o
+Fairwinds|mh|||Fairfield Road|IV3 5QW||3on|6mw|o
+Fraser House|mh|||Huntly Street 49|IV3 5HS||3p6|6p3|o
+Furan Guest House B&B|mh|||Old Edinburgh Road 100|IV2 3HT||3m0|6ua|o
+Gerorgeston|mh||||IV63 7YA||1nj|3qx|o
+GlamNess|h||||||3es|6m1|o
+Glasdair|mh|||Island Bank Road 42|IV2 4QT||3jw|6ol|o
+Glen Mhor Hotel|h|3||Ness Bank 9|IV2 4SG||3no|6qo|o
+Glendruidh House|mh|||Old Edinburgh Road South|IV2 6AR||3iy|6z8|o
+Glenfruin|mh|||Fairfield Road 50|IV3 5QW||3or|6n8|o
+Glengar B&B|mh|||Damfield Road 23|IV2 3LP||3n6|6v2|o
+Glenmoriston Town House Hotel|h|4||Ness Bank 20|IV2 4SF||3nc|6qf|o
+Glenrossie Guest House|mh|||Kenneth Street 86|IV3 5QG||3p5|6o3|o
+Glenuig House|mh|||Fairfield Road 29|IV3 5QD||3on|6nm|o
+Hawthorn Lodge|mh|||Fairfield Road 15|IV3 5QA||3om|6og|o
+Heathcote B&B|mh|||Glenurquhart Road|||3mb|6nl|o
+Heathmount Hotel & Restaurant|h|||Kingsmills Road|IV2 3JU||3o5|6t9|o
+Highland Bear Lodge|h||||||2mk|3v1|o
+Highland Lassie|h||||||3d7|68o|o
+Hillview House|h|||Merlewood Road 26|IV2 4NL||3km|6r7|o
+Holiday Inn Express Inverness|h||||IV2 7PA||3q0|72o|o
+Inverness Centre Premier Inn|h|||Huntly Street 19-21|IV3 5PR||3on|6pv|o
+Inverness Student Hotel|ah|||Culduthel Road 8|IV2 4AB||3ns|6r2|o
+Inverness Youth Hostel|ah|||Victoria Drive|IV2 3QB||3p9|6uy|o
+Invernevis|mh|||Fairfield Road|IV3 5QP||3op|6mi|o
+Ivanhoe Guest House|mh||||||3pp|6n6|o
+Jacobite Rose|mh|||Fairfield Road 14|IV3 5QA||3oq|6oa|o
+Kilcumin Guest House|mh|||Kenneth Street 72|||3oz|6oc|o
+Kingsmills Hotel|h|4||Culcabock Road|IV2 3LP||3n5|6vl|o
+Kinloch Lodge|mh|||Ardconnel Street 13|IV2 3EU||3oh|6rr|o
+Kinnoch Lodge|mh|||Ballifeary Road 13|IV3 5PJ||3mt|6ol|o
+Knockie Lodge|h||||||1f2|42k|o
+Lann Dearg Studios|mh||||IV63 7YG||1n0|3ow|o
+Larach Beag House|mh|||Telford Street 39|||3pl|6ml|o
+Leanach Farm|mh||||IV2 5EJ||3of|7vp|o
+Leinster Lodge Guest House|mh|||Southside Road 27|IV2 4XA||3nc|6t0|o
+Loch Ness Country House|h||||||3i0|6db|o
+Lochardil House Hotel|h||||||3in|6oh|o
+Lyndon Guest House|mh|4||Telford Street 50|IV3 5LE||3pr|6mg|o
+MacDougall Clansman Hotel|h|||Church Street 103|IV1 1ES||3pa|6q8|o
+Macdonald House Guest House|mh|||Ardross Terrace 1|IV3 5NQ||3nz|6q1|o
+Malvern Bed & Breakfast|mh|||Kenneth Street 54|IV3 5PZ||3os|6op|o
+Market Brae Guest House|mh|||Ardconnel Street 15|IV2 3EU||3oh|6rr|o
+Melrose Villa|mh|||Kenneth Street 35|IV3 5DH||3ok|6ov|o
+Mercure Inverness|h|3||Church Street 33|IV1 1DX||3ov|6qm|o
+Moray Park Guest House|mh|4||Island Bank Road 1|IV2 4SX||3mw|6qk|o
+Morlea|mh|3|||IV63 6TX||2lf|4sf|o
+Moyness House|mh|4||Bruce Gardens 6|IV3 5EN||3nr|6o7|o
+Muirfield Lodge|mh|||Muirfield Gardens 18|IV2 4HF||3lj|6tr|o
+Ness City Cottage|mh|||Lochalsh Road 1a|IV3 8HU||3qm|6o5|o
+Ness Walk Hotel|h|||Ness Walk 12|IV3 5SQ||3mg|6pe|o
+No. 41 Town House|mh|||Huntly Street 41|||3p3|6p9|o
+Oakvilla|mh|4||Harrowden Road 48|IV3 5QN||3ow|6n6|o
+Palace Hotel|h|||Ness Walk 8|IV3 5NG||3o9|6q7|o
+Park Guest House|mh|||Glenurquhart Road 51|IV3 5PB||3mf|6no|o
+Park Hill Guest House|mh|3||Ardconnel Street 17|IV2 3EU||3og|6rr|o
+Pine Guest House|mh|||Telford Street 60|IV3 5LE||3pt|6m4|o
+Pitfaranne|mh|||Crown Street 57|IV2 3AY||3o6|6rq|o
+Premier Inn|h|||Beechwood Park|IV2 3BW||3nh|71o|o
+Premier Inn|h|||Glenurquhart Road|IV3 5TD||3l4|6l2|o
+Premier Inn Inverness Central|h||||||3pz|6wo|o
+Purdovan Cottage|mh|||Fairfield Road 9|IV3 5QA||3on|6ol|o
+Raigmore Motel|mo|||Old Perth Road|IV2 3RH||3nb|6yp|o
+Redcliffe Hotel|h|||Gordon Terrace 1|IV2 3HD||3o0|6re|o
+River Ness Hotel|h|||Church Street 83-97|IV1 1QN||3p6|6qc|o
+River View Guest House|mh|4||Island Bank Road 2|||3mv|6qj|o
+Riverbank|mh|||Abban Street 20|IV3 8HH||3pr|6nv|o
+Rocpool Reserve|h|5||Culduthel Road 14|IV2 4AG||3n0|6re|o
+Roseneath Guest House|mh|||Greig Street 39|IV3 5PX||3or|6ot|o
+Rossal house apartments|mh||||||3k4|6pl|o
+Rossmount B+B|mh|||Argyle Street 32|IV2 3BB||3o1|6se|o
+Royal Highland Hotel|h|||Academy Street 18|IV1 1LG||3p5|6rg|o
+Scott's B&B|mh|||Fairfield Road 16|IV3 5QA||3oq|6o8|o
+Sealladh Sona|mh||||||3ow|6jq|o
+Silverstrands Guest House|mh|||Broadstone Avenue 7|IV2 3LE||3o5|6tx|o
+Smithton Hotel|h|||Smithton Road|IV2 7NL||3q5|7c7|o
+St Ann's Guest House|mh|4||Harrowden Road 37|IV3 5QN||3ox|6n2|o
+Strathallan Bed & Breakfast|mh|||Kenneth Street 66|IV3 5PZ||3ox|6og|o
+Strathblane House|mh|||Harrowden Road 11|||3p8|6nd|o
+Strathmhor Guest House|mh|||Kenneth Street 99|IV3 5QQ||3p9|6np|o
+Strathness Guest House|mh|||Ardross Terrace 4|IV3 5NQ||3o0|6q6|o
+Strome Lodge|mh|||Fairfield Road 41|IV3 5QW||3oo|6mz|o
+Struy Guest House|mh|||Ballifeary Road 109|IV3 5PE||3lo|6n6|o
+Talisker|mh|3||Ness Bank 25|IV2 4SF||3n6|6qb|o
+Tanera|mh|||Fairfield Road 8|IV3 5QA||3op|6od|o
+Tay Villa|mh|||Harrowden Road 40|IV3 5QN||3oz|6n9|o
+The Ach Aluinn|mh|||Fairfield Road 27|IV3 5QD||3on|6np|o
+The Coo’s Guest House|h|||Planefield Road 19|IV3 5DL||3og|6oi|o
+The Elms|mh|||Ballifeary Road 5|||3n2|6ol|o
+The Kemps|mh|||Telford Street 64|IV3 5LE||3pu|6lz|o
+The Old Manse|mh||||IV63 7YA||1ny|3pk|o
+The Quaich|mh|||Greig Street 36|IV3 5PX||3oq|6oy|o
+The Struy Inn|h||||IV4 7JS||397|3cs|o
+The Waterside|h|||Ness Bank 19|IV2 4SF||3ne|6qi|o
+The Waverly Guest House|h||||||3ox|6qy|o
+The Whins B&B|mh|||Kenneth Street 114|IV3 5QG||3p9|6nv|o
+Torridon Guest House|mh|||Kenneth Street 59|IV3 5PZ||3ox|6oa|o
+Touchwood House|mh||||||3k9|6pl|o
+Trafford Bank|mh|5||Fairfield Road 96|IV3 5LL||3p6|6l7|o
+Travelodge|h||||IV2 6AA||3i0|6uj|o
+Travelodge Inverness|h||||IV2 7PA||3q2|71z|o
+Whinpark Guest House|mh|3||Ardross Street 17|IV3 5NS||3nw|6p2|o
+Winmar|mh||||||3p2|6o8|o
+mySTAYINN Inverness Guest House|h|||Telford Road 74|||3pv|6my|o
+Bearnock Lodge|ap||||IV63 6TN||2li|3ks|mo
+Cougie|ch||||||1wn|1f6|mo
+Culloden Stables|ap||||||3rp|7fu|mo
+Eagle's Brae Log Cabins|ch||||||33c|387|mo
+Hôtel (nom non renseigné)|h|||Huntly Street 50|||3p6|6p2|mo
+Hôtel (nom non renseigné)|h||||||3if|6sp|mo
+Invermoriston Holiday Chalets|ch||||||1nh|3p4|mo
+Ladies Lodge|ch|||Ballifeary Road 9|IV3 5PJ||3mx|6om|mo
+Lairds Lodge|ch|||Ballifeary Road 2|IV3 5PJ||3n6|6oc|mo
+Loch Ness Highland Cottages|ch||||||1fn|3oe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Abban Street 20|IV3 8HH||3pr|6nv|mo
+Maranatha Cottage|ap||||||3bw|7mt|mo
+Waverly Inn|ap||||||3p1|6qg|mo

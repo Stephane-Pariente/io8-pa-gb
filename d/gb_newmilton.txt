@@ -1,0 +1,15 @@
+@gb_newmilton|50.6|-1.8|gb|New Milton
+Anchor Down Bed & Breakfast|mh|||Marine Drive East 46|BH25 7DX||11n|145|o
+Beach Crest|mh|||Marine Drive East 40|BH25 7DX||11p|13p|o
+Beech Lodge B&B|mh|||Mount Avenue 16|BH25 6NT||156|14h|o
+Chewton Glen|h|||Christchurch Road|BH25 6QS||14i|wy|o
+Chewton Glen Hotel & Spa|h||||||14x|x7|o
+East Close Country House Hotel|h||||||1bl|st|o
+Eureka Guest House|mh||||||147|yi|o
+Laurel Lodge B&B|mh|||Western Avenue 48|BH25 7PZ||139|y6|o
+Milton Barns|mh||||||161|10b|o
+St Ursula Bed & Breakfast|mh|||Hobart Road 30|BH25 6EG||15t|12f|o
+Summerhouse B&B|mh||||||131|zb|o
+Taverners Cottage|mh|4|||||1an|10r|o
+The Cliff House|mh|||Marine Drive West, Barton-On-Sea|BH25 7QL||121|zn|o
+Waters Edge Guest House|mh|||Marine Drive West 10|||12c|yz|o

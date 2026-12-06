@@ -1,0 +1,66 @@
+@gb_pitlochry|56.5|-4.6|gb|Pitlochry
+The Green Park Hotel|h|4|51|Clunie Bridge Road|PH16 5JY||1l8|6l0|o
+Atholl Arms Hotel|h||31||PH18 5SG||21r|5ss|o
+Rosemount Hotel|h||17|Higher Oakfield 12|PH16 5HT||1kc|6qy|o
+Craigatin House & Courtyard|mh||14|Atholl Road 165|PH16 5QL||1l0|6lr|o
+Birchwood Pitlochry|h||11|East Moulin Road 2|PH16 5DW||1jy|6r8|o
+Derrybeg Bed & Breakfast|mh||8|Lower Oakfield 18|PH16 5DS||1k6|6qk|o
+Acarsaid Hotel|h|3||Atholl Road 8|PH16 5BX||1jx|6qk|o
+Annslea|mh|||Atholl Road 164|PH16 5AR||1kw|6ml|o
+Atholl Palace Hotel|h|4||Atholl Road|PH16 5LX||1k3|6sl|o
+Atholl Villa Guest House|mh|||Atholl Road 29|PH16 5BX||1k3|6pc|o
+Bendarroch|mh||||PH9 0PG||18c|6cr|o
+Blair Cottage B&B|mh|||Station Road|||1kj|6nu|o
+Bridge of Gaur|mh||||PH17 2QD||1eg|16y|o
+Bridge of Tilt Hotel|h||||||228|5vh|o
+Bunrannoch House|mh||||||1hx|390|o
+Buttonboss Lodge B&B|mh|||Atholl Road|||1k1|6pj|o
+Carra Beag Guesthouse|mh|||Toberargan Road 16|PH16 5HG||1kh|6ps|o
+Craigmhor Lodge & Courtyard|mh|||West Moulin Road 27|PH16 5EF||1le|6p3|o
+Craigvrack|h|||West Moulin Road 38|PH16 5EQ||1lw|6pz|o
+Croft na Coille B&B|mh|||Toberargan Road 25|PH16 5HG||1kp|6q4|o
+Dunalastair Hotel|h||||PH16 5PW||1js|36h|o
+Dunmurray Lodge|mh||||||1l4|6pj|o
+Fisher's Hotel|h|||Atholl Road 75|PH16 5BN||1kg|6ob|o
+Fonab Castle Hotel|h|||Foss Road|PH16 5ND||1j4|6md|o
+Killiecrankie Hotel|h||||PH16 5LG||1vw|6cm|o
+Knockendarroch|h|4||Higher Oakfield|PH16 5HT||1kj|6qe|o
+Kynachan Loch Tummel Hotel|h||||PH16 5SB||1lc|4l3|o
+Landscape|mh||||||1l4|6nb|o
+Loch Rannoch Hotel|h||||PH16 5PS||1k6|32n|o
+Lurgan Farm B&B|mh||||||16w|5yh|o
+McKays|h|||Atholl Road 113|PH16 5AG||1kp|6nu|o
+McKays Townhouse|h|||Atholl Road 113|PH16 5AG||1kn|6nn|o
+Pine Trees Hotel|h|||Strathview Terrace|PH16 5QR||1lg|6mg|o
+Pitlochry Backpackers Hotel|ah|||Atholl Road 134|PH16 5AB||1kn|6nz|o
+Pitlochry Hydro Hotel|h|||Knockard Road|PH16 5JH||1lh|6ps|o
+Pitlochry Youth Hostel|ah|||Knockard Road|PH16 5HJ||1kw|6pw|o
+Ptarmigan house|mh|||Golf Course Road 7|PH18 5SZ||21d|5vx|o
+Rosehill Guest House|mh|||Atholl Road 47|PH16 5BX||1k4|6p6|o
+Rowanlea Bed and breakfast|mh||||||1lz|6lv|o
+Scotland's Hotel|h|||Bonnethill Road 38 - 40|PH16 5BT||1ki|6p5|o
+Silverhowe B&B|mh|||Perth Road|PH16 5LY||1ix|6t9|o
+The Claymore|mh|||Atholl Road 162|PH16 5AR||1kw|6mr|o
+The Firs|mh|||St Andrews Crescent|PH18 5TA||21t|5vo|o
+The Grandtully Hotel|h||||PH9 0PL||17r|6d5|o
+The Inn on the Tay|h||||PH9 0PL||17r|6cv|o
+The Old Manse of Blair|h|||Blair Atholl|PH18 5TN||239|5d1|o
+The Old Mill Inn|mh|||Mill Lane|PH16 5BH||1km|6oh|o
+The Well House|mh|||Toberargan Road 11|PH16 5HG||1kk|6ph|o
+Tigh-na-Cloich|h|||Larchwood Road|PH16 5AS||1ky|6nl|o
+Tir Aluinn Guest House|h|||Higher Oakfield 10|PH16 5HT||1kf|6qt|o
+Torrdarach House|mh||||||1lc|6ng|o
+Wellwood House|mh|||West Moulin Road 13|PH16 5HT||1l4|6oe|o
+Westlands|h|||Atholl Road 160|PH16 5AR||1kv|6my|o
+Willows|mh||||||1jy|6qg|o
+Appartement touristique (nom non renseigné)|ap||||||235|5dp|mo
+Calvine Holiday Park|ch||||||226|4ww|mo
+Chalet (nom non renseigné)|ch||||||14t|6sa|mo
+Craig Royston|ch|||Lower Oakfield 2|PH16 5HQ||1ke|6pt|mo
+Gardeners Cottage|ch|||Atholl Road 161|PH16 5QL||1ky|6lv|mo
+Hôtel (nom non renseigné)|h|||Higher Oakfield 14|PH16 5HT||1kb|6r2|mo
+Lineside|ch|||Atholl Road 27a|PH16 5BX||1k1|6pf|mo
+Port-an-Eilean|ch||||||1nk|527|mo
+The Gardeners Cottage|ch|||Ballechin|PH9 0LN||179|6v7|mo
+The Old Armoury|ch|||Armoury Road|PH16 5AP||1k4|6nd|mo
+West Carie Cottage|ch||||PH17 2QJ||1g7|2jc|mo

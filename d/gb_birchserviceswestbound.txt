@@ -1,0 +1,4 @@
+@gb_birchserviceswestbound|53.4|-2.4|gb|Birch Services Westbound
+Assheton Arms Hotel|h|||Market Place 1|M24 6AE||15y|1kg|o
+Premier Inn|h||||||13o|1af|o
+Travelodge Manchester Birch M62 Westbound|h||||OL10 2RB||1ah|1b9|o

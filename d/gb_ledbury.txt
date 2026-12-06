@@ -1,0 +1,10 @@
+@gb_ledbury|51.8|-2.6|gb|Ledbury
+Munsley Acre|mh||||||225|xp|o
+The Feathers Hotel|h|||High Street 25|HR8 1DS||1tm|1d4|o
+The Talbot Hotel|h|||New Street 14|HR8 2DX||1tf|1d5|o
+Chalet (nom non renseigné)|ch||||||1f5|wf|mo
+Dragonfly Lodge|ch||||HR8 2QG||1tj|vv|mo
+Lily Lodge|ch||||HR8 2QG||1ti|vw|mo
+Tadpole Lodge|ch||||HR8 2QG||1tl|vu|mo
+The Barns at Friars Court|ch||||||1f5|wg|mo
+Toad Lodge|ch||||HR8 2QG||1tm|vt|mo

@@ -1,0 +1,64 @@
+@gb_isleofskye|56.9|-6.8|gb|Isle Of Skye
+Braken Brae B&B|mh||||||188|6un|o
+Carrick Bed and Breakfast|mh||||||2lr|6xo|o
+Duisdale House Hotel|h||||IV43 8QW||1zc|7oz|o
+Dunedin B&B|mh|||Shore Road|IV49 9AB||2mt|6v3|o
+Foxwood On Skye|mh|||Ullinish 11A|||3j7|2q8|o
+Greshornish House|h|||Edinbane|IV51 9PN||4ma|2sf|o
+Homeleigh B&B|mh|3|||IV45 8RU||17s|6uo|o
+Hotel Eilean Iarmain|h||||IV43 8QR||1w6|7px|o
+Joan B&B|mh||||||5lg|4ll|o
+Kinloch Lodge|h||||IV43 8QY||24k|7qf|o
+Redwood House|h||||||4lt|2s6|o
+Roskhill House|h||||IV55 8ZD||3z1|23e|o
+Skye Basecamp|ah|||Lime Park|IV49 9AE||2m9|6xu|o
+Staffin House|mh||||||5lw|4kf|o
+Stein Inn|mh||||IV55 8GA||4qx|1ra|o
+The Sheiling|mh||||||2m0|6yo|o
+Ullinish House|h||||IV56 8FD||3hc|2pd|o
+rotternish B&B Guest House|mh|||Glenhinnisdal 1B Peinaha|IV51 9UZ||4yg|3q1|o
+An Cala Beag|ap||||||4xh|1je|mo
+An Gleann|ch||||||4yc|3ot|mo
+An Tigh Maiseach|ch|||Skinidin 3|IV55 8ZS||43h|1c2|mo
+Ardmore Cottage|ch||||||51r|1c3|mo
+Bitacora|ch||||||51d|18c|mo
+Braevalla Chalets|ch||||IV55 8ZS||42j|1bw|mo
+Broad Reach|ch||||||4rs|1rm|mo
+Burnside Cottage|ch||||||4y5|1jf|mo
+Camard Lodge|ch||||||168|6s7|mo
+Chalet (nom non renseigné)|ch||||||4yj|3sm|mo
+Chalet (nom non renseigné)|ch||||||2lm|6yw|mo
+Chalet (nom non renseigné)|ch||||||42i|1bt|mo
+Diubaig House|ch||||||4n5|2rt|mo
+Dunhallin Ard|ch||||||4vq|1nz|mo
+Foxwood Cabin|ch||||||3j8|2qb|mo
+Hôtel (nom non renseigné)|h||||||4m9|2se|mo
+Island View|ap||||||4xh|1kt|mo
+Lochbay Boathouse|ch||||||4r3|1pm|mo
+Lochbay House|ch||||||4rd|1q6|mo
+Long View|ch||||||4yp|1hp|mo
+Lovaig View|ch||||||4s5|1rl|mo
+Oran Na Mara|ch||||||4w3|1nc|mo
+Ornum Self Catering Cottage|ch|||Ullinish 9|||3il|2ou|mo
+Quiraing View|ap||||||5q6|4b5|mo
+Sealladh Alainn|ch||||||4ya|3os|mo
+Seasound Bungalow|ch|||5|IV51 9JY||5nn|4br|mo
+Seasound Chalet|ch|||Brògaig 5|IV51 9JY||5nr|4bu|mo
+Silverwood|ch||||||4yq|1hn|mo
+Skye Cnoc Cabins|ch||||||4wo|1lk|mo
+Talamh Ur Cottage|ch||||||4zc|1f6|mo
+The Captain's House|ap||||||4qv|1rf|mo
+The Gate Lodge|ch||||||4rr|1qt|mo
+The Old Church, Hallin, Isle of Skye|ap||||||4xz|1jk|mo
+The Old Dye House|ch||||||4xu|1fs|mo
+The Smiddy|ch||||||4wc|1l2|mo
+The Two Byres|ch||||||4ze|1ey|mo
+Tigh Bata|ch||||||4x6|1fx|mo
+Tigh Cleat self catering cottage|ch||||||5m2|46a|mo
+Tigh Sona|ch||||||4xh|1kt|mo
+Tir nan Og|ch||||||4wh|1mj|mo
+Trotternish Croft Cottage|ch|||Glenhinnisdal 1A Peinaha|IV51 9UZ||4yh|3pw|mo
+Tystie Cottage|ch||||||4xw|1ge|mo
+Ullinish Appartments|ap||||||3hc|2pb|mo
+Ullinish Pods|ch||||||3iz|2oh|mo
+Waternish Pods|ch||||||51p|1c4|mo

@@ -1,0 +1,13 @@
+@gb_newtonstewart|54.7|-4.6|gb|Newton Stewart
+Brewery Pool Guest House|mh||||DG8 6DR||213|vz|o
+Brora Lodge Bed & Breakfast|mh||||||19m|17k|o
+Craigmount Guest House|mh||||||1ac|16h|o
+Cree Bridge House Hotel|h|3|||||20l|wv|o
+Crown Hotel|h|||Queen Street 102|||1yd|ww|o
+Glaisnock Guest House|mh||||||1am|17q|o
+Hillcrest House|mh|||Maidland Place|DG8 9EU||19s|17k|o
+Minigaff Youth Hostel|ah|||Millcroft Road|||21p|wp|o
+Stables Guest House|mh|||Corsbie Road|DG8 6JB||203|v8|o
+The Black Horse Hotel|h|||66|||1ym|wp|o
+The Bruce Hotel|h|||88|||1yi|ws|o
+The Galloway Arms Hotel|h||||||200|wf|o

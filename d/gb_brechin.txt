@@ -1,0 +1,5 @@
+@gb_brechin|56.6|-2.8|gb|Brechin
+Glenesk Hotel|h||24|High Street|DD9 7TF||1lg|14e|o
+Kinnaber B&B|mh||||||1lm|152|o
+Northern Hotel|h|||Clerk Street 2|DD9 6AE||10x|13a|o
+Panmure Arms Hotel|h|||High Street 52|DD9 7TA||1mu|13u|o

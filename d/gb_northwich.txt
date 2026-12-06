@@ -1,0 +1,10 @@
+@gb_northwich|53.1|-2.8|gb|Northwich
+Hartford Hall Hotel|h|||School Lane 81|CW8 1PW||133|215|o
+Northwich Lostock Gralam Travelodge|h|||Wells Avenue|CW9 7UA||1bm|2nv|o
+Nunsmere Hall Hotel|h|||Tarporley Road|CW8 2ES||vv|1fh|o
+Premier Inn|h|||Chester Road 520|CW8 2DN||10r|1mh|o
+Premier Inn|h|||London Road|CW9 8EG||134|283|o
+The Poplars B&B|mh|||Norley Lane|CW8 2RR||199|17r|o
+Chalet (nom non renseigné)|ch||||||yb|1at|mo
+Chalet (nom non renseigné)|ch||||||yn|1b4|mo
+The Old Barn Lodge|ch||||||154|1v7|mo

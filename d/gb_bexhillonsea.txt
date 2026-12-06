@@ -1,0 +1,15 @@
+@gb_bexhillonsea|50.7|0.3|gb|Bexhill-on-Sea
+The Relais Cooden Beach|h||41|Cooden Sea Road|TN39 4TT||10x|z9|o
+Seaspray Rooms|mh||9|Albert Road 25|TN40 1DJ||12c|1c5|o
+Dunselma|mh|4|8|Marina 25|TN40 1BP||12c|1bz|o
+The Driftwood|h||6|Sackville Road 40|TN39 3JE||12m|1b4|o
+Buenos Aires Guesthouse|mh|4|5|Albany Road 24|TN40 1BZ||12g|1bs|o
+Coast B&B|mh|4|5|Sea Road 58|TN40 1JP||12o|1d3|o
+The Barrington|mh|4|5|Wilton Road 14|TN40 1HY||12z|1cv|o
+BexLet|ap||3|Sackville Road|TN39 3FX||12i|1bd|mo
+SeaScape|ap||3|Lionel Road 4|TN40 1NS||130|1fe|mo
+Appartement touristique (nom non renseigné)|ap||2|Second Avenue 1|TN40 2PJ||15h|1je|mo
+SeaScape|ap||2|West Parade 54|TN39 3DX||11y|19k|mo
+Sylvian|ap||2|Amherst Road 12|TN40 1QJ||13k|1bp|mo
+Dippy Cottage|ap||1|Cooden Sea Road 110|TN39 4RW||138|10y|mo
+Woodlands|ap||1|Glyne Ascent 23|TN40 2NX||14w|1hy|mo

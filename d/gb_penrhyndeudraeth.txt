@@ -1,0 +1,5 @@
+@gb_penrhyndeudraeth|52.8|-4.2|gb|Penrhyndeudraeth
+Ffestiniog Railway Hostel|ah||15||LL48 6HF||z1|vl|o
+Ferlas|mh||1||LL48 6DS||125|11v|o
+Castell Deudraeth|h|||Minffordd|LL48 6EN||wv|t5|o
+The Hotel Portmeirion|h|||The Portmeirion Hotel|LL48 6ER||v6|rz|o

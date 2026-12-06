@@ -1,0 +1,3 @@
+@gb_northqueensferry|55.9|-3.6|gb|North Queensferry
+DoubleTree by Hilton Edinburgh - Queensferry Crossing|h|3|141|St Margaret's Head|KY11 1HP||vf|1i7|o
+Northcraig Cottage B & B|mh|||Battery Road|KY11 1JZ||u3|1lm|o

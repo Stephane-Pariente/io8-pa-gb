@@ -1,0 +1,5 @@
+@gb_shifnal|52.5|-2.5|gb|Shifnal
+Anvil Lodge|mh||||||1ag|10i|o
+Days Inn|h||||||1db|rv|o
+Haughton Hall|h|||Haughton Lane|TF11 8HG||1bw|wb|o
+The Park House Hotel|h|||Park Street|TF11 9BA||19i|zk|o

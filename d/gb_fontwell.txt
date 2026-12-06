@@ -1,0 +1,4 @@
+@gb_fontwell|50.7|-0.8|gb|Fontwell
+Fontwell Arundel Travelodge|h|||Arundel Road|BN18 0SB||17b|15x|o
+Gumber Bothy|ah||||||1j2|19y|o
+Travelodge|h||||||16z|155|o

@@ -1,0 +1,14 @@
+@gb_walsall|52.4|-2.2|gb|Walsall
+Barons Court Hotel|h|||Walsall Road|WS9 9AH||1pv|212|o
+Beverley Hotel|h|||Lichfield Road|WS4 2DJ||1if|1s3|o
+County Hotel|h||||WS1 2NG||1do|1ri|o
+Holiday Inn Express|h||||WS2 8TJ||1f8|1g1|o
+Hollybank House|mh||||||1pv|16b|o
+Lyndon House Hotel|h|||Upper Rushall Street 9-10|WS1 2HA||1ex|1pr|o
+Metro Inns Walsall|h|||Birmingham Road|WS5 3AB||1by|1u3|o
+Park Inn|h|||Bescot Crescent|WS1 4SA||19o|1mi|o
+Premier Inn|h||||WS2 0WB||1ek|1cd|o
+Premier Inn|h||||WS2 8LR||1fn|1n3|o
+The Royal Hotel|h|3||Ablewell Street|WS1 2EL||1en|1qn|o
+Travelodge|h|||Littleton Street West|WS2 8EQ||1g9|1nu|o
+Village Hotels|h||||WS2 8TJ||1f4|1gc|o

@@ -1,0 +1,26 @@
+@gb_kyle|57.0|-6.2|gb|Kyle
+Kyle Hotel|h||30|Main Street|IV40 8AB||268|3qo|o
+Eilean A Cheo Guest House|mh||5||IV40 8DY||26f|57e|o
+Caberfeidh Guest House|mh||4||||26f|57i|o
+Seawinds|mh||3|Church Road|IV40 8DD||274|3qf|o
+Beinn Edra Bed & Breakfast|mh||||||1vm|5pn|o
+Borodale House Hotel|h||||IV40 8PB||2pr|z4|o
+Clachan B&B|mh||||||25h|5a5|o
+Cluanie Inn|h||||||17d|7us|o
+Donan House|mh||||||24y|5am|o
+Dornie Hotel|h||||||25l|5a7|o
+Drumfearn|mh||||IV40 8HB||1w9|5og|o
+Eilean Donan Apartments|mh||||||25x|58q|o
+Fasgath|mh|||Main Street|IV40 8AB||26b|3qi|o
+Glen Affric SYHA|ah||||||1sg|7ue|o
+Heisgeir|mh||||||1sa|69k|o
+Kintail Outdoor Centre|ah||||IV40 8HQ||1t9|6ee|o
+Lochalsh Hotel|h|||Ferry Road|IV40 8AF||25t|3py|o
+Skye Bridge Hotel|h|||Station Road|IV40 8AE||262|3qm|o
+Sonas Carr Brae Dornie B&B|mh|||Aitemore Road 12|||25e|5au|o
+The Old Bank House|mh||||||263|3qc|o
+The Pipers Lodge|mh|||Main Street|IV40 8BY||26q|3r3|o
+White Heather Hotel|h||||IV41 8PL||23y|3nn|o
+An Comaraich|ch||||||1vp|5p8|mo
+Chalet (nom non renseigné)|ch||||||1nm|5ak|mo
+Saraig|ch||||||1sm|5l7|mo

@@ -1,0 +1,7 @@
+@gb_pontseli|51.9|-4.7|gb|Pontseli
+The Stable|ch||3||SA37 0LQ||ze|174|mo
+Cych Cottage|ch||2||||v4|1e8|mo
+Lletty Cottage|ch||2||||v4|1ea|mo
+The Barn|ch||2||SA37 0LQ||ze|175|mo
+Chalet (nom non renseigné)|ch||||||zp|162|mo
+Chalet (nom non renseigné)|ch||||||za|15z|mo

@@ -1,0 +1,4 @@
+@gb_buckingham|51.8|-1.1|gb|Buckingham
+Premier Inn|h|||Needlepin Way|||1gg|y9|o
+Travelodge|h||||MK18 1SH||1gs|xy|o
+Villiers Hotel|h|4||Castle Street 3|MK18 1BS||1ji|ux|o

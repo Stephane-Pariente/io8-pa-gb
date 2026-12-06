@@ -1,0 +1,15 @@
+@gb_kelso|55.4|-2.6|gb|Kelso
+Abbeyside|mh||||||1iq|1ay|o
+Bellevue Guest House|mh|||Bowmont Street|TD5 7DZ||1k3|18x|o
+Black Swan Hotel|h|||Horsemarket 7|TD5 7HE||1j7|1ad|o
+Border Hotel|h||||||1j6|1ad|o
+Cross Keys Hotel|h|||The Square 36-37|TD5 7HL||1j9|1a0|o
+Duncan House|mh|||Chalkheugh Terrace|TD5 7DX||1jf|19f|o
+Edenbank|mh||||||1ov|17b|o
+Ednam House Hotel|h|||Bridge Street|TD5 7HT||1it|1a0|o
+Forestgrove|mh|||Forestfield 30|||1k8|1a9|o
+Inglestone House|mh|||Abbey Row|TD5 7HQ||1j2|1ac|o
+Ivy Neuk|mh||||||1jk|1at|o
+The Central Guest House|mh||||||1j6|1aa|o
+The Old Priory|mh|||Woodmarket 33 - 35|TD5 7AT||1j8|1ao|o
+Edenmouth Farm Cottages|ch||||||1s2|1pc|mo

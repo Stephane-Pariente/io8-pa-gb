@@ -1,0 +1,4 @@
+@gb_largs|55.6|-5.0|gb|Largs
+Haylie Hotel|h|2|6|Irvine Road 138|KA30 8EY||1fj|139|o
+Brisbane House|h|||Greenock Road 14-16|KA30 8NE||1iu|10q|o
+Maison d'hôtes (nom non renseigné)|mh|||9|KA30 8JP||1hd|11u|mo

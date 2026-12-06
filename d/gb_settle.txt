@@ -1,0 +1,20 @@
+@gb_settle|53.9|-2.5|gb|Settle
+Falcon Manor Hotel|h||19||BD24 9BD||19a|1or|o
+3 Peaks Bunkroom|ah||8||BD24 0HB||1vu|1lc|o
+Broad Croft House|mh|||Douk Ghyll Lane|BD24 0EX||1w1|1m4|o
+King William the Fourth Guest House|mh|||High Street|BD24 9EX||1an|1qb|o
+Middle Studfold Farm Bed and Breakfast|mh||||||1rk|1n2|o
+Penyghent B&B|mh||||BD24 0HZ||24t|1aq|o
+The Craven Arms|h|||Brackenber Lane|BD24 0EA||190|1j6|o
+The Golden Lion|h|||Duke Street 5|BD24 9DU||1ap|1px|o
+The Rowe House|mh||||||1xo|1ja|o
+Yorkshire Subterranean Society (YSS)|ah|||Austwick Road|BD24 0EH||1pf|1lu|o
+1 Walkers Barn|ch||||||1b5|1px|mo
+Brewhouse Cottage|ch|||Constitution Hill 14|BD24 9ER||1az|1qf|mo
+Carrholme Cottage|ch||||||1fj|1ne|mo
+Linton Court Coach House|ch||||BD24 9DW||1ap|1pq|mo
+Peaks and Pods|ch||||BD24 0LJ||yr|1cf|mo
+Robin Hill|ch|||Constitution Hill 12|BD24 9ER||1az|1qf|mo
+The Gate House|ch|||Castle Hill|||1as|1q8|mo
+The Old Brewhouse|ch|||Constitution Hill 14A|BD24 9ER||1ay|1qf|mo
+Whitefriars Lodge|ch|||Church Street 7|BD24 9JD||1b2|1pq|mo

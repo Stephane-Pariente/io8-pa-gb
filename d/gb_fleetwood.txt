@@ -1,0 +1,7 @@
+@gb_fleetwood|53.8|-3.2|gb|Fleetwood
+New Boston Hotel|h|||The Esplanade 41-43|FY7 6QE||ys|1e6|o
+North Euston Hotel|h|||The Esplanade|FY7 6BN||zk|1gy|o
+Sandpipers Hotel|mh||||||zc|1fy|o
+Savoy Hotel|mh|||The Esplanade 29|FY7 6HF||za|1fv|o
+The Katharine|mh||||||zb|1fx|o
+Wavecrest Lodge|mh||||||zc|1g1|o

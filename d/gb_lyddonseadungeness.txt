@@ -1,0 +1,5 @@
+@gb_lyddonseadungeness|50.8|0.8|gb|Lydd-on-Sea, Dungeness
+Plovers|mh||2|Toby Road 1|TN29 9PG||15b|19s|o
+Castaways B&B|mh|||Coast Drive 101|TN29 9NW||13a|1az|o
+Levante|ch||||||zn|1b7|mo
+Mistral|ch||||||zn|1b6|mo

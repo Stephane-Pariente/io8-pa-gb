@@ -1,0 +1,7 @@
+@gb_llanrwst|53.0|-4.0|gb|Llanrwst
+Firs Cottage|mh|||Maenan|LL26 0YR||1ih|1d1|o
+Maenan Abbey|h|||Maenan|LL26 0UL||1ci|1g1|o
+Plas Maenan|h|||Maenan|LL26 0YR||1f4|1ey|o
+The Meadowsweet Hotel|h|||Station Road|LL26 0DS||136|1je|o
+Trefriw Wells Spa|h||||||1bg|1bg|o
+Nant Cottage|ch||||||10q|1gj|mo

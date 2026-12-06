@@ -1,0 +1,12 @@
+@gb_stocksfield|54.8|-2.1|gb|Stocksfield
+Duke Of Wellington Inn|mh||||NE43 7UL||1cl|16g|o
+Ovington House|mh||||||1at|1l2|o
+Sunkist B&B|mh|||Eastgate Bank|NE43 7LS||15c|1on|o
+Chalet (nom non renseigné)|ch||||||19g|1nn|mo
+Chalet (nom non renseigné)|ch||||||192|1ny|mo
+Chalet (nom non renseigné)|ch||||||1ai|1oj|mo
+Chalet (nom non renseigné)|ch||||||1af|1p7|mo
+Chalet (nom non renseigné)|ch||||||1a1|1ol|mo
+Chalet (nom non renseigné)|ch||||||192|1om|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11z|1iv|mo
+Yew Tree Cottage|ch||||||15b|10k|mo

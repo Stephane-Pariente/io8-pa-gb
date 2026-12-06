@@ -1,0 +1,4 @@
+@gb_littlehavenhaverfordwest|51.6|-5.3|gb|Little Haven, Haverfordwest
+Atlantic View Self-Catering Holiday Cottages|ch||||||1db|1id|mo
+Beach Cottage|ch|||Point Road 5|||1c9|1h9|mo
+Chalet (nom non renseigné)|ch||||||15c|17u|mo

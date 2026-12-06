@@ -1,0 +1,22 @@
+@gb_cromer|52.8|1.1|gb|Cromer
+Cambridge House|mh|||Tucker Street|NR27 9HD||10h|1kc|o
+Cilftonville Hotel|h|||Runton Road 29|NR27 9AS||10x|1hm|o
+Cromer Country Club (Diamond Resorts)|h||||||yg|1nk|o
+Dormy House Hotel & Restaurant|h||||||127|15g|o
+Hotel de Paris|h|||High Street|NR27 9HG||10r|1jr|o
+Mill House Bed & Breakfast|mh|||Mundesley Road 53|NR27 0NB||vc|1xn|o
+Northrepps Cottage|h||||NR27 0JN||ve|1r7|o
+Sandcliff Hotel|h|3||Runton Road 37|NR27 9AS||10x|1hh|o
+Sea Marge|h|||High Street 16|NR27 0AB||wk|1w1|o
+The Corner House B&B|mh||||||124|13z|o
+The Grove|h|||Overstrand Road 95|NR27 0DJ||ys|1me|o
+The Links Hotel|h|||Sandy Lane|NR27 9QH||118|14r|o
+The Old Barn B&B|mh||||||12c|13h|o
+The Red Lion|h|||Tucker Street|NR27 9HD||10g|1k9|o
+Valonia Cottage|mh||||||ym|1o4|o
+Western House Hotel|mh|||New Street|NR27 9HP||10u|1jf|o
+Beach House|ch|||Brunswick Terrace 2|NR27 9EU||10d|1ke|mo
+Hôtel (nom non renseigné)|h||||||yw|1mf|mo
+Manor Farm Holiday Cottages|ch||||||zs|1b1|mo
+Seaforth|ch|||Brunswick Terrace 5|NR27 9EU||10e|1kf|mo
+The Lookout|ch|||Runton Road 60|||116|1gz|mo

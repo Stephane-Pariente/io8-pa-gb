@@ -1,0 +1,20 @@
+@gb_killin|56.3|-4.5|gb|Killin
+The House at Bridge of Lochay|h|3|12|Aberfeldy Road|FK21 8TS||1dh|1ct|o
+Ardeonaig Hotel|h|||South Loch Tay Side|FK21 8SU||1i9|2l5|o
+Breadalbane House|mh|||Main Street|FK21 8UT||1a0|1ef|o
+Capercaillie|mh||||||19j|1e4|o
+Coach House Hotel|h||||||1c0|1dl|o
+Dall Lodge Country House B&B|h|||Main Street|||1b5|1e3|o
+Fairview|mh||||||1a3|1eb|o
+Falls of Dochart Inn|mh||||||193|1e6|o
+Killin Hotel|h||||||1b8|1es|o
+The Courie Inn|h||||||1a1|1ea|o
+The Old Bank|mh||||||19s|1e4|o
+The Old Smiddy|mh||||||19f|1du|o
+Chalet (nom non renseigné)|ch||||||1er|1gl|mo
+Loch Tay Highland Lodges|ch||||||1i3|1xj|mo
+Morenish House|ch||||||1fx|1p9|mo
+Red Dear Lodge|ch||||||1f8|2j5|mo
+Red Kite Lodge|ch||||||1f9|2j2|mo
+Red Squirrel Lodge|ch||||||1f9|2j3|mo
+Tay View|ch|||Main Street|FK21 8UT||1a5|1ec|mo

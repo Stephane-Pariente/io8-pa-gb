@@ -1,0 +1,9 @@
+@gb_kyleakin|57.1|-5.9|gb|Kyleakin
+Kings Arms Hotel|h||81||IV41 8PH||1c2|1ab|o
+Saucy Mary's Lodge|ah||28||IV41 8PH||1bw|1b0|o
+Blairdhu House|mh|||Old Kyle Farm Road|IV41 8PR||1bg|17f|o
+Clarion Cottage B&B|mh||||||1bv|1bl|o
+Isle of Skye Guesthouse|h||||IV41 8PQ||1bt|17g|o
+Skye Backpackers|ah||||IV41 8PH||1bw|1ar|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1c3|1c5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Meuse Lane|||1bv|1bl|mo

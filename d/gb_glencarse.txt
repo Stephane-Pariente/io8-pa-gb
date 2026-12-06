@@ -1,0 +1,6 @@
+@gb_glencarse|56.2|-3.5|gb|Glencarse
+Glencarse Hotel|h|||Main Street 7|PH2 7LX||1dy|1ir|o
+Cottown House Annex|ap||||||1bp|1nu|mo
+Garden Cottage|ch||||||1d6|1dt|mo
+Home Farm Cottage|ch||||||1dj|1fw|mo
+Stable Cottage|ch||||||1db|1fz|mo

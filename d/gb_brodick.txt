@@ -1,0 +1,19 @@
+@gb_brodick|55.3|-5.5|gb|Brodick
+Blackwaterfoot Lodge|mh||||KA27 8EU||1k6|1av|o
+Carrick Lodge Guest House|mh||||KA27 8BH||23o|2si|o
+Kinloch Hotel|h||||KA27 8ET||1jz|1ai|o
+Lagg Hotel|h||||||14i|21y|o
+Laighbent Bed & Breakfast|mh||||||1km|19r|o
+Lamlash Bay Hotel|h|||Main Street|KA27 8LU||1sm|2uz|o
+Lochside B&B|mh||||||1iw|1cz|o
+Monamore Guest House|mh|||Cuddy Dook 75|||1qc|2v7|o
+Strathwhillan House|mh||||||245|2sh|o
+The Greannan|mh||||KA27 8HB||1ls|1ac|o
+The Shorehouse|h|||Shore Road|||24v|2qe|o
+Angely|ch||||||1nc|1bi|mo
+Appartement touristique (nom non renseigné)|ap|||Corriegills Road|||23j|2sl|mo
+Ar Fasgadh|ch||||||1n6|1bd|mo
+Luangwa Lodge|ch||||||1ne|1bc|mo
+Mcaras View|ch||||||1n9|1bg|mo
+The Farmhouse Bothy|ch||||||144|1zg|mo
+Tofts Knowe|ch||||||1lx|1ae|mo

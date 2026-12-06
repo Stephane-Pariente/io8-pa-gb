@@ -1,0 +1,30 @@
+@gb_darlington|54.3|-2.0|gb|Darlington
+Balmoral Guest House|mh|||Woodland Road 63|DL3 7BQ||1re|3ct|o
+Bannatyne Hotel|h|||Southend Avenue|DL3 7HZ||1pq|3dt|o
+Blackwell Grange Hotel|h|||Grange Road|DL3 8QH||1nd|3bx|o
+Hall Garth Hotel|h||||DL1 3LU||25q|3g9|o
+Harrowgate Hill Lodge|h|||Burtree Lane|DL1 3AD||1ym|3he|o
+Headlam Hall Hotel|h|||Back Lane|DL2 3HA||21l|250|o
+Holiday Inn Darlington|h||||DL1 3NL||26n|3d8|o
+Hotel 119|h|||Victoria Road 115-119|DL1 5JH||1pj|3gz|o
+Houndgate Townhouse|h|||Houndgate 11|DL1 5RF||1q2|3fm|o
+Mercure Darlington King's Hotel|h|||Priestgate 10-12|DL1 1NW||1qq|3fv|o
+Millstone House B&B|mh|||Stangarth Lane|DL2 3LR||25c|1in|o
+Premier Inn|h|||Morton Park Way|DL1 4PJ||1os|3tv|o
+Premier Inn Darlington Town Centre|h|||Feethams|DL1 5AD||1pv|3ge|o
+Premier Inn, Newton Aycliffe|h||||||2ff|3fi|o
+Rockliffe Hall|h|||Hurworth Place|DL2 2DU||1dl|3id|o
+Saint George Hotel|h||||DL2 1RH||1nb|4cy|o
+The Croft Hotel|h|||Northallerton Road|DL2 2ST||1eo|3fa|o
+The Dalesman|mh|||Victoria Road 96-100|DL1 5JW||1pi|3go|o
+The Devonport|h|||The Front 16-18|DL2 1AS||1kw|46p|o
+The George Hotel|h||||DL2 3SW||1t4|2il|o
+The Lodge|mh|||Victoria Road 102-104|DL1 5JW||1ph|3gq|o
+The Spa Hotel|h||||||1nm|4e5|o
+Travelodge|h|||Yarm Road|DL1 4WF||1p2|3rr|o
+Walworth Castle Hotel|h||||DL2 2LY||21e|2qy|o
+Chalet (nom non renseigné)|ch||||||1st|1s4|mo
+Chalet (nom non renseigné)|ch||||||1x5|1y8|mo
+Highcliffe Waters Holiday Lodges|ch||||DL2 3PW||1te|1md|mo
+The Beaumonts|ap|||Northgate 158|DL1 1QU||1rr|3gb|mo
+The Harewood Lodge|ch||||||1on|3dd|mo

@@ -1,0 +1,21 @@
+@gb_spalding|52.6|-0.4|gb|Spalding
+Cley Hall Hotel|h|4|21|High Street 22|PE11 1TX||1ge|1yl|o
+Anglia Motel & Clubroom|mo|||Washway Road|PE12 7PE||1ld|3jw|o
+Browntoft House B&B|mh|||Browntoft Lane|PE11 4TQ||2cs|1kb|o
+Chequers|h||||||1ko|378|o
+Lucan Lodge|mh|||Fleet Road 54|PE12 8LA||1ks|3d0|o
+Mear Lodge|mh|||Burr Lane|PE12 6AZ||1ac|1yk|o
+Pode Hole Bed & Breakfast|mh|||Bourne Road 323|PE11 3LW||1ef|1jd|o
+River Lodge B&B|mh|||London Road 5-6|PE11 2TA||1fh|1xd|o
+St Nicholas House Bed & Breakfast|mh|||Main Road|PE11 3HA||11a|1l9|o
+The Ropewalk Bed & Breakfast|mh|||Pinchbeck Road 54|PE11 1QF||1h7|1x8|o
+The Travel Stop|mh|||Cowbit Road 50|PE11 2RJ||1d6|1vl|o
+The Woodlands|h|||Pinchbeck Road 80-84|PE11 1QF||1hq|1x2|o
+Travelodge|h|||Camel Gate|PE12 6EU||1j4|23r|o
+Tulip Queen Hotel|h||||||18e|1v5|o
+Westbrooke House|mh|||Pinchbeck Road 71|PE11 1QF||1hj|1wx|o
+Westgate House & Barn|mh|||Little Lane|PE12 6RU||1f9|2ri|o
+Whaplode Manor Hotel|h|||Washway Road|PE12 8AZ||1ry|2zm|o
+White Lodge|mh|||Halmer Gate 10|PE11 2DR||1fi|1yr|o
+Woodhouse Farm Lodge|mh|||Holbeach Road|PE12 6JP||1j0|259|o
+Chalet (nom non renseigné)|ch||||||1fu|1yb|mo

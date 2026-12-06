@@ -1,0 +1,12 @@
+@gb_uiguige|57.4|-6.5|gb|Uig ~ Ùige
+Uig Hotel|h|3|11||||1fe|13s|o
+Harris Cottage|mh||||||1hc|zh|o
+Uig Lodge|h||||||1fg|144|o
+Woodbine Guest House|mh||||||1hd|11m|o
+2|ch||||||1hi|zq|mo
+Chalet (nom non renseigné)|ch||||||1hh|13h|mo
+Chalet (nom non renseigné)|ch||||||1ee|13n|mo
+Chalet (nom non renseigné)|ch||||||1hi|zo|mo
+Chalet (nom non renseigné)|ch||||||1h4|10n|mo
+Skye Holiday Pods|ch||||||1h4|10o|mo
+The Fairy Retreat|ch|||Idrigill 37|IV51 9XU||1hh|zq|mo

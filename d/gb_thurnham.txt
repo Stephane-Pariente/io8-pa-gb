@@ -1,0 +1,5 @@
+@gb_thurnham|53.8|-3.0|gb|Thurnham
+Hilton Vacation Club Thurnham Hall Lancashire|h|4|60||LA2 0DT||1f6|1e6|o
+Patty's Barn Farm|mh||||||19a|19b|o
+Appartement touristique (nom non renseigné)|ap||||||1fc|1ec|mo
+Patty's Barn Cottages|ch||||||19d|19a|mo

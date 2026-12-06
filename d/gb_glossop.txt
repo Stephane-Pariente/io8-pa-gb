@@ -1,0 +1,7 @@
+@gb_glossop|53.3|-2.2|gb|Glossop
+Peakdale Lodge|mh|||High Street East 49|SK13 8BS||13u|1ye|o
+Premier Inn|h||||||16r|1cb|o
+Travelodge|h||||||13j|1xy|o
+Wind in the Willows Hotel|h|||Derbyshire Level|SK13 7PT||13k|243|o
+Chalet (nom non renseigné)|ch||||||z4|1n2|mo
+Chunal Apartment|ap||||||13v|1y6|mo

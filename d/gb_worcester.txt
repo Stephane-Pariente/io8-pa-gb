@@ -1,0 +1,20 @@
+@gb_worcester|52.0|-2.4|gb|Worcester
+Abbeydore Guest House|mh|||Barbourne Road 34|||1ka|1cf|o
+Bank House Hotel|h||||||1bj|ry|o
+Barrington House|mh||||||1jm|18p|o
+City Guest House|mh|||Barbourne Road 36|||1ka|1ce|o
+De-Bury House|mh||||||1ge|1ae|o
+Diglis House Hotel|h|||Severn Street|WR1 2NF||1fr|1de|o
+Fownes Hotel|h|||Clare Street 5|WR1 2AP||1gm|1eu|o
+Homeleigh Guest House|mh|||Barbourne Road 44|WR1 1HU||1kc|1cd|o
+Knight Rest|mh|||Barbourne Road 32|WR1 1HU||1k9|1cf|o
+Premier Inn|h||||||1mz|1tz|o
+Severn View Hotel|h|||Newport Street 54|WR1 3NS||1he|1c1|o
+Shrubbery Bed and Breakfast|mh|||Barbourne Road 38|WR1 1HU||1ka|1ce|o
+Stanbrook Abbey|h|||Jennet Tree Lane|WR2 4TY||14x|17o|o
+The Barbourne|mh|||Barbourne Road 42|WR1 1HU||1kc|1cd|o
+The Crown Hotel|h|||Crown Passage|WR1 3LL||1hl|1dd|o
+The Pear Tree Inn and Country Hotel|h||||||1rg|1yd|o
+Travelodge|h|||High Street 3|WR1 2QS||1gt|1e5|o
+Whitehouse Hotel|h|||Foregate Street 61-62|WR1 1DX||1i2|1de|o
+Wyatt Guest House|mh|||Barbourne Road 40|WR1 1HU||1kb|1cd|o

@@ -1,0 +1,16 @@
+@gb_louth|53.1|-0.3|gb|Louth
+Brackenborough Arms Hotel|h|||Cordeaux Corner|LN11 0SZ||28i|26n|o
+Kenwick Park Hotel|h|||Kenwick Hill|LN11 8NR||1vs|2gs|o
+Meals Farms Holiday Cottages|mh|||Marsh Lane|LN11 7NT||2qu|3d0|o
+Pigeon Cottage|mh|||Conisholme Road|LN11 7PS||2oe|3a3|o
+Priory Hotel|h|||Eastgate 149|LN11 9AJ||22i|2ca|o
+Saltfleet Manor House|mh|||Main Road|LN11 7RZ||2h6|3rc|o
+The Beaumont Hotel|h|||Victoria Road 66|LN11 0BX||23y|2cn|o
+The Pack Horse|mh|||Eastgate 65-67|LN11 9PL||22a|2ah|o
+The Travellers B&B|mh|||Upgate 104-106|LN11 9HG||219|29t|o
+Thorngate B&B|mh|||Watery Lane|LN11 9UR||1iv|1dg|o
+West View Bed & Breakfast|mh|||South View Lane|LN11 7ED||25n|2w8|o
+Wickham House|mh|||Church Lane|LN11 7LX||2lk|35r|o
+Woody's Top|ah||||||1gb|2aj|o
+Chalet (nom non renseigné)|ch||||LN11 7TP||2b0|3s4|mo
+Soloby Cottages|ch||||||24j|3bw|mo

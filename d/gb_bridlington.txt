@@ -1,0 +1,26 @@
+@gb_bridlington|53.9|-0.4|gb|Bridlington
+Brunswick Hotel|h|||Manor Street 13|YO15 2SA||1ek|1ls|o
+Doriam Guest House|h|||Windsor Crescent 35|YO15 3HX||1ed|1kr|o
+Expanse Hotel|h|||North Marine Drive|YO15 2LS||1h9|1pj|o
+Ferns Farm Hotel|h|||Main Street|YO16 4UJ||1bw|167|o
+Helena Holiday Flats|mh|||Windsor Crescent|YO15 3HY||1ed|1kw|o
+Lansdowne Holiday Flats|mh|||Lansdowne Road 33|YO15 2QT||1fg|1mf|o
+Leeds Guest House|mh|||Windsor Crescent 42|YO15 3HY||1ee|1kv|o
+Manor Court|h|||Main Street|YO16 4UJ||1bp|15c|o
+Marstons Sleep Inn|h|||Kingsgate|YO15 3NG||1by|1fl|o
+Park View Guest House|mh|||Tennyson Avenue 9-11|YO15 2EU||1fu|1n8|o
+Premier Inn|h|||Albion Terrace|YO15 2PJ||1fn|1nr|o
+Revelstoke Hotel|h||||||1g0|1nj|o
+Sunnyside Holiday Apartments|mh|||Windsor Crescent|YO15 3HY||1ec|1ky|o
+The Bluebell Guest House|mh|||St Annes Road 3|YO15 2JB||1gf|1o3|o
+The Cavendish|h|||Windsor Crescent 42|YO15 3HY||1ee|1kv|o
+The Mon Fort Hotel|h|||Tennyson Avenue 1|YO15 2EU||1ft|1nf|o
+The North Star Hotel|h|||North Marine Road|YO15 1BL||1r4|29f|o
+Chalet (nom non renseigné)|ch|||Kittiwake Chalets 4|||1qa|261|mo
+Heritage Park Log Cabins|ch||||||1l7|1v1|mo
+Mowbray Apartments|ap|||The Crescent 8|YO15 2NX||1ep|1ms|mo
+Seabirds Chalet|ch||||YO15 3QN||19c|1fm|mo
+Seagulls Chalet 5|ch||||||198|1fv|mo
+South Bay Beach House|ch||||YO15 3LA||1db|1j3|mo
+South Shore Holiday Village|ch||||YO15 3QN||19h|1fo|mo
+The Carlton|ap|||The Crescent 6|YO15 2NX||1eo|1mu|mo

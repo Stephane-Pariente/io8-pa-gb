@@ -1,0 +1,15 @@
+@gb_consett|54.7|-2.1|gb|Consett
+Best Western Derwent Manor Hotel|h||||DH8 9BB||16a|1o6|o
+Bonners Lodge|mh|||Bee Cottage Farm Road|DH8 9HW||s4|1kn|o
+Deneview Bed & Breakfast|mh|||Front Street 15|DH8 9AR||11f|1ol|o
+Edmundbyers Youth Hostel at Low House Haven|ah||||DH8 9NL||14e|z3|o
+The Burnside|mh||||DH8 9NG||13a|xj|o
+The Country Motel|mo||||||1a0|19w|o
+The Crown and Crossed Swords|h|||Front Street|DH8 0HU||1b5|1v0|o
+Bullions Farm Cottages|ch||||DH8 9LS||1dc|17u|mo
+Chalet (nom non renseigné)|ch||||||129|1y4|mo
+Derwent Grange Cottages|ch||||||12j|1kj|mo
+Ford Cottage|ch||||||14p|1ov|mo
+Oxen Law Cottage|ch||||||sm|1m4|mo
+Rowley Stone Cottages|ch||||DH8 9AQ||z5|1t3|mo
+The Old Stables|ch||||||v2|26b|mo

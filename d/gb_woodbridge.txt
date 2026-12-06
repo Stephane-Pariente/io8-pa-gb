@@ -1,0 +1,20 @@
+@gb_woodbridge|51.9|1.1|gb|Woodbridge
+Crown and Castle|h|||Market Hill|IP12 2LJ||1hz|3c5|o
+Kesgrave Hall|h|||Hall Road|IP5 2PU||1bh|17l|o
+Red House Farm B & B|mh||||||27k|2np|o
+Seckford Hall|h|||Seckford Hall Road|IP13 6NU||1g4|1fu|o
+Station Guest House|mh|||Station Road|IP12 4AU||1gw|1oi|o
+The Brudenell|h|||Brudenell Street|IP15 5BU||1wv|3v8|o
+The Bull Hotel|h|||Market Hill 2|IP12 4LR||1hv|1nk|o
+Ufford Park Hotel & Spa (Best Western)|h|||Yarmouth Road|IP12 1QW||1o4|1vw|o
+Wood Hall Hotel|h|||Wood Hall Drive|IP12 3EG||168|22t|o
+YHA Blaxhall|ah|||School Road|IP12 2EA||20f|2sl|o
+Harbour Master's House|ch||||IP12 1BW||1gv|1oz|mo
+Hôtel (nom non renseigné)|h||||||1i6|3cm|mo
+Hôtel (nom non renseigné)|h||||||1oc|1vy|mo
+Iken Barns|ch|||Tunstall Road|IP12 2EP||1x4|37t|mo
+Martello Tower CC|ch||||||1tz|3ua|mo
+Molletts Farm|ch||||IP17 1JY||28f|2sd|mo
+The Hut With No Name|ch|||Clopton Road 3|||1pf|yq|mo
+The Old Granary Cottage|ch||||||1gv|1pe|mo
+Vale Farm Barns|ap||||IP12 3EE||17t|26c|mo

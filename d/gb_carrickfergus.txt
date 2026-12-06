@@ -1,0 +1,4 @@
+@gb_carrickfergus|54.6|-6.0|gb|Carrickfergus
+Dobbins Inn|h|||High Street 6-8|BT38 7AF||vz|1hr|o
+Premier Inn|h||||||uz|1gx|o
+The Keep B&B|mh||||||vg|1fu|o

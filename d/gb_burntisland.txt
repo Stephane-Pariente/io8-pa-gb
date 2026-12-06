@@ -1,0 +1,8 @@
+@gb_burntisland|55.9|-3.4|gb|Burntisland
+Burntisland Sands Hotel|h||4|Lochies Road|KY3 9JX||19h|1dn|o
+Burntisland House Hotel|mh||3|High Street 81|KY3 9AA||187|19q|o
+Kingswood Hotel|h|||Kinghorn Road|KY3 9LL||19x|1i9|o
+Links Guest House|mh|||Kinghorn Road 45|KY3 9EB||18z|1bs|o
+Martin's Lodge|mh|||Aberdour Road 60|||19c|19h|o
+The Bay Hotel|h||||||19l|1ku|o
+The Cromwell Kitchen & Rooms|mh||||||18z|1bj|o

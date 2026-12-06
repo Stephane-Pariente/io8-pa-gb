@@ -1,0 +1,4 @@
+@gb_chapelamble|50.4|-5.0|gb|Chapel Amble
+Lanarth Hotel|h||||||13l|1pp|o
+Chalet (nom non renseigné)|ch||||||13m|1ci|mo
+The Olde House, Farm Cottages|ch||||||13i|1cj|mo

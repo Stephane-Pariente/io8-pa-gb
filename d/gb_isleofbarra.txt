@@ -1,0 +1,8 @@
+@gb_isleofbarra|56.8|-7.7|gb|Isle of Barra
+Dunard Hostel|ah||12||HS9 5XD||17c|1lu|o
+Castlebay Hotel|h||||HS9 5XD||178|1n0|o
+Craigard Hotel|h||||HS9 5XD||171|1nu|o
+Heathbank Hotel|h||||HS9 5YQ||1iy|25p|o
+Isle of Barra Hotel|h||||HS9 5XW||1cv|1eh|o
+Tigh Grianach Bed & Breakfast|mh||||||1kg|26v|o
+Tigh na Mara|mh||||HS9 5XD||17a|1md|o

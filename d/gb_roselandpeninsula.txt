@@ -1,0 +1,3 @@
+@gb_roselandpeninsula|50.0|-5.2|gb|Roseland Peninsula
+The Captain's Quarter|ch|||St Anthony's Head|TR2 5HA||13i|1fr|mo
+The Major’s Quarter|ch|||St Anthony's Head|TR2 5HA||13j|1fs|mo

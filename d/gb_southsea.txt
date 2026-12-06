@@ -1,0 +1,23 @@
+@gb_southsea|50.6|-1.2|gb|Southsea
+Waverley Park Lodge|mh||10|Waverley Road 99|PO5 2PL||1fk|y2|o
+Amberley Court|mh|||Waverley Road 97|PO5 2PL||1fk|y1|o
+Ashby's Gastropub & Boutique Hotel|h|||Auckland Road West 4|PO5 3NY||1f3|ul|o
+Florence Gardens|h|||Malvern Road 4|||1ec|wi|o
+Florence House|h|||Malvern Road 2|PO5 2NA||1eb|wj|o
+Ocean Hotel|h|||St Helens Parade 8,10|PO4 0RW||1e1|yr|o
+Palm Hotel|h|||Clarence Parade 38,39|PO5 2ET||1eo|vd|o
+Parisien Hotel|h|||Osborne Road 9|PO5 3LR||1fj|tl|o
+Royal Beach Hotel|h|||St Helens Parade 1|PO4 0RN||1dy|yf|o
+Rydeview Hotel|h|||Western Parade 9|PO5 3JF||1g0|td|o
+Sandringham Hotel|h|||Osborne Road 7|||1fk|tl|o
+Seacrest Hotel|h|||South Parade 11,12|PO5 2JB||1dz|wn|o
+Somerset House|h|||Florence Road 10|PO5 2NE||1ea|wm|o
+Southsea Rocks Guesthouse|mh|||Florence Road 4|PO5 2NE||1e5|wm|o
+Spitbank Fort|h||||||1bd|s3|o
+The Clarence|h|||Clarence Road|PO5 2LQ||1e8|wc|o
+The Ferryman|mh|||Victoria Road South 16|PO5 2BZ||1g5|wi|o
+The Florence Suite|h|||Malvern Road 6|PO5 2NA||1ec|wh|o
+The Pier|mh|||Bellevue Terrace 2|PO5 3AT||1gk|sv|o
+The Queens Hotel|h|||Clarence Parade 2|PO5 3LJ||1ff|tp|o
+Upper Mount House|mh|||The Vale|PO5 2EQ||1f6|v4|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fk|y3|mo

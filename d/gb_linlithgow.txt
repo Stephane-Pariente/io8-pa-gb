@@ -1,0 +1,12 @@
+@gb_linlithgow|55.8|-3.8|gb|Linlithgow
+Bo'mains Farmhouse|mh|4|||EH49 7RQ||1ip|1fd|o
+Champany Inn|h||||EH49 7LU||1hq|1uk|o
+Kirkland House|mh||||||1ip|1f5|o
+Linen Bank Residence|h|||High Street 89-91|EH49 7ED||1d4|1jd|o
+Lismore Farmhouse B&B|h||||||18a|t5|o
+Lumsdaine House|mh|||Lanark Road|EH49 6QE||19x|174|o
+Star & Garter|h|||High Street 1|EH49 7AB||1d2|1kl|o
+West Port Hotel|h|||West Port 18-20|EH49 7AZ||1cw|1gb|o
+Craig's Lodges|ch|||Williamscraigs|EH49 6QF||19a|19f|mo
+Hideaway Lodges|ch|||Todsmill Cottages|EH49 7RJ||1gq|12r|mo
+Williamscraig Holiday Cottages|ch||||||18l|1d5|mo

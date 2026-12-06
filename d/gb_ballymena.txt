@@ -1,0 +1,13 @@
+@gb_ballymena|54.7|-6.5|gb|Ballymena
+Adair Arms|h|||Ballymoney Road 1-7|BT43 5BS||1a3|1pf|o
+Country House Hotel|h||||||we|2fy|o
+Galgorm Resort and Spa|h||||||1d7|16d|o
+Leighinmohr House Hotel|h|||Leighinmohr Avenue 57|BT42 2AN||17r|1nr|o
+Loughconnolly Farmhouse B&B|h|||Carnlough Road 103|||1le|2rw|o
+Marlagh Lodge|h||||||14q|23k|o
+Oranmore House|h||||||18d|1k4|o
+Rossburn Manor|h||||||wf|2fz|o
+The Linen Mill|mh|||Main Street Connor|||ti|27t|o
+The Railway Sleeper|mh||||||1g9|175|o
+Tullyglass House Hotel|h|||Galgorm Road 178a|BT42 1HJ||17f|1hn|o
+Hôtel (nom non renseigné)|h||||||14o|23u|mo

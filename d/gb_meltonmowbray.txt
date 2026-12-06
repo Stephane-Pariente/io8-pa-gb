@@ -1,0 +1,19 @@
+@gb_meltonmowbray|52.6|-1.2|gb|Melton Mowbray
+Elms Farm B&B|mh|||East End 52|LE14 4NG||1uu|26d|o
+Eye Kettlebey Luxury Log Cabins|h||||||141|29i|o
+Holiday Cottage|h||||||tr|2g0|o
+Manor House B&B|mh|||Church Lane 2|LE14 3PA||1e8|1u1|o
+Premier Inn|h|||Norman Way 5|LE13 1JE||1ag|2f3|o
+Quorn Lodge Hotel|h|||Asfordby Road 46|LE13 0HR||1af|2cy|o
+Scalford Country House Hotel|h|||Melton Road|LE14 4UB||1jv|2dl|o
+Shoby Lodge Farmhouse Bed And Breakfast|mh|||Loughborough Road|LE14 3PF||1bn|1n7|o
+Stapleford Park Hotel|h|||Stapleford Road|LE14 2SF||16t|34a|o
+Sunrise Hotel|h||||||157|12h|o
+Sysonby Knoll Hotel|h|||Asfordby Road|LE13 0HP||1a2|2a9|o
+The Harboro' Hotel|h|||Burton Street 49|LE13 1AF||196|2fn|o
+Tresillian House|mh|||Dalby Road 67|LE13 0BQ||172|2eo|o
+Knotting Hill Barn House|ch||4||||wh|21r|mo
+Appartement touristique (nom non renseigné)|ap|||Church Street|||1mc|2jn|mo
+Birchcanoes cabin|ch||||||135|1h2|mo
+Hôtel (nom non renseigné)|h||||||1a2|2a4|mo
+The Pinfold|ch||||||18j|3jq|mo

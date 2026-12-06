@@ -1,0 +1,5 @@
+@gb_fraserburgh|57.5|-2.2|gb|Fraserburgh
+The Saltoun Inn|h||11|Saultoun Square 8|AB43 9DA||1hv|1i2|o
+Ban-Car Hotel|h|||Main Road|AB43 8RL||ww|1sm|o
+Findlay's|h|||Smiddyhill Road|AB43 9WL||1do|1bt|o
+Heath Hill Hotel|h||||AB43 7BQ||17r|12z|o

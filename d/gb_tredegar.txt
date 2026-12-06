@@ -1,0 +1,4 @@
+@gb_tredegar|51.6|-3.4|gb|Tredegar
+The Rhymney House Hotel|h|3|8||NP22 5QG||1ci|tg|o
+The Cambrian|mh|||Castle Street 1-2|NP22 3DE||1bp|16t|o
+Tredegar Arms Hotel|h|||Morgan Street|NP22 3NA||1bl|173|o

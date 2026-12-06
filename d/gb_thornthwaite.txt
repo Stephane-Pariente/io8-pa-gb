@@ -1,0 +1,9 @@
+@gb_thornthwaite|54.5|-3.4|gb|Thornthwaite
+Croftland Cottages|mh||||CA12 5SA||wx|1ij|o
+Gallery Mews Cottages|mh||||CA12 5SA||wq|1ie|o
+Jasmine Cottage|mh||||CA12 5SA||wp|1ij|o
+Jenkin Hill Cottage|mh||||CA12 5SG||xc|1il|o
+Powter Howe|mh||||CA12 5SQ||ze|1hr|o
+Riverside Cottage|mh||||CA12 5SE||w8|1hs|o
+Thornthwaite Grange|mh||||CA12 5SA||x8|1ig|o
+Thwaite How Hotel|h||||CA12 5SA||x2|1i7|o

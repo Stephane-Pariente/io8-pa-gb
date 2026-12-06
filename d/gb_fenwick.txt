@@ -1,0 +1,9 @@
+@gb_fenwick|55.5|-2.1|gb|Fenwick
+Burn House Bed & Breakfast|mh||||TD15 2UG||157|xp|o
+Eat & Sleep Lindisfarne|ah||||TD15 2PD||1bp|1fh|o
+Fenwick Bed & Breakfast|mh||||TD15 2PJ||172|1jq|o
+School House|mh||||||16z|1k3|o
+The Manor House|mh||||||16s|1ks|o
+Bee Cottage|ch||||TD15 2PB||1da|1kr|mo
+Brockmill Farmhouse|ch||||||1fi|1hr|mo
+Cuthbert Cottage|ch||||TD15 2PD||1bo|1f6|mo

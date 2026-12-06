@@ -1,0 +1,7 @@
+@gb_brightlingsea|51.6|0.8|gb|Brightlingsea
+Garr Cottage Bed & Breakfast|mh||||||1dc|wc|o
+The Courtyard Rooms|mh|||High Street 1|CO7 0AE||1mm|1qv|o
+Chalet (nom non renseigné)|ch||||||1cu|11l|mo
+Plumptons farm holiday lodges|ap||||||1ts|1lb|mo
+The Shepherd's Hide|ch||||||1tj|1pj|mo
+Woodlands|ch||||||1dj|11l|mo

@@ -1,0 +1,11 @@
+@gb_wellsnextthesea|52.7|0.7|gb|Wells-next-the-Sea
+Albatros|mh|||The Quay|NR23 1AT||1zj|164|o
+Ancient House|mh||||||206|w8|o
+Manor Farm Guesthouse|mh|||Market Lane|NR23 1HJ||1xs|15w|o
+Shrublands|mh||||||1pz|1ef|o
+St David's House B&B|mh||||||1hp|1c5|o
+The Quay|mh||||||1zk|15r|o
+The View|mh||||||1z4|107|o
+The Waterfront|mh|||East End|NR23 1LE||1zb|17q|o
+Bridge Farm Barn Conversion|ch|||Binham Road|||1tr|1k1|mo
+The Old Police House|ch||||||1yn|173|mo

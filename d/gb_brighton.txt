@@ -1,0 +1,121 @@
+@gb_brighton|50.7|-0.3|gb|Brighton
+Royal Albion Hotel|h||219|Old Steine 35|BN1 1NT||x9|196|o
+Legends Hotel|h||40|Marine Parade 31-34|BN2 1TS||x9|1af|o
+The Lanes Hotel|h||34|Marine Parade 70-72|BN2 1AE||x0|1bt|o
+Marina House Hotel|h||10|Charlotte Street 8|||x5|1bu|o
+White House Hotel|h||10|Bedford Street 6|BN2 1AN||x2|1c2|o
+27 Brighton|mh|||Upper Rock Gardens 27|BN2 1QE||xs|1bb|o
+4 Seasons Guest House|mh|||Upper Rock Gardens 3|BN2 1QE||xg|1b5|o
+A&O Hostel Brighton|ah|||Old Steine 41-42|BN1 1NH||xe|18z|o
+Abbey Lodge|mh|||Upper Rock Gardens 19|BN2 1QE||xp|1b8|o
+Adelaide House|h|||Regency Square 51|BN1 2FF||y6|15t|o
+Alston House Hotel|h|||New Steine 28|BN2 1PD||xa|1at|o
+Ambassador Hotel|h|||New Steine 22,23|BN2 1PD||xc|1au|o
+Andorra|mh|||Oriental Place 15,16|BN1 2LJ||y8|14t|o
+Aquarium Guest House|mh|||Madeira Place 13|BN2 1TN||xi|1a1|o
+Artist Residence|h|||Regency Square 33|BN1 2GG||y9|15o|o
+Avalon Guest Accomodation|mh|||Upper Rock Gardens 7|BN2 1QE||xi|1b6|o
+Beach Hotel|h|||Regency Square 1-4|BN1 2FG||xy|15c|o
+Blanch House|mh|||Atlingworth Street 17|BN2 1PL||x8|1bf|o
+Boydens Guest House|mh|||St James's Avenue 27|BN2 1QD||xq|1b4|o
+Brighton Hotel|h|||Kings Road 143-145|BN1 2PQ||y2|14h|o
+Brighton House|h|||Regency Square 52|BN1 2FF||y5|15s|o
+Brighton Inn Boutique Guest Accommodation|mh|||St George's Terrace 20|BN2 1JH||x8|1cp|o
+Brighton Surf Guest House|mh|||Charlotte Street 16|BN2 1AG||x6|1bs|o
+Brighton Wave|mh|||Madeira Place 10|BN2 1TN||xg|1a1|o
+Britannia Study Hotel|h|||Western Road 150|BN1 2DA||ym|15o|o
+Cappadocia Guest House|mh|||North Road 29-30|BN1 1YB||yx|18j|o
+Cecil House Hotel|h||||||xu|15q|o
+Central Wave|h|||New Steine Kemptown 29–31|BN2 1PD||x7|1as|o
+Churchill Brighton|mh|||Russell Square 44|BN1 2EF||y4|168|o
+Churchill Palace Hotel|h|||Middle Street 5|BN1 1AL||xk|17i|o
+Colson House|mh|||Upper Rock Gardens 17|BN2 1QE||xn|1b8|o
+Coward's Guest House|mh|||Upper Rock Gardens 12|BN2 1QE||xk|1b7|o
+Dolphin Guest House|mh|||Charles Street 10|BN2 1TG||xh|19t|o
+Downs Hotel|h|||Warren Road|BN2 6BB||122|1qb|o
+Drakes|h|||Marine Parade 43-44|BN2 1PE||x6|1av|o
+Ei8ht Brighton Serviced Apartments|mh||||||xj|1b6|o
+FAB Guest House|mh|||Charlotte Street 9|||x5|1bu|o
+Four Points Flex|h|||Kings Road 139-141|BN1 2NA||y0|14p|o
+Funchal Guest House|mh|||Madeira Place 17|BN2 1TN||xi|1a5|o
+Grand Pier|mh|||Madeira Place 11|BN2 1TN||xh|1a1|o
+Granville|h|||Kings Road 123-125|BN1 2FY||xt|15s|o
+Guest and the City|mh|||Broad Street 2|BN2 1TJ||xf|19v|o
+Gulliver's Hotel|h|||New Steine 13|BN2 1PB||xf|1ao|o
+Hamptons Brighton|mh|||New Steine 3|BN2 1PB||x9|1an|o
+Harbour Hotel|h|||King's Road 64|BN1 1NA||xj|177|o
+Holiday Inn|h|||Kings Road 137|BN1 2FU||xz|151|o
+Holland House|mh|||New Steine 15|BN2 1PB||xg|1ao|o
+Horizon|mh|||New Steine 29,30,31|BN2 1PD||x8|1at|o
+HostelPoint|ah|||Grand Junction Road 10;12|BN1 1PN||x8|18x|o
+Hotel Pelirocco|h|||Regency Square 10|BN1 2FG||y2|15e|o
+Hotel Una|h|||Regency Square 55-56|BN1 2FF||y3|15r|o
+Hotel du Vin|h|||Ship Street 3-6|BN1 1AD||xi|17s|o
+Hudsons|h||||||xu|1ax|o
+INNit Cavalaire|mh|||Upper Rock Gardens 34|BN2 1QF||xr|1bf|o
+Ibis Brighton City Centre|h|||Queen's Road 88-92|BN1 3XE||zh|182|o
+Innkeeper's Lodge|h||||BN1 8YQ||19y|154|o
+Istanbul Guest House|mh|||Madeira Place 8|BN2 1TN||xf|1a1|o
+Kempfield House|mh|||Madeira Place 18|BN2 1TN||xh|1a5|o
+Kipp's Hostel|ah|||Grand Parade 75-76|BN2 9JA||y9|19k|o
+Leonardo Royal Hotel|h||||||xd|188|o
+Malmaison|h|||Waterfront|BN2 5WA||v9|1iz|o
+Maon Hotel|h|||Upper Rock Gardens 26|BN2 1QE||xs|1bb|o
+Marine View|mh|||New Steine 24|BN2 1PD||xb|1au|o
+Marlborough Place|mh||||BN1 1UB||yj|198|o
+Mercure Brighton Seafront|h|||Kings Road 149|BN1 2PP||y5|147|o
+Middown House Bed and Breakfast|mh|||Standean Farm|BN1 8ZB||1f1|19k|o
+Millards|mh|||Broad Street 23|BN2 1TJ||xf|19y|o
+Motel Schmotel|mh|||Russell Square 37|BN1 2EF||y4|163|o
+MyHotel Brighton|h|||Jubilee Street 17|BN1 1GE||yk|18s|o
+New Madeira Hotel|h|||Marine Parade 19-23|BN2 1TL||xb|1a6|o
+New Steine|h|||New Steine 10-11|BN2 1PB||xd|1an|o
+New Steine Mews Hostel|ah||||||xl|1az|o
+Nineteen|mh|||Broad Street 19|BN2 1TJ||xh|19y|o
+Ocean Breeze|mh|||Upper Rock Gardens 13|BN2 1QE||xl|1b7|o
+One Broad Street|mh|||Broad Street 1|BN2 1TJ||xe|19v|o
+Paskins Town House|mh|||Charlotte Street 18-19|BN2 1AG||x4|1br|o
+Phase One Hostel|ah|||Oriental Place 29,30,31,32|BN1 2LL||y4|14n|o
+Pink Pavillion|mh|||Madeira Place 12|BN2 1TN||xh|1a1|o
+Premier Inn Brighton City Centre|h|||North Street 144|BN1 1RE||ya|185|o
+Preston Park Hotel|h|||Preston Road 216|BN1 6UU||14l|15c|o
+Prince Regent Hotel|h|||Regency Square 29|||y9|15l|o
+Q Square|h|||Queen Square 11|BN1 3FD||yn|17c|o
+Queens Hotel|h|||Kings Road 1-5|BN1 1NS||x9|18k|o
+Red Brighton Blue|mh|||Charlotte Street 7|BN2 1AG||x4|1bu|o
+Royal Pavillion Townhouse|h|||Regency Square 12|||y3|15e|o
+Russell Guest House|mh|||Russell Square 19|||y8|169|o
+Sandpiper Guest House|mh|||Russell Square 11|BN1 2EE||y7|16f|o
+Sea Spray Brighton Luxury Hotel|h|||New Steine 25,26|BN2 1PD||xb|1au|o
+Staybridge Suites Brighton|h|||Fleet Street 1|BN1 4BF||105|18m|o
+Strawberry Fields|h|||New Steine 6-7|BN2 1PB||xb|1an|o
+The Atlantic Seafront|h|||Marine Parade 16|BN2 1TL||xc|19z|o
+The Beach Pad|mh|||Broad Street 18|BN2 1TJ||xh|19y|o
+The Charm Brighton Boutique Hotel|h|||New Steine 20-21|BN2 1PD||xd|1au|o
+The Grand Hotel|h|||King's Road 97-99|BN1 2FW||xt|16e|o
+The Grapevine|ah||||||xj|17k|o
+The Griffin|mh|||Madeira Place 14|BN2 1TN||xi|1a1|o
+The Kelvin|mh|||Madeira Place 9|BN2 1TN||xg|1a1|o
+The Moreland|mh|||Montpelier Road 33|BN1 2LQ||yn|14t|o
+The Old Palace|mh|||Madeira Place 7|||xf|1a1|o
+The Queensbury|h|||Regency Square 58|BN1 2FF||y1|15q|o
+The Regency Hotel|h|||Regency Square 28|BN1 2FH||y9|15k|o
+The Square Hotel|h|||New Steine 4|BN2 1PB||xa|1an|o
+The Twenty One|mh|||Charlotte Street 21|BN2 1AG||x3|1br|o
+The White Horses|h|||High Street|BN2 7HR||sm|1vd|o
+Topps Hotel|h|||Regency Square 17|BN1 2FG||y6|15f|o
+Travelodge|h|||West Street 12-14|BN1 2RE||xr|173|o
+Travelodge Brighton|h|||Preston Road 165-167|BN1 6AU||12a|16j|o
+Upper Rock Rooms|mh|||Upper Rock Gardens 36|BN2 1QF||xq|1be|o
+Vincent Lodge|mh|||New Steine 9|BN2 1PB||xd|1an|o
+West Beach Hotel|h|||Kings Road 135,136|BN1 2HX||xx|155|o
+Westbourne Guest House|mh||||||xl|1bc|o
+Whitburn Lodge|mh|||Montpelier Road 12|BN1 2LQ||ye|14o|o
+1 Pumping Station Cottages|ch||||||yt|1yn|mo
+17 Princes House|ap||||||xz|18p|mo
+Buckingham House (Annex) -  Flats A,B,C|ap||||BN1 3PJ||109|17d|mo
+Buckingham Lodge|ap|||Buckingham Place 20|BN1 3PL||10a|17a|mo
+Chalet (nom non renseigné)|ch||||||1iu|1p5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17o|zn|mo
+The Grain Store Lewes|ch|||Old Brighton Road|BN7 3JL||19h|1z1|mo
+Wellesbourne|ap|||Preston Road|||11z|174|mo

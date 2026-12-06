@@ -1,0 +1,4 @@
+@gb_painswick|51.6|-2.3|gb|Painswick
+ARC Painswick|mh|||Tibbiwell Lane|GL6 6XX||1fm|tn|o
+The Painswick Hotel|h|||Kemps Lane|GL6 6YB||1fd|to|o
+Tibbiwell Lodge B&B|mh||||||1fj|u5|o

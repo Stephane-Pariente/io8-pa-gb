@@ -1,0 +1,24 @@
+@gb_keighley|53.7|-2.3|gb|Keighley
+YHA Hawarth|ah||18|Longlands Drive|BD22 8RT||120|2rc|o
+Bridge House B&B|mh|||Bridgehouse Lane|BD22 8PA||zq|2pr|o
+Cononley Hall B&B|mh|||Main Street|BD20 8LJ||1oq|264|o
+Dalesgate Hotel|h|||Skipton Road 406|BD20 6HP||1em|2xa|o
+Leeming Wells Hotel|h|||Long Causeway|BD22 9SG||t1|2vi|o
+Middle Slippery Ford Barn|mh|||Slippery Ford Lane|BD22 0QE||199|2bw|o
+Newsholme Manor|mh|||Slack Lane|BD22 0RQ||163|2mn|o
+Park Top House|mh|||Rawdon Road 1|BD22 8DX||zz|2o6|o
+Pickersgill Manor Farm|mh|||Low Lane|BD20 9JH||1rt|2q3|o
+Ponden Guest House|mh|||Ponden Lane|BD22 0HR||102|274|o
+Rosebud Cottage Guest House|mh|||Belle Isle Road 1|BD22 8QQ||zu|2p8|o
+Springfield Guest House|mh|||Shaw Lane|BD22 9QL||uh|2nl|o
+St Johns B&B|mh||||||1oa|276|o
+Steeton Hall|h|||Station Road|BD20 6RY||1j4|2px|o
+The Old Registry|h|||Main Street 2-6|BD22 8DA||zu|2o9|o
+Travelodge Keighley|h|||Bradford Road|BD21 4BB||1bw|343|o
+Weavers of Haworth|mh|||West Lane|BD22 8DU||10n|2n9|o
+Woodland House|mh|||Woodland Street 2|BD22 0BS||1f7|1zk|o
+Ye Sleeping House|mh|||Main Street 8|BD22 8DA||zu|2o8|o
+Cringles House|ch|||Cringles Lane|BD20 0NS||1st|2vp|mo
+Croft Cottage|ch|||Cringles Lane|BD20 0FW||1sy|2vd|mo
+Honeymans Cottage|ch|||Heights Lane|BD20 9HW||1r7|2ma|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15w|1i1|mo

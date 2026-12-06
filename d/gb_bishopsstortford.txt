@@ -1,0 +1,13 @@
+@gb_bishopsstortford|51.7|0.0|gb|Bishop's Stortford
+The Yew Tree Inn|h||7||||1ow|1af|o
+Chimneys|mh||||||1kj|1jp|o
+Days Inn London Stansted Airport|h|||Dunmow Road|CM23 5QZ||1bt|1hv|o
+Harrisons B&B|mh|||Harrisons 33|CM23 5QT||1et|1gv|o
+Ibis Budget Bishops Stortford London Stansted Airport|h|||Birchanger Lane|CM23 5ST||1cz|1hh|o
+Ramada London Stansted Airport|h|||Old Dumow Road|CM23 5QZ||1bh|1i6|o
+The Cottage Guest House|mh|||Birchanger Lane 71|CM23 5QA||1fq|1fw|o
+The Old Bell|h||||||1j7|1h3|o
+Travelodge|h||||||1ak|19g|o
+Woodland's Lodge|h||||||1bt|1gt|o
+Ymca|ah||||||1c2|184|o
+The Cow Shed|ch||||||1g3|138|mo

@@ -1,0 +1,13 @@
+@gb_oldham|53.3|-2.3|gb|Oldham
+247Hotel.com|h|||Windsor Road|OL8 4AS||1to|1bt|o
+Boat and Horses Hotel|h|||Broadway|OL9 8AU||1rf|12w|o
+Clough Manor|h||||||2ao|1xc|o
+Flushing Meadow Guest House|mh||||||1hx|1yl|o
+Premier Inn|h|||Broadway|OL9 8DW||1pv|11p|o
+Premier Inn|h|||Chadderton Way|OL1 2NA||1yn|1al|o
+Saddleworth Hotel|h||||||259|2ay|o
+Smokies Park|h|||Ashton Road|OL8 3HX||1mn|1hd|o
+The Victoria Hotel|h|||Hollinwood Avenue|OL9 8DE||1pn|13y|o
+Travelodge Oldham Chadderton|h|||Burnley Lane|OL1 2QS||1yw|185|o
+Wellcroft House|mh|||Bleak Hey Nook Lane|OL3 5LY||267|2cy|o
+Bank Top Barn Cottages|ch|||Keb Lane|OL8 2TG||1nr|1j6|mo

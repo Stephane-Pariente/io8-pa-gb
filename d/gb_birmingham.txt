@@ -1,0 +1,180 @@
+@gb_birmingham|52.2|-2.2|gb|Birmingham
+Hilton Birmingham Metropole|h|4|790|Pendigo Way|B40 1PP||1xo|3qk|o
+Hampton by Hilton Birmingham Broad Street|h||285|Broad Street 200|B15 1SU||24e|27i|o
+Hilton Garden Inn Birmingham Brindleyplace|h|4|238|Brunswick Square 1|B1 2HW||24y|277|o
+Hilton Garden Inn Birmingham Airport|h|4|178|Concorde Road|B26 3RY||1xm|3mg|o
+Grand Hotel|h|5|177|Church Street 1|B3 2FE||26c|2bk|o
+Ibis Styles|h||120|Lionel Street 65|B3 1JE||26c|29j|o
+Hampton by Hilton Birmingham Jewellery Quarter|h|3|109|Constitution Hill 98-104|B19 3JT||27v|29z|o
+Bearwood Court Hotel|h||24|Bearwood Road 360-366|||266|1s0|o
+The Old Rose & Crown|h||11|Rose Hill|B45 8RT||1e6|1h8|o
+AC Hotel|h|||Wharfside Street|B1 1RL||24i|29o|o
+Ababeel|h|||Warwick Road 1069|B27 6QT||1wv|2vp|o
+Ackers Residential Centre|ah||||||209|2p4|o
+Alcombe House|mh|||Station Road 371-373|B33 8PL||250|30x|o
+Alexandra Residential Club|ah|||Norfolk Road|B15 3AY||238|1zl|o
+Aloft|h|||Woodcock Street 4|B7 4BL||27f|2fg|o
+Aparthotel Birmingham|h||||||279|2c2|o
+Aparthotels Adagio|h|||Digbeth 131|B5 6DR||24t|2du|o
+Apollo Hotel|h|||Hagley Road 243-247|B16 9RA||23k|1zn|o
+Arden Hotel|h|||Coventry Road|B92 0EH||1w5|3p1|o
+Aston Business School Conference Centre and Hotel|h||||||27i|2eh|o
+Astoria Hotel|h||||||23r|1xf|o
+Atholl Lodge|mh|||Elmdon Road 16|B27 6LH||1xw|2yc|o
+B&B Hotel Birmingham Centre|h|||Holloway Head|B1 1NS||242|2ao|o
+Baloci|h|||Highfield Road 18|B15 3DU||22o|24t|o
+Belgrade Hotel|h|||Bunbury Road|B31 2DP||1ns|1x3|o
+Birmingham Central Backpackers|ah|||Coventry Street 61-65|B5 5NJ||24r|2fa|o
+Birmingham Strathallan|h|||Hagley Road 225|B16 9RY||23n|20s|o
+Bluebell Guest House|mh|||Coventry Road 1641|B26 1DD||20m|30k|o
+Bournville Bed And Breakfast|h|||Mary Vale Road 218|B30 1PJ||1qd|21t|o
+Britannia Hotel|h|||New Street 21-25|B2 4RX||25k|2c5|o
+Cape Race B&B|mh|||Chester Road 929|B24 0HJ||2j9|2yx|o
+Central Guest House|mh|||Coventry Road 1637|B26 1DD||20n|30h|o
+Charm Collection Hotel|h|||Hagley Road|B16 9NA||23l|1z0|o
+Chester Guest House|mh|||Chester Road 745|B24 0BY||2kg|2vm|o
+Chestnut Lodge|h|||Church Lane|||2f3|243|o
+Clayton Hotel|h|||Albert Street 85|B5 5JT||262|2dz|o
+Clover Spa & Hotel|h|||Chester Road 759|B24 0BY||2kc|2vu|o
+Cobden Hotel|h|||Hagley Road 166-174|B16 9NZ||23e|20j|o
+Comfort Inn|h|||Station Street|B5 4DY||24v|2bu|o
+Crowne Plaza|h|||Pendigo Way|B40 1PS||1wu|3qf|o
+Crowne Plaza Birmingham City Centre|h|||Holliday Street|B1 1HH||256|29l|o
+Delta Hotels by Marriott Birmingham|h|||Hagley Road 12|B16 8SJ||23l|25u|o
+Dormy Hotel|h||||||23u|1v2|o
+Easyhotel Birmingham|h|||John Bright Street 81-91|B1 1BL||24w|2ax|o
+Edgbaston Palace Hotel|h|||Hagley Road 196|B16 9PQ||23d|1z2|o
+Edgbaston Park Hotel and Conference Centre|h|||Edgbaston Park Road 53|B15 2RS||1yk|23m|o
+Elmdon Lodge|mh|||Elmdon Road 20-24|B27 6LH||1xw|2yg|o
+Fairlawns Hotel|h||||||23u|1v9|o
+Fountain Court Hotel|h|||Hagley Road|B17 8NH||23v|1wc|o
+Four Points Flex by Sheraton|h|||Caroline Street 77|B3 1UG||27h|294|o
+Frederick Street Townhouse|h|||Frederick Street 25;26|B1 3HH||27g|282|o
+Gables Nest Guest House|mh|||Coventry Road 1639|B26 1DD||20n|30i|o
+Garner Hotel Birmingham South East|h|||Sherbourne Road 47-49|B27 6DX||1x8|2xk|o
+Genting Hotel|h||||||1wx|3px|o
+Glen Guest House|mh|||Chester Road 747|B24 0BY||2kg|2vn|o
+Great Barr Hotel|h|||Pear Tree Drive|B43 6HS||2ne|1v1|o
+Hagley Hotel|h|3||Hagley Road 415/417|B17 8BL||240|1u2|o
+Hagley Lodge|ah|||Hagley Road 409|B17 8BL||23z|1u6|o
+Harborne Hall Hotel|h|||Old Church Road|B17 0BE||1y7|1va|o
+Heartland Hostel|ah||||||254|2p1|o
+Henlon House|mh|||Robert Road 2|B20 3RT||2dt|27l|o
+Highfield Town House|h|||Highfield Road 23|B15 3DP||22q|251|o
+Hilton|h||||||1ao|16f|o
+Holiday Inn|h|||Smallbrook Queensway|B5 4EW||24l|2bj|o
+Holiday Inn|h|||Chapel Lane|B43 7BG||2qu|220|o
+Holiday Inn Express|h|||Bickenhill Parkway|B40 1QA||21a|3qs|o
+Holiday Inn Express|h|||Coventry Road 1270|B25 8BS||212|2w1|o
+Holiday Inn Express|h|||St Chads Queensway|B4 6HY||274|2bt|o
+Holiday Inn Express Birmingham - City Centre|h|||Holliday Street 19|B1 1HH||252|29i|o
+Holiday Inn Express Star City|h|||Cuckoo Road|B7 5SB||2by|2ne|o
+Holly House Hotel|h|||Westley Road 61|B27 7UQ||1wd|2vx|o
+Homelea Guest House|mh|||Coventry Road 2399|B26 3PN||1xv|3b2|o
+Hotel Dinara|mh|||Bearwood Road 344|||26f|1s2|o
+Hotel Ibis Birmingham Bordesley|h|||Bordesley Park Road 1|B10 0PD||23o|2iu|o
+Hotel du Vin|h|||Church Street 25|B3 2NR||26f|2bd|o
+Hyatt Regency Birmingham|h|4||Bridge Street 2|B1 2JZ||258|28r|o
+Ibis|h|||Ladywell Walk 21|B5 4ST||24e|2cc|o
+Ibis|h|||Irving Street|B1 1DH||23r|2al|o
+Ibis (Reception and Bar)|h|||Irving Street 55|B1 1DH||23s|2ap|o
+Ibis Budget|h|||Great Colmore Street 1|B15 2AP||23d|2b7|o
+Ibis Budget|h|||Ambassador Road|B26 3AW||1y6|3mc|o
+Ibis Styles|h|||Hagley Road 313|B16 9LQ||23r|1x8|o
+Innkeeper's Lodge|h||||||211|1kk|o
+Interstate Europe|h||||||24j|2a4|o
+Jubilee House|ah|||Hagley Road 397|B17 8BL||23z|1um|o
+Kensington Hotel|h|||Pershore Road 785|B29 7LR||1va|26z|o
+Kings Court Guesthouse|mh|||Robin Hood Lane 142|B28 0JX||1pw|2qh|o
+Ladbrooke Hotel|h|||Bordesley Street 28-35|B5 5BL||258|2er|o
+Lakeside Hotel|h|||Bristol Road|B5 7UB||1zp|28v|o
+Leonardo Royal Hotel|h|||Broad Street 245|B1 2HQ||24v|287|o
+Lucas House|h|||Edgbaston Park Road|B15 2RA||1yt|249|o
+Madeira Hotel|h|||Bunbury Road 85|B31 2ET||1ni|1v9|o
+Malmaison|h|||Wharfside Street 1|B1 1RD||24w|2ab|o
+Middleton Hall Hotel|h|||Middleton Hall Road 47A|B30 1AF||1np|21d|o
+Nitenite Hotel|h|||Holliday Street 18|B1 1TB||24v|29f|o
+Norfolk Hotel|h|||Hagley Road 259-267|B16 9NA||23k|1yu|o
+Novotel|h|||Broad Street 70|B1 2HT||24s|27j|o
+Novotel|h|||Ambassador Road|B26 3QL||1y6|3m5|o
+Park Hotel|h|||Aldridge Road 131|B42 2ET||2hm|2c2|o
+Park Regis|h|||Broad Street|B15 1DT||23t|26m|o
+Plough and Harrow Hotel|h||||||23q|23l|o
+Premier Inn|h|||Stephenson Place|B2 4PY||25f|2by|o
+Premier Inn|h||||||1i9|1nt|o
+Premier Inn|h|||Essington Street|B16 8AL||24k|272|o
+Premier Inn|h|||Bickenhill Parkway|B40 1QB||20e|3oo|o
+Premier Inn|h|||Richard Street|B7 4AA||28x|2f7|o
+Premier Inn|h||||||23d|206|o
+Premier Inn|h|||Waterloo Street 3-6|B2 5PG||25w|2bg|o
+Premier Inn|h|||Birmingham Road 222|B43 7AG||2rg|20o|o
+Premier Inn Birmingham City Centre|h|||Bridge Street 20|B1 2JR||24t|292|o
+Premier Inn Birmingham South (Hall Green)|h|||Stratford Road|B28 9ES||1q5|2sq|o
+Premier Inn Birmingham South (Rubery)|h|||Ashbrook Drive|B45 9FP||1iz|1ho|o
+President House Hotel|h||||||1vu|2gf|o
+Prime Lodge|h|||Nechells Parkway|B7 4PT||299|2jb|o
+Prince Hotel|mh|||Stanmore Road 4|B16 9TA||23z|1w8|o
+Quality Hotel Cobden Suite|h||||||23h|20n|o
+Radisson Blu hotel|h|||Holloway Circus Queensway 12|B1 1BT||24i|2bb|o
+Rollason Wood Hotel|h|||Wood End Road 130|B24 8BJ||2gb|2s2|o
+Rossmore Hotel|h|||Gravelly Hill North 19|B23 6BT||2fu|2p9|o
+Rugby House B&B|mh|||Slade Road 249-253|B23 7QY||2fw|2nm|o
+SACO Birmingham Serviced Apartments|h||||||24v|27l|o
+Saint Paul's House|h|||Saint Paul's Square 15-20|B3 1QU||27e|29x|o
+Selina|h|||Livery Street 92-95|B3 1RJ||27j|2a4|o
+Sheldon Houe|h|||Handsworth Wood Road|||2gc|23u|o
+St Anne's Hostel|ah|||Moseley Street 112|B12 0RY||234|2fs|o
+Staybridge Suites|h|||Martineau Place|B2 4UW||25y|2cg|o
+Staycity|h||||||248|2ch|o
+Staycity Aparthotel|h|||Charlotte Street|B3 1RU||26p|29c|o
+Surya & Iulia|mh||||||22e|29x|o
+Sutton Guest House|mh|||Sutton Road 85|B23 5XA||2k0|2uj|o
+Sutton House Hotel|h|||Sutton Road 85|B23 5XA||2jp|2u4|o
+The Awentsbury Hotel|h|||Serpentine Road 21|B29 7HU||1vr|24m|o
+The Belmont Hotel|h|3||Hagley Road 419/421|B17 8BL||240|1tx|o
+The Birmingham|h|||Golden Hillock Road|B11 2PN||214|2me|o
+The Briar Rose|h|||Bennett's Hill 25|B2 5RE||25r|2bc|o
+The Bunbury Hotel|h|||Bunbury Road 30|B31 2DP||1ns|1x5|o
+The Burlington Hotel|h|||New Street 126|B2 4JQ||25g|2bp|o
+The Corner House Hotel|h|||Pembroke Croft 2|B28 9EY||1pf|2tk|o
+The Eaton Hotel|h|||Hagley Road 279|B16 9NB||23k|1yd|o
+The Farcroft|mh|||Rookery Road|B21 9QY||2e1|1zy|o
+The Fountain Inn|mh||||||23b|2bv|o
+The Garden House|h|||Hagley Road 154-160|B16 9NX||23h|20x|o
+The Greenhouse at Barnes Close|h|||Barnes Close|B61 0RA||1i2|166|o
+The Moseley Arms|h||||||238|2gj|o
+The Old Farm Hotel|h|||Linden Road 108|B30 1LA||1qt|21f|o
+The Paragon Hotel|h|||Alcester Street 145|B12 0PJ||235|2fl|o
+The Spires|h||||||24j|2a4|o
+The Wellington|mh|||Bristol Street 72|B5 7AH||23k|2bj|o
+Travelodge|h|||Ladywood Middleway 15|B16 8LP||244|255|o
+Travelodge|h|||Maypole Lane 10|B14 5JF||1kx|2f9|o
+Travelodge|h||||||19w|16u|o
+Travelodge|h|||Broad Street 230|B15 1AZ||24o|27v|o
+Travelodge|h|||Coventry Road 1741|B26 1DS||208|320|o
+Travelodge|h|||Chester Street|B6 4BE||293|2f5|o
+Travelodge|h|||Upper Dean Street|B5 4SG||24f|2cw|o
+Travelodge|h|||Aldridge Road|B42 2UB||2ip|2cq|o
+Travelodge|h||||||1y6|16j|o
+Travelodge|h|||Illey Lane|B32 4AR||1rw|1ey|o
+Travelodge Birmingham Central|h|||Charlotte Street 80|B3 1PW||26r|29g|o
+Travelodge Birmingham Central Moor Street|h|||Carrs Lane|B4 7SS||25r|2d3|o
+Travelodge Sheldon|h|||Coventry Road 2225|B26 3EH||1xu|37u|o
+Urgency Housing Organisation|h|||Warwick Road 976|B27 6QG||1xc|2v8|o
+Westley Hotel|h|||Westley Road|B27 7UJ||1w7|2vj|o
+Woodlands Hotel|h|||Hagley Road 379,381|B17 8DL||240|1vb|o
+Yardley Guest House|mh|||Church Road 330,332|B25 8XT||237|31t|o
+Ymca|ah||||||27z|2b3|o
+iQ Studios 51|ah||||||28d|2dm|o
+Newhall Street Place|ap||2|Newhall Street 56|||26b|2af|mo
+Newhall Street Loft|ap||1|Newhall Street 56|||26b|2ae|mo
+Bournbrook House|ap|||Bristol Road 480|||1wg|22x|mo
+City Nites|ap||||||260|27c|mo
+Crowngate Apartments|ap||||||28y|28d|mo
+Dain Court|ap|||Bristol Road 486|||1wg|22w|mo
+Hôtel (nom non renseigné)|h||||||1yb|2he|mo
+Hôtel (nom non renseigné)|h||||||1wx|3q2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hj|2kg|mo
+Shler and Hawbash Birmingham UK|ap||||||28h|24q|mo
+The Jewellery Suites|ap|||Caroline Street|B3 1UP||27f|299|mo
+Uni House Studios|ap|||Bristol Road 504|||1wc|22m|mo

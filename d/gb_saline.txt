@@ -1,0 +1,4 @@
+@gb_saline|56.0|-3.7|gb|Saline
+Kirklands House & Garden|h||2|Bridge Street 18|KY12 9TS||w5|10a|o
+Balnacraig Bed & Breakfast|mh||||||vp|10d|o
+The Shed at Easter Killernie|ch||||KY12 9TT||wc|13c|mo

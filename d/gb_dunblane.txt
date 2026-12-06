@@ -1,0 +1,8 @@
+@gb_dunblane|56.0|-4.2|gb|Dunblane
+DoubleTree by Hilton Hotel Dunblane Hydro|h|4|200|Perth Road|FK15 0HG||1h1|1wb|o
+Chimes House Bed and Breakfast|mh|||Kirk Street|FK15 0AL||1gj|1tl|o
+Ciar Mhor Bed and Breakfast|mh|||Auchinlay Road|FK15 9JS||1hn|1qv|o
+Cromlix Hotel|h||||FK15 9JT||1sc|1su|o
+Inverardoch Mains B&B|mh||||FK15 9NZ||1em|19t|o
+Westlands Hotel|h||||||1hd|1pf|o
+Yarra Cottage|ch|||Glen Road|||1cs|20x|mo

@@ -1,0 +1,26 @@
+@gb_wareham|50.5|-2.4|gb|Wareham
+Frome Dale Bed & Breakfast|mh||6|East Burton Road|BH20 6HF||1e9|19y|o
+Ashcroft Bed & Breakfast|mh|||Furzebrook Road|BH20 5AX||19m|2aq|o
+Belhuish Farmhouse|mh||||BH20 5PS||14o|17o|o
+East Burton House|mh|||East Burton Road|BH20 6HE||1eo|198|o
+Hyde Cottage|mh|||Furzebrook Road 48|BH20 5AX||1ac|2a7|o
+Kingston Country Courtyard|h||||||vr|2nn|o
+Lime Kiln House B&B|mh||||||15k|va|o
+Lulworth Cove Inn|mh|||Main Road|BH20 5RQ||xb|154|o
+Old Mill Bed and Breakfast|mh|||West Street|BH20 7HS||1yv|1cq|o
+Purbeck Valley Farmhouse|mh|||Valley Road|BH20 5HU||z3|2tp|o
+Rudd’s Hotel|h|||Main Road|BH20 5RQ||x6|15k|o
+Springfield Hotel|h|||Grange Road|BH20 5AL||1b9|27s|o
+Spurwing Guest House|mh|||Sandford Road 10|BH20 4DH||1ig|280|o
+The Boathouse at Rudd’s Hotel|h||||||x5|15k|o
+The Priory Hotel|h||||||1f6|293|o
+YHA Lulworth Cove Youth Hostel|ah|||School Lane|BH20 5SA||yq|18g|o
+1 Heathland Cottages|ch||||||182|2fk|mo
+2 & 3 Heathland Cottages|ch||||||181|2fo|mo
+East Creech Farm|ch||||||13h|2ag|mo
+Greensands|ch|||Little Woolgarston|BH20 5JE||10d|2tl|mo
+Horseshoe|ch||||||13w|2b8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sandford Road 47|BH20 4DQ||1j1|28o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||188|282|mo
+Sika|ch||||||13x|2b9|mo
+Swallow|ch||||||13y|2ba|mo

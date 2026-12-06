@@ -1,0 +1,9 @@
+@gb_newmarket|52.0|0.2|gb|Newmarket
+Aaran House Stud|mh||||||255|205|o
+Ashley House Hotel|h|||Old Station Road|CB8 8DT||1w4|1mj|o
+Bedford Lodge Hotel|h|||Bury Road 11|CB8 7BX||1xp|1no|o
+Best Western Heath Court Hotel|h|||Moulton Road|CB8 8DY||1wc|1mm|o
+Cadogan Hotel|h|||Fordham Road|CB8 7AA||1x7|1lz|o
+Premier Inn|h|||Fred Archer Way|CB8 8FF||1wf|1lw|o
+The Old Mill|mh||||||1ja|1hv|o
+White Hart|h|||High Street 134|CB8 8JP||1vl|1km|o

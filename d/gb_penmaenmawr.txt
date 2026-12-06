@@ -1,0 +1,6 @@
+@gb_penmaenmawr|53.1|-4.1|gb|Penmaenmawr
+Alexandra Hotel|h|||High Street|LL34 6NF||1af|19g|o
+Caerlyr Hall Hotel|h|||Conwy Old Road|LL34 6SW||1bu|1kq|o
+Mountain View|h||||||1at|1e0|o
+Noddfa Retreat Centre|h|||Conwy Old Road|LL34 6YF||1bf|1fx|o
+Norbury Cottage|ch||||||1dh|1ko|mo

@@ -1,0 +1,9 @@
+@gb_moretoninmarsh|51.8|-1.9|gb|Moreton-in-Marsh
+The Manor House|h|4|35|High Street|GL56 0LJ||1ga|1in|o
+Quarry Stones B&B|mh||||||1h0|16y|o
+Redesdale Arms|h|||High Street|GL56 0AW||1gp|1ig|o
+The Bell Inn|h||||GL56 0AF||1h2|1ik|o
+The Garden Room|mh||||||1b6|23i|o
+The Swan Inn|h|||High Street|GL56 0LL||1gh|1ii|o
+The White Hart Royal Hotel & Eatery|h|3||High Street|GL56 0BA||1gq|1iq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1sg|1pj|mo

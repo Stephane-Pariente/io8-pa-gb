@@ -1,0 +1,34 @@
+@gb_lythamstannes|53.6|-3.2|gb|Lytham St Annes
+Monterey Beach Hotel|h||32|North Promenade 22|FY8 2NQ||165|19k|o
+The Dormy House|mh||16||FY8 3LQ||15k|1ec|o
+Ad Astria|mh||||FY8 1NJ||147|1cz|o
+Beach Suites|h|||South Promenade|||13w|1d9|o
+Bedford Hotel|h||||FY8 1HN||15f|1bb|o
+Carlton Hotel|h||||FY8 1LZ||14s|1bi|o
+Clifton Arms Hotel|h|||West Beach|FY8 5QJ||11r|1te|o
+Clifton Park Hotel|h||||||15h|1bk|o
+Elsinghurst Hotel|mh||||FY8 1NJ||149|1ct|o
+Fairmile Hotel|h|||St Anne's Road East 9|FY8 1TA||16m|1bo|o
+Glendower Hotel|h|||North Promenade|FY8 2NQ||16d|19b|o
+Grand Hotel|h|||South Promenade|FY8 1NB||14n|1c0|o
+Grand TwentyTwo|h|||South Promenade|||14p|1bn|o
+HY Hotel|h|||Clifton Drive North 318-328|FY8 2PB||165|19u|o
+Howard House|mh||||FY8 1HN||15g|1b9|o
+Howarth House|h||||FY8 2PB||16o|19k|o
+Inn On The Prom|h|||South Promenade|FY8 1LU||15b|1ap|o
+Lindum Hotel|h||||FY8 1LZ||14r|1bl|o
+Mode Hotel|h|||South Promenade 45|FY8 1LS||150|1b6|o
+Monarch Hotel|h|||St Anne's Road East 29|FY8 1TA||16p|1bv|o
+Sea Croft Hotel|mh|||East Bank Road 5|FY8 1ND||154|1bc|o
+St Ives Hotel|h|||South Promenade|FY8 1LS||15f|1ah|o
+Strathmore Hotel|mh||||FY8 1HN||15e|1be|o
+The Anchorage|h||||FY8 1PJ||15i|1bh|o
+The Breverton|h||||FY8 1PJ||15d|1bt|o
+The Claremont|mh||||FY8 1NJ||14l|1db|o
+The Cumbria|mh||||FY8 1NJ||146|1cz|o
+The Dalmeny|h|||South Promenade|FY8 1LX||158|1au|o
+The Greydon|mh||||FY8 1NJ||149|1d0|o
+The Hollingworth Hotel|mh||||FY8 1HN||15e|1be|o
+The Rooms|mh||||FY8 5LL||121|1sg|o
+Travelodge|h||||FY8 1LP||15r|1at|o
+Tudor House|mh|||St David's Road South|FY8 1TJ||168|1ck|o

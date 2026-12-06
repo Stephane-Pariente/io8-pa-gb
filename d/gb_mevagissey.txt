@@ -1,0 +1,13 @@
+@gb_mevagissey|50.1|-4.9|gb|Mevagissey
+Buckingham House B&B|mh||||||1b8|uz|o
+Stonesthrow|mh|||Polkirt Hill 5|||1b1|v8|o
+The Little Cornish B&B|mh||||||1bb|uz|o
+Trennicks|mh|||Valley Park Lane|PL26 6RS||1b1|uf|o
+Wheelhouse Guest House|mh||||||1b1|vc|o
+Wild Air B&B|mh||||||1ai|w8|o
+Appartement touristique (nom non renseigné)|ap||||||19i|ts|mo
+Chalet (nom non renseigné)|ch|||Mount Street|||1bb|vj|mo
+Corner House Loft|ch||||||1bb|v5|mo
+Fisherman's Bothy|ch|||Tregoney Court|PL26 6RN||1b4|uw|mo
+Hôtel (nom non renseigné)|h||||||19z|vl|mo
+Quarterdeck Apartment|ap|||Fore Street 2A|||1b9|va|mo

@@ -1,0 +1,6 @@
+@gb_broughtoninfurness|54.1|-3.3|gb|Broughton in Furness
+Blacksmiths Cottage|ch|||Thornthwaite|LA20 6DF||1fy|11h|mo
+Carter Ground Barn|ch||||LA20 6BB||1pg|vh|mo
+Raven's Crag|ch||||LA20 6BB||1pb|vf|mo
+Stable Cottage|ch|||Thornthwaite|LA20 6DF||1fy|11g|mo
+Woodmans Cottage|ch|||Thornthwaite|LA20 6DF||1fy|11i|mo

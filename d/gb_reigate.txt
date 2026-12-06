@@ -1,0 +1,4 @@
+@gb_reigate|51.1|-0.4|gb|Reigate
+Bridge House Hotel|h||||||16z|1l2|o
+Prince of Wales|h|||Holmesdale Road|||13f|1ir|o
+Reigate Manor Hotel|h|||Reigate Hill|RH2 9PF||15l|1iu|o

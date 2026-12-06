@@ -1,0 +1,5 @@
+@gb_llanfaelog|53.1|-4.7|gb|LLanfaelog
+Driftwood|mh|||Station Road|LL64 5QP||10y|1ev|o
+Bryn Owain|ch||||LL63 5TN||zg|1iz|mo
+Glan Glors|ch||||LL63 5SR||y9|1mb|mo
+Melin y Bont|ch||||||yi|1p8|mo

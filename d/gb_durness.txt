@@ -1,0 +1,10 @@
+@gb_durness|58.4|-4.9|gb|Durness
+Wild Orchid Guest House|mh||7||IV27 4PN||1ac|167|o
+Aiden House|mh||||||1bh|14r|o
+Durness Youth Hostel|ah||||IV27 4QA||19g|1d9|o
+Lazy Crofter|ah||||||1ap|16l|o
+Lazy Crofter Bunkhouse/Hostel|ah||||||1ao|16k|o
+Mackay's Rooms|h||||||1as|16l|o
+Morven B&B|mh||||||197|1f2|o
+Smoo Cave Hotel|h||||||19d|1f5|o
+Maison d'hôtes (nom non renseigné)|mh||||||1aa|18a|mo

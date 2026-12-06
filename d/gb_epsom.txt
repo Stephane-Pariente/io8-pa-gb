@@ -1,0 +1,8 @@
+@gb_epsom|51.2|-0.4|gb|Epsom
+Holiday Inn Express|h|||Langley Vale Road|KT18 5LG||ve|132|o
+Nonsuch Park Hotel|h|||London Road 355|KT17 2DE||19s|19s|o
+Orchid Epsom Hotel|h||||||19o|13n|o
+Premier Inn|h|||The Parade|KT18 5BY||10y|117|o
+Premier Inn|h||||||zs|zo|o
+Premier Inn|h|||Brighton Road|||su|1eb|o
+Travelodge|h|||Station Approach|KT19 8EU||11c|10p|o

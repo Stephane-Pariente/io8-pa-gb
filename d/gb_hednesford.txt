@@ -1,0 +1,4 @@
+@gb_hednesford|52.6|-2.1|gb|Hednesford
+Cross Keys|h|||Hill Street|WS12 2DN||rw|sm|o
+The Joshua Tree|mo||||||tx|sg|o
+The Roosters Rest Hotel|h|||Market Street 9|WS12 1AY||tw|sk|o

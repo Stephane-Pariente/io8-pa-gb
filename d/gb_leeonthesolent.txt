@@ -1,0 +1,4 @@
+@gb_leeonthesolent|50.6|-1.3|gb|Lee-on-the-Solent
+Avon Manor Guest House|mh|||South Place 12|PO13 9AS||1i1|u2|o
+Leeward House Bed And Breakfast|mh|||Russell Road 18|PO13 9HP||1jt|s9|o
+West Wind Guest House|mh|||Portsmouth Road 197|PO13 9AA||1ic|sv|o

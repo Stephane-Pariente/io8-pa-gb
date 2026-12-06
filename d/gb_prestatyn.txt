@@ -1,0 +1,12 @@
+@gb_prestatyn|53.2|-3.6|gb|Prestatyn
+Beaches Hotel Prestatyn|h|||Beach Road East|LL19 7LG||145|1in|o
+Golden Grove Manor House|h||||||y1|1s5|o
+Halcyon And Quest Hotel|h|||Gronant Road 17|LL19 9DT||10w|1jy|o
+Lyons Nant Hall Hotel|h|||Prestatyn Road|LL19 9LD||12r|1mv|o
+Plas Ifan Guest House|mh|||Fforddlas 17|LL19 9SG||107|1ka|o
+Greenacres Caravan Park Presthaven|ch||||||146|1t0|mo
+Hillside Cottage|ch||||||zu|1lc|mo
+Inglenook Cottage|ch||||||154|1yj|mo
+Presthaven Sands Holiday Park|ch||||||156|1ux|mo
+Sunny Sands Holiday Park|ch||||||13t|1t7|mo
+The Old Laundry|ch||||||12x|1j5|mo

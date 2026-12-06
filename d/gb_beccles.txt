@@ -1,0 +1,47 @@
+@gb_beccles|52.2|1.3|gb|Beccles
+The Kings Head Hotel|h||20|New Market 4-6|NR34 9HA||1zk|217|o
+Wainford Mill House|mh||6||||1zq|17z|o
+Lark Rise|mh||||||17g|2hg|o
+Old Reading Rooms|mh||||||1fg|2uw|o
+Plough Inn|mh||||||18u|2jw|o
+The Angel Inn|h|||High Street 39|NR34 8RL||178|2gx|o
+The Old Grain Store|mh||||||1zp|189|o
+The Swan Motel|mo|||Loddon Road|NR34 0LD||22v|1xh|o
+Waveney House Hotel|h|||Puddingmoor|NR34 9PL||203|20m|o
+Aldeby|ch|||Staithe Road|NR34 0DE||266|2u3|mo
+Barn Owl|ch|||Staithe Road|NR34 0DE||25y|2tl|mo
+Beccles|ch|||Staithe Road|NR34 0DE||25z|2tq|mo
+Bluebell|ch|||Staithe Road|NR34 0DE||25w|2tm|mo
+Broad View|ch|||Staithe Road|NR34 0DE||25v|2tm|mo
+Bungay|ch|||Staithe Road|NR34 0DE||25y|2tq|mo
+Chalet (nom non renseigné)|ch|||Staithe Road|NR34 0DE||25r|2tc|mo
+Chalet (nom non renseigné)|ch|||Staithe Road|NR34 0DE||260|2tv|mo
+Chedgrave|ch|||Staithe Road|NR34 0DE||267|2u0|mo
+Ellingham|ch|||Staithe Road|NR34 0DE||25u|2tg|mo
+Fairview|ch|||Staithe Road|NR34 0DE||25z|2tu|mo
+Fritton|ch|||Staithe Road|NR34 0DE||263|2tu|mo
+Geldston|ch|||Staithe Road|NR34 0DE||261|2tp|mo
+Haddiscoe|ch|||Staithe Road|NR34 0DE||25q|2te|mo
+Hales|ch|||Staithe Road|NR34 0DE||262|2ts|mo
+Hannaford|ch|||Staithe Road|NR34 0DE||25v|2ti|mo
+Harlston|ch|||Staithe Road|NR34 0DE||25r|2tf|mo
+Herringfleet|ch|||Staithe Road|NR34 0DE||262|2tr|mo
+Langley|ch|||Staithe Road|NR34 0DE||25z|2tn|mo
+Leam|ch|||Staithe Road|NR34 0DE||25r|2ti|mo
+Loddon|ch|||Staithe Road|NR34 0DE||269|2u5|mo
+Lound|ch|||Staithe Road|NR34 0DE||25y|2tp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dg|2v1|mo
+Marsh View|ch|||Staithe Road|NR34 0DE||25s|2tj|mo
+Mutford|ch|||Staithe Road|NR34 0DE||264|2tw|mo
+Norton|ch|||Staithe Road|NR34 0DE||268|2u3|mo
+Reedham|ch|||Staithe Road|NR34 0DE||264|2u1|mo
+Riverway|ch|||Staithe Road|NR34 0DE||25v|2tk|mo
+Somerleytown|ch|||Staithe Road|NR34 0DE||25x|2tk|mo
+The Cart Lodge|ch||||||1ap|2ea|mo
+The Farmhouse|ch|||Staithe Road|NR34 0DE||26d|2u3|mo
+The Granary|ch||||||1ap|2ec|mo
+Thorpe|ch|||Staithe Road|NR34 0DE||266|2tz|mo
+Thurlton|ch|||Staithe Road|NR34 0DE||265|2tx|mo
+Tina's Lodge|ch|||Staithe Road|NR34 0DE||25p|2td|mo
+Waterside|ch|||Staithe Road|NR34 0DE||25t|2tl|mo
+Wheatacre|ch|||Staithe Road|NR34 0DE||268|2u1|mo

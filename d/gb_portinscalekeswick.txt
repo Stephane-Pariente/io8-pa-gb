@@ -1,0 +1,4 @@
+@gb_portinscalekeswick|54.5|-3.3|gb|Portinscale, Keswick
+Braeside|ch||||CA12 5RF||s5|130|mo
+Cosy Cottage|ch||||CA12 5RF||s8|130|mo
+Harney Peak|ap||||CA12 5RD||s8|137|mo

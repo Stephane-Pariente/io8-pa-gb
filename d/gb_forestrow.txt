@@ -1,0 +1,4 @@
+@gb_forestrow|50.9|-0.1|gb|Forest Row
+Ashdown Park Hotel and Country Club|h|4||Colemans Hatch Road|RH18 5JR||1bh|134|o
+Brambletye Hotel|h|||Lewes Road|RH18 5EZ||1jg|10y|o
+Hole Cottage|ch||||TN8 7HE||204|1kn|mo

@@ -1,0 +1,9 @@
+@gb_stackpoleelidor|51.5|-5.1|gb|Stackpole Elidor
+Byre|ch||||||yz|1j9|mo
+Dairy Cottage|ch||||||z0|1jc|mo
+Farm Cottage|ch||||||z1|1jb|mo
+Granary Cottage|ch||||||z3|1j9|mo
+Stackpole Cottage|ch||||||z2|1jb|mo
+Stackpole Quay Cottage|ch||||||yo|1it|mo
+The Calf Cot|ch||||||z1|1jc|mo
+Wood Cottage|ch||||SA71 5BZ||12a|1gp|mo

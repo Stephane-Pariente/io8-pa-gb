@@ -1,0 +1,7 @@
+@gb_tenburywells|52.1|-2.8|gb|Tenbury Wells
+Marsh End Cottage|mh||1|New Road|WR15 8NP||1ma|2f5|o
+Cadmore Lodge|h||||||1it|1di|o
+The Elms Hotel & Spa|h|||Stockton Road|WR6 6AT||1ka|354|o
+Hilltop House|ap||||WR15 8SR||1i2|26i|mo
+Hunters Moon|ap||||WR15 8SR||1i6|26c|mo
+The Chestnuts|ap||||WR15 8SR||1i4|26a|mo

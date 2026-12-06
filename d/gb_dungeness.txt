@@ -1,0 +1,4 @@
+@gb_dungeness|50.8|0.8|gb|Dungeness
+Chalet (nom non renseigné)|ch|||Dungeness Road|TN29 9NB||v0|1bl|mo
+Chalet (nom non renseigné)|ch|||Dungeness Road|TN29 9ND||vz|1d7|mo
+Chalet (nom non renseigné)|ch|||Dungeness Road|TN29 9ND||vb|1ce|mo

@@ -1,0 +1,35 @@
+@gb_luton|51.7|-0.6|gb|Luton
+Hampton by Hilton London Luton Airport|h|3|188|Kimpton Road 42-50|LU2 0NB||1c8|1ko|o
+Holiday Inn London Luton North|h|4|157|Hitchin Road|LU2 8DL||1mt|1ni|o
+Spark by Hilton Luton|h|4|86|Mill Street 2-4|LU1 2NA||1ep|1em|o
+Citi Hotel Luton|h||68|Guildford Street 40A|LU1 2PA||1eb|1fg|o
+Baileys Farm|mh||||||1el|23t|o
+Courtyard|h|||Airport Way|LU2 9LF||1ci|1nw|o
+Holiday Inn Express|h|||Percival Way 2|LU2 9GP||1d2|1p1|o
+Holiday Inn London Luton Airport|h|||Airport Way|LU2 9LF||1d0|1o5|o
+Hyde Mill Bed & Breakfast|mh|||Lower Harpenden Road|LU2 9PX||12u|1vf|o
+Ibis|h|||Spittlesea Road|LU2 9NZ||1d4|1od|o
+Ibis Budget Luton|h||||LU2 9DQ||1cl|1o2|o
+Icon Hotel Luton|h|||Stuart Street 15|LU1 2SA||1db|1ec|o
+Linton Luton Hotel|h|||Tennyson Road 136|LU1 3RP||1ai|1eq|o
+Luton Hoo|h|5||Luton Hoo Estate|LU1 3TQ||16z|1k7|o
+Premier Inn Luton (Airport)|h|||Osborne Road|LU1 3HJ||1c2|1it|o
+Premier Inn Luton Town Centre|h|||Regent Street|LU1 5FA||1d5|1el|o
+Stockwood Hotel|ah|||Stockwood Crescent 41-43|LU1 3SS||1c1|1eh|o
+Stuart Hotel|h|||Stuart Street 74|LU1 2SW||1dw|1do|o
+Sunnyside Guest House|mh||||||1go|18d|o
+Sunview Guest House|mh|||Dunstable Road 525|LU4 8QN||1hc|132|o
+The Boot|mh||||||162|2cd|o
+The Chequers|mh|||Sharpenhoe Road 171|LU3 3PS||1wc|17a|o
+The Chiltern Hotel|h|||Waller Avenue|LU4 9RU||1hj|156|o
+The Old Forge|mh|||Sharpenhoe Road 133|LU3 3PS||1vy|17q|o
+The Pines Hotel|h|||Marsh Road 10|LU3 2NH||1jf|16i|o
+The Quality Skyline Hotel|h|||Dunstable Road 244-262|LU4 8JL||1g0|19v|o
+The Red Lion|mh||||||1ff|22y|o
+The Red Lion hotel|h|||Castle Street 2|LU1 3AA||1de|1fh|o
+The Signpost Hostel|h|||Dunstable Road 280-282|LU4 8JN||1g4|19d|o
+Thistle Express Luton|h|||The Mall|LU1 2TR||1e9|1ez|o
+Travelodge Luton|h|||Dunstable Road 641|LU4 8RQ||1hj|10u|o
+Harpenden House|ap|||High Street|||ws|1vf|mo
+Hôtel (nom non renseigné)|h|||Mill Street 1|LU1 2NA||1er|1er|mo
+Whitney’s Apartment|ap||||||1cz|1h9|mo

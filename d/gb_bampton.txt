@@ -1,0 +1,6 @@
+@gb_bampton|51.6|-2.9|gb|Bampton
+The Market Tavern|h||9|Bridge Street|OX18 2HA||z1|ag5|o
+Haweswater Hotel|h|||Lakeside Road|CA10 2RP||mif|rv|o
+The Coach House|mh||||||yg|aes|o
+Tythe House|mh||||OX18 2BE||13j|akc|o
+Wheelgate House|mh|||Market Square|OX18 2JH||z4|age|o

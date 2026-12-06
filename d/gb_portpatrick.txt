@@ -1,0 +1,27 @@
+@gb_portpatrick|54.7|-5.3|gb|Portpatrick
+The Waterfront Hotel|h||15|North Crescent 7|DG9 8SX||13i|1en|o
+Crown Hotel|h||12|North Crescent 9|DG9 8SX||13j|1eq|o
+Knockinaam Lodge|h||10||DG9 9AD||yt|1on|o
+Dunskey Guest House|mh||9||||14d|1f8|o
+Harbour House Hotel|h||9|Main Street 53|DG9 8JW||13g|1ev|o
+Rickwood House Hotel|mh||6|Heugh Road|DG9 8TD||14b|1ev|o
+Blinkbonnie Guest House|mh||5|School Brae|DG9 8LG||13y|1fq|o
+Ardchoille B&B|mh||3|Blair Terrace 1|DG9 8SY||13q|1eq|o
+Knockniemoak Bed and Breakfast|mh||3||DG9 8TP||1fh|1fl|o
+Number 4 Portpatrick|mh||3|Blair Terrace 4|DG9 8SY||13p|1ep|o
+Fernhill Hotel & Restaurant|h||||DG9 8TD||143|1em|o
+Knockquhassen Farm B&B|mh||||||1h5|1pc|o
+Southcliff House Bed & Breakfast|mh||||||12u|1f7|o
+The Mount Stewart Hotel|h|||South Crescent|DG9 8JS||12v|1f8|o
+Melvin Lodge Guesthouse and Seaview Apartments|ap||3|Dunskey Street|DG9 8LE||12x|1ey|mo
+The Attic Portpatrick|ap||2|Colonel Street 11a|DG9 8JU||13b|1f8|mo
+Anglesea Apartments|ap||||||13g|1ex|mo
+Basketweavers Cottage|ch||||||13s|1ew|mo
+Carlton House|ch||||||13a|1f1|mo
+Hill Street Cottage|ch|||Hill Street|DG9 8JX||13j|1fa|mo
+Knockinaam House|ch|||Portree Terrace|||11e|1wb|mo
+Moir Cottage|ch|||South Crescent 27|DG9 8JR||13d|1ez|mo
+Shingle Lodge|ch||||DG9 9AD||yx|1o9|mo
+The Knowe|ch||||||13m|1ef|mo
+The Lighthouse Apartment|ch|||South Pier|DG9 8LE||130|1es|mo
+The Old Church Portpatrick|ch|||School Brae|DG9 8LG||13p|1fd|mo

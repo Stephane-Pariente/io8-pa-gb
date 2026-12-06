@@ -1,0 +1,17 @@
+@gb_totland|50.5|-1.7|gb|Totland
+Frenchmans Cove|mh|||Alum Bay Old Road|PO39 0HZ||1bf|16c|o
+Highdown Inn|mh|||Highdown Lane|PO39 0HY||1bp|17p|o
+Hilton House|mh|||Granville Road|PO39 0AZ||1eq|186|o
+Latton House|mh|||Madeira Road|PO39 0BJ||1ee|17r|o
+Littledene Lodge|mh|||Granville Road|PO39 0AX||1es|18k|o
+Sentry Mead|h|||Madeira Road|PO39 0BJ||1eg|17p|o
+The Golf House|mh|||Alum Bay Old Road|PO39 0JA||1b3|14e|o
+The Hermitage B&B|mh|||Cliff Road|PO39 0EW||1d3|166|o
+The Hoo|mh|||Colwell Road|PO39 0AB||1fg|19r|o
+Whitefield|mh|||Madeira Road|PO39 0BJ||1e5|186|o
+Youth Hostels Association|ah|3||Hurst Hill|PO39 0HD||1d7|17y|o
+Irex|ch||||||192|yf|mo
+Old Coastguard's Cottages|ap||||||1b0|14r|mo
+Pomone|ch||||||192|yd|mo
+The Bay Colwell|ch|||Fort Warden Road|PO39 0DA||1g2|192|mo
+Varvassi|ch||||||192|yg|mo

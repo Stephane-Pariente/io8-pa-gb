@@ -1,0 +1,52 @@
+@gb_northampton|52.0|-1.3|gb|Northampton
+Ibis|h|2|151|Marefair|NN1 1SR||1tu|32g|o
+Hilton Northampton|h|4|139|Watering Lane 100|NN4 0XW||1gp|34e|o
+The Crossroads Hotel|h||46|High Street|NN7 4PX||1sm|1qq|o
+Abington Avenue Guest House|mh|||Abington Avenue 123|NN1 4QB||1x3|39x|o
+Aviator Hotel|h|||Wellingborough Road|NN6 0BN||2bq|3y4|o
+Campanile Hotel|h|||Loake Close|NN4 5EZ||1fn|35q|o
+Castellana House|mh|||Hartwell Road 55|NN7 2LH||16z|386|o
+Church Farm Lodge|mh|||High Street|NN6 9NT||376|3ed|o
+Clifford Mill House|mh|||Clifford Hill|NN7 1AL||1u1|3om|o
+Cromwell Farm|mh|||Haselbech Road|NN6 6BT||314|2fz|o
+Days Inn|h||||||2df|1du|o
+Dodmoor House B & B|mh|||Weedon Lane|NN7 4TA||1v5|1ng|o
+Heyford B&B|mh|||Church Street 27|NN7 3LH||1pq|21c|o
+Highgate House|h|||Grooms Lane|NN6 8NN||2le|2me|o
+Hillcrest Bed And Breakfast|mh|||Mears Ashby Road 29|NN6 0HQ||24c|441|o
+Hillview Guest House|mh|||Wellingborough Road 399|NN1 4EY||1wg|3bg|o
+Holiday Inn|h|||High Street|NN7 4LP||1tc|1yl|o
+Holiday Inn|h|||Bedford Road|NN4 7YF||1rs|3d5|o
+Holiday Inn Express|h|||Loake Close|NN4 5EZ||1fl|358|o
+Holiday Inn Rugby-Northampton M1, Jct.18|h|||Rugby Road|NN6 7XR||2pn|169|o
+Langham Hotel|h|||Langham Place 4-5|NN2 6AA||1wl|33x|o
+Lingles Farm guesthouse|mh|||West Haddon Road|||2i1|23s|o
+Low Thatch Cottage B&B|mh|||High Street 29|NN6 7TS||2ny|19q|o
+Marriott Hotel|h|||Eagle Drive|NN4 7HW||1q2|39o|o
+Mercure|h|||Silver Street|NN1 2TA||1ua|337|o
+Murcott Mill|mh||||||2bi|1l5|o
+Murcott Mill Farmhouse B&B|mh|||Murcott|NN6 7QR||2bi|1l5|o
+Parkside B&B|mh|||Mill Lane 15|NN2 6QA||206|32e|o
+Premier Inn|h|||Bedford Road|NN4 7YD||1r3|3g3|o
+Premier Inn|h|||Weedon Road|NN7 4DD||1tf|2f3|o
+Premier Inn|h|||Newport Pagnell Road West|NN4 7JJ||1mq|34p|o
+Premier Inn Northampton Town Centre|h|||Swan Street|NN1 1FA||1tf|34y|o
+Rye Hill Country Cottages|mh|||Holdenby Road|NN6 8JR||2et|285|o
+Sedgebrook Hall|h|||Pitsford Road|NN6 8BD||2a2|2xo|o
+Sunley Hotel|h|||University Drive|NN1 5PH||1rx|365|o
+The Elms B&B|mh|||The Green 1|NN7 4AH||1rf|2hc|o
+The Falcon, Castle Ashby|h|||Compton Road|NN7 1LF||1r7|4aw|o
+The Plough Hotel|h|||Bridge Street|NN1 1PF||1t0|33z|o
+The Poplars Hotel|h|||Cross Street 33|NN3 7RZ||287|3fn|o
+The Quays|h|||Crow Lane|NN3 9DA||1w2|3ru|o
+The Walnut Tree Inn|h|||Station Road|NN7 3DS||1f4|2q9|o
+The Worlds End|h|||Northampton Road|NN6 0QQ||221|3xm|o
+Travelodge Northampton Central|h|||Gold Street 15|NN1 1RA||1tq|33k|o
+Travelodge Northampton Round Spinney|h|||Talavera Way|NN3 8RN||24w|3j8|o
+Travelodge Northampton Upton Way|h|||Upton Way|NN5 4EG||1t4|2sg|o
+Travelodge Northampton Wooton|h|||London Road|NN4 0TG||1jo|34y|o
+Westone Manor Hotel|h|||Ashley Way|NN3 3DS||1z0|3j5|o
+Windmill Cottage|mh|||Stoke Road 99|NN7 3DB||197|2uo|o
+Wold Farm B&B|mh|||Harrington Road|NN6 9RJ||2pz|3i6|o
+Appartement touristique (nom non renseigné)|ap|||Beaumont Drive 36|NN3 8PS||212|3rb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ny|19q|mo

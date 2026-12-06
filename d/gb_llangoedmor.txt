@@ -1,0 +1,9 @@
+@gb_llangoedmor|51.9|-4.8|gb|Llangoedmor
+Alma Grange|ch||5||SA43 2LJ||1fa|1f5|mo
+Trecift|ch||5||SA43 2LA||1g5|18w|mo
+Llan Mair|ch||3||SA43 2LG||1cz|1bd|mo
+The Coach House|ch||3||SA43 2LG||1ck|187|mo
+The Stables|ch||3||SA43 2LB||1f3|1c5|mo
+The Creamery|ch||2||SA43 2LB||1f1|1c6|mo
+Chalet (nom non renseigné)|ch||||||1f9|1ai|mo
+Owl Farm Holiday Cottages|ch||||||1f7|1ah|mo

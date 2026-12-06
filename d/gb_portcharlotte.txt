@@ -1,0 +1,8 @@
+@gb_portcharlotte|55.6|-6.5|gb|Port Charlotte
+An Taigh Osda|h||||PA49 7UN||19x|125|o
+Kentraw B&B|mh||||PA49 7UN||1ed|12x|o
+Loch Gorm House|mh||||PA49 7UN||1bq|13r|o
+Port Charlotte Hotel|h|||Main Street|PA48 7TU||12y|xs|o
+Port Charlotte Youth Hostel|ah|4|||||138|xp|o
+Old Gorton Schoolhouse|ch||||||1dz|150|mo
+Port Charlotte Halle Hall|ap||||||12m|xa|mo

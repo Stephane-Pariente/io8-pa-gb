@@ -1,0 +1,34 @@
+@gb_fortaugustus|57.0|-4.8|gb|Fort Augustus
+Caledonian Hotel|h|3|11|Fort William Road|PH32 4BQ||13r|wt|o
+Abbey Cottage B&B|mh||||PH32 4BD||143|xd|o
+Appin House|mh||||PH32 4DH||15d|xy|o
+Bank House B&B|mh||||||141|w9|o
+Beaufort House B&B|mh|||Station Road|PH32 4AY||143|wq|o
+Caledonian Cottage B&B|mh||||||140|wg|o
+Caledonian House B&B|mh||||||143|we|o
+Carn A Chuilinn B&B|mh|||Golf Course Road|PH32 4BY||11d|um|o
+Corrie Liath B&B|mh||||PH32 4DS||120|uu|o
+Kings Inn B&B|mh|||Station Road 1|||141|x2|o
+Loch Ness Guest House|mh||||||13p|wm|o
+Lorien House B&B|mh|||Station Road|PH32 4AY||142|x0|o
+Monks Retreat B&B|mh||||||13q|xi|o
+Morag’s Lodge|ah|||Bunoich Brae|PH32 4DG||150|wi|o
+Oaklands B&B|mh||||||13o|wg|o
+Old Pier House|h||||PH32 4BX||169|zn|o
+Richmond House Hotel|h||||PH32 4BD||144|x7|o
+Rose Cottage B&B|mh||||PH32 4BN||15i|we|o
+Schiehallion B&B|mh|||6|||135|vj|o
+Sonas Bed and Breakfast|mh||||PH32 4DH||15c|xt|o
+The Holt B&B|mh||||||14c|vx|o
+The Lovat|h||||PH32 4DU||13y|wp|o
+The White House B&B|mh||||||13t|x1|o
+Tigh na Mairi|mh||||||145|ul|o
+Gruinyards|ap||2|St Benedicts Abbey|||146|yk|mo
+7 Moathouse, Highland Club|ap||||PH32 4BJ||146|ya|mo
+Appartement touristique (nom non renseigné)|ap|||Fort William Road|||12e|v5|mo
+Chalet (nom non renseigné)|ch||||||13k|wu|mo
+Fort Augustus Chalet Park|ch|||Canalside|PH32 4BA||13x|tm|mo
+Kintore|ap|||Canal Side|||149|w3|mo
+Loch Ness Lodge Retreat|ch||||||124|uh|mo
+Loch Ness Pods|ch||||PH32 4BY||11h|uw|mo
+Shoreland Lodges|ch||||PH32 4BN||180|11u|mo

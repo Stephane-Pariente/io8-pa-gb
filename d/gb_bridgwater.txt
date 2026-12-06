@@ -1,0 +1,40 @@
+@gb_bridgwater|50.9|-3.4|gb|Bridgwater
+Sedgemoor Campus|h||986|Bath Road|TA6 4DE||1tw|36d|o
+Hinkley Campus|h||510|Wick Moor Drove|||2aq|20j|o
+Holiday Inn Express|h||138|Market Way|TA6 6DF||1jv|334|o
+The Walnut Tree|h||34|Fore Street 87|TA6 6QA||1hn|2z0|o
+Apple Tree Hotel & Restaurant|h||16|A39|TA5 1HZ||1w7|27r|o
+Acland Hood Arms Hotel|h|||High Street 11|TA5 1TB||25n|1zp|o
+Acorns Lodge hotel|h|||Taunton Road 61|TA6 3LP||1q3|330|o
+Admiral Blake Guest House|mh|||Monmouth Street 58-60|TA6 5EJ||1s4|34h|o
+Admiral's Rest Guest House|mh|||Taunton Road 5|TA6 3LW||1qv|32p|o
+Apple  View B & B|mh|||Chedzoy Lane|TA7 8QR||1u4|3dw|o
+Blake Arms|h||||||1r5|30y|o
+Brookland Hotel|h|||North Street 56|TA6 3PN||1rh|303|o
+Combe House Hotel|h|||Combe Lane|TA5 1RZ||1zk|1fc|o
+George Hotel|h||||||1xr|1vp|o
+Henfields Country Retreat|h||||||1yn|2ii|o
+Ibis Bridgwater|h|||Bristol Road|TA6 4FJ||1zr|36y|o
+Manor Farm Bed & Breakfast|mh|||Waterpits|TA5 1AT||1hq|21x|o
+Mercure Bridgwater|h|||Eastover 56-66|TA6 5AR||1rl|33q|o
+Parsonage Side Retreat|mh|||Stockland Bristol Road|TA5 2PT||27j|2hu|o
+Pig and Wheel (currently not trading)|h|||Bath Road|TA7 9AH||1wt|3tz|o
+Premier Inn Bridgwater|h||||||1wb|35c|o
+Premier Inn Bridgwater Gateway J24|h|||Poplar Court|TA6 6ZG||1jz|32m|o
+Robin Hoods Hut|mh||||||1i0|2ks|o
+Shapwick House|h||||||1w5|4cu|o
+The Campbell Room|ah|||Adscombe Lane|TA5 1HN||1tr|1tj|o
+The Grange|mh|||The Grange|TA5 2LD||1vy|2nu|o
+The Old Vicarage|h|||St Mary Street 45-51|TA6 3EQ||1r5|31q|o
+The Tudor Hotel & Restaurant|h|1||St Mary Street 21-25|TA6 3LX||1r3|326|o
+The White Hart|h|||Eastover 46-48|TA6 5AR||1rl|33j|o
+The friendly spirit|mh||||||1xa|2lm|o
+Travelodge|h||||TA6 6TS||1kv|347|o
+W C A Ltd|h|||Polden Business Centre|TA6 4AW||1y6|36s|o
+Westleigh Farm|mh|||Broomfield Road|TA5 2EH||1fu|25i|o
+Maison d'hôtes (nom non renseigné)|mh||3||||1tf|2vf|mo
+Maison d'hôtes (nom non renseigné)|mh||2||||22f|29w|mo
+Appartement touristique (nom non renseigné)|ap|||Bath Road|TA7 9QT||1rt|4ia|mo
+Bramley Lodge|ch|||Chedzoy Lane|TA7 8QR||1u6|3e5|mo
+Hôtel (nom non renseigné)|h||||||1yc|1nd|mo
+Rosewood House|ap|||Stathe Road|TA7 0RY||1a4|3qy|mo

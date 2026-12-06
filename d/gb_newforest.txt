@@ -1,0 +1,3 @@
+@gb_newforest|50.7|-1.7|gb|New Forest
+Lime Wood|h||||||19g|14q|o
+Lime Wood Hotel|h|||Beaulieu Road Lyndhurst|SO43 7FZ||194|14c|o

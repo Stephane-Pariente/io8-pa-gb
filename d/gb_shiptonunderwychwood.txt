@@ -1,0 +1,4 @@
+@gb_shiptonunderwychwood|51.7|-1.7|gb|Shipton Under Wychwood
+The Lamb Inn|h|3|10|High Street|OX7 6DQ||16t|rx|o
+The Shaven Crown|h||||OX7 6BA||182|sk|o
+King John's Barn|ch||||||130|126|mo

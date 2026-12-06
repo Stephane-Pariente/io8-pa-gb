@@ -1,0 +1,9 @@
+@gb_theshippen|50.5|-4.8|gb|The Shippen
+Riverside Hotel and Restaurant|h||||||1gq|tt|o
+YHA Boscastle|ah||||PL35 0HD||1gz|t0|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1h6|st|mo
+Chalet (nom non renseigné)|ch|||2|PL35 0AG||1gt|t9|mo
+Frogapits|ch||||||1gd|tr|mo
+Harbour View|ch||||||1gu|tc|mo
+Riverwood|ch|||Old Road 1|||1g5|tr|mo
+The Boathouse|ch||||||1gu|t7|mo

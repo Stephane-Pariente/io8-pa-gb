@@ -1,0 +1,17 @@
+@gb_hawick|55.1|-3.3|gb|Hawick
+Balcary House Hotel|h|||Buccleuch Road|TD9 0EH||2gp|3v4|o
+Colterscleuch|mh||||TD9 0LF||1xm|2xy|o
+Johnstone House|ah||||||1gj|uy|o
+Mansfield House Hotel|h|||Weensland Road|TD9 8LB||2jz|45u|o
+Mosspaul Inn|h||||TD9 0LP||1g3|2qu|o
+Old Tearoom Cottage|mh||||||281|5fg|o
+Potala House|mh||||||1gi|v5|o
+Tashi Deleg House|mh||||||1gl|v3|o
+Teviotside Travel Inn|h|||Teviotside Terrace 1|TD9 9QR||2it|3z5|o
+The Auld Cross Keys Inn|h|||Main Street|TD9 8NU||2r9|4r5|o
+Chalet (nom non renseigné)|ch||||||2pa|589|mo
+Chalet (nom non renseigné)|ch||||||2pp|56l|mo
+Chalet (nom non renseigné)|ch||||||1g3|2ql|mo
+Log Burner Apartment|ap|||Allars Bank 4|||2hc|3ys|mo
+Old Mansfield Bar|ap|||Mansfield Road 16|TD9 8AB||2je|40a|mo
+Rubeslaw Shepherds' Huts|ap||||||2vm|4ql|mo

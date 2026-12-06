@@ -1,0 +1,6 @@
+@gb_stboswells|55.4|-2.8|gb|St Boswells
+Buccleuch Arms Hotel|h||19|The Green|TD6 0EW||1at|15v|o
+Clint Lodge|mh||||TD6 0DZ||1fp|1b9|o
+Dryburgh Abbey Hotel|h|3|||TD6 0RQ||1di|15m|o
+Dryburgh Arms|mh|||Melbourne Place|TD6 0PA||1cx|zu|o
+Chalet (nom non renseigné)|ch||||||1fq|1bf|mo

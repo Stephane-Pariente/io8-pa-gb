@@ -1,0 +1,10 @@
+@gb_lutterworth|52.3|-1.5|gb|Lutterworth
+Best Western Plus Ullesthorpe Court Hotel & Golf Club|h|||Frolesworth Road|LE17 5BZ||1he|1w3|o
+Hothorpe Hall|h|||Hothorpe Hall|LE17 6QX||18d|3qe|o
+Jasmine House B&B|mh|||High Street 45|LE17 4AY||16r|2b8|o
+Kilworth House Hotel|h|||Lutterworth Road|LE17 6JE||14d|2yp|o
+Little Lodge|mh|||Lutterworth Road 17|LE17 4JW||153|2kj|o
+Travelodge Lutterworth|h|||Rugby Road|LE17 4HB||15z|2bu|o
+Victoria Farm|mh|||High Cross Road|LE17 5AU||1hy|1je|o
+Chalet (nom non renseigné)|ch||||||17e|2cl|mo
+Hôtel (nom non renseigné)|h||||||14a|1yi|mo

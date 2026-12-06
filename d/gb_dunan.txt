@@ -1,0 +1,10 @@
+@gb_dunan|57.1|-6.2|gb|Dunan
+Old School Cottage|mh||||||1d3|1iu|o
+Tigh a Chaorainn|mh||||||1do|1h8|o
+Kinloch Ainort Apartments|ap||4||||1ci|wp|mo
+Chalet (nom non renseigné)|ch||||||1bf|1l0|mo
+Luibgrianaigskye|ch|||Luib 3|||1cy|181|mo
+Oir na Mara|ch||||||1fv|1eb|mo
+The Green Shed|ch||||||1cc|1jl|mo
+The Orange Shed|ch||||||1cd|1jk|mo
+The Tin Sheds|ch||||||1cd|1jj|mo

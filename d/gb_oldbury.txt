@@ -1,0 +1,15 @@
+@gb_oldbury|52.3|-2.2|gb|Oldbury
+Holiday Inn Express|h|3|109|Wolverhampton Road|||1i4|1de|o
+ibis styles|h||85|Wolverhampton Road 999|B69 4RJ||1h4|1di|o
+Redwings Lodge Hotel|h|3|76|Wolverhampton Road 967|B69 4RJ||1gi|1e1|o
+Domo Boutique Hotel|h||5|Church Square 1|||1kh|1f9|o
+Mara Boutique Hotel Apartments|ap||5|Dudley Road East 147|||1ma|1bv|o
+Haya Guest House|mh|||Bloxcidge Street 13|||1gt|1id|o
+Highfield House Hotel|h||||||1cm|16a|o
+Premier Inn|h|||Wolverhampton Road|B69 2BH||1js|1am|o
+Rowley Olympic Rooms|mh|||Portway Hill 23|||1j8|15w|o
+Travelodge Birmingham Oldbury|h||||||1jj|1b2|o
+Crown House Studio Apartments|ap||19|Green Street|||1k7|1gl|mo
+Brades Rise Retreat|ch|||Brades Rise 14|||1l3|1al|mo
+Cosy 3-bed House|ch|||Dudley Road East 112|||1mg|1b4|mo
+Mc Kean House Serviced Accomodation|ap|||McKean Road 53|||1lp|1g3|mo

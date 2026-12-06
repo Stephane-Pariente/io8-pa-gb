@@ -1,0 +1,9 @@
+@gb_woking|51.2|-0.7|gb|Woking
+Hilton Woking|h||189|Church Street W|GU21 6AX||wx|12k|o
+DoubleTree by Hilton Hotel Woking|h|4|170|Victoria Way|GU21 8EW||xw|144|o
+Talbot Inn|h||43|High Street|GU23 6BB||s3|1mk|o
+Gorse Hill Hotel|h||||||s4|sb|o
+Premier Inn|h|||Church Street West Eurobet House|GU21 6HT||ws|12a|o
+Premier Inn|h|||Bridge Barn Lane|GU21 6NL||wi|yv|o
+Travelodge Woking Central|h|||Oriental Road|GU22 7PJ||wn|13u|o
+Hôtel (nom non renseigné)|h||||||wh|z0|mo

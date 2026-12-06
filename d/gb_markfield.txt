@@ -1,0 +1,3 @@
+@gb_markfield|52.5|-1.4|gb|Markfield
+Field Head Hotel|h||||||1fu|118|o
+Travelodge|h|||Little Shaw Lane|LE67 9PP||1id|sl|o

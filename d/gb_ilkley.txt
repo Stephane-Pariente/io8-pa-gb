@@ -1,0 +1,12 @@
+@gb_ilkley|53.7|-2.0|gb|Ilkley
+Craiglands Hotel|h|3|63|Cowpasture Road|LS29 8RG||1pa|1fa|o
+Chevin End|mh|||West Chevin Road|LS29 6BE||1ha|25a|o
+Dales View Cottage Bed & Breakfast|mh|||Skipton Road 142|LS29 9BQ||1rf|195|o
+Ilkley Riverside Hotel|h|||Bridge Lane 26|LS29 9EU||1rh|1bk|o
+Lumb Beck Farm House Bed & Breakfast|mh|||Moorside Lane|LS29 9JX||1qy|vh|o
+One Tivoli Place|mh|||Tivoli Place 1|LS29 8SU||1pz|1eo|o
+The Black Hat|mh|||Church Street 11|LS29 9DR||1qt|1ct|o
+The Briery Retreat & Conference Centre|h|||Victoria Avenue 38|LS29 9BW||1qf|18b|o
+The Cow and Calf|h|||Hangingstone Road|LS29 8BT||1ns|1k8|o
+The Crescent Inn|h||||||1qr|1d5|o
+Westwood Lodge Apartments|ap|||Wells Road|LS29 9JF||1ow|1bb|mo

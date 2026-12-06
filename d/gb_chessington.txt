@@ -1,0 +1,4 @@
+@gb_chessington|51.2|-0.5|gb|Chessington
+Chessington Azteca Hotel|h|||Leatherhead Road|KT9 2NE||15n|1ex|o
+Chessington Safari Hotel|h||||||15t|1f5|o
+Premier Inn Chessington|h||||||14o|1f5|o

@@ -1,0 +1,37 @@
+@gb_portsmouth|50.6|-1.3|gb|Portsmouth
+Abbey Lodge|mh|||Waverley Road 30|PO5 2PW||1f2|1pw|o
+Albatross|mh|||Waverley Road 51|PO5 2PJ||1ew|1pk|o
+Anstey Hotel|h|||Clarendon Road 116,118|||1e1|1pj|o
+Avarest Guest House|mh|||Waverley Grove 10|||1ex|1px|o
+Bear Hotel|h||||||1xs|2gx|o
+Britannia Guest House|mh|||Granada Road 48|PO4 0RJ||1e6|1q6|o
+Duke of Buckingham|h|||High Street 119|PO1 2HW||1h4|1iz|o
+Esk Vale Guest House|mh|||Granada Road 39|PO4 0RD||1e9|1q3|o
+Farmhouse|h|||Burrfields Road|PO3 5HH||1nn|1yg|o
+Ferry House Lodge|h|||Mile End Road 472|PO2 7BX||1m4|1ne|o
+Holiday Inn|h|||Pembroke Road|PO1 2TA||1gj|1jz|o
+Holiday Inn Express|h||||PO1 3FD||1id|1ie|o
+Holiday Inn Express Portsmouth - North|h|||Eastern Road|PO6 1UN||1tm|1zu|o
+Ibis Budget|h|||Fratton Way|PO4 8SL||1ib|1sx|o
+Marriott Hotel|h|||Southampton Road|PO6 4SH||1wa|1m5|o
+Norfolk House|mh||||||1ea|1pq|o
+Portsmouth Inns|h|||Landport Terrace 20|||1hb|1ks|o
+Premier Inn|h||||||1ft|1j7|o
+Premier Inn|h||||||1jf|1hx|o
+Premier Inn|h||||||1xz|284|o
+Premier Inn|h|||Isambard Brunel Road 1|PO1 2FT||1j0|1m3|o
+Premier Inn (Port Solent East)|h||||||1wa|1ls|o
+Premier Inn (Port Solent)|h||||||1we|1lk|o
+Premier Inn Havant South|h|3||Langstone Road|PO9 1SA||1wp|2fl|o
+St Margaret's Lodge|mh|||Craneswater Gate 1,3|PO4 0NZ||1ei|1qu|o
+Stattons Hotel|h|||Florence Road 6|PO5 2NE||1e7|1oe|o
+The Keppel's Head|h|||The Hard 24,26|PO1 3DT||1iy|1hy|o
+The Moorings|mh|||Waverley Road 49|||1ev|1pj|o
+The Pembroke Park Hotel|mh|||Bellevue Terrace 1|||1gk|1ko|o
+The Royal Maritime Club|h||||||1kh|1gx|o
+The Royal Maritime Club|h|||Queen Street 75-80|PO1 3HS||1jf|1ic|o
+The Ship Leopard Boutique Hotel|h|||The Hard 15-16|PO1 3DT||1j2|1ht|o
+Travelodge Portsmouth|h|||Kingston Crescent|PO2 8AB||1n8|1o3|o
+Travelodge Portsmouth City Centre|h|||Stanhope Road|PO1 1FB||1jk|1lm|o
+Village Hotel|h|||Lakeshore Drive|PO6 3FR||1uo|1q2|o
+ibis Portsmouth Centre|h|||Winston Churchill Avenue|PO1 2LX||1i8|1lk|o

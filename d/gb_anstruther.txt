@@ -1,0 +1,18 @@
+@gb_anstruther|56.0|-2.9|gb|Anstruther
+Beaumont Lodge|mh||3|Pittenweem Road|KY10 3DT||1ox|1gv|o
+Albert Cottage Bed And Breakfast|mh|||Viewforth Place 15|KY10 2PZ||1nj|1a9|o
+Chrichton House|mh||||||1pm|1hw|o
+Murray Library Hostel|ah||||||1px|1jc|o
+The Royal Hotel|h|||Rodger Street 20|KY10 3DU||1q0|1j1|o
+The Spindrift|mh|||Pittenweem Road|KY10 3DT||1os|1ga|o
+The Waterfront|h||||||1pv|1jr|o
+Catchpenny Safari Lodges|ch||||KY9 1EU||1iz|uu|mo
+Chalet (nom non renseigné)|ch||||||1q4|17l|mo
+Chalet (nom non renseigné)|ch||||||20u|28e|mo
+Chalet (nom non renseigné)|ch||||||20z|293|mo
+Chalet (nom non renseigné)|ch||||||216|29q|mo
+Chalet (nom non renseigné)|ch||||||21b|2ad|mo
+Chalet (nom non renseigné)|ch||||||21o|2ar|mo
+Chalet (nom non renseigné)|ch||||||221|2b0|mo
+Chalet (nom non renseigné)|ch||||||22c|2be|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kw|11n|mo

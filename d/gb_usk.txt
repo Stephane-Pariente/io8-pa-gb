@@ -1,0 +1,10 @@
+@gb_usk|51.5|-3.1|gb|Usk
+Alice Springs Lodge|mh||||NP15 1PP||1vk|16w|o
+Cwrt Bleddyn Hotel|h||||NP15 1PG||16t|1fb|o
+Glen-Yr-Afon Hotel|h|||Pontypool Road|NP15 1SY||1kk|1gx|o
+Kings Head Hotel|h|||Old Market Street 18|NP15 1AL||1jn|1if|o
+The Lodge|h|||Chepstow Road|NP15 1EY||1m3|1tv|o
+The New Court Inn|h|||Maryport Street 62|NP15 1AE||1k1|1iv|o
+The Olway Inn & Hotel|mh|||Chepstow Road|NP15 1EW||1kn|1lm|o
+Three Salmons Hotel|h||||||1kk|1ih|o
+Maison d'hôtes (nom non renseigné)|mh||||||1bn|17d|mo

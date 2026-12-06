@@ -1,0 +1,18 @@
+@gb_southendonsea|51.4|0.5|gb|Southend-on-Sea
+Skylark Hotel|h||75|Aviation Way|SS2 6UN||1b3|1f8|o
+The Last Post|h||14|Weston Road|SS1 1AS||11z|1n5|o
+Aldridge Guest House|mh|||Hartington Road|||118|1pa|o
+Atantis Bed & Breakfast|mh||||||11j|1m5|o
+Benson's Guest House|mh|||Hartington Road 8-10|||112|1pf|o
+Caris Guest house|mh|||Hartington Road|||11d|1p9|o
+Holiday Inn Southend|h||||||1ad|1k0|o
+Palace Hotel|h|||Church Road|SS1 2AL||115|1o2|o
+Premier Inn|h|||Thanet Grange|SS2 6GB||195|1ek|o
+Premier Inn|h|||Eastern Esplanade 213|SS1 3AD||10e|1w2|o
+Premier Inn|h||||||10c|1s3|o
+Roslin Beach Hotel|h|||Thorpe Bay Esplanade 10-12|SS1 3BG||107|1ww|o
+Shoeburyness Hotel|h|||High Street 1|SS3 9AJ||zt|29r|o
+The Gladstone Guest House|mh||||||11b|1pc|o
+The Hope Hotel|h|||Marine Parade 34|SS1 2EJ||10z|1p8|o
+The Ivy Downs Gues House|mh|||Hartington Road 50-52|||11e|1p8|o
+Travelodge|h|||Chichester Road|SS1 2JY||12p|1nb|o

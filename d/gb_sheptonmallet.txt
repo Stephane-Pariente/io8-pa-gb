@@ -1,0 +1,7 @@
+@gb_sheptonmallet|51.0|-2.7|gb|Shepton Mallet
+Carlton House|h||||||1f4|1c4|o
+Charton Inn|mh|||Charlton Road 28|BA4 5PH||1g7|19m|o
+The Shubbery Hotel|h|||Commercial Road 17|BA4 5BU||1gr|164|o
+The shrubbery Hotel|h|||Commercial Road 17|BA4 5BU||1gr|164|o
+Marigold|ch||||||1mn|142|mo
+Primrose|ch||||||1mn|141|mo

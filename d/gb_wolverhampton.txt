@@ -1,0 +1,19 @@
+@gb_wolverhampton|52.4|-2.3|gb|Wolverhampton
+A Park View Hotel|h|||Park Road West 12-13|WV1 4PP||1g0|18f|o
+Barons Court Hotel|h|||Goldthorn Hill 142|WV2 3JE||1an|1aj|o
+Britannia Hotel|h|||Lichfield Street|WV1 1DD||1fs|1d0|o
+Ely House Hotel|h|||Tettenhall Road 53|WV3 9NB||1fs|17k|o
+Harwin Hotel|h||||||1le|14x|o
+Holiday Inn Wolverhampton - Racecourse|h|||Dunstall Park|WV6 0PE||1kh|180|o
+Mercure Wolverhampton Goldthorn Hotel|h||||||1cm|197|o
+Mount Hotel|h||||WV6 8HL||1g7|vp|o
+Novotel Wolverhampton|h|||Union Street|WV1 3JN||1f8|1dv|o
+Premier Inn|h||||WV10 6TA||1tm|1cy|o
+Premier Inn Wolverhampton City Centre Hotel|h|||Broad Gauge Way|WV10 0BA||1gb|1e3|o
+Premier Lodge|h||||||1fm|1d6|o
+Quality Hotel|h|||Tettenhall Road 40-50|WV1 4SW||1g8|171|o
+Queen Victoria Hotel|h|||Albert Road 77-79|WV6 0AG||1h0|15m|o
+Ramada by Wyndham Park Hall|h|||Park Drive|WV4 5AJ||18o|1bc|o
+Revelstoke Guest House|mh|||Tettenhall Road 124|WV6 0BL||1ht|14h|o
+The York Hotel|h|||Tettenhall Road 138|WV6 0BQ||1i2|147|o
+Ymca|ah||||||1ej|1b8|o

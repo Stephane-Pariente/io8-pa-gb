@@ -1,0 +1,30 @@
+@gb_hull|53.6|-0.7|gb|Hull
+DoubleTree by Hilton Hull|h|4|165|Ferensway 24|HU2 8NH||14y|2pw|o
+Campanile|mo|||Beverley Road 20|HU2 9AN||15f|2q5|o
+Cornmill Hotel|h||||||162|2yh|o
+Dorchester Hotel|h||||||18h|2pb|o
+Earlsmere|mh|||Sunnybank 76-78|HU3 1LQ||15u|2kf|o
+Garden Mews Hotel|h|||John Street 13-14|HU1 3HA||153|2se|o
+Gilson Hotel|h|||Anlaby Road 11A|HU1 2PJ||13p|2ql|o
+Green Ginger House|h|||Land of Green Ginger 4|HU1 2EA||13s|2tn|o
+Hideout|h|||North Church Side 9|HU1 1RP||13h|2tn|o
+Holiday Inn|h||||HU1 2BX||130|2rw|o
+Holiday Inn Express|h|||Ferensway 80|HU2 8LN||14i|2qb|o
+Ibis|h|||Ferensway|HU1 2NL||13i|2qy|o
+Inn keeper's Lodge|h||||||19u|1vd|o
+Kingston Theatre Hotel|h|||Kingston Square 1-2|HU2 8DA||151|2sb|o
+Kingstown Hotel|h||||||13c|3q0|o
+Marlbrough Hotel|h||||||164|2mg|o
+Mercure Hull|h|||Grange Park Lane|HU10 6EA||1a5|1x3|o
+Old Grey Mare|h|||Cottingham Road 191-193|HU5 2EG||1av|2k4|o
+Premier Inn|h||||HU7 3DD||1hq|2oz|o
+Premier Inn|h||||||13e|2v9|o
+Rowley Manor Country House Hotel|h||||||1e5|1dm|o
+The Carmichael Hotel|h|||George Street 41-63|HU1 3AB||14m|2st|o
+The Royal Hotel|h||||||141|2qh|o
+The Ship's Quarters Motel|h|||Beverley Road|HU6 0AJ||1ke|2j2|o
+The Village|h|||Henry Boot Way|HU4 7DY||y9|28q|o
+Travelodge Hull Central|h|||Pryme Street 1|HU2 8HR||158|2qc|o
+Willerby Manor Hotel|h|||Well Lane|HU10 6ER||||o
+Burton Constable|ch||||||1ks|3tw|mo
+Radstock Walk|ap|||Radstock Walk|||1ez|3br|mo

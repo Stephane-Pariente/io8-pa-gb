@@ -1,0 +1,7 @@
+@gb_crickhowell|51.7|-3.3|gb|Crickhowell
+Bear Hotel|h|||High Street|NP8 1BW||189|19a|o
+Greenhill Villas|mh||||||17i|1a3|o
+Maison50 Rooms|mh|||High Street 50|NP8 1BH||181|196|o
+Neuadd Cottages|h|||Beaufort Road|NP8 1LE||14i|13v|o
+The Manor Hotel|h|||Brecon Road|NP8 1SE||1ak|17b|o
+Wern Watkin|ah||||||10f|187|o

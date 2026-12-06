@@ -1,0 +1,5 @@
+@gb_eastmolesey|51.3|-0.5|gb|East Molesey
+The Lion Gate Mews|h||9|Hampton Court Road 1|KT8 9DD||tj|19c|o
+King's Arms|h|||Hampton Court Road|KT8 9DD||tk|194|o
+Mitre Hotel|h|||Hampton Court Road|KT8 9BN||t1|17p|o
+The King's Rest|ap||||||s7|16u|mo

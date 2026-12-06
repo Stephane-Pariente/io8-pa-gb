@@ -1,0 +1,8 @@
+@gb_corfecastle|50.5|-2.2|gb|Corfe Castle
+Bankes Arms Hotel|h|||East Street 23|BH20 5ED||12h|13s|o
+Burnbake House|mh||||||16n|1g1|o
+Mortons Manor|h|||East Street|BH20 5EE||12a|143|o
+Middlebere Farmhouse|ch||||||1d1|16s|mo
+North Cottage|ch||||||1d3|16s|mo
+Ower Paradise|ch||||BH20 5JN||1b6|1io|mo
+The Bakehouse|ch||||||1d3|16p|mo

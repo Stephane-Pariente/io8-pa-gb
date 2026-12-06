@@ -1,0 +1,105 @@
+@gb_illogan|50.1|-5.4|gb|Illogan
+1|ch|||1|||172|vx|mo
+10|ch||||||174|vi|mo
+100|ch||||TR16 4PE||17e|w9|mo
+101|ch||||TR16 4PE||17e|wc|mo
+102|ch||||TR16 4PE||17g|we|mo
+103|ch||||TR16 4PE||17i|wb|mo
+104|ch||||TR16 4PE||17h|w9|mo
+105|ch||||TR16 4PE||17j|w9|mo
+106|ch||||TR16 4PE||17i|w6|mo
+107|ch||||TR16 4PE||17g|w6|mo
+108|ch||||TR16 4PE||17g|w3|mo
+109|ch||||||17f|w1|mo
+11|ch||||||174|vj|mo
+12|ch||||||174|vg|mo
+120|ch||||||16q|vp|mo
+121|ch||||||16p|vo|mo
+122|ch||||||16o|vo|mo
+123|ch||||||16n|vn|mo
+124|ch||||||16m|vk|mo
+125|ch||||||16n|vi|mo
+126|ch||||||16n|vg|mo
+127|ch||||||16n|ve|mo
+128|ch||||||16n|vc|mo
+129|ch||||||16p|vb|mo
+12a|ch||||||174|vh|mo
+14|ch||||||176|vg|mo
+15|ch||||||177|vf|mo
+16|ch|||6|||175|vx|mo
+17|ch|||6|||175|vv|mo
+18|ch|||6|||175|vu|mo
+19|ch|||6|||175|vs|mo
+2|ch|||2|||172|vv|mo
+20|ch|||6|||176|vr|mo
+21|ch||||||177|vj|mo
+22|ch||||||177|vk|mo
+23|ch||||||177|vm|mo
+26|ch|||6|||175|vp|mo
+27|ch||||||178|vr|mo
+28|ch||||||178|vs|mo
+29|ch||||||179|vt|mo
+3|ch|||3|||172|vu|mo
+30|ch||||||178|vv|mo
+31|ch||||||178|vw|mo
+32|ch||||||179|vw|mo
+33|ch||||||17b|vr|mo
+34|ch||||||17b|vs|mo
+35|ch||||||17b|vs|mo
+36|ch||||||17b|vu|mo
+37|ch||||||17b|vv|mo
+38|ch||||||17c|vw|mo
+39|ch||||||17d|vr|mo
+4|ch|||4|||172|vs|mo
+40|ch||||||17d|vs|mo
+41|ch||||||17d|vu|mo
+45|ch||||||17e|vo|mo
+46|ch||||||17f|vr|mo
+47|ch||||||17f|vs|mo
+48|ch||||||17g|vs|mo
+5|ch|||5|||173|vr|mo
+6|ch|||6|||173|vp|mo
+61|ch||||||173|w1|mo
+62|ch||||||171|w0|mo
+63|ch||||||170|w3|mo
+64|ch||||||170|w6|mo
+65|ch||||TR16 4PE||16z|w9|mo
+66|ch||||||16z|wc|mo
+67|ch||||||16y|we|mo
+69|ch||||||172|wg|mo
+7|ch|||8|||173|vn|mo
+70|ch||||||172|wd|mo
+71|ch||||||172|wa|mo
+71a|ch||||||172|w6|mo
+72|ch||||TR16 4PE||174|w6|mo
+73|ch||||TR16 4PE||174|w9|mo
+74|ch||||TR16 4PE||174|wc|mo
+75|ch||||TR16 4PE||175|we|mo
+76|ch||||TR16 4PE||177|we|mo
+77|ch||||TR16 4PE||177|wb|mo
+78|ch||||TR16 4PE||176|w8|mo
+79|ch||||TR16 4PE||177|w4|mo
+8|ch|||9|||173|vm|mo
+80|ch||||TR16 4PE||178|w6|mo
+81|ch||||TR16 4PE||179|w9|mo
+82|ch||||TR16 4PE||179|wc|mo
+83|ch||||||174|wg|mo
+84|ch||||TR16 4PE||175|wh|mo
+85|ch||||TR16 4PE||177|wh|mo
+86|ch||||TR16 4PE||17a|wh|mo
+87|ch||||TR16 4PE||17c|wh|mo
+88|ch||||TR16 4PE||17e|wg|mo
+89|ch||||TR16 4PE||179|we|mo
+9|ch|||10|||174|vk|mo
+90|ch||||TR16 4PE||17d|we|mo
+91|ch||||TR16 4PE||17b|wd|mo
+92|ch||||||17a|wa|mo
+93|ch||||||17b|w7|mo
+94|ch||||||17a|w3|mo
+95|ch||||TR16 4PE||178|w0|mo
+96|ch||||TR16 4PE||17b|vz|mo
+97|ch||||TR16 4PE||17e|vy|mo
+98|ch||||TR16 4PE||17c|w2|mo
+99|ch||||TR16 4PE||17d|w6|mo
+Main Reception|ch||||||16u|vs|mo
+Trengove Farm|ch|||Cot Road|TR16 4PS||169|xa|mo

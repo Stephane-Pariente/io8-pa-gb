@@ -1,0 +1,8 @@
+@gb_bonnyrigg|55.7|-3.2|gb|Bonnyrigg
+Borthwick Castle Hotel|h||||EH23 4QY||z7|1hh|o
+Dalhousie Castle|h|||B704|EH19 3JB||18n|wm|o
+Dower House|mh||||||18f|x3|o
+Fairshields|mh||||||12d|2b1|o
+The Retreat|h||||||1ao|to|o
+The Stair Arms Hotel|h||||EH37 5TX||1by|1p4|o
+Hôtel (nom non renseigné)|h||||||153|z1|mo

@@ -1,0 +1,40 @@
+@gb_salisbury|50.8|-2.3|gb|Salisbury
+The Old Mill|h||11|Town Path|SP2 8EU||21c|3sk|o
+The Old House Guest House|mh||9|Wilton Road 161|||248|3po|o
+Avonlea House|mh||3||||27o|3vh|o
+Antrobus Arms Hotel|h|||Church Street 15|||2vc|3zs|o
+Barnfield B&B|mh||||||1ix|465|o
+Cricket Field House|mh|||Wilton Road|SP2 9NS||24k|3ny|o
+Edwardian Lodge|mh|||Castle Road 59|SP1 3RH||259|3vr|o
+Fairlawn House|h||||||2vn|40d|o
+Gray Manor Hotel|h||||SP4 0EG||30q|4vk|o
+High Post Hotel|h||||||2j8|3yp|o
+Hillside Self Catering|mh|||Whitesbury Road|SP5 4JE||1sz|3wp|o
+Hotel Peartree|ap|||Mill Road 17-19|SP2 7RT||22z|3ti|o
+Langley Wood House|mh||||||1ei|4q5|o
+Lodge Farmhouse|mh|4||Ox Drove|SP5 5LU||1jw|2rj|o
+Mandalay Guest House|mh||||||2v9|3xn|o
+Mercure Salisbury White Hart|h|4||St John's Street 1|SP1 2SD||220|3wt|o
+Milford Hall|h|||Castle Street 206|||24d|3vz|o
+Parkhouse Motel|h||||||30m|4v6|o
+Porton Hotel|h||||||2im|4fa|o
+Premier Inn|h|||New Petersfinger Road|SP1 2FF||20m|41v|o
+Premier Inn|h|||Pearce Way|SP1 3GU||28j|42s|o
+Riverside Hotel|h|||Harnham Road 70|SP2 8JN||208|3um|o
+Rookseat B&B|mh||||||1gw|4ix|o
+Stonehenge Farmhouse|h|||Amesbury Road|SP4 0EW||2xm|4m8|o
+The Cathedral Hotel|h||||||22o|3wo|o
+The Courtyard at Park Farm|h|||East Knoyle|SP3 6BB||259|11k|o
+The George Hotel|h|||High Street 19|SP4 7ET||2vk|404|o
+The Lamb|h||||||29y|1bi|o
+The Merchant's House Hotel|h|||Milford Street 27-33|SP1 2AP||22n|3x4|o
+The Old Rectory|mh|||Belle Vue Road 75|SP1 3YE||248|3wt|o
+The Red Lion Hotel|h|||Milford Street|SP1 2AN||22k|3ws|o
+The Rose and Crown Hotel|h||||||207|3vg|o
+Three Crowns Guest House|mh|||Town Path|SP2 8EU||215|3sd|o
+Three Kings|mh||||||219|3sg|o
+Travelodge Countess Services|h||||||2x5|405|o
+Victoria Lodge|mh|||Castle Road 61|SP1 3RH||25a|3vr|o
+Waterside Mill B&B|mh||||||1hf|4a5|o
+Witherington Farm|mh||||||1pr|4b4|o
+Appartement touristique (nom non renseigné)|ap|||Fowler's Road 31|SP1 2QP||22e|3yj|mo

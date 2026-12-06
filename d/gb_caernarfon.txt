@@ -1,0 +1,83 @@
+@gb_caernarfon|52.8|-4.5|gb|Caernarfon
+YHA Snowdon Llanberis|ah||12|Stryd Ceunant|LL55 4SR||2fl|2u8|o
+Glyn Afon|mh||8|Stryd Fawr 72|LL55 4HA||2gy|2vq|o
+Groeslon Tŷ Mawr|mh||5||||2xb|2mt|o
+Hertfordshire Snowdownia Centre|ah||5|Hafod y Llan|LL55 4NL||1uf|3gu|o
+Plas Tan y Graig|mh||5|Smith St|LL55 4LT||1mw|32j|o
+Basecamp Wales|ah|||Lôn Ddŵr|LL54 6RP||1w3|1rb|o
+Beech Bank|mh|||Stryd Fawr 2|LL55 4EN||2hp|2v2|o
+Bens Bunkhouse|ah|||Nant Peris|LL55 4UD||2dl|33v|o
+Big Bunkhouse|ah||||||21k|2rh|o
+Black Jacks of the Black Boy|h||||||2ms|1q2|o
+Boulder Adventures|mh|||Ffordd Ty Du|LL55 4HD||2gv|2uw|o
+Bron Menai|mh|||Ffordd Y Gogledd|LL55 1BA||2nc|1ra|o
+Bryn Dinas Camping Pods|ah||||||1sh|3gk|o
+Bryn Eistedfodd B&B|mh||||||1q1|12z|o
+Bryn Gwynant Hostel|ah||||LL55 4NP||1vd|3n2|o
+Bryn Mor Beach Hotel|h||||||270|19t|o
+Bwythyn Bach|ah||||||217|2sf|o
+Caer Menai Guest House|mh|||Stryd yr Eglwys 15|LL55 1SW||2mt|1pr|o
+Castell Cidwm|mh||||||25c|2m7|o
+Castell Cidwm Lodge|mh||||||25e|2m7|o
+Celtic Royal Hotel|h|||Bangor Street|LL55 1AY||2n5|1r5|o
+Craflwyn Hall|h||||LL55 4NG||1pc|36r|o
+Dinorwig Lodge|ah||||||2kz|2y3|o
+Dol Peris|mh||||||2gt|2vo|o
+Dol a Fon|mh|||Stryd Fawr|LL55 4SU||2gb|2wj|o
+Dolbadarn Hotel|h|||Stryd Fawr|LL55 4SU||2gi|2w4|o
+Erw Fair|mh|||Stryd Fawr|LL55 4HA||2gz|2vl|o
+Gallt y Glyn|h||||LL55 4EL||2ip|2sw|o
+Graianfryn Vegetarian Guesthouse|mh|||Penisarwaun|LL55 3NH||2qf|2qu|o
+Helfa Fawr|ah||||||2a5|2yf|o
+Jesse James Bunkhouse|ah|||Penisarwaun|LL55 3DA||2py|2qi|o
+Llyn Gwynant Barns|ah||||LL55 4NW||1xj|3qn|o
+Llys Derwin|mh||||||1ep|1rq|o
+Meifod Country House Hotel|h||||LL55 2TY||2gp|1so|o
+Mount Pleasant|h|||Stryd Fawr|LL55 4HA||2h1|2vk|o
+Pen-y-Gwryd Hotel|h||||LL55 4NT||26j|3ua|o
+Pentre Bach bunkhouse|ah||||||2ax|2ce|o
+Plas Coch|mh|||Stryd Fawr|LL55 4HB||2gp|2vq|o
+Plas Dinas|h||||LL54 7YF||2ds|1qb|o
+Plas Hafod Cottage|mh|||bryn bugeiliaid|LL54 6EB||1ps|1se|o
+Premier Inn|h|||Doc Fictoria|LL55 1TH||2nn|1qm|o
+Royal Goat Hotel|h||||LL55 4YE||1ml|31g|o
+Seiont Manor|h||||||2pl|2ar|o
+Snowdon Pen-y-Pass Youth Hostel|ah|||Pen Y Pass|LL55 4NY||261|3p6|o
+Snowdon Ranger|ah||||LL54 7YS||23x|2r4|o
+Sygun Fawr|h||||||1nq|35z|o
+Taitwt2|mh|||Eleanor Street 7|LL55 1PG||2mx|1sg|o
+The Alpine Lodge|mh|||Stryd Fawr 1|LL55 4EN||2hr|2v0|o
+The Black Boy Inn - Gwesty|h||||||2ms|1q6|o
+The Heights|h|||Stryd Fawr 74|LL55 4HB||2gx|2vy|o
+The Legacy Royal Victoria Hotel|h|3|||LL55 4TY||2fm|2y7|o
+The Stables Hotel|h||||||28p|1ni|o
+The Surfer|h||||||26r|19l|o
+Totters Independent Hostel|ah|||Stryd Fawr 2|LL55 1RN||2mm|1pq|o
+Townhouse within Castle's Town Walls|mh|||Stryd y Farchnad 12|LL55 1RT||2mt|1q1|o
+Travelodge|h|||Balaclafa|LL55 1TH||2np|1qi|o
+Ty Afon|h||||LL55 4NB||1mf|33g|o
+Tŷ Glyndŵr|ah|||Stryd Y Castell 1|LL55 1SE||2mn|1q1|o
+Tŷ Mawr|mh||||||1yk|2t2|o
+Y Gwynedd|h|||Stryd Fawr|LL55 4SU||2gh|2wj|o
+bwthyn plas hafod cottage (self catering)|mh|||bryn bygeiliaid|LL54 6EB||1pt|1sh|o
+Amblers' Cottage|ap||||||2e0|2bc|mo
+Cae Berllan Cottages|ch||||||27w|1k0|mo
+Chalet (nom non renseigné)|ch||||LL55 4UU||1oc|31o|mo
+Clwt-y-Bel|ch||||LL55 3NB||2o1|319|mo
+Maison d'hôtes (nom non renseigné)|mh|||Stryd y Plas 9|LL55 1RR||2mi|1q9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2hn|2v9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2gz|2v6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2gi|2v3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2h7|2vu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2gs|2vv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2fx|2vy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2h7|2ul|mo
+Maison d'hôtes (nom non renseigné)|mh|||7|||2fi|2z3|mo
+Plas Colwyn|ch||||||1my|328|mo
+Plas Gwyn|ch||||||1mx|32a|mo
+Rhyd Ddu Farm Cottage|ch||||||1to|2xf|mo
+The Little House|ch|||Tan Meredydd 2|||1zp|2hb|mo
+The Old Stables|ap||||||1t3|1sr|mo
+Ty Felin|ch||||LL55 4UU||1od|31x|mo
+Ty Pren|ch||||LL55 4UU||1oc|31g|mo
+Tŷ Mawr • accomodation|ch||||||1i5|3aw|mo

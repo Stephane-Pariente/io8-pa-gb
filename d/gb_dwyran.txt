@@ -1,0 +1,4 @@
+@gb_dwyran|53.0|-4.5|gb|Dwyran
+Taldrwst Farm House|mh|||Lon Fain|LL61 6YF||19j|1d9|o
+Chalet (nom non renseigné)|ch||||LL61 6RF||19s|1fr|mo
+Tyn y Parc|ch||||LL61 6RP||19r|1an|mo

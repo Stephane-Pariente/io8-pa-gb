@@ -1,0 +1,6 @@
+@gb_stminver|50.4|-5.1|gb|St Minver
+Sanderling B&B|mh|||Rock Road|PL27 6PP||169|1ju|o
+Appartement touristique (nom non renseigné)|ap||2|Rock Road|PL27 6PW||160|1jn|mo
+Hôtel (nom non renseigné)|h||||||14i|1f3|mo
+Quarryside|ap||||||11k|1im|mo
+Schoopers|ap||||||11k|1ip|mo

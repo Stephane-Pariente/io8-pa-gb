@@ -1,0 +1,5 @@
+@gb_dunchurch|52.2|-1.4|gb|Dunchurch
+Dunchurch Park Hotel|h|||Rugby Road|CV22 6QW||12a|wi|o
+Inn on the Green|h||||||123|uc|o
+Manor Farm Barns Self-Catering|mh||||||sm|16q|o
+The Courtyard|mh|||Southam Road|CV22 6NR||10m|rx|o

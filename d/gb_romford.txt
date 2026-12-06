@@ -1,0 +1,12 @@
+@gb_romford|51.4|0.0|gb|Romford
+Spark by Hilton London Romford|h||125|South Street 112-116|RM1 1SS||1cq|1et|o
+Manns Guest House|mh|||Mawney Road 54|||1dr|1be|o
+Mawney Hotel|h|||Mawney Road 32|RM7 7HB||1dl|1cw|o
+Premier Inn|h|||Mercury Gardens|RM1 3EN||1dd|1fv|o
+Premier Inn|h||||||1e1|133|o
+Qmh|h||||||1cv|1fd|o
+Scimitar House|h||||||1cy|1fl|o
+Travelodge|h|||St. Edwards Way|RM1 1XJ||1e3|1e5|o
+Travelodge|h|||Market Place|RM1 3ER||1dm|1eb|o
+Hôtel (nom non renseigné)|h||||RM1 3DL||1eu|1gi|mo
+Hôtel (nom non renseigné)|h||||||1g3|1k5|mo

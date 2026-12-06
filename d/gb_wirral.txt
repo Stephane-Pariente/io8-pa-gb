@@ -1,0 +1,16 @@
+@gb_wirral|53.2|-3.3|gb|Wirral
+21 Park House Guest House|mh||||||1bi|wp|o
+Black Lion Guest House|mh||||||19z|2az|o
+Green Lodge Hotel|h|||Stanley Road 2|CH47 1HW||1h7|w7|o
+Holiday Inn Express Hoylake|h|||The King's Gap|CH47 1HE||1h7|wn|o
+Leasowe Castle Hotel|h|||Leasowe Road|CH46 3RF||1op|1hc|o
+Leverhulme Hotel and Spa|h|||Lodge Lane|CH62 5EZ||179|2ch|o
+Mere Brook House|h|||Thornton Common Road|CH63 0LU||yk|27f|o
+Premier Inn|h||||||xz|1ob|o
+The Bebington Hotel|h|||Town Lane 24|CH63 5JG||18s|27m|o
+The Royal Oak Hotel|h|||High Street|CH62 7EZ||10y|2hy|o
+Thornton Manor|h||||||zi|1ww|o
+Thorton Hall|h|||Neston Road|CH63 1JF||w0|1wq|o
+Travelodge|h||||CH62 4UE||15i|2fc|o
+Village Hotel Bromborough|h|||Pool Lane Village Urban Resort|CH62 4UE||15a|2fa|o
+Woodlands|mh||||||yk|2jd|o

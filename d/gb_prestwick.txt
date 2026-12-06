@@ -1,0 +1,4 @@
+@gb_prestwick|55.3|-4.8|gb|Prestwick
+Carlton Hotel|h|||Ayr Road 187|KA9 1TP||1f6|1ez|o
+Golf Inn|h|||Main Street 154|KA9 1PB||1in|1fz|o
+Premier Inn|h|||Dutch House Roundabout - Kilmarnock Road|KA9 2RA||1pw|1mc|o

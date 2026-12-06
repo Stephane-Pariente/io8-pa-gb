@@ -1,0 +1,4 @@
+@gb_lochmaben|55.0|-3.6|gb|Lochmaben
+Crown Hotel|h|||Bruce Street|DG11 1PD||zr|17i|o
+Kings Arms Hotel|h|||High Street 15|DG11 1NG||zr|182|o
+Chalet (nom non renseigné)|ch||||||xs|1ew|mo

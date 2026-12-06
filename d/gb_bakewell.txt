@@ -1,0 +1,24 @@
+@gb_bakewell|53.0|-2.0|gb|Bakewell
+The Garden B&B|mh||2|Dale Road|DE45 1JE||1hs|2c0|o
+Arbor Low B&B|mh||||DE45 1JS||1b8|1td|o
+Avenue House|mh||||||1mi|2in|o
+Bagshaw Hall|h|||Bagshaw Hill|DE45 1DL||1ni|2hi|o
+Castle Farm|mh||||||1ak|294|o
+Cotesfield Farm|mh||||||1dg|1ja|o
+Dale End House|mh|||Gratton Lane|DE45 1LN||15o|2f8|o
+Gralyn Mews|mh||||||1hy|2c1|o
+Monsal Head Hotel|h||||DE45 1NL||1ut|24m|o
+Rafters at Riverside House|h|||Fennel Street|DE45 1QF||1q4|289|o
+River Cottage|mh||||||1pq|26p|o
+The Ashford Arms|h|||Church Street|DE45 1QB||1qb|29g|o
+The Lathkil Hotel|h|||School Lane|DE45 1JE||1i0|2dt|o
+The Manners|mh|||Haddon Road|DE45 1EP||1mn|2ih|o
+The Old Bakery B&B|mh|||Church Street|DE45 1UR||1cq|2f7|o
+The Rutland Arms Hotel|h|||Rutland Square|DE45 1BT||1n5|2hz|o
+YHA Youlgreave|ah|||Fountain Square|DE45 1UR||1cm|2f3|o
+Ash Tree View Barn|ch||||DE45 1QS||1nv|20f|mo
+Paeony Cottage|ch|||School Lane|DE45 1RZ||1x8|2y4|mo
+Peak District Holiday Cottage|ch||||||1pb|1me|mo
+Peak Hideout|ch||||||1w7|2np|mo
+Sugar Cottage|ch||||||1ns|2hl|mo
+Swiss Cottage|ch||||||1r5|35f|mo

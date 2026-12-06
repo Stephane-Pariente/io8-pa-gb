@@ -1,0 +1,6 @@
+@gb_westthurrock|51.3|0.1|gb|West Thurrock
+Ibis Hotel|h|||Weston Avenue|RM20 3JQ||1d7|1al|o
+Premier Inn|h||||||1h2|1gt|o
+Premier Inn Thurrock West|h||||||1fp|19h|o
+Thurrock Hotel|h||||||1gf|19z|o
+Travelodge|h|||West Thurrock Way|RM20 2AB||1f8|1ea|o

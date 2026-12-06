@@ -1,0 +1,52 @@
+@gb_falmouth|49.9|-5.3|gb|Falmouth
+St Michael's Hotel & Spa|h|4|61|Stracey Road 7|TR11 4NB||1wc|1s5|o
+The Rosemary|mh||10|Gyllyngvase Terrace 22|TR11 4DL||1we|1t0|o
+Hotel : Falmouth : The Sandy Duck|mh||8|Pennance Road 12|TR11 4EA||1wj|1qi|o
+1605 by the sea|mh||||||1wq|1si|o
+Braemar|mh||||||1wt|1ta|o
+Budock Vean Hotel|h|||Budock Vean Lane|TR11 5LG||1l5|1ag|o
+Chelsea House|h|||Emslie Road 2|TR11 4BG||1wl|1ty|o
+Cotswold House|h|||Melvill Road 49|TR11 4DF||1wl|1sr|o
+Dolvean House|mh|||Melvill Road 50|||1wp|1sn|o
+Dracaena Villa|mh||||||205|1nj|o
+Falmouth Backpackers Lodge|ah|||Gyllyngvase Terrace 9|TR11 4DL||1wi|1t7|o
+Falmouth Bay Guest House|mh|||Pennance Road 8|TR11 4EA||1wq|1qn|o
+Falmouth Bay Holiday Apartments|mh||||||1wi|1s5|o
+Falmouth Hotel|h|||Cliff Road 1|TR11 4NZ||1x2|1vc|o
+Glasney Lodge (during summer holidays)|h||||||23f|1dk|o
+Greenbank Hotel|h|||Harbourside|||20h|1qq|o
+Gyllyngvase House|h|||Gyllyngvase Road|TR11 4GH||1wl|1su|o
+Headlands|mh||||||1wq|1t3|o
+Hotel Meudon|h|||Mawnan Smith|||1o2|1ju|o
+Lugo Rock|mh|||Melvill Road 59|TR11 4DF||1wn|1se|o
+Membly Hall|h|||Cliff Road 12|TR11 4NT||1wb|1tf|o
+Penmorvah Manor Hotel|h|||Budock Water|TR11 5ED||1tn|1ic|o
+Poltair|mh|||Emslie Road 4|TR11 4BG||1wn|1u2|o
+Royal Duchy Hotel|h|||Cliff Road 4|TR11 4NX||1wr|1uq|o
+The RV|mh||||||1wk|1sj|o
+The Red House|mh||||||1wu|1tv|o
+Tudor Court|mh|||Melvill Road 55|||1wl|1sk|o
+Brook View Cottage|ch|||52|||1u3|1kv|mo
+By the Brook|ch||||||1tu|1kp|mo
+Chalet (nom non renseigné)|ch|||119|||1tn|1kl|mo
+Chalet (nom non renseigné)|ch||||||1dx|1on|mo
+Chalet (nom non renseigné)|ch||||||1sl|1jd|mo
+Forever Cornwall|ap||||||1ya|1sr|mo
+Heather's Cottage|ch||||||1tp|1kn|mo
+Hedgehog Cottage|ch|||75|||1u1|1kq|mo
+Honey Buzzard Barn|ch|||Tin Pit Lane|TR10 9JH||1zx|18h|mo
+Hôtel (nom non renseigné)|h||||||1or|1ky|mo
+Hôtel (nom non renseigné)|h||||||1wz|1qo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wr|1tg|mo
+Manuka|ch|||53|||1u3|1ku|mo
+Melvill House|ap|||Melvill Road 52|||1wp|1sl|mo
+Morton Cottage|ch||||||1tp|1kn|mo
+Mulberry Cottage|ch||||||1tt|1kp|mo
+Primrose Cottage|ch|||76|||1u1|1kq|mo
+Rivendell|ch|||54|||1u3|1kt|mo
+The Old Fire Station|ap||||||1z2|1rb|mo
+Trecombe Lakes|ch||||||1px|18m|mo
+Tredor|ch|||81|||1ty|1kq|mo
+Tregwynna|ch|||50|||1u3|1kx|mo
+Trelease|ch|||51|||1u3|1kw|mo
+Trouts Reach|ch||||||1tu|1kp|mo

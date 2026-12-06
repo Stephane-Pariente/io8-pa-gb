@@ -1,0 +1,5 @@
+@gb_hopecove|50.1|-4.0|gb|Hope Cove
+Hope Cove House|h||||TQ7 3HH||13s|13d|o
+The Cottage Hotel|h||||TQ7 3HJ||14b|13b|o
+Hôtel (nom non renseigné)|h||||||14b|13b|mo
+Old Colonial House|ch||||||143|13b|mo

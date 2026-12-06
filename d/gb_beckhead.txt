@@ -1,0 +1,3 @@
+@gb_beckhead|54.1|-3.0|gb|Beck Head
+Whitherslack Hall Farm|mh||||||1aa|10s|o
+Witherslack Cycle Barn Bunk House|ah||||LA11 6SH||16v|14z|o

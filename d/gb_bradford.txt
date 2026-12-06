@@ -1,0 +1,28 @@
+@gb_bradford|53.6|-2.0|gb|Bradford
+Walton View Hotel|h||20|Tong Lane|BD4 0RY||18v|2hg|o
+Ann's Farmhouse|mh|||Thornton Road 942|BD13 3QE||1h7|zp|o
+Ashtree House Bed and Breakfast|mh|||Thornton Road 840|BD13 3QB||1h6|zu|o
+Cartwright Hotel|h|||Manningham Lane 308|BD8 7AX||1m3|1sn|o
+Cedar Court Hotel|h|||Chase Way|BD5 8HW||1ba|1x2|o
+Dubrovnik Hotel|h|||Oak Avenue 3|BD8 7AQ||1mf|1t2|o
+Great Victoria Hotel|h|||Bridge Street|BD1 1JX||1hd|1xd|o
+Holiday Inn Express|h|||Vicar Lane|BD1 5LD||1h7|1ya|o
+Holroyd House Hotel|h||||||1af|1s9|o
+Ibis Budget|h|||Prince Court|BD1 4SB||1kd|1x4|o
+Jurys Inn|h|||Thornton Road 2|BD1 2DH||1ho|1vc|o
+Model Farm Bed & Breakfast|mh|||Toftshaw Lane 177|BD4 6QR||193|279|o
+Norland Guest House|mh|||Great Horton Road 695|BD7 4DU||1d1|1lv|o
+Premier Inn|h|||Vicar Lane|BD1 5LD||1hk|1y6|o
+Premier Inn Leeds South|h|||Wakefield Road|BD11 1EA||15o|2qx|o
+Premier Inn, Bradford South|h||||||124|256|o
+The Bradford Hotel|h|||Hall Ings|BD1 5SH||1hb|1x0|o
+The Guide Post Hotel|h|3||Common Road|BD12 0ST||17b|1tq|o
+The Midland Hotel|h|||Cheapside|BD1 4HU||1ic|1wy|o
+Tong Park Hotel|h|||Tong Lane|BD4 0RP||1ay|2jd|o
+Travelodge|h|||Mid Point 1|BD3 7AY||1j0|29w|o
+Travelodge|h|||Valley Road 2|BD1 4AF||1iu|1xc|o
+Travelodge Bradford South|h|||Roydsdale Way|BD4 6SA||173|206|o
+Trigg Hall|ap||15|Claremont 16-18|BD7 1BQ||1gq|1tw|mo
+Chalet (nom non renseigné)|ch||||||1ee|1ke|mo
+Landmark House|ap|||Broadway 11|BD1 1JD||1ho|1ws|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qy|20o|mo

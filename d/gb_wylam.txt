@@ -1,0 +1,3 @@
+@gb_wylam|54.8|-2.0|gb|Wylam
+Wormald House|mh|||Main Road|||1cu|1ed|o
+The Iron Chapel|ch||||||1dh|1lp|mo

@@ -1,0 +1,179 @@
+@gb_bristol|51.1|-3.1|gb|Bristol
+Moxy|h||214|Newfoundland Circus 55|BS2 9AP||2s6|3zo|o
+DoubleTree by Hilton Hotel Bristol City Centre|h|4|206|Redcliffe Way|BS1 6NJ||2or|3yb|o
+Hampton by Hilton Bristol Airport|h|3|201|North Side Road|BS48 3AQ||27s|2zc|o
+Hampton by Hilton Bristol City Centre|h|3|188|Bond Street|BS1 3LQ||2ry|3y2|o
+Ibis Bristol Centre|h|3|182|Explore Lane|BS1 5TY||2p9|3ue|o
+Hilton Garden Inn Bristol City Centre|h|4|171|Temple Way|BS1 6BF||2po|3z1|o
+DoubleTree by Hilton Hotel Bristol North|h|4|161|Woodlands Lane|BS32 4JF||3ff|44e|o
+DoubleTree by Hilton Bristol South - Cadbury House|h|4|132|Frost Hill|BS49 5AD||267|29i|o
+Travelodge|h||85|Station Road|BS34 7JL||34x|46o|o
+Go2 Portishead Marina Hotel|h||60|Harbour Road|BS20 7DE||2z8|2lf|o
+Royal Hotel|h||30|Gloucester Road 28|BS11 9AD||336|32u|o
+The Garden House|mh||11|Coombe Lodge|BS40 7RE||1so|2vn|o
+Coalshed|h||5|Booth Road|BS3 1BP||2my|3ue|o
+007 Hostel Bristol|ah|||west street 150|||2lf|3t8|o
+3 Berkeley Square Guesthouse|mh|||Berkeley Square|BS8 1HL||2qj|3t8|o
+Aino Kitchens|h|||Bond Street South|BS1 3EN||2rk|3zh|o
+Almondsbury Interchange Hotel|h|||Gloucester Road 6|BS32 4AA||3hd|43c|o
+Alpha Guest House|mh|||Coronation Road 55|||2nw|3vo|o
+Arches Hotel|h|||Cotham Brow 132|BS6 6AE||2ua|3wm|o
+Arnos Manor Hotel|h|||Bath Road 470|BS4 3HQ||2mu|45s|o
+Avon Gorge Hotel|h|||Sion Hill|BS8 4LD||2q6|3nv|o
+Avon View|mh|||West Hill 9|BS20 6LG||2z7|2ic|o
+Avonmouth Guest House|mh|||Avonmouth Road 235|BS11 9EL||332|33u|o
+Aztec Hotel & Spa|h|||Park Avenue 110|BS32 4TS||3ew|43u|o
+Bath Lodge|mh||||BS37 6RU||34g|5sf|o
+Battleborough Grange Hotel|h|||Bristol Road A38|||15e|17p|o
+Berwick Lodge|h|||Berwick Drive|BS10 7TD||39r|3l6|o
+Bodkin House Hotel|h||||GL9 1AF||3ls|63z|o
+Bradford Lodge|h|||Avonmouth Road 151|BS11 9LW||32j|35g|o
+Bristol Backpackers Youth Hostel|ah|||Saint Stephen's Street 17|BS1 1EQ||2qh|3w4|o
+Bristol Marriott Royal Hotel|h|||College Green|BS1 5TA||2pq|3v5|o
+Brooks Guest House|mh|||Exchange Avenue|BS1 1UB||2qc|3wm|o
+Clayton Hotel|h|||Broad Street 37-38|BS1 2EQ||2qw|3wf|o
+Clift Guest House|mh|||Clift House Road 6|BS3 1RY||2nm|3po|o
+Clifton House|h|||Tyndalls Park Road 2;4|BS8 1PG||2ry|3su|o
+Constantine|mh|||Lower New Road|BS27 3DY||1ce|2ek|o
+Cottage Garden B&B|h|||Fairy Hill 2|BS39 4LH||26a|4k5|o
+Days Inn|h||||BS24 0JL||1aw|1cv|o
+Days Inn|h||||GL13 9JS||4ak|54y|o
+Delta Hotels|h|4||Lower Castle Street 2|BS1 3AD||2qx|3z5|o
+Dove Court Mini-Lodge|mh|||Gloucester Road 217|||3ds|442|o
+Downlands House|h|||Henleaze Gardens 33|BS9 4HH||2yh|3r5|o
+Ferndale Mews|mh|||Southfield Road 3A|BS9 3BG||30d|3q1|o
+Filton Guesthouse|mh|||Gloucester Road North 87|BS34 7PT||34v|418|o
+Forge Motel|mo|||Bristol Road|BS40 9UR||27r|32z|o
+Full Moon|ah|||North Street 1|BS1 3PR||2s5|3xk|o
+Future Inn|h|||Cabot Circus|BS1 3EN||2ri|3zh|o
+Gala Guest House|mh|||Fishponds Road 479|BS16 3AL||2wd|4au|o
+Gordon's B&B|mh|||Cliff Street|||1dq|2if|o
+Gotha Villa|mh|||Nore Road 39|BS20 6JY||2ze|2i0|o
+Grange Hotel|h||||BS36 1RP||3e1|4g2|o
+Grasmere Court Hotel|h|||Bath Road 22-24|BS31 1SN||2ep|4pb|o
+Greenfields|mh|||Bath Road 268|BS31 1TG||2dr|4u2|o
+Harbour Hotel|h|||Corn Street 49-55|BS1 1HT||2qk|3wl|o
+Harbourside Hostel Bristol|ah|||Prince Street 57|BS1 4QH||2p5|3vv|o
+Harptree Court|mh||||||1jt|3pa|o
+Harts House|mh||||||3m2|47q|o
+Hathway House|mh|||School Lane 2|BS40 9US||27q|330|o
+Henbury Lodge Hotel|h|3||Station Road|BS10 7QQ||358|3m5|o
+Highdale B&B|mh|||Silver Street 82|||2kl|2l8|o
+Holiday Inn|h|||Bond Street|BS1 3LE||2rz|3xu|o
+Holiday Inn|h|||Bridgwater Road|BS40 5RB||1yx|2ra|o
+Holiday Inn Bristol Filton|h|||Filton Road|BS16 1QX||34j|4cj|o
+Holiday Inn Express|h|||Temple Gate|BS1 6PL||2ot|3za|o
+Holiday Inn Express|h|||New Road|BS34 8TJ||358|47a|o
+Hotel Du Vin|h|||Narrow Lewins Mead|BS1 2NU||2r5|3vv|o
+Hotel Ibis|h|||Anvil Street|BS2 0PS||2ps|40r|o
+Inn Lodge|h||||||2bd|1zz|o
+K's Apartments|mh|||Fishponds Road 364|BS5 6RB||2vu|49h|o
+Kendall House|mh||||BS31 3DJ||2bw|4y3|o
+Kensington Hill Guest House|mh|||Bath Road 576;578|BS4 3LE||2ln|46t|o
+Leonardo Hotel|h|||Temple Way 3|BS2 0GS||2qb|3zk|o
+Lindfield Guest House|mh|||Bath Road 518|BS4 3JY||2m8|46a|o
+Lyncombe Lodge|h|||Lyncombe Drive|BS25 5PQ||1rs|27j|o
+Majestic Hotel|h|||Broad Quay|BS1 4BY||2px|3vu|o
+Maple Leaf Guest House|mh|||Gloucester Road 221|||3du|441|o
+Marina Cottage|mh|||Alston Sutton Road|BS26 2LS||19f|20a|o
+Mayfair Lodge B&B|mh|||Henleaze Road 5|BS9 4EX||2yc|3qm|o
+Meadow View|mh||||BS39 5TZ||1tq|3w2|o
+Mercure|h|||Redcliff Hill|BS1 6SQ||2ol|3x8|o
+Mercure Grand Hotel|h|||Broad Street|BS1 2EL||2qr|3wt|o
+Moda House|h|||High Street 1|BS37 6BA||3dr|5fb|o
+Mollie's|mo|||Cribbs Causeway|BS10 7TL||3a9|3qd|o
+Mount Pleasant Farm B&B|mh||||||16f|1z2|o
+Norfolk Guest House|h|||Gloucester Road|BS7 0BW||30h|3z3|o
+Novotel|h|||Victoria Street|BS1 6HY||2pg|3yq|o
+Number 38|mh|||Upper Belgrave Road 38|BS8 2XN||2up|3q2|o
+OYO The Regency|h|||Saint Paul's Road 40-44|BS8 1LR||2rs|3ru|o
+Old Manor House B&B|mh||||||1gq|21z|o
+Old Swan Cottage|mh||||||2rp|5mw|o
+Orchard House|mh||||BS40 8UB||1ym|3ly|o
+Penscot Inn|h||||||1ng|2bf|o
+Premier Inn|h|||King Street|BS1 4ER||2pq|3wu|o
+Premier Inn|h|||Counterslip|BS1 6BX||2q8|3y4|o
+Premier Inn|h|||Link Road|BS34 7BR||35i|41s|o
+Premier Inn|h||||BS10 7TQ||39n|3qd|o
+Premier Inn|h|||Lewin's Mead|BS1 2AX||2rg|3wn|o
+Premier Inn|h|||Serbert Way|BS20 7GA||2y6|2lv|o
+Premier Inn|h||||BS35 3LL||3sv|4f1|o
+Premier Inn|h||||||35m|48k|o
+Premier Inn|h|||Hengrove Way|BS14 0HR||2g8|3yo|o
+Premier Suites|h|||Saint Thomas Street 30-38|BS1 6JY||2pa|3y1|o
+Princess Campbell House|ah|||Upper Maudlin Street 24|BS2 8DJ||2rb|3vt|o
+Rabbit Hole|mh|||Long Mead|BS27 3DB||1fv|2dm|o
+Ramada by Wyndham Bristol West|h||||BS20 7XG||2wp|316|o
+Revilo Guest House|mh||||BS14 0QW||2cf|47d|o
+Rock N Bowl Hostel|ah||||||2r0|3wq|o
+Rockleaze Guesthouse|mh|||Gloucester Road North 91|BS34 7PT||34z|419|o
+Rodney Hotel|h|||Rodney Place 4|BS8 4HY||2qr|3pe|o
+Saco Apartments|h|||Broad Quay|BS1 4AW||2pu|3vu|o
+School Cottages|mh||||BA2 0AR||1vo|4ov|o
+School Farm|mh||||||1qi|2zf|o
+Sharon’s house|ah||||||178|2o3|o
+Sidcot Arms|h||||||1la|24m|o
+Southville Guest House|mh||||||2o2|3th|o
+The Base|mh|||Fishponds Road|BS16 3DD||2wk|4by|o
+The Beeches Hotel|h||||||2jt|4d0|o
+The Berkeley Square Hotel|h|||Berkeley Square 15|BS8 1HB||2qp|3t1|o
+The Bristol Hotel|h|||Prince Street|BS1 4QF||2pa|3vp|o
+The Bristol Wing|ah|||Bridewell Street|BS1 2QD||2r8|3wu|o
+The Clifton|h|||Saint Paul's Road|BS8 1LX||2ro|3ru|o
+The Curious Cabinet & Magic Atelier|mh|||Downend Road 35|BS16 5AR||2yd|4gp|o
+The Elms|mh|||Gloucester Road North|BS7 0SN||343|40u|o
+The Glanville Guest House|mh|||Coronation Road 122|BS3 1AZ||2o5|3tg|o
+The Hill House|mh|||Bath Road 542|BS4 3JZ||2lz|46h|o
+The Hollies|mh||||BS39 4AA||249|48h|o
+The Horseshoe|mh|||Gloucester Road North 133|BS34 7PY||363|422|o
+The Jays Guest House|mh|||Gloucester Road 213-215|BS34 6ND||3dq|440|o
+The Lamb Inn|h||||||1g1|26g|o
+The Lodge|h||||BS40 9YW||27j|33z|o
+The Oakhouse|h||||||1g1|26p|o
+The Old Manor House|h||||BS31 2BA||2g8|4mj|o
+The Old Parsonage|mh|||Main Street|BS39 6UB||1j1|4di|o
+The Pig|h||||BS39 4NS||1yy|4kc|o
+The Rookery|mh|||Gloucester Road 227|BS34 6ND||3dw|442|o
+The Rummer|h|||All Saints Lane|BS1 1JH||2qg|3wt|o
+The SummerHouse|mh||||BS39 4JJ||24w|46h|o
+The Tithe Barn|mh||||BS39 4EL||227|407|o
+The Tythe Barn|mh||||||358|4h9|o
+The Westbury Park Guest House|mh|||Westbury Road 37|BS9 3AU||2yt|3qj|o
+Thornbury Castle Hotel|h|||Castle Street|BS35 1HH||3ys|4ea|o
+Tracy Park Hotel and Country Club|h|||Bath Road|BS30 5RN||2nz|5an|o
+Travelodge|h|||Mitchell Lane 2|BS1 6BU||2pg|3y7|o
+Travelodge|h|||Anchor Road|BS1 5TT||2pf|3tm|o
+Travelodge|h||||BS34 6PX||3ad|42k|o
+Travelodge Bristol Avonmouth|h|||Goldcrest Way|BS35 4GH||3ff|3ji|o
+Travelodge Bristol Cribbs Causeway|h|||Cribbs Causeway|BS10 7TL||3ae|3ql|o
+Travelodge Bristol Emersons Green|h|||Fieldfare|BS16 7FN||34q|4po|o
+Travelodge Bristol Severn View|h||||BS35 4BJ||3w7|3oy|o
+Victoria Square Hotel|h|||Victoria Square 29-30|BS8 4EW||2qo|3qn|o
+Village Hotel|h|||Bullfinch Close|BS34 6FG||39h|43b|o
+Walsingham House|ah|||Whitson Street|BS1 3NZ||2rl|3wr|o
+Warrens Village Motel and Self Catering|mo|||Colehouse Lane|BS21 6TQ||2h2|1w0|o
+Washington Hotel|h|||Saint Paul's Road 9-15|BS8 1LX||2rr|3s3|o
+Well Cottage B&B|mh|||The Avenue|BS34 6BE||3e7|44l|o
+Whitehouse|mh|||Dean Lane 28;30|||2nk|3uw|o
+Windylands|mh|||Tormarton Road|BS37 6RP||39y|5vl|o
+Winston Manor Hotel|h|||Bristol Road|BS25 5NL||1to|2e2|o
+Woodlands Country House Hotel|h||||||170|14b|o
+YHA Bristol|ah|||Narrow Quay 14|BS1 4QA||2p6|3vo|o
+YHA Cheddar Youth Hostel|ah||||||1dd|2gg|o
+higgi haus|mo|||Clare Street 26|BS1 1YA||2qb|3w5|o
+lodge at bristol|h||||||3eq|43m|o
+Hôtel (nom non renseigné)|h||7|Church Road|||3o9|4dm|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1dd|2gc|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3kk|494|mo
+Chalet (nom non renseigné)|ch||||||1ej|2ty|mo
+Chalet (nom non renseigné)|ch|||The Cliffs|||1ec|2jm|mo
+Hôtel (nom non renseigné)|h||||||15i|17u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g4|2dl|mo
+Riverside Park|ch||||||2hs|1vy|mo
+The Gatekeeper's Lodge|ch||||||2xb|5l6|mo
+The general|ap|||Guinea Street 60 The General|BS1 6SD||2oi|3wv|mo
+Tor Farm|ch|||Nyland Drove|||15g|2g9|mo
+Urban Creation|ap|||Park Street 62|BS1 5JN||2qk|3u3|mo
+Velo Loft|ch|||Lower North Street|BS27 3HA||1cu|2hc|mo
+Westbury on Trym Apartments|ap|||High Street|BS9 3BY||319|3pm|mo
+Your Apartment|ap|||Colston Street 86|BS1 5BB||2r5|3vp|mo

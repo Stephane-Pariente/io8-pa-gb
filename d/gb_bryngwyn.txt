@@ -1,0 +1,5 @@
+@gb_bryngwyn|51.9|-4.6|gb|Bryngwyn
+Pleasant View|ch||4||SA38 9PL||1cd|yi|mo
+Bluebell Cottage|ch||2||||1i2|vc|mo
+Orchid Cottage|ch||2||||1i3|vb|mo
+Cuckoo Springs Cottage|ch||1||||1hz|vb|mo

@@ -1,0 +1,5 @@
+@gb_bourne|52.6|-0.6|gb|Bourne
+The Angel Hotel|h|3|12|North Street|PE10 9AE||1au|1pt|o
+Glen House B&B|mh|||Main Street|PE10 0JE||103|1er|o
+The Dormy House B & B|mh|||Meadowgate 28|PE10 9EZ||1be|1q7|o
+The Toft Country House Hotel|h||||||13c|1eh|o

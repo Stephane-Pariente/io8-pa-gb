@@ -1,0 +1,17 @@
+@gb_ulverston|54.0|-3.3|gb|Ulverston
+Hillfoot Hotel|h||||||1hi|1hg|o
+Lakeside South Camp YMCA|ah||||LA12 8BD||2ad|2mn|o
+Lonsdale House Hotel|h|||Daltongate 11|LA12 7BD||1if|1kb|o
+Premier Inn|h|||North Lonsdale Terrace|LA12 9AU||1il|1or|o
+Sefton House|mh|||Queen Street 34|LA12 7AF||1i2|1kf|o
+Swarthmoor Hall|h|||Swarthmoor Hall Lane|LA12 0JQ||1fs|1j1|o
+The Bay Horse Hotel|h|||Canal Foot|LA12 9EL||1gp|1wd|o
+Town House B&B|mh|||Queen Street 16|LA12 7AF||1i8|1kg|o
+Calvert Cottage|ch||||||275|2id|mo
+Hazelseat House|ch||||LA12 8BB||2i3|2ij|mo
+Hullet Hall|ch||||LA12 8AZ||2e6|2ma|mo
+Hôtel (nom non renseigné)|h||||||1if|1kc|mo
+Silverholme Manor|ch||||LA12 8AZ||2e1|2lt|mo
+The Old Post House|ch||||LA12 8AX||274|2l6|mo
+Virginia House|ch||||||1i6|1kf|mo
+Warehouse Apartments|ap|||Queens Court|LA12 7FN||1ib|1kn|mo

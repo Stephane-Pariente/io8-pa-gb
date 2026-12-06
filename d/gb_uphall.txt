@@ -1,0 +1,6 @@
+@gb_uphall|55.8|-3.7|gb|Uphall
+Buchan Arms Hotel|h||||||11b|1rf|o
+Houstoun House|h|||Burnhouse Road 1|EH52 6JS||yz|1ef|o
+Premier Inn|h||||||w2|1c4|o
+The Oatridge Hotel & Restaurant|h|||East Main Street 2-4|EH52 5DA||101|1hy|o
+Maison d'hôtes (nom non renseigné)|mh||||||11s|12y|mo

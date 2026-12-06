@@ -1,0 +1,4 @@
+@gb_princetown|50.4|-4.1|gb|Princetown
+Cherrybrook Hotel|h||||PL20 6SP||1ah|16c|o
+Prince Hall Hotel|h|||Two Bridges|PL20 6SA||161|182|o
+Two Bridges Hotel|h||||PL20 6SW||17w|11f|o

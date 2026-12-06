@@ -1,0 +1,9 @@
+@gb_bala|52.7|-3.8|gb|Bala
+Palé Hall Hotel|h|5|22||LL23 7PS||1n2|27b|o
+Cae Coryn|mh||5||LL23 7HY||1t6|28j|o
+Bala Backpackers|ah|||Tegid Street 32|LL23 7EL||1m9|1kb|o
+Bala Lake Hotel|h||||||1ik|1ka|o
+Bodiwan 4* Bed and Breakfast|mh||||||1ns|1j0|o
+Glan-y-Gro|h||||||1hr|1hs|o
+Plas Coch|h|||Y Stryd Fawr 52|LL23 7AB||1mj|1k6|o
+The Goat Hotel|h|||Y Stryd Fawr 41|LL23 7AF||1mm|1k2|o

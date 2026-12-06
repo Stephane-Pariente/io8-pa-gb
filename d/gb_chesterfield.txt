@@ -1,0 +1,26 @@
+@gb_chesterfield|53.0|-1.7|gb|Chesterfield
+Abigail's|mh||||||1v4|1z2|o
+Browns Bed & Breakfast|mh||||||1yk|3yl|o
+Casa Hotel|h|||Lockoford Lane|S41 7JB||1xn|24q|o
+Chesterfield Lodge Bed and Breakfast|mh|||Derby Road|||1q1|23u|o
+Church Villa|mh||||||1k1|2i5|o
+Goss Hall|mh|||Coach Road|S45 0EG||18q|1kj|o
+Hotel Van Dyk|h||||S43 4TD||286|3ft|o
+Ibis|h|||Tallys End 3|S43 4WP||26v|35z|o
+Old Rectory|mh||||||22m|2ox|o
+Old School Farm Bed and Breakfast|mh||||||1f0|1ei|o
+Peak Edge Hotel|h|||Darley Road|S45 0LW||1jg|1ks|o
+Premier Inn|h||||||1u2|17u|o
+Premier Inn Chesterfield North|h|||Tapton Lock Hill|S41 7NJ||1xn|25v|o
+Premier Inn Chesterfield Town Centre|h|||Knifesmithgate|S40 1RF||1tq|23j|o
+Ringwood Hall Hotel|h|4||Ringwood Road|S43 1DQ||1zs|2g8|o
+The Clarence Guest House|mh||||||1ts|21o|o
+The Sandpiper Hotel|h||||S41 9EH||24t|208|o
+The Westdale Hotel|h|||Clarence Road 46|S40 1LQ||1u1|21q|o
+Travelodge|h|2||Lordsmill Street|S41 7RW||1sq|24z|o
+Travelodge Chesterfield|h|||Brimington Road North|S41 9BE||20a|23p|o
+Chalet (nom non renseigné)|ch||||S42 7EU||1p8|1ko|mo
+Chalet (nom non renseigné)|ch||||S42 7LN||1or|1my|mo
+Chalet (nom non renseigné)|ch||||||1pd|1ge|mo
+Old Shop Cottage|ch|||Loads Road|S42 7ET||1p2|1ku|mo
+The Barn|ch|||Windy Fields Road|S42 7ED||1p6|1kv|mo

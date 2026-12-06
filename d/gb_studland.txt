@@ -1,0 +1,5 @@
+@gb_studland|50.5|-2.1|gb|Studland
+Bankes Arms|h|||Manor Road|BH19 3AU||13h|16c|o
+Knoll House Hotel|h|||Ferry Road|BH19 3AH||15i|13m|o
+Studland Stores|mh||||||13g|150|o
+The Pig - on the Beach|h|||Manor Road|BH19 3AU||13z|15t|o

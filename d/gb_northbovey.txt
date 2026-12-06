@@ -1,0 +1,4 @@
+@gb_northbovey|50.5|-3.9|gb|North Bovey
+Bovey Castle|h||||TQ13 8RE||14l|t0|o
+Gate House Guest House|mh||||TQ13 8RB||132|ws|o
+Ring Of Bells|mh|||The Village|TQ13 8RB||138|wq|o

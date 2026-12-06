@@ -1,0 +1,8 @@
+@gb_ascot|51.2|-0.9|gb|Ascot
+Coworth Park|h|5||Blacknest Road|SL5 7SE||1kn|25f|o
+Highclere Hotel|h||||||1jz|1wc|o
+Macdonald Berystede Hotel & Spa|h||||||1ib|1ub|o
+Royal Berkshire|h|4||London Road|SL5 0PP||1lv|21i|o
+Tanglewood|mh|||Birch Lane|SL5 8RF||1oq|1fo|o
+The Royal Foresters Hotel|h|||London Road|SL5 8DR||1n0|1hm|o
+Hôtel (nom non renseigné)|h||||||1lv|21c|mo

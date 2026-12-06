@@ -1,0 +1,14 @@
+@gb_drummore|54.5|-5.1|gb|Drummore
+Queen's Hotel|h||6|Mill Street 29-31|DG9 9PS||1gq|1l1|o
+Claremont Cottage|ch||||||1h4|1ld|mo
+Craig Hall|ch||||||1h0|1l7|mo
+Culnacraig|ch|||Mill Street|DG9 9PS||1gn|1l8|mo
+Eigg Cottage|ch||||||1ha|1n0|mo
+Gigha Cottage|ch||||||1h9|1n7|mo
+Hammy’s Cottage|ch||||||1gu|1l6|mo
+Jura Cottage|ch||||||1h8|1ne|mo
+Mill Street Cottage|ch||||||1gl|1ku|mo
+Rhum Cottage|ch||||||1ha|1n2|mo
+Slockmill Farmhouse|ch||||DG9 9HG||1a9|14a|mo
+Ticketyboo Cottage|ch||||||1gy|1l3|mo
+Tign An Uruisge|ch||||||1h7|1le|mo

@@ -1,0 +1,5 @@
+@gb_barnet|51.5|-0.4|gb|Barnet
+Savoro|h|||High Street 206|EN5 5SZ||17l|1ja|o
+The Barrington Hotel|h|||Great North Road 26A-27A|||14j|1ni|o
+The Hadley Hotel|h|||Hadley Road 113|EN5 5QN||17b|1o5|o
+West Lodge Park|h|||Ferny Hill|||1b7|1vf|o

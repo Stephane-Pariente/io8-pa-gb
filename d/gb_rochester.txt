@@ -1,0 +1,13 @@
+@gb_rochester|51.2|0.3|gb|Rochester
+Travelodge Rochester|h|2|81|Cory's Road 11|ME1 1GR||1go|1ln|o
+The Golden Lion|h||9||||1fu|1lh|o
+North Downs Barn B&B Rochester|mh||3|Bush Road|ME2 1HF||1do|126|o
+Chestnuts Bed & Breakfast|mh|||Gravesend Road|ME3 7DX||1nn|15x|o
+Magee's|mh||||||1fj|1lu|o
+Orchard Cottage|h|||View Road 11|ME3 8JQ||1se|1i6|o
+Premier Inn Rochester|h|||Chariot Way|ME2 2SS||1e5|1d1|o
+RBS Hotel|h||||||1j7|1il|o
+The Gordon Hotel|h|||High Street 91|ME1 1LX||1gi|1kv|o
+The Kings Head Hotel|h|||High Street 58|ME1 1LD||1gq|1kj|o
+The Royal Victoria and Bull Hotel|h||||ME1 1PX||1h0|1k8|o
+TrivellesRochester|h|||Station Road|||1iy|1ju|o

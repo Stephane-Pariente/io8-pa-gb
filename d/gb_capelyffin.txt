@@ -1,0 +1,7 @@
+@gb_capelyffin|51.8|-3.2|gb|Capel-y-Ffin
+Swallow Barn|h||4||||1kw|1cm|o
+The Granary|h||2||||1kv|1co|o
+The Goose Cotts|h||1||||1kw|1co|o
+Camping Barn|ah||||||141|19a|o
+Llanthony Priory Guest Rooms|mh||||||148|19b|o
+The Monastery|mh||||NP7 7NP||1cv|ua|o

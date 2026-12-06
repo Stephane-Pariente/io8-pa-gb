@@ -1,0 +1,5 @@
+@gb_newbybridge|54.1|-3.1|gb|Newby Bridge
+Newby Bridge Hotel|h||45||LA12 8NA||1am|zs|o
+Lakeside Hotel|h||||LA12 8AT||1ds|13u|o
+The Swan Hotel and Spa|h||||LA12 8NB||1b0|10b|o
+Buck Yeats Lodge Park|ch||||LA12 8AU||1eb|13p|mo

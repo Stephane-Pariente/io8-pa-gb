@@ -1,0 +1,13 @@
+@gb_brixham|50.2|-3.7|gb|Brixham
+Driftwood B&B|mh||4|Prospect Road 11|TQ5 8HS||1ij|1fj|o
+Beacon House|mh||3|South Furzeham Road|TQ5 8JB||1is|1fn|o
+Anchorage B&B|mh||||||1gl|1c0|o
+Berry Head Hotel|h||||||1jr|1l1|o
+Harbour View|mh||||||1ik|1gl|o
+Quayside Hotel|h||||TQ5 9TJ||1ih|1gh|o
+Smugglers Haunt|h||||||1i5|1f5|o
+The Melville Guest House|mh|||New Road 45|TQ5 8NL||1ht|1eb|o
+The Station Guest House|mh|||Dartmouth Road|TQ5 0LL||1id|13p|o
+Trefoil Guest House|mh|||New Road 134|TQ5 8DA||1gz|1cj|o
+Brixham Holiday Park|ch||||||1js|1df|mo
+Hôtel (nom non renseigné)|h||||||1jp|1l1|mo

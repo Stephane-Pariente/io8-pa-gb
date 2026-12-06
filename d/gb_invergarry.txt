@@ -1,0 +1,10 @@
+@gb_invergarry|56.9|-5.0|gb|Invergarry
+Taigh Sealladh Fèidh|mh||2||PH35 4HT||1l8|260|o
+Black Sheep Hotels - Rokeby Manor|h||||PH35 4HG||1at|1e8|o
+Drynachan Bed And Breakfast|mh||||||1dy|1u2|o
+Glen Albyn Lodge|mh|||Invergarry|PH35 4HL||1bl|1pn|o
+Glengarry Castle Hotel|h|||A82|PH35 4HW||1az|1pp|o
+Invergarry Hotel|h||||||1b5|1l4|o
+Nursery Cottage|mh||||||1bf|1mi|o
+Rokeby Manor|h||||||1au|1e8|o
+Saddle Mountain Hostel|ah|||Mandally Road|PH35 4HP||1ak|1kw|o

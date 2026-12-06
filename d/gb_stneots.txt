@@ -1,0 +1,9 @@
+@gb_stneots|52.0|-0.4|gb|St Neots
+Abbotsley Golf Hotel|h||||PE19 6XN||1i2|1a4|o
+Hyde Park|h|||New Street 46|PE19 1AJ||1s2|10k|o
+North Laurels|mh|||Great North Road 204-206|PE19 8EF||1oj|uw|o
+Premier Inn (A1/Wyboston)|h|||Great North Road|PE19 8EP||1li|ts|o
+Premier Inn (Colmworth Park)|h||||||1ly|uw|o
+The George|h|||High Street 37|PE19 5XA||29j|14e|o
+The Lion|h|||High Street 46|PE19 5XA||29l|14i|o
+The Nags Head|h||||||1q6|10s|o

@@ -1,0 +1,9 @@
+@gb_faichem|56.9|-5.2|gb|Faichem
+Ardgarry Farm Bed & Breakfast|mh||||PH35 4HG||1az|2wz|o
+Ardochy House|h||||||1d8|1w8|o
+Curlew Cottage|mh||||||1bj|1g1|o
+Chalet (nom non renseigné)|ch|||4|||1b8|2x2|mo
+Faichemard Farm Chalet|ch||||||1dp|2u7|mo
+Faichemard Farm Chalet|ch||||||1dj|2uy|mo
+Highgarry Lodges|ch||||||1b7|2x0|mo
+Wren Cottage|ch||||||1be|1g5|mo

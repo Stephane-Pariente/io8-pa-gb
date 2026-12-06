@@ -1,0 +1,4 @@
+@gb_durrington|51.0|-2.0|gb|Durrington
+Rollestone Manor|h||||||1g6|sp|o
+Stonehenge Inn|mh|||Stonehenge Road 2|SP4 8BN||1ic|1oc|o
+The Dovecot|mh||||||1gw|1sv|o

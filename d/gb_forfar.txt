@@ -1,0 +1,19 @@
+@gb_forfar|56.4|-3.2|gb|Forfar
+Royal Hotel|h||20|Castle Street 27-33|DD8 3AE||1w0|2ee|o
+The Queens Hotel Forfar|h||9|The Cross 12-14|DD8 1BX||1vs|2eh|o
+Strathmore Arms|h|4|5|The Square 1|DD8 1RS||1lz|1il|o
+Glamis Bed & Breakfast|mh|4|1||DD8 1UH||1fz|1hq|o
+Arndean B&B|mh||||DD8 1QN||1s2|141|o
+Balbinnie|mh||||DD8 3PF||2aw|38g|o
+Balbinnie Broch|mh||||DD8 3PF||2b8|38w|o
+Castleton House Hotel|h||||||1le|v0|o
+Fallady Bank Bed & Breakfast|mh||||DD8 2SP||1rm|3n4|o
+Finavon Hotel|h||||DD8 3QD||2cz|2vr|o
+Glencoe B&B|mh|||East Den Brae|DD8 2PJ||1rt|3d7|o
+Kinnettles Castle|h|5|||DD8 1TR||1me|21s|o
+Newton Farm Holidays|mh|||U309 From The A90t At Tarbrax Wood Via Happas To U308 At Hatton|DD8 2JU||1a3|2eb|o
+Old Hatton Cottage|mh||||||1ay|2hg|o
+Glamis House|ch||||DD8 1SA||1mb|1ge|mo
+Maison d'hôtes (nom non renseigné)|mh|||Canmore Street 34|DD8 3HT||1wa|2ex|mo
+Meadowgreen Farmhouse|ch||||DD8 2LQ||1m2|2tp|mo
+The Weavers|ch||||||1vt|2ep|mo

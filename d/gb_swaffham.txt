@@ -1,0 +1,8 @@
+@gb_swaffham|52.5|0.5|gb|Swaffham
+George Hotel|h|||Station Street 1|PE37 7LJ||15f|1gl|o
+Holly Lodge|mh|||London Street 64|PE37 7DJ||140|1gn|o
+Old Red Lion|ah||||||1ke|1gk|o
+Pig Shed Motel|mo||||||1kz|1m3|o
+Strattons Hotel|h|||Ash Close 4|PE37 7NH||15i|1fz|o
+The Horse & Groom|h|||Lynn Street 40|PE37 7AX||15k|1fb|o
+Finger Hill Cabin|ch||||||1h8|19x|mo

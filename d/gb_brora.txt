@@ -1,0 +1,4 @@
+@gb_brora|57.9|-4.0|gb|Brora
+Royal Marine Hotel|h|||Golf Road|KW9 6QS||v5|166|o
+Sutherland Inn|h|||Fountain Square|KW9 6NX||uw|146|o
+Hôtel (nom non renseigné)|h||||||v7|168|mo

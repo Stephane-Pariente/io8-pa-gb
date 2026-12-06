@@ -1,0 +1,10 @@
+@gb_horsham|50.8|-0.5|gb|Horsham
+Alton Guest House|mh|||Rusper Road 29|RH12 4BA||247|1h6|o
+Premier Inn|h|||North Street 57|RH12 1RB||224|1e7|o
+Premier Inn|h|||Piries Place 14|RH12 1EH||20x|1c9|o
+South Lodge Hotel|h|||Brighton Road|RH13 6PS||1ns|1tl|o
+Travelodge|h|||Worthing Road 1|RH12 1SQ||213|1al|o
+Wimblehurst Hotel|h|||Wimblehurst Road 6|RH12 2ED||23r|1ce|o
+Appartement touristique (nom non renseigné)|ap|||Foundry Lane 1 to 12|RH13 5XG||23k|1fj|mo
+Chalet (nom non renseigné)|ch||||||1iz|1zt|mo
+Chalet (nom non renseigné)|ch||||||1nc|1t5|mo

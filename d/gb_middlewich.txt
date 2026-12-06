@@ -1,0 +1,4 @@
+@gb_middlewich|53.0|-2.6|gb|Middlewich
+Hopley House|mh|||Nantwich Road|CW10 0LN||19a|11z|o
+The White Bear|h|||Wheelock Street 12-14|CW10 9AG||1hl|16m|o
+Travelodge Middlewich Hotel|h|||Holmes Chapel Road|CW10 0JB||1i8|1aw|o

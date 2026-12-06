@@ -1,0 +1,8 @@
+@gb_ulceby|53.3|-0.5|gb|Ulceby
+Hampton by Hilton Humberside Airport|h|3|100|Schiphol Way|DN39 6YH||272|14x|o
+Blink Bonny B&B|mh||12|Grimsby Road|DN39 6YQ||272|19v|o
+Ulceby Lodge Bed & Breakfast|mh||5|Spruce Lane|DN39 6UH||2gc|1cm|o
+Croxton House|mh|||Brigg Road|DN39 6YD||2ad|15l|o
+Nightel Hotel|h|||Schiphol Way|DN39 6YH||26u|14n|o
+Thornton Hunt Inn|h|||Main Street 17|DN39 6XW||2o2|13w|o
+Waterhills B&B|mh||||||1j3|1f8|o

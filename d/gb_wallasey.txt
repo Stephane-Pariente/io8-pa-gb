@@ -1,0 +1,6 @@
+@gb_wallasey|53.3|-3.2|gb|Wallasey
+Albion Guest House|mh|||Albion Street 41|CH45 9LE||11y|16u|o
+Grove House Hotel|h|||Grove Road 45|CH45 3HF||101|11t|o
+New Brighton Hotel|h|||Victoria Road 93|CH45 2JB||12d|185|o
+Queen's Royal Hotel|h|||Marine Promenade|CH45 2JT||12v|17i|o
+Travelodge|h|||Marine Point|CH45 2PB||137|16v|o

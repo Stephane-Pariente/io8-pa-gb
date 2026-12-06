@@ -1,0 +1,131 @@
+@gb_norwich|52.3|0.8|gb|Norwich
+The Ironmongers Hotel|h||8|Market Place 30|NR11 6EN||3tk|3hj|o
+Farthing Green Holiday Apartments|mh||3|Beccles Road 1|NR14 6LT||1sn|59s|o
+Home Farm Cottage|mh||3|Brook Street 52|||3gn|3v4|o
+Abbey Guest House|mh|||Stracey Road 16|NR1 1EZ||2ij|3y1|o
+Annesley House Hotel|h|3||Newmarket Road 6|NR2 2LA||2h4|3r3|o
+Arrandale Lodge|mh|||Earlham Road 431|NR4 7HL||2jl|3jh|o
+Aylsham Windmill|mh||||||3so|3ee|o
+Barnham Broom Hotel & Country Club|h|||Honingham Road|NR9 4DD||2lt|27e|o
+Bartles lodge|mo|||Church Street|||35i|1te|o
+Beaufort Lodge|mh|||Earlham Road 60|NR2 3DF||2js|3oo|o
+Bed and Breakfast|mh|||Dereham Road 40|||2my|3cb|o
+Best Western Brook Hotel. now closed|h|||Barnard Road 2|NR5 9JB||2nf|37y|o
+Black Boys|h|||Market Place 7|NR11 6EH||3tj|3h8|o
+Bridge House Bed & Breakfast|mh|||High Street|NR12 7AA||3b0|4ap|o
+Broadview Hotel|mh|||University of East Anglia|NR4 7TJ||2hb|3f5|o
+Butteryfly Cottage|mh|4|||||4cb|3fk|o
+Bylaugh Hall|h||||||3ax|1n4|o
+Caister Hall Hotel|h|||Norwich Road|NR14 8QN||27f|3uj|o
+Central Hotel|mh|||Riverside Road 8-9|NR1 1SQ||2j9|3ws|o
+Chestnut Grove|mh|4||Newmarket Road 129|NR4 6SZ||2fm|3mb|o
+Chez Mapkinson|mh|||Earlham Road 391|NR2 3RQ||2jq|3k0|o
+Coach House Bed & Breakfast|mh||||||35b|4n3|o
+Dairy Barn|mh||||||3nq|621|o
+Delaware B&B|mh|||Tunstead Road|NR12 8QN||37g|4q6|o
+Dunston Hall|h|||Ipswich Road|NR14 8PQ||238|3q5|o
+Easton Guest House|mh|||Dereham Road|||2qe|2qq|o
+Elm Farm Country House|h|||Norwich Road 55|NR10 3HH||300|3pi|o
+Field Cottage Bed and Breakast|h|||Eccles Road|NR16 2JE||13v|14j|o
+Fishergate Apartments|h|||Fishergate 6-11|NR3 1UE||2ko|3uc|o
+Green Farm Hotel & Restaurant|h||||||4fs|42w|o
+HPB Barnham Broom|h||||NR9 4DD||2ll|273|o
+Hillside Farm B&B|mh||||||1x8|4kj|o
+Holiday Inn Express Norwich|h|3||Drayton High Road|NR6 5DU||2qh|3kp|o
+Holiday Inn Norwich|h|4||Ipswich Road|NR4 6EP||2bm|3p6|o
+Holiday Inn Norwich City|h|||Carrow Road|NR1 1HU||2hi|3xv|o
+Holiday Inn Norwich-North|h|||Amsterdam Way|NR6 6JA||2uc|3nq|o
+Hotel Belmonte|h|||Prince of Wales Road 60-62|NR1 1LT||2ji|3vh|o
+Hotel Wroxham|h|||Riverside Centre|NR12 8AJ||369|4p4|o
+John Boag House|ah|||Drayton Road 1|NR3 2DF||2mx|3ra|o
+Leeward B&B|mh|||Broad Lane 5|NR13 6EE||2u1|5h7|o
+Lenwade House Hotel|h|||Fakenham Road|NR9 5QP||38n|2ak|o
+Linden House|mh|4||Earlham Road 557|NR4 7HW||2jf|3gu|o
+Maids Head Hotel|h|||Tombland 20|NR3 1LB||2ka|3ui|o
+Mangreen Country House|mh|||Mangreen|NR14 8DD||25s|3m9|o
+Marlborough Guest House|mh|||Stracey Road 20|NR1 1EZ||2ih|3y0|o
+Mercure Norwich Hotel|h|4||Boundary Road 121-131|NR3 2BA||2q3|3lw|o
+Namaste Palace|h|||Queens Road 131|NR1 3PN||2hf|3ts|o
+Norfolk Mead Hotel & Spa|h|||Church Loke|NR12 7DN||3a5|4c0|o
+Norwich Hotel|h|2||Thorpe Road 116|NR1 1RU||2ik|3yj|o
+Oaklands Hotel|h|||Yarmouth Road 89|NR7 0HH||2is|472|o
+Old Field Barn B&B|mh||||||1g7|1yg|o
+Old Thorn Barn|mh|||Wymondham Road|NR14 8EU||1yl|2yp|o
+Orlando’s|mh|||Earlham Road 547|NR4 7HW||2jf|3h5|o
+Park Farm Hotel|h|||Ketts Oak|NR9 3DL||284|2uj|o
+Pine Lodge Bed & Breakfast|mh|||Earlham Road 518|NR4 7HR||2ja|3gt|o
+Premier Inn|h|||Old Chapel Way|||2jd|4fd|o
+Premier Inn|h|||Dereham Road|NR5 0TL||2ph|2yb|o
+Premier Inn|h|||Prince of Wales Road|NR1 1DX||2iy|3w7|o
+Premier Inn Norwich Airport|h|||Delft Way|NR6 6BB||2u5|3n9|o
+Premier Inn Norwich City Centre|h|||Duke Street|NR3 3AT||2kc|3sz|o
+Quebec Guest House|mh|||Quebec Road 93-97|NR1 4HY||2kb|3z9|o
+Regency Guest House|mh|||The Street|NR12 8AD||3d5|54z|o
+Revado Hotel|h|||Stracey Road 2|NR1 1EZ||2in|3y4|o
+Riverside Hotel|mh|||Riverside Road 16|NR1 1SN||2ji|3wz|o
+Royal Hotel|ah|||Paston Road 30|NR11 8BN||4fm|4xl|o
+Saint Giles House Hotel|h|||St Giles Street 41-45|NR2 1JR||2jj|3rw|o
+Sprowston Manor|h|||Wroxham Road|NR7 8RP||2t6|46c|o
+Squirrels View Cottage B&B|mh|||Wood Lane|NR13 4HG||2dv|59j|o
+St Giles B&B|mh|||St Giles Street 38|NR2 1LL||2jf|3s0|o
+Station Hotel|mh|||Riverside Road 5-7|||2j7|3wq|o
+Stower Grange Hotel|h|||School Road 40|NR8 6EF||2xa|3a0|o
+Strenneth Farmhouse|mh|||Airfield Road|IP22 2FF||wk|1wr|o
+Sunset House|mh|||West Harling Road 32|NR16 2SL||122|yc|o
+Sutton Staithe Hotel|h|||Staithe Road|NR12 9QT||3ji|5mi|o
+The Beeches|h|||Earlham Road 2-6|NR2 3DB||2jn|3px|o
+The George Hotel|h|3||Arlington Lane 10|NR2 2DA||2gq|3pi|o
+The Georgian Apartments|h|||Unthank Road 11A|||2j5|3pz|o
+The Georgian Townhouse|h|||Unthank Road 30-34|NR2 2RB||2j2|3q9|o
+The Gunton Arms|mh|||Cromer Road|NR11 8TZ||4b1|43c|o
+The Nursery B&B|mh||||||1is|4g3|o
+The Old Lodge|mh|||New Road|NR9 3LZ||2lj|33h|o
+The Old Pump House|mh|||Holman Road|NR11 6BY||3tm|3gs|o
+The Old Rectory|mh||||||31h|454|o
+The Red Lion|mh|||East Church Street|NR16 2EP||111|1jy|o
+The Seals|mh|||Walcott Road|NR12 0LS||47e|5cu|o
+The Station House Bed & Breakfast|mh|||Station Road|NR13 4AZ||2hh|5bm|o
+The Swan|h|4||Church Plain 23|NR14 6LX||1tf|596|o
+The Town House|h|3|||NR7 0EF||2iq|441|o
+The White Hall|mh|||Traice Road|NR16 1HQ||1qs|2j7|o
+The White Hart Hotel|h|||Market Place 3|NR9 4AF||25s|1f6|o
+Travelodge|h|||Queens Road 14|NR1 3PR||2hy|3sq|o
+Travelodge|h|||Thickthorn Service Area|NR9 3AU||2c0|390|o
+Travelodge|h|||New Road|NR13 3BE||2lt|5t0|o
+Travelodge|h|||Saint Vedast Street 8,10,12|NR1 1BT||2jd|3vc|o
+Tudor House B&B|mh|||Lower Clarence Road|NR1 1HA||2i4|3yk|o
+Wayford Bridge Inn|h|||Wayford Road|NR12 9LL||3mt|58t|o
+Wayside B&B|mh||||||2sn|4ro|o
+Wedgewood Guest House|mh|||St Stephens Road 42|NR1 3RE||2hn|3rr|o
+Wensum Valley Hotel|h||||||2zh|2yr|o
+Yew Tree Guest House|mh|||Yarmouth Road 79|NR7 0HF||2io|46k|o
+number 17|mh|||Colegate 17|NR3 1BN||2km|3tr|o
+Maison d'hôtes (nom non renseigné)|mh||3|Loddon Road|NR15 1BT||1wi|4s1|mo
+2 Barton Drive|ch|||Barton Drive 2|NR12 8GH||389|4s6|mo
+27 Adcock Drive|ap|||Adcock Drive 27|NR7 8GN||2ru|47e|mo
+Brickyard Farm Holiday Cottages|ch||||||16b|1ph|mo
+Chalet (nom non renseigné)|ch||||||4gz|4u7|mo
+Chalet (nom non renseigné)|ch||||||46o|5eg|mo
+Chalet (nom non renseigné)|ch||||||1az|1wy|mo
+Chalet (nom non renseigné)|ch||||||1b9|1w3|mo
+Cobble Barn|ch|||Brightmere Road|NR12 0AE||3j1|5ww|mo
+Dower House|ap|||Parklands 1-4|NR8 5AL||2re|32j|mo
+Hill Crest|ch|||Gimingham Road 39 Siesta Mar|NR11 8DG||4hc|4u8|mo
+Lady Lodge|ch||||NR12 8PS||324|562|mo
+Langmere Lakes|ch||||||3au|3zv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3d5|54z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rouen Road|NR1 1QT||2i7|3uz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Market Street|||3da|4pe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Low Road|NR14 6SF||1yz|5re|mo
+No 82 The Unthank|ap|||Unthank Road 82|NR2 2RW||2ie|3p3|mo
+Olde Farm Cottages|ch||||NR16 2DA||19x|1yi|mo
+Orchard Barn|ch||||NR14 6EE||1rv|51q|mo
+Owl Barn|ch||||NR14 6EE||1ry|51w|mo
+Oyster Cottage|ch||||||4eb|4z1|mo
+Sea Crest|ch|||Ostend Gap 35|NR12 0NE||450|5hy|mo
+Seaward Crest Park|ch||||||4gm|4u7|mo
+Siesta Mar Chalet Park|ch||||||4h9|4u6|mo
+St Peter's Court|ch|||Bacton|NR12 0LR||47n|5c1|mo
+Stow Mill|ch||||||4ea|4xt|mo
+The Old Dairy|ch|||The Street|||3j5|5yd|mo
+Wellington Apartments|ap|||Saint Faiths Lane 60|NR1 1NN||2jn|3vh|mo

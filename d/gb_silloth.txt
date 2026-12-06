@@ -1,0 +1,5 @@
+@gb_silloth|54.7|-3.5|gb|Silloth
+Queens Hotel|h|||Criffel Street|CA7 4DQ||1bl|va|o
+The Golf Hotel|h|||Criffel Street 4|CA7 4AB||1av|uv|o
+Stanwix Park Holiday Centre - Site 2|ch||||||1af|wz|mo
+Stanwix Park holiday Centre|ch||||||18m|uu|mo

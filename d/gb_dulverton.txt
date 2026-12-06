@@ -1,0 +1,17 @@
+@gb_dulverton|50.9|-3.8|gb|Dulverton
+Lion Hotel|h|||Bank Square 2|TA22 9BU||130|1xe|o
+Marsh Bridge Cottage|mh|||Windball Hill|TA22 9QG||15f|1ue|o
+Noorthmoor House|mh||||TA22 9QG||151|1t6|o
+Northmoor Lodge|mh||||TA22 9QG||14p|1sk|o
+Stagshead Farm Exmoor B&B|mh|||Hownel Lane|TA22 9JJ||1ap|213|o
+Tarr Farm Inn|h||||||1dc|1ew|o
+The Anchor Inn|mh||||TA22 9AZ||ub|240|o
+Three Acres Country House|h|||Ellersdown Lane|TA22 9AR||xv|20h|o
+Winsbere|mh|||Battleton 64|TA22 9HU||112|1yi|o
+Zeal Farm B&B|mh||||TA22 9QJ||17w|194|o
+Ash Cottage|ch||||||1ee|1i9|mo
+Chalet (nom non renseigné)|ch||||TA22 9QE||17r|1pm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15b|1ns|mo
+Oak Cottage|ch||||||1eh|1ic|mo
+Sycamore Cottage|ch||||||1ef|1ie|mo
+The Barn by the Lake|ch||||TA22 9NU||1b3|2ik|mo

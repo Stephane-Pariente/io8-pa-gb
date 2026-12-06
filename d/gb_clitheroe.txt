@@ -1,0 +1,9 @@
+@gb_clitheroe|53.7|-2.7|gb|Clitheroe
+Clerk Laithe Lodge|mh||||BB7 3EB||1ye|1ug|o
+Dale House Barn|mh||||BB7 4TS||2i6|29j|o
+Stirk House Hotel|h||||||1rp|36b|o
+Ribblesdale Park|ch||||||1ug|3b5|mo
+Smelt Mill Residential Centre|ch||||||1yc|151|mo
+Three Rivers Woodland Park|ch|||Eaves Hall Lane|BB7 3JG||1kj|2as|mo
+Throstle Hall Country Cottage|ch||||BB7 4BY||1fd|36q|mo
+Todber Valley Holiday Park|ch|||Burnley Road|BB7 4JJ||1o1|3fb|mo

@@ -1,0 +1,35 @@
+@gb_boscombe|50.6|-2.0|gb|Boscombe
+Alexander Lodge|mh|||Southern Road 21|BH6 3SR||yf|1ez|o
+Atlantic House|ah|||St John's Road 1|||ym|176|o
+Avenue Guest House|mh|||Fisherman's Avenue 2|||yz|1en|o
+Beach Lodge Bed & Breakfast|mh|||Grand Avenue 61|BH6 3TA||xz|1fe|o
+Boscombe Reef Hotel|h|||Westby Road 15|||yp|18p|o
+Boscombe Spa Hotel|h|||Glen Road 4|BH5 1HR||yb|18m|o
+Braized 'n Baked|mh||||||yd|197|o
+Chine Hotel|h|||Boscombe Spa Road 21-25|BH5 1AX||xq|16v|o
+Crescent Royal Hotel|h|||Christchurch Road 456|BH1 4BA||yq|16p|o
+Denewood Hotel|h|||Percy Road 1|BH5 1JE||y4|18d|o
+Ingledene House|mh|||Gardens View 20|BH1 3QA||z1|141|o
+Kantara|mh||||||z4|13x|o
+Kingsley Hotel|h|||Glen Road 20|BH5 1HR||ye|191|o
+Langtry Manor Hotel|h|||Derby Road 26|BH1 3QB||yj|147|o
+Lemur Lodge|h|||Sea Road 35|||yp|189|o
+Mory House Bed & Breakfast|mh|||Grand Avenue 31|BH6 3SY||yj|1fa|o
+Oasis|mh|||Westby Road 7|BH5 1HA||yo|18l|o
+Ocean Breeze|mh|||Westby Road 5|||yo|18k|o
+Park inn hotel bar restaurants|h|||Derby Road 36|BH1 3QE||xt|14d|o
+Premier Inn|h||||||y3|14r|o
+Rosscourt Bed & Breakfast|mh|||St John's Road 6|||yl|17d|o
+Sandy Bay|h|||Westby Road 3|BH5 1HA||yo|18j|o
+Shoreline B&B|mh|||Pinecliffe Avenue 7|BH6 3PY||yd|1g3|o
+Southern Breeze Lodge|mh|||Southern Road 20|BH6 3SR||ye|1f5|o
+Sunrose|mh|||Gardens View 2|BH1 3QA||z6|13w|o
+The Balincourt|mh|||Christchurch Road 58|BH1 3PF||y9|14n|o
+The Carrington House Hotel|h|||Knyveton Road 27-31|BH1 3QQ||yj|14z|o
+The Normandie Hotel|h|||Manor Road 61|BH1 3HL||xn|150|o
+The Pinegrove Guest Accommodation|mh|||Spencer Road 11|||yy|14h|o
+The Westby|mh||||||yp|18s|o
+Travelodge|h||||||150|1ce|o
+Travelodge Bournemouth|h|||Christchurch Road 43|BH1 3PA||y2|14b|o
+Urban Beach Contemporary Hotel|h|||Argyll Road 23|BH5 1EB||yh|186|o
+Waves In|mh|||Knole Road 14|||ys|161|o

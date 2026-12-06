@@ -1,0 +1,31 @@
+@gb_cirencester|51.5|-2.2|gb|Cirencester
+Wild Thyme & Honey Hotel|h||24|Ampney Crucis|GL7 5RS||1nk|2a6|o
+The Thames Head Inn|h||4||||1fv|1bb|o
+Apsley Villa|mh|||Victoria Road 16|GL7 1ES||1nl|1u6|o
+De Vere Cotswold Water Park|h|||Spine Road (East)|GL7 5FP||1bb|2bh|o
+Kings Head|h|4||Market Place 24|GL7 2NR||1o8|1sn|o
+Premier Inn Cirencester|h||||GL7 1NP||1lq|1w7|o
+Riverside House Hotel|h|2|||GL7 1LF||1ly|1vi|o
+Stratton House Hotel|h|3||Gloucester Road|GL7 2LE||1rv|1op|o
+The Corinium Hotel And Restaurant|h|3||Gloucester Street 12|GL7 2DG||1p7|1rq|o
+The Fleece|h|5||Market Place 43|GL7 2NZ||1oa|1sx|o
+The Ivy House|mh|||Victoria Road 2|GL7 1EN||1ny|1tz|o
+The Old Brewhouse|mh|||London Road 5-7|GL7 2PU||1o3|1u1|o
+The Padd, The Old Mortar Mill|mh||||||1ol|2dq|o
+Travelodge|h|||Burford Road|GL7 5HB||1qo|1xw|o
+Well Cottage Bed and Breakfast|mh||||GL7 6BU||1cy|1ky|o
+YHA Cotswolds|ah|||Brewery Court|GL7 1JH||1o5|1s6|o
+Chalet (nom non renseigné)|ch||||||18l|26u|mo
+Clover Barn|ch||||||1at|1ct|mo
+Elsa|ch||||||16q|1lx|mo
+Island Lodge|ch||||||15x|1mt|mo
+Kaiser's Kabin|ch||||||16p|1mq|mo
+Keepers Barn|ch||||||1ar|1de|mo
+Keno Lodge|ch||||||17a|1nc|mo
+Lake Springs House|ch||||||17b|1mk|mo
+Mayo Landing|ch||||||168|1nq|mo
+Monty's Retreat|ch||||||15x|1ov|mo
+Moondara|ch||||||15c|1nu|mo
+Thames Head Barn|ch||||||1gv|1df|mo
+The Cotswold Castaway|ch|||Broadway Lane|GL7 5UQ||17w|26e|mo
+Trevosso Cottage|ch|||Pleasant Row|GL7 4PR||1m8|3a7|mo

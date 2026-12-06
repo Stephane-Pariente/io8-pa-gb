@@ -1,0 +1,6 @@
+@gb_chathill|55.4|-1.9|gb|Chathill
+Beadnell Towers|h|||The Wynding|NE67 5AY||17e|20u|o
+Doxford Hall Hotel|h||||NE67 5DN||uq|1id|o
+Chalet (nom non renseigné)|ch|||Dunes Court 5|NE67 5EE||16a|23g|mo
+Chalet (nom non renseigné)|ch|||Harbour Road|||16o|23k|mo
+Rose Cottage|ch|||The Wynding 8|||17f|20s|mo

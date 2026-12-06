@@ -1,0 +1,96 @@
+@gb_oxford|51.6|-1.5|gb|Oxford
+The Randolph Hotel|h|5|151|Beaumont Street|OX1 2LN||171|1uq|o
+Hampton by Hilton Oxford|h|3|103|Grenoble Road|OX4 4XP||wj|280|o
+Mercure Oxford Eastgate Hotel|h||81|High Street 73|OX1 4BE||169|1xn|o
+River Hotel|h|2|12|Botley Road 17|OX2 0AA||16c|1rc|o
+The Jericho Hotel|h|1|12|Walton Crescent 25|OX1 2JG||17n|1sz|o
+The Osney Arms Guest House|mh||10|Botley Road 45|OX2 0BP||16a|1py|o
+Tower House|h||8|Ship Street 15|OX1 3DA||16q|1vg|o
+The Netty|h||2|St Giles' 1A|OX1 3LE||177|1uw|o
+Acorn Guest House|mh|||Iffley Road 260|OX4 1SE||131|215|o
+Adams guest house|mh|||Banbury Road 302|OX2 7ED||1dr|1t7|o
+Ali Inn|h|||Gloucester Street 6|||16s|1ui|o
+All Seasons Guest House|mh|||Windmill Road 63|||17v|28u|o
+Arden Lodge|h|||Sunderland Avenue 34|OX2 8DX||1gd|1qk|o
+Athena Guest House|mh|||Cowley Road 255|OX4 1XQ||14b|236|o
+Bath Place Hotel|h|||Bath Place 4-5|OX1 3SU||170|1wl|o
+Beechwood House|mh|||The Beeches|||19q|2ah|o
+Bocardo Hotel|h||||||16q|1uj|o
+Botley Town House|mh|||Botley Road 127|OX2 0HD||16d|1of|o
+Browns|mh|||Iffley Road 281|||12t|21j|o
+Central Backpackers Oxford|ah|||Park End Street 13|OX1 1HH||16h|1t2|o
+Conifers Guest House|mh|||The Slade 116|OX3 7DX||167|29w|o
+Cornerways|mh|||Abingdon Road 282|OX1 4TA||11v|1x0|o
+Cotswold House Bed & Breakfast|h|||Banbury Road 363|OX2 7PL||1f8|1s6|o
+Cotswold Lodge|h|||Banbury Road 66a|OX2 6JP||19z|1ul|o
+Courtyard Oxford City Centre|h|||Paradise Street 15|OX1 1LD||162|1ti|o
+Ethos Hotel|h|||Western Road 59|OX1 4LF||147|1uz|o
+Eurobar Café & Hotel|h|||George Street 48|OX1 2AQ||16o|1tx|o
+Galaxie Hotel|h|||Banbury Road 180|OX2 7BT||1cp|1tm|o
+George Oxford Hotel|h|||George Street 29-30|OX1 2AY||16o|1ul|o
+George Street Hotel|h|||George Street 15-19|||16p|1uq|o
+Golden Cross Guest House|mh|||Golden Cross 4|||16c|1ve|o
+Harris Guest House|mh|||Iffley Road 307|OX4 4AG||12h|21s|o
+Hawkwell House Hotel|h|||Church Way|OX4 4DZ||10k|220|o
+Henry's|h|||St Michael's Street 26|OX1 2EB||16l|1ul|o
+High Hedges Guest House|mh|||Cumnor Hill 8|OX2 9HA||15k|1io|o
+Highfield House|mh|||Rose Hill 91|||zt|24h|o
+Holiday Inn|h|||Woodstock Road|OX2 8JD||1ic|1o5|o
+Holiday Inn Express: Kassam Stadium|h|||Grenoble Road|OX4 4XP||w1|29l|o
+Lakeside Guest House|mh|||Abingdon Road 118|OX1 4PZ||138|1w4|o
+Le Manoir aux Quat'Saisons|h||||||w9|35f|o
+Leonardo Royal Hotel Oxford|h|||Godstow Road|OX2 8AL||1g5|1ob|o
+Linton Lodge|h|3||Linton Road 11-13|OX2 6UJ||1bd|1uy|o
+Lower Brook Farm Bed & Breakfast|h||||||1bf|3co|o
+Malmaison Hotel|h||||||163|1u0|o
+Manor House Hotel|h|||Iffley Road 250-250a|OX4 1SE||136|210|o
+Mount Pleasant Hotel|h||||||188|27k|o
+Mulberry Guest House|mh|||London Road 265|OX3 9EH||195|2as|o
+Newton House Guest House B & B|mh|||Abingdon Road 82-84|OX1 4PL||13k|1vx|o
+No. 192 Oxford|mh|||Iffley Road 192|OX4 1SD||13r|20d|o
+Noa Residence|mh|||Woodstock Road 200|||1cf|1so|o
+Old Bank Hotel|h||||||16d|1wk|o
+Old Black Horse Inn|h|||St Clements Street 102|OX4 1AR||15o|1zg|o
+Old Parsonage Hotel|h|4||Banbury Road 1|OX2 6NN||18b|1ui|o
+Oxford Backpackers|ah|||Hythe Bridge Street 9a|||16k|1sw|o
+Oxford Guest House|mh|||London Road 228|OX3 9EG||18x|2ab|o
+Oxford Spires|h|||Abingdon Road|OX1 4PS||130|1wt|o
+Oxford Thames Hotel|h|||Henley Road|OX4 4GX||v7|22r|o
+Pegtop Farmhouse Bed and Breakfast|mh||||OX3 9RT||1li|25p|o
+Pickwicks Guest House|mh|||London Road 15-17|OX3 7SP||180|26h|o
+Premier Inn|h|||West Way|OX2 9TJ||164|1ki|o
+Premier Inn|h||||||10h|2ac|o
+Premier Inn|h|||Paradise Square|OX1 1BE||15u|1u1|o
+Ramada|h|||Thame Road|OX33 1LJ||129|348|o
+Rasa Sayang House|mh|||Iffley Road 131-141|OX4 1EJ||14d|205|o
+Red Mullions Guest House|mh|||London Road 23|OX3 7RE||183|26q|o
+Remont|h|4||Banbury Road 367|OX2 7PL||1fb|1s3|o
+Retreat Centre|mh|||Boars Hill|OX1 5HB||z6|1k5|o
+Royal Oxford Hotel|h|||Park End Street|OX1 1HR||16h|1so|o
+Sportsview Guest House|mh|||Abingdon Road 106-110|OX1 4PX||13d|1w1|o
+St Michael's Guest House|mh|||St Michael's Street 26|OX1 2EB||16l|1um|o
+St. Margarets hotel|h|||St Margaret's Road 41|OX2 6LD||1al|1tw|o
+The Balkan Lodge Hotel|h|||Iffley Road 315|OX4 4AG||12e|21u|o
+The Burlington House|mh|||Banbury Road 374|OX2 7PP||1ep|1sp|o
+The Buttery Hotel|h|||Broad Street 11,12|||16t|1vc|o
+The Cottage|mh||||||zb|1k1|o
+The Dial House|mh|||London Road 25|OX3 7RE||185|26t|o
+The Oxford Coach and Horses|mh|||St Clements Street 62|OX4 1AH||15w|20b|o
+The Oxford Townhouse|mh|||Abingdon Road 88-90|OX1 4PX||13i|1vy|o
+The Porterhouse|mh|||Mill Street 68-69|OX2 0AL||165|1rj|o
+The Ridings|mh|||Abingdon Road 280|OX1 4TA||11v|1wz|o
+The Store|h|||Broad Street 1-4|OX1 3AG||16s|1v4|o
+The Tree|h||||||10f|21h|o
+Travelodge|h|||Woodstock Road|OX2 8JD||1i5|1oc|o
+Travelodge Oxford Abingdon Road|h|||Abingdon Road|OX1 4XG||10h|1xp|o
+Vanbrugh House Hotel|h|||St Michael's Street 20-24|OX1 2EB||16m|1ur|o
+Westgate Hotel|h|||Botley Road 1|OX2 0AA||16c|1rm|o
+White House View|mh|||White House Road 9|||13v|1vl|o
+Your Oxford Stay|mh|||Abingdon Road 40a|||13w|1vr|o
+easyHotel Oxford|h||||||1dl|1tc|o
+Cherbridge Cottages|ch||||||1fn|1wt|mo
+Greyfriars Hideaway|ch|||Paradise Street 21-23|OX1 1LD||15v|1u2|mo
+Hôtel (nom non renseigné)|h|||Crown Street 10|OX4 1QG||14t|211|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ps|213|mo
+Swailes Suites|ap|||Hythe Bridge Street 46|OX1 2EP||16o|1t6|mo
+The Wharf House|ap|||Butterwyke Place 14|OX1 1TT||154|1ut|mo

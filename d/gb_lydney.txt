@@ -1,0 +1,5 @@
+@gb_lydney|51.6|-2.8|gb|Lydney
+Florence Hotel|h||||||16j|12b|o
+Lindors Country House Hotel|h||||GL15 6RB||147|14t|o
+St Briavels Castle|ah||||||12e|189|o
+The Polish Scouts Association|ah||||||10j|x4|o

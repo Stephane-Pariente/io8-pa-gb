@@ -1,0 +1,12 @@
+@gb_crail|56.1|-2.8|gb|Crail
+Balcomie Links Hotel|h|2|14|Balcomie Road|KY10 3TN||19q|1df|o
+Barnsmuir Farmhouse|mh|3|||KY10 3XB||14y|14r|o
+Caiplie House B&B|mh|||High Street North 51;53|KY10 3RA||189|1bq|o
+Hazelton Guest House|mh|||Marketgate North 29|KY10 3TH||18q|1c7|o
+Marine Hotel B&B|mh||||||18b|1cq|o
+Selcraig Guest House|mh|||Nethergate North 47|KY10 3TX||18g|1cp|o
+The Crail Cottage|mh|||Westgate 9|KY10 3RE||180|1bh|o
+The Golf Hotel|h|||High Street South 4|KY10 3TD||18m|1c7|o
+The Honeypot|mh||||||18k|1c7|o
+The Shoregate|h|||High Street North 67|KY10 3RA||185|1bl|o
+Sandcastle Cottage|ch|||Nethergate North 3|KY10 3TU||18w|1d9|mo

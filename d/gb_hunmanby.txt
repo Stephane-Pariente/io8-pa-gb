@@ -1,0 +1,4 @@
+@gb_hunmanby|54.0|-0.5|gb|Hunmanby
+The Southgate|mh|||Bridlington Street 8|YO14 0JR||1e3|1dh|o
+Wrangham House|h|||Stonegate 10|YO14 0NS||1ee|1dn|o
+Chalet (nom non renseigné)|ch||||||10t|1cp|mo

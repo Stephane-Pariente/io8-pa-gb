@@ -1,0 +1,11 @@
+@gb_bowmore|55.6|-6.4|gb|Bowmore
+An Cuan|mh|||Jamieson Street|PA43 7HL||17h|w2|o
+Bowmore Cottages|mh||||||17k|ur|o
+Bowmore Hotel|h|||Jamieson Street 30|PA43 7HL||17i|vq|o
+Harbour Inn|h|4|||||17s|v3|o
+Lambeth Guesthouse|mh|||Jamieson Street|PA43 7HL||17d|vm|o
+Lochside Hotel|h|||Shore Street 20|PA43 7LB||17q|vh|o
+Meadowside B & B|mh|||Birch Drive|PA43 7JA||17i|x2|o
+The Island Bear|mh|||Shore Street|PA43 7LB||17o|v9|o
+Cnoc Na Faire|ch||||||175|ul|mo
+Taobh-na-Mara|ch||||||18c|wy|mo

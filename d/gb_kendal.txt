@@ -1,0 +1,18 @@
+@gb_kendal|54.1|-3.0|gb|Kendal
+Travelodge Kendal Town Centre|h||69|Lound Road|LA9 7FW||1oz|1zc|o
+Lakeland Hotel|h||37|Station Road|LA9 6BT||1s7|204|o
+Castle Green Hotel|h|||Castle Green Lane|LA9 6RG||1q7|25i|o
+Days Inn|h|||Killington Lake Services|LA8 0NW||1nc|2t6|o
+Fox Hall Vegan B&B|mh||||||1ij|1vp|o
+Hillside Bed & Breakfast|mh|||Beast Banks 4|LA9 4JW||1qq|1xb|o
+Kendal Hostel|ah|||Highgate 118-120|LA9 4HE||1qe|1y4|o
+Lyth Valley Country Inn|h||||LA8 8DB||1jd|17s|o
+Premier Inn Kendal Central|h|||Stricklandgate 146|LA9 4QG||1s2|1xw|o
+Riverside Hotel|h|||Beezon Road|LA9 6EL||1s1|1zp|o
+Sonata Guest House|mh|||Burneside Road 19|LA9 4RL||1sp|1xo|o
+Stonecross Manor Hotel|h|||Milnthorpe Road 84|LA9 5HP||1n8|1wo|o
+The Lodge|h||||||1w4|1xa|o
+Travelodge|h||||LA8 8AA||1ic|1u5|o
+Wainwright House|mh|||Fowling Lane|LA9 6PH||1tj|22m|o
+Little Crake Howe|ap||||LA8 9ED||24n|27q|mo
+The Bolt Hole|ap|||Greenside 40|LA9 4LD||1qm|1w8|mo

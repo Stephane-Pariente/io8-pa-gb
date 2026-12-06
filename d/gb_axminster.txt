@@ -1,0 +1,9 @@
+@gb_axminster|50.6|-3.2|gb|Axminster
+George Hotel|h|||George Street|EX13 5DW||1eo|1k6|o
+Hawley Farm Holiday Lets|h||||||1jf|v3|o
+Kerrington House|mh|||Musbury Road|EX13 5JR||1d5|1j2|o
+Lea Hill Farm Hotel|h||||||1mv|1a7|o
+The Barn|mh|||Holditch Lane|EX13 7AX||1oj|1ye|o
+The Golden Fleece|mh|||Perry Street|||1wl|20d|o
+Mill Cottage|ch||2||||1k3|287|mo
+Valley Farm Holiday Cottages|ap||||||1cx|1an|mo

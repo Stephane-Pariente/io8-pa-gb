@@ -1,0 +1,5 @@
+@gb_croftamie|55.9|-4.6|gb|Croftamie
+Old Mill Cottage|mh||||||13w|17f|o
+Rose Cottage|mh||||||13s|1ru|o
+Woodedge Bed and Breakfast Killearn|mh||||||12n|1sp|o
+Finnich Cottages|ap||||G63 0HA||11x|17a|mo

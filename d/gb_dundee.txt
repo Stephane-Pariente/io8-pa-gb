@@ -1,0 +1,38 @@
+@gb_dundee|56.3|-3.2|gb|Dundee
+Hampton by Hilton Dundee City Centre|h||105|Argyllgait 1|DD1 1PZ||18j|1pv|o
+The Landmark Hotel|h||95|Kingsway West|DD2 5JT||1a8|11p|o
+Aabalree Guest House|mh|||Union Street|||188|1rm|o
+Alcorn|mh|||Hyndford Street 5|DD2 1HQ||17s|1j8|o
+Apex Hotel|h|||West Victoria Dock Road 1|DD1 3JP||18n|1tu|o
+Ashley House Guest House|mh|||Monifieth Road 15|DD5 2RN||1am|2ka|o
+Athollbank|mh|||Thomson Street 19|DD1 4LF||16y|1md|o
+Best Western Woodlands Hotel|h|||Panmure Terrace 13|DD5 2QL||1ce|2op|o
+Craigtay Hotel|h|||Broughty Ferry Road 101|DD4 6JE||1ac|1ye|o
+Cullaig|mh|||Upper Constitution Street 1|DD3 6JQ||1aj|1p4|o
+Dundee Backpackers Hostel|ah|||High Street 71|||18r|1rz|o
+Dundee Carlton Hotel|h|3||Dalgleish Road 2|DD4 7JR||1ax|21k|o
+Errolbank Guest House|mh|||Dalgleish Road 9|DD4 7JN||1b1|21q|o
+Forbes of Kingennie Country Resort|h|4||Forbes of Kingennie Drive|DD5 3RD||1nn|2q3|o
+Four Points Flex by Sheraton|h|||South Union Street 2|DD1 4BF||17u|1rz|o
+Holiday Inn Express|h|||Dock Street 41|DD1 3DR||18r|1t4|o
+Hotel Indigo Dundee|h|||Constable Street|DD4 6AD||19z|1tv|o
+Ibis Budget|h|||Kingsway West|DD2 4TD||1dd|19l|o
+Malmaison|h|||Whitehall Crescent 44|DD1 4AY||183|1rx|o
+Monifieth Farm Hotel|h|||Ethiebeaton Park|DD5 4HB||1hb|2ud|o
+Premier Inn|h|||Riverside Drive|DD1 4XA||17a|1rp|o
+Premier Inn Dundee East|h|||Lawers Drive 115-117|DD5 3UP||1f4|2o9|o
+Premier Inn Dundee North|h|||Dayton Drive 1|DD2 3SQ||1el|1dj|o
+Premier Inn Dundee West|h|||Kingsway West|DD2 5JU||1bb|12t|o
+Shaftesbury Hotel|h|||Hyndford Street 1|DD2 1HQ||17p|1j8|o
+Staybridge Suites Dundee|h|||Constable Street|DD4 6AD||1a0|1u0|o
+Taychreggan Hotel|h|||Ellislea Road 4|DD5 1JG||1bj|2dd|o
+Taypark House|mh|||Perth Road 484|DD2 1LR||17b|1fc|o
+Tayview Hotel|h|||Broughty Ferry Road 214|DD4 6LD||1aw|216|o
+The Fisherman's Tavern|h|||Fort Street 10-16|DD5 2AD||19y|2hr|o
+The Fort Hotel|h|||Fort Street 54-62|DD5 2AB||1aa|2hx|o
+The Hotel Broughty Ferry|h|||West Queen Street 16|||1ax|2gh|o
+The Queens Hotel|h|||Nethergate 160|DD1 4DU||17n|1q8|o
+Travelodge|h|||West Marketgait 152|DD1 1NJ||18m|1pm|o
+Travelodge|h|||Strathmore Avenue 296A|DD3 6SH||1cq|1my|o
+Bridgeview Apartments|ap||||||16t|1nq|mo
+Pinegrove|ch||||||17d|1kk|mo

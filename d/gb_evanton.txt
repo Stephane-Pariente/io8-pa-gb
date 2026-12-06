@@ -1,0 +1,5 @@
+@gb_evanton|57.5|-4.5|gb|Evanton
+Kiltearn House|mh||||IV16 9UY||17e|1d8|o
+Novar Arms Hotel|h|||Balconie Street 18|||19g|19f|o
+Craobhan Cottage|ch||||||w9|1pd|mo
+The Garden Flat|ch||||||zr|10c|mo

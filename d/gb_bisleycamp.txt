@@ -1,0 +1,3 @@
+@gb_bisleycamp|51.2|-0.8|gb|Bisley Camp
+The Pavilion|h||20|Queen's Way|GU24 0NY||ux|13v|o
+St George's Lodge|h||||||uf|13w|o

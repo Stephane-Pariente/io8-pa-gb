@@ -1,0 +1,55 @@
+@gb_bude|50.6|-4.8|gb|Bude
+Adventure International|h||75|Belle Vue|EX23 8JP||1rz|1yg|o
+An Mor|h||||||1s5|1yd|o
+Bangors Organic Guest House|mh||||||1ag|1zq|o
+Beach House Hotel|h||||||1i6|1vy|o
+Brexworthy Farm|mh||||||29f|2sh|o
+Brocksmoor Hotel|h||||||1dy|1vp|o
+Camelot Hotel|h||||||1t9|1za|o
+Dizzard Farmhouse B&B|mh||||||17k|1ju|o
+East Thorne Yurts|h||||||23g|2ij|o
+Edgcumbe Hotel|h|||Summerleaze Crescent|EX23 8HJ||1sa|1xu|o
+Elements Hotel|h|||Marine Drive|EX23 0LZ||1mj|1w4|o
+Fairfield  B&B|mh||||||235|37w|o
+Falcon|h|||Breakwater Road|EX23 8SD||1r1|1xz|o
+Hannah's Cottage B&B|mh||||||10a|1c9|o
+Haven Cottage B&B|mh|||Killerton Road 35|EX23 8EL||1r5|1zx|o
+Links Side Guest House|mh|||Burn View 7|EX23 8BY||1se|1yx|o
+Lower Tresmorn Farm|mh||||||15k|1gr|o
+Oak Lodge|mh||||||1sc|26i|o
+Penstowe Holiday Park|h||||EX23 9QY||23j|2d2|o
+Premier Inn|h|||The Strand|EX23 8RU||1ra|1z6|o
+Sandymouth Holiday Park|h||||EX23 9HW||21l|20c|o
+Sea Jade Guest House|mh||||||1s7|1za|o
+Seascape|mh|||11|||1rr|1zp|o
+South Lynstone Farm|mh|||Marine Drive|EX23 0LP||1oq|1xi|o
+Sunrise Guest House|mh|||Burn View 6|EX23 8BY||1sf|1yw|o
+Surf Haven|mh|||Downs View 31|EX23 8RG||1tg|1y4|o
+Tee-Side Guest House|mh|||Burn View 2|EX23 8BY||1sg|1ys|o
+The Beach at Bude Hotel|h|||Summerleaze Crescent|EX23 8HJ||1sb|1xq|o
+The Brendon Arms|mh||||||1qz|1y1|o
+The Elms|mh||||||1ps|1y6|o
+The Shieling|mh||||||1nr|1w5|o
+Tommy Jacks|h||||EX23 8NF||1tl|1x6|o
+Trevigue|mh|4|||||z2|17u|o
+Upton Cross|mh||||EX23 0LY||1np|1wm|o
+Upton Lodge|mh||||||1ob|1wc|o
+White Hart Hotel|h||||||1mg|3gb|o
+Appartement touristique (nom non renseigné)|ap||||||143|1cb|mo
+Atlantic View|ap||||||1fv|1v8|mo
+Carpenter's Shop|ch||||||255|1yo|mo
+Chalet (nom non renseigné)|ch||||||23i|2id|mo
+Chalet (nom non renseigné)|ch||||||1lb|20c|mo
+Chalet (nom non renseigné)|ch||||||1lp|20c|mo
+Chalet (nom non renseigné)|ch||||||1w2|26e|mo
+Chappel Cottage|ch||||||258|1yg|mo
+Coombe Corner|ch||||||255|1xy|mo
+Ford Cottage|ch||||||252|1yl|mo
+Forda Lodges|ch||||EX23 9RZ||24d|2or|mo
+Hawker's Cottages|ch||||||255|1yb|mo
+Mill Cottage|ch||||||251|1yk|mo
+Mineshop Holiday Cottages|ch|||Crackington Haven|EX23 0NR||11r|1gh|mo
+Quinceborough Farm Holiday Cottages|ch||||||1f5|1zw|mo
+Ruaival apartment|ap||||||1tr|1wj|mo
+Widmouth Bay Holiday Village|ch||||||1ev|1wm|mo
+Woolstone Mill Cottages|ap||||||1gf|26e|mo

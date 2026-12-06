@@ -1,0 +1,4 @@
+@gb_teddington|51.3|-0.5|gb|Teddington
+The Lensbury|h|||Broom Road|TW11 9NU||zj|1e7|o
+The Park hotel|h|||Park Road 19|TW11 0AB||yw|1a2|o
+Travelodge|h|||Station Road|TW11 9AD||z4|1a9|o

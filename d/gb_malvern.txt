@@ -1,0 +1,15 @@
+@gb_malvern|51.9|-2.5|gb|Malvern
+Abbey Hotel|h||||||1md|1bq|o
+Ash Villas|mh||||||1s6|1h1|o
+Barton Court|h|||Colwall|WR13 6HN||19y|xw|o
+Cotford Hotel|h|||Graham Road 51|WR14 2HU||1nu|1bw|o
+Grassendale House|mh|||Victoria Road 3|WR14 2TD||1nh|1cg|o
+Malvern Hills Hotel|h|||Jubilee Drive|WR13 6DW||18z|16l|o
+Malvern Spa|h||||||1rf|1jf|o
+Mount Pleasant Hotel|h|||Belle Vue Terrace 50|WR14 4PZ||1mj|1b4|o
+Premier Inn|h||||||1r7|1jc|o
+Sidney House|mh|||Worcester Road 40|WR14 4AA||1nn|1bc|o
+Treherne House|mh||||||1la|1k2|o
+Beesoni Lodge|ch||||||11k|1q8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l9|1k0|mo
+The Firs Campsite|ch||||||16h|1k2|mo

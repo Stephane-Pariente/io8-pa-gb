@@ -1,0 +1,15 @@
+@gb_fishguard|51.8|-5.2|gb|Fishguard
+Abergwaun Hotel|h|||Market Square|SA65 9HA||1hv|1q1|o
+Cartref|h|||High Street 13-19|SA65 9AW||1hn|1pw|o
+Fishguard Bay Hotel|h|||Quay Road|SA64 0BT||1ly|1mb|o
+Morawel Bed & Breakfast|ah|||Glyn-y-Mel Road|SA65 9LY||1i4|1sh|o
+Pentower Guest House|mh||||||1i4|1rb|o
+Pwll Deri|ah||||SA64 0LR||1li|zh|o
+Seaview Hotel|h|||Windy Hall|SA65 9PL||1j6|1mn|o
+The Tara Hotel|mh|||Windy Hall 11|SA65 9DP||1j1|1nv|o
+Alpaca Cwtch|ap||||||1hx|1le|mo
+Chalet (nom non renseigné)|ch||||||1a3|1ob|mo
+Little Pentower|ch||||||1i4|1rc|mo
+Lower Coach House|ch||||||1i2|1qj|mo
+Mulberry House|ch||||||1a5|162|mo
+Penrallt|ch||||||1i0|1qh|mo

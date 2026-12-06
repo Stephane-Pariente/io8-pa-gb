@@ -1,0 +1,5 @@
+@gb_rhandirmwyn|51.9|-4.0|gb|Rhandirmwyn
+Brynglas Cottage|mh||||||1e9|1l6|o
+Llanerchindda Farm Guest House|mh||||SA20 0NB||1b3|1zj|o
+The Royal Oak Inn|mh||||||1dm|1qm|o
+Ysgubor Cwm Rhaeadr|ah||||||1bx|1g2|o

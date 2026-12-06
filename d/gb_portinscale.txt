@@ -1,0 +1,7 @@
+@gb_portinscale|54.4|-3.3|gb|Portinscale
+HF Holidays Derwent Bank|h||||CA12 5TY||1ik|13e|o
+Powe House|mh||||CA12 5RW||1ke|11e|o
+The Derwentwater Hotel|h||||CA12 5RE||1k5|13d|o
+Derwent House|ap||||||1k3|137|mo
+Derwent Manor Apartments|ap||||||1k5|133|mo
+The Lingholm House|ch||||CA12 5TZ||1gr|140|mo

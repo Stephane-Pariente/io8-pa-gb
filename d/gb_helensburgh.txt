@@ -1,0 +1,10 @@
+@gb_helensburgh|55.8|-4.9|gb|Helensburgh
+Ardencaple|h|||Gareloch Road|G84 8LA||1n8|11o|o
+Ashfield|mh|||William Street 38|G84 8BJ||1l8|18h|o
+Blackwood Farm|mh|||Drumfork Road|G84 7JY||1jh|1iy|o
+Commodore Hotel|h|||West Clyde Street 112-117|G84 8ES||1ky|174|o
+La Jupe|mh|||West Clyde Street 27|G84 8AR||1ki|19i|o
+Moorlands B&B|mh|||Sinclair Street 113|G84 9QF||1mt|1b9|o
+Riva|h|||West Clyde Street 12-14|G84 8SQ||1kg|19v|o
+Rosslea Hall Hotel|h|||Ferry Road|G84 8NF||1ob|wb|o
+Sinclair Guest House|mh|||Sinclair Street 91,93|G84 8TX||1l6|1ai|o

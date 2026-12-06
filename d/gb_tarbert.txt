@@ -1,0 +1,18 @@
+@gb_tarbert|55.7|-5.7|gb|Tarbert
+West Loch Hotel|h||8|Campbeltown Road|PA29 6YF||172|20q|o
+Anchor Hotel|h||||||19d|27j|o
+Barmore Farm Holiday Cottages|h|||A83|PA29 6YJ||1f8|25d|o
+Barnlongart|mh|||B8024|PA31 8PE||1r2|12g|o
+Kilfinan Hotel|h||||||1zw|306|o
+Knap Guest House|mh|||Campbeltown Road|PA29 6SX||19d|271|o
+Starfish Rooms|mh||||||19b|27l|o
+Stonefield Castle Hotel|h|||A83|PA29 6YJ||1h3|26l|o
+Tarbert Hotel|h|||Harbour Street|PA29 6UB||19d|27d|o
+The Barge (The Anchor)|h|||Harbour Street|||19f|27j|o
+The Royal An Lochan|h||||||1k0|3jk|o
+Tighnabruaich Hotel|h||||||1lg|3lg|o
+Tregortha Bed and Breakfast|mh||||||1lc|3kf|o
+the Islay Frigate Hotel|h||||||19g|27y|o
+Maison d'hôtes (nom non renseigné)|mh||||||19t|296|mo
+Meldalloch Lodges|ch||||||1p7|2x3|mo
+The Gather|ch||||||18o|23v|mo

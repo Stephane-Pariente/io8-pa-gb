@@ -1,0 +1,17 @@
+@gb_leiston|52.0|1.4|gb|Leiston
+Dormers|mh|||The Gables 1-4 Leiston Hall|IP16 4UZ||1ld|1ag|o
+Eaton House|mh||||||17b|1k6|o
+Field End|mh|||Kings Road 1|IP16 4DA||1kl|1dg|o
+Home from Home Guesthouse|mh|||Waterloo Avenue 48|IP16 4HE||1lq|1bj|o
+Leiston Lodgings|mh|||Waterloo Avenue 18|IP16 4HE||1lq|1by|o
+Lilac Cottage|mh||||||1y6|19i|o
+Little Glebe Self Catering|mh||||||1yd|19d|o
+Meadow View - Self Catering Cottage|mh||||||1ce|189|o
+Mill Barn Cottages|mh||||||1yf|16r|o
+The Railway Inn|mh|||Leiston Road 1|IP15 5PP||17o|1ho|o
+Thimble Cottage & Suffolk Cottage|mh||||||1hi|18s|o
+Wentworth Hotel|h|||Wentworth Road|IP15 5BD||17g|1kf|o
+White Horse Hotel|h|||Station Road|IP16 4HD||1lq|1ck|o
+White Lion Hotel|h|||Market Cross Place|IP15 5BJ||176|1kb|o
+Wood Farm Holiday Cottages|mh||||||1mt|19x|o
+Maison d'hôtes (nom non renseigné)|mh||||||1yg|179|mo

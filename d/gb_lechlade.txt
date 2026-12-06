@@ -1,0 +1,13 @@
+@gb_lechlade|51.5|-1.9|gb|Lechlade
+The New Inn Hotel|h|||Market Place|GL7 3AB||1ht|1ly|o
+The Swan|mh|||Burford Street 7|GL7 3AP||1i3|1lw|o
+Vera's Kitchen and B&B|mh|||Burford Street 10|GL7 3AP||1i8|1lt|o
+Culls Cottage, Southrop, Eco Chic Cottages|ch||||||1rh|1fp|mo
+Ray's Cottage|ch|||Burford Street 8|GL7 3AP||1i7|1lv|mo
+River Cole 1|ch||||||1hp|1li|mo
+River Cole 2|ch||||||1hp|1lj|mo
+River Leach 1|ch||||||1hp|1lk|mo
+River Leach 2|ch||||||1hp|1ll|mo
+River Thames 1|ch||||||1hp|1lj|mo
+River Thames 2|ch||||||1hp|1lk|mo
+River Windrush|ch||||||1hn|1lf|mo

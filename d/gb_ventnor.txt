@@ -1,0 +1,61 @@
+@gb_ventnor|50.4|-1.5|gb|Ventnor
+Brunswick House|mh|||Victoria Street|PO38 1ET||1ib|2aw|o
+Buddle Place|mh||||||1dv|1lr|o
+Chale Bay Farm|mh|||Military Road|PO38 2JF||1ie|1do|o
+Cornerways|h|||Madeira Road 39|PO38 1QS||1is|2d1|o
+Elcombe House|mh|||Bonchurch Shute|PO38 1NX||1k7|2fm|o
+Eversley Hotel|h|3||Park Avenue|PO38 1LB||1hq|27q|o
+Ford Farm House|mh|||Ford Farm Lane|PO38 2NZ||1ms|1qb|o
+Godshill Park House|mh|||Shanklin Road|PO38 3JF||1rh|1z3|o
+HIllside|h|||Mitchell Avenue 151|PO38 1DR||1j1|2ar|o
+Hambrough Hotel|h|||Hambrough Road|PO38 1SQ||1hv|29t|o
+Leconfield Hotel|h|||Leeson Road 85|PO38 1PU||1kc|2fj|o
+Lisle Combe|mh|||Undercliff Drive|PO38 1UW||1ga|21p|o
+Lonsdale B&B|mh|||Newport Road 38|PO38 1AW||1iw|273|o
+Manser B&B|mh|||Steephill Road|PO38 1UF||1gx|258|o
+Royal Hotel|h|||Belgrave Road|PO38 1JJ||1hx|281|o
+Scout Hall|mh||||||1j1|1ev|o
+Spring Vale Christian Guest House|mh||||||1ds|1mc|o
+St Martins B&B|mh||||||1hq|28q|o
+St Maur Hotel|h|||Castle Road|PO38 1LG||1hp|26m|o
+St. Rhadagunds Hotel|h|||Undercliff Drive|PO38 1XQ||1fn|1yb|o
+The Barn|mh|||Shanklin Road|PO38 3AW||1sp|22k|o
+The Chequers Inn|mh|||Chequers Inn Road|PO38 3NZ||1vz|1pg|o
+The Enchanted Manor|mh|5||Sandrock Road|PO38 2NG||1dv|1lc|o
+The Old Rectory|mh|||Ashknowle Lane|PO38 2PP||1io|1tm|o
+The Terrace Rooms And Wine|mh|||Esplanade|PO38 1TA||1hq|29r|o
+The Wellington Hotel|h|||Belgrave Road|PO38 1JH||1hw|28s|o
+Ventnor Towers Hotel|h|||Madeira Road 54|PO38 1QT||1io|2d4|o
+Verwood Bed And Breakfast|mh|||Undercliff Drive|PO38 2LY||1el|1n5|o
+Victoria Mount B&B|mh|||Victoria Street|PO38 1ES||1i7|2b0|o
+Villa Amanti|mh|||Esplanade|PO38 1JT||1hq|29a|o
+Wightaway B&B|mh|||Gill's Cliff Road|PO38 1AD||1hx|25k|o
+Windsor Carlton|mh||||||1hx|2a7|o
+Castlehaven Caravan Park|ch||6||||1d0|1mh|mo
+Appartement touristique (nom non renseigné)|ap|||Shore Road|PO38 1RN||1iv|2f6|mo
+Appartement touristique (nom non renseigné)|ap||||||1so|1vv|mo
+Appartement touristique (nom non renseigné)|ap||||||1kf|2b3|mo
+Beachside|ap|||Esplanade|PO38 1JX||1ho|28i|mo
+Chalet (nom non renseigné)|ch||||||1it|1uu|mo
+Chalet (nom non renseigné)|ch||||||1qz|yb|mo
+Chalet (nom non renseigné)|ch||||||1gp|230|mo
+Chine Farm Chalets|ch|||Military Road|PO38 2JH||1p0|112|mo
+Couthy Butts|ap||||||1j9|1ly|mo
+Dean Farm Holidays|ap||||||1ha|1vx|mo
+Far Out Retreat|ch||||||1eq|1ts|mo
+Jobsons Dairy Holiday Cottage|ap||||||1hx|1oz|mo
+Little Tamarisk|ch||||||1gp|24w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gotten Lane|PO38 2HQ||1m3|1ha|mo
+Milk Pan Farm Holiday Lets|ch||||||1uj|1qs|mo
+North Appleford|ch||||||1sw|1mk|mo
+Rew Farm Barns Self Catering|ap||||||1jy|23f|mo
+Riviera Park|ch|||Shore Road|||1is|2e3|mo
+Sea Breeze|ch||||PO38 1UG||1gj|24o|mo
+Sibbecks Farm Glamping|ch||||||1mf|1om|mo
+The Boathouse|ch||||PO38 1UG||1gi|24w|mo
+The Lighthouse|ch||||||1gg|250|mo
+Upper Dolcoppice Holiday Apartments|ap||||||1nn|1o7|mo
+Ventnor Holiday Villas|ch||||||1hy|2bm|mo
+Ventnor Seafront|ap|||Esplanade|PO38 1JP||1ho|29i|mo
+Westrew Farm Cottages|ap||||||1ly|22z|mo
+Woodcliffe Holiday Apartments|ap||||||1fy|1zg|mo

@@ -1,0 +1,5 @@
+@gb_woburn|51.8|-0.8|gb|Woburn
+The Woburn Hotel|h|4|48|George Street 1|MK17 9PX||1gc|1ec|o
+Longs Inn|h|||Bedford Street 18|MK17 9QB||1gv|1e2|o
+The Bell|h|||Bedford Street 21|MK17 9QB||1gw|1dw|o
+The Woburn Inn|h||||||1gd|1ej|o

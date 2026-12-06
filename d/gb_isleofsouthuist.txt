@@ -1,0 +1,20 @@
+@gb_isleofsouthuist|57.0|-7.6|gb|Isle of South Uist
+Lochboisdale Hotel|h||15||HS8 5TH||16i|2a3|o
+Osdail Òigridh|ah||3||HS8 5SH||2c6|1nf|o
+South Uist Hostel|ah||1||||11u|29g|o
+363 Leth Meadhanach|mh||||HS8 5TE||109|1r9|o
+Borrodale Hotel|h||||HS8 5SS||1an|1qt|o
+Brae Lea House|mh||||||17w|27g|o
+Uist Travel Accommodation|h||||HS8 5SS||1ak|1su|o
+Aite Mhic Ceallaig|ch||||||17n|1pg|mo
+An Taigh Soilleir|ch||||HS8 5RQ||30u|1uz|mo
+Canach Cottage|ch||||||10q|1mv|mo
+Chalet (nom non renseigné)|ch||||HS8 5RQ||30t|1uc|mo
+Chalet (nom non renseigné)|ch||||||1kr|1hl|mo
+Corncrake Cottage|ch||||||10s|1mw|mo
+Corrodale Cottage|ch||||||30w|1vp|mo
+Kelp Cottage|ch||||||10p|1mw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16r|28m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m8|1lb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18m|1yr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||196|1wq|mo

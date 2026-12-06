@@ -1,0 +1,13 @@
+@gb_cartmel|54.0|-3.1|gb|Cartmel
+Aynsome Manor Hotel|h|||Aynsome Lane|LA11 6HH||1mf|16w|o
+Cartmel Square|mh|||The Square|LA11 6QB||1jv|14b|o
+Priory Hotel|h|||The Square|LA11 6QB||1ju|14h|o
+The Blue House|mh||||||1w3|1bs|o
+Uplands Inn|h||||LA11 6HD||1hx|19e|o
+Aynsome Manor Park|ch||||||1me|173|mo
+Broughton Bank Cottage|ch||||LA11 7SH||1os|148|mo
+Howbarrow Farm Cottage|ch||||||1kf|x6|mo
+Howbarrow Loft|ch||||||1ke|x4|mo
+Longlands|ch|||Aynsome Road|LA11 6HG||1lt|18w|mo
+Wheelhouse Cottage|ch||||LA11 6PU||1jz|158|mo
+Woodland Cottage|ch||||||1ny|14v|mo

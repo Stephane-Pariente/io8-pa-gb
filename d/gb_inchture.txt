@@ -1,0 +1,4 @@
+@gb_inchture|56.3|-3.4|gb|Inchture
+Inchture Hotel|h|||Main Street|PH14 9RN||149|1rk|o
+The Courtyard B&B|mh||||PH2 7RS||w4|1be|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ar|yr|mo

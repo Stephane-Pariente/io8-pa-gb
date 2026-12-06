@@ -1,0 +1,5 @@
+@gb_larbert|55.9|-4.0|gb|Larbert
+Glenbervie House Hotel|h|5|12|Stirling Road|FK5 4SJ||12a|16p|o
+Premier Inn|h||||FK5 4EG||10k|18u|o
+The Plough Hotel|h|||Main Street 507|FK5 4EY||yy|1er|o
+The Station Hotel|h|||Foundry Loan|FK5 4AW||xz|1b3|o

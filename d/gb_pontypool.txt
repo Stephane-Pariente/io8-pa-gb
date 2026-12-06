@@ -1,0 +1,8 @@
+@gb_pontypool|51.5|-3.2|gb|Pontypool
+Best Western|h|3|||NP4 0XB||1ha|1di|o
+PlasyCoed B&B (ex pub)|h||||||1ko|zi|o
+Premier Inn|h||||||1bb|1ep|o
+Premier Inn|h||||NP4 0XE||1i4|1d2|o
+The Whirlies B&B|mh||||||1qh|132|o
+Appartement touristique (nom non renseigné)|ap||||||208|1bo|mo
+The Retreat at Little Oaks|ch|||Llanover Road|NP4 9HU||22w|zt|mo

@@ -1,0 +1,14 @@
+@gb_grangeoversands|54.0|-3.1|gb|Grange-over-Sands
+Bay Villa|mh|||Main Street|LA11 6DY||1hw|1he|o
+Birchleigh Guest House|mh||||LA11 7EY||1h1|1g5|o
+Clare House|h|||Park Road|LA11 7HQ||1gi|1fz|o
+Corner Beech House B&B|mh|||Methven Terrace 1|LA11 7DP||1g1|1ew|o
+Cumbria Grand Hotel|h|||Lindale Road|LA11 6EN||1js|1ky|o
+Elton Guest House|mh|||Windermere Road|LA11 6EQ||1iw|1if|o
+Grange Hotel|h|||Station Square|LA11 6EJ||1iw|1iw|o
+Netherwood Hotel|h|||Lindale Road|LA11 6ET||1j0|1jq|o
+Somerset House|mh|||Kents Bank Road|LA11 7EY||1h0|1g4|o
+Thornleigh Christian Hotel|h|||The Esplanade 26|LA11 7HH||1h0|1gc|o
+Woodlands Hotel|h||||LA11 6RB||1ni|1t7|o
+Chalet (nom non renseigné)|ch||||||1nk|1t8|mo
+Hillberry|ch|||Fernleigh Road|LA11 7HN||1he|1ft|mo

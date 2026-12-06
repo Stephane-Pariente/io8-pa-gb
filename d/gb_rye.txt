@@ -1,0 +1,25 @@
+@gb_rye|50.8|0.6|gb|Rye
+Magnolia House|mh||7|Udimore Road 15|TN31 7DS||161|yr|o
+Cliff Farm|mh||||||1e2|16i|o
+Durrant House|mh|||Market Street 1-2|TN31 7LA||15u|11g|o
+Forge House|mh|||Wish Street 22|TN31 7DA||15r|zv|o
+Hope Anchor Hotel|h|||Watchbell Street|TN31 7HA||15g|10n|o
+Hotel George|h|||High Street 98|TN31 7JN||15y|113|o
+Jeake's House|mh|||Mermaid Street 18|TN31 7ET||15m|10g|o
+Little Orchard House|mh|||West Street 3|TN31 7ES||15r|10u|o
+Peace and Plenty|mh||||||1ag|10i|o
+Regent Motel|mo|||Cinque Ports Street 42|TN31 7AN||16a|10y|o
+River Haven Hotel|h|||Winchelsea Road|TN31 7EL||156|10b|o
+Rye Bed & Breakfast|h||||||16h|zh|o
+Rye Retreat|h|||Cinque Ports Street 36-38|TN31 7AN||167|10t|o
+Simmons|mh|||The Mint 68-69|TN31 7EW||15u|10e|o
+The Corner House|mh||||||1ae|10j|o
+The House with Two front doors|mh|||Mermaid Street 15-16|TN31 7ET||15m|10j|o
+The Lookout|h|||East Cliff|TN31 7LD||169|11j|o
+The Mermaid Inn|h|||Mermaid Street|TN31 7EY||15p|10p|o
+The Old Borough Arms|h|||Strand|TN31 7DB||15l|10b|o
+The Old Stone House|mh|||Church Square 40|TN31 7HE||15j|118|o
+Willow Tree House|mh|||Winchelsea Road 113|TN31 7EL||150|106|o
+Chalet (nom non renseigné)|ch|||Jurys Gap|TN31 7SD||zr|1qd|mo
+Hôtel (nom non renseigné)|h||||||15g|10o|mo
+Providence Cottage|ap|||East Cliff 1|||16g|11k|mo

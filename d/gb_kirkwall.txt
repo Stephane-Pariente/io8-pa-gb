@@ -1,0 +1,14 @@
+@gb_kirkwall|58.8|-3.1|gb|Kirkwall
+Aultnagar B&B Accomodation|mh|||Sunnybank Road|KW15 1TP||1g4|tn|o
+Ayre Hotel|h|||Ayre Road|KW15 1QX||1f8|125|o
+Karrawa Guest House|mh|||Inganess Road|KW15 1SP||1bt|164|o
+Kirkwall Youth Hostel|ah|||Old Scapa Road|KW15 1BB||1cm|10g|o
+Peedie Hostel|ah||||||1f9|11z|o
+Royal Oak Guest House|mh|||Holm Road|KW15 1PY||1c6|14v|o
+St Ola Hotel|h|||Harbour Street|KW15 1LE||1f9|134|o
+The Kirkwall Hotel|h|||Harbour Street|KW15 1LE||1fa|138|o
+The Shore Hotel|h|||Shore Street|KW15 1LG||1fb|13g|o
+The Storehouse|h|||Bridge Street Wynd|KW15 1JD||1ey|13q|o
+West End|h|||Main Street 14|KW15 1BU||1di|12f|o
+16 St. Catherine's Place|ch|||St. Catherine's Place 16|||1fa|142|mo
+Puffin Cottage|ap||||||1d3|12w|mo

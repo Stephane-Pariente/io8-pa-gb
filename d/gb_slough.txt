@@ -1,0 +1,30 @@
+@gb_slough|51.3|-0.8|gb|Slough
+Hilton London Heathrow Airport Terminal 5|h|4|350|Poyle Road|SL3 0FF||1df|26i|o
+AJ Lodge|mh|||Oatlands Drive 150|SL1 3HS||1pw|1gu|o
+Airport Guest House|mh||||||1gf|21i|o
+Arora Park Hotel|h||||||1e1|27q|o
+Ascots House|mh||||||1l7|1qc|o
+Baylis House|h||||||1op|1ie|o
+Burnham Beeches Hotel|h|||Grove Road|SL1 8DP||1v0|16a|o
+Copthorne Hotel Slough - Windsor|h|||Cippenham Lane|SL1 2YE||1ly|1fo|o
+Delta Hotels Heathrow Windsor|h|||Ditton Road|SL3 8PT||1hf|1yf|o
+Grovefield Hotel|h|||Taplow Common Road|SL1 8LR||1uw|zh|o
+Holiday Inn|h||||SL1 2NG||1lq|1gf|o
+Holiday Inn Express|h|3||Mill Street|SL2 5DD||1my|1mc|o
+Holiday Inn Express|h||||SL3 8QB||1gg|21a|o
+Ibis Budget|h||||||1b4|28h|o
+Moxy Slough|h|||William Street 5|SL1 1GZ||1me|1kt|o
+Nights Inn|mh||||||1lz|1ij|o
+Premier Inn|h|||Liverpool Road 40|SL1 4QZ||1pb|1ct|o
+Premier Inn|h|||Uxbridge Road 76|SL1 1SU||1m2|1pi|o
+Premier Inn|h|||Windsor Road 43-51|SL1 2EL||1li|1kj|o
+Residence Inn|h||||||1md|1kt|o
+Skyways Hotel|h||||||1kq|1rk|o
+Stoke Place|h||||SL2 4HT||1s5|1nq|o
+Sussex Lodge|mh||||||1l9|1q4|o
+The Langley|h|||Uxbridge Road|SL3 6DU||1qb|1yb|o
+The Pantiles|h|||Bath Road|||1e7|26x|o
+The Pines Hotel|mo||||SL1 8LJ||1vw|10a|o
+The Pinewood Hotel|h|||Uxbridge Road|SL3 6AP||1qz|1vn|o
+Travelodge|h|||London Road 399|SL3 8PS||1hy|1y9|o
+Travelodge|h||||SL1 1PG||1lw|1kz|o

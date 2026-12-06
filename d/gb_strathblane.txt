@@ -1,0 +1,4 @@
+@gb_strathblane|55.8|-4.5|gb|Strathblane
+Kirkhouse Inn|h||||||1fk|1hy|o
+Strathblane Country House|h|3||41 Milngavie Road 41|G63 9EH||1dc|1ji|o
+West Highland Way Hotel|h||||||1gr|19b|o

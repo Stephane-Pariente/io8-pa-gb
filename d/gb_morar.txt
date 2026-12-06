@@ -1,0 +1,5 @@
+@gb_morar|56.8|-6.0|gb|Morar
+Glenancross Guesthouse|mh||||PH40 4PD||17d|180|o
+Glencairn|mh||||||172|190|o
+Glenwood B&B|mh||||||188|18y|o
+Chalet (nom non renseigné)|ch||||||16z|16j|mo

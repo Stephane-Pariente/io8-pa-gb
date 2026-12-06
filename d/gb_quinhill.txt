@@ -1,0 +1,6 @@
+@gb_quinhill|55.6|-5.7|gb|Quinhill
+Achavalich Cottage|mh||||PA29 6XL||15n|13k|o
+Balinakill Country House|mh||||||14s|14n|o
+Dunultach B&B|mh||||||146|zr|o
+Ronachan House|mh||||||12c|sx|o
+the Old Smithy B&B|mh||||||14y|12d|o

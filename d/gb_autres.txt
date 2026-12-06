@@ -1,0 +1,184 @@
+@gb_autres|60.0|-2.2|gb|Royaume-Uni
+Grace Bay Club|h|5|128||||||o
+THe Hideout|h||7||||||o
+Wellington House|mh||6||||||o
+Ridgemont House|mh||5||||||o
+Flamingo Sunset|mh||4||||||o
+Papaya Villa|mh||4||||||o
+Alfresco|mh||3||||||o
+Azure Vista|mh||3||||||o
+1 368|mh||||||||o
+2 Sky 64|mh|||Smith Road Villas 64|||||o
+3|mh|||Spinnaker Road 7|||||o
+Airport Inn|h|||Airport Road 83|||||o
+Al's|mh||||||||o
+Almond Beach Villas|mh||||||||o
+Ann's Guesthouses|mh||||||||o
+AppleSurf|h||||||||o
+Aqua Bay Club|h|||West Bay Road|||||o
+Archipelago Villa Grace Bay|mh||||||||o
+Bancroft Villas|mh|||Shamrock Road|||||o
+Banyan Inn|h||||||||o
+Beach House|h||||||||o
+Beaches Turks & Caicos|h||||||||o
+Bedrock Circle|mh|||Bedrock Circle|||||o
+Bertrand's Cottage|h||||||||o
+Brac Haven Villas|h||||||||o
+Breezy Brae Villa|h||||||||o
+Cane Garden Bay Cottages|h||||||||o
+Cap Juluca|h||||||||o
+Caribbean Paradise Inn|h||||||||o
+Caribbean Village|h||||||||o
+Casa Caribe|h||||||||o
+Club Med Turkoise|h||||||||o
+Comfort Suites|h||||||||o
+Compass Point Luxury Dive Resort|h|||Austin Conolly Road|||||o
+Conch Club Condos|h||||||||o
+Consulate Hotel|h||||||||o
+Coral Gardens|h||||||||o
+Corner|mh|||Spring Lane|||||o
+Doctor Kingbird & Christina Lex|mh||||||||o
+Dolphin Villas|h||||||||o
+Duke House|mh|||Duke Street|||||o
+East End Dive Lodge|h|||Austin Conolly Road|||||o
+Eden House|mh|||Long Bay Beach Drive 36|||||o
+El Sueno Guest House|mh||||||||o
+Fischer's Cove Beach Hotel|h||||||||o
+Flamingo Estate Villas|ah||||||||o
+Fort Burt Hotel|h||||||||o
+Frenchman's Hotel|h||||||||o
+Grand Turk Inn|h|||Queen Street|||||o
+Grandview on Grace Bay|h||||||||o
+H2O Luxury Residences|h||||||||o
+HVM Guest Rooms|h||||||||o
+Hampton by Hilton Grand Cayman Seven Mile Beach|h||||||||o
+Harbour Club Villas|h||||||||o
+Harkate Guest House|mh||||||||o
+Heart Held Guest House|mh||||||||o
+Hilton Estates Phase 1|mh||||||||o
+Hotel Castle Maria|h||||||||o
+Hotel Paradise Suites|h||||||||o
+Hotel Prospect Reef|h||||||||o
+Indigo|h||||||||o
+Indigo Pool & Bar|h||||||||o
+Island Houses of Cayman Kai|h||||||||o
+Island’s Eye|h|||Walter Cox Drive 56|||||o
+Just Chillin|mh||||||||o
+Kelly's Bayside Inn|h||||||||o
+King's Drop Inn|h||||||||o
+Krischan Crib|mh|||Moonstone Road|||||o
+La Vista Azul|h||||||||o
+Le Soleil d'Or - 1|h||||||||o
+Le Soleil d'Or - 2|h||||||||o
+Leraback B&B|mh||||||116|148|o
+Leverick Bay Resort & Marina|h||||||||o
+Little Cayman Beach Resort|h|||Guy Banks Road|||||o
+Little Dix Bay Resort|h|||Little Dix Road|||||o
+Mangrove Pointe|mh|||Linford Pierson Highway|||||o
+Manta House|mh|||Duke Street|||||o
+Mantis St Helena|h||||||||o
+Maria´s by the Sea Hotel|h||||||||o
+Moness|h||||PH15 2DY||||o
+Moonstone Beach Villa|h||||||||o
+Moorings|h||||||||o
+Morritt's Grand Resort|h|||Queens Highway 2289|||||o
+Myett’s Garden Inn|h||||||||o
+Nail Bay Estates and Resort|h||||||||o
+Nanny Cay Resort and Marina|h||||||||o
+Norfolk|mh|||Norfolk Drive|||||o
+Novel|h||||||||o
+Ocean Club West|h||||||||o
+Ocean and Beach Resort|h||||||||o
+Osprey Beach Hotel|h|||Duke Street|||||o
+Palm Garden|mh||||||||o
+Paradise Villas|h||||||||o
+Peakwood Close|mh|||Sea Spray Drive|||||o
+Pelican Beach Hotel|mo||||||||o
+Pia Hall|h||||||||o
+Point Dexter|mh||||||||o
+Point Grace Resort|h||||||||o
+Polebarn Hotel|h||||||||o
+Ports of Call Resort|h||||||||o
+Prates Point Resort|h||||||||o
+Queen Angel|h||||||||o
+Regency Hotel|h||||||||o
+Ristie Acommodation|mh||||||178|yc|o
+Ritz-Carlton|h||||||||o
+Rockhole|mh||||||||o
+Royal West Indies Resort|h||||||||o
+Sam's Inn|h||||||||o
+Sea View Hotel|h||||||||o
+Seafarer Condos|mh||||||||o
+Sebastian's on the Beach|h||||||||o
+Sebastian's on the Beach Office & Reception|h||||||||o
+Seven Stars Resort|h||||||||o
+SewView Suite|h||||||||o
+Sheiry House|h||||||||o
+Sibonne|h||||||||o
+Silver Palm|mh||||||||o
+Sister Millie|mh||||||||o
+Solaria|mh||||||||o
+Solomon's Porches Guesthouse|mh||||||||o
+Song of the Sea|h||||||||o
+South Bay Beach Club|h||||||||o
+South Shore|mh||||||||o
+Southern Comfort|mh||||||||o
+Southern Skies|mh|||Southern Skies|||||o
+Southern Star Condos|mh||||||||o
+Sunrise Phase 3|mh||||||||o
+Sunset Cottage|mh||||||||o
+Sunset House|h||||||||o
+Teraflora|h||||||||o
+The Atrium|h|||Governor's Road|||||o
+The Cayman Breakers Condominiums, Vacation Rental|h|||South Side Road East 1902|||||o
+The Club at Little Cayman|h||||||||o
+The Commonwealth|h||||||||o
+The Great House|mh||||||||o
+The Hotel|h||||||||o
+The Little Nest Vacation Rental|h||||||||o
+The Palms|h||||||||o
+The Regent Grand|h||||||||o
+The Renaissance|h||||||||o
+The Ridge Villas by Olympic Residences|h||||||||o
+The Salt Raker Inn|h|||Duke Street 12|||||o
+The Sands at Grace Bay|h|||Grace Bay Road|||||o
+The Shore Club|h||||||||o
+The Somerset|h||||||||o
+The Sugar Mill Hotel|h||||||||o
+The Tuscany|h||||||||o
+The Venetian|h||||||||o
+The Village Inn|mo||||||||o
+The Yacht Club|h||||||||o
+Todd's Villa|h||||||||o
+Treasure Island|h||||||||o
+Tropical Mansion Suites|h|||Main Road|||||o
+Turks Head Inn|h|||Duke Street|||||o
+Villa Maia Apartments|mh||||||||o
+Villa Taino|h|||Coral Hill Road #740|VG1130||||o
+Village Cay Hotel|h||||||||o
+Water Street|mh|||Water Street|||||o
+West Bay Club|h||||||||o
+White Bay Villas|h||||||||o
+Windchaser Villas|h||||||||o
+Windsong Resort Turks & Caicos|h||||||||o
+Wymara Resort|h||||||||o
+Wymara Villas|h||||||||o
+Wyndham Reef Resort|h||||||||o
+7 Mile Beach Resort & Club|ap||||||||mo
+AirBnB BVI Getaway Apartment|ap|||Long Look East End #2|01110||||mo
+Appartement touristique (nom non renseigné)|ap||||||||mo
+Blossom Village Cottage|ap||||||||mo
+Humble and Polite, Little Cayman|ap||||||||mo
+Hôtel (nom non renseigné)|h||||||||mo
+Limeberry Villa|ch||||||||mo
+Maison d'hôtes (nom non renseigné)|mh||||||||mo
+Marea Villas|ap||||||||mo
+Ocean Club|ap|||Ocean Club Condos|||||mo
+Pavillion Inn|ap||||||||mo
+Perfect Pinapple Guest House|ap||||||||mo
+Sir Turtle Beach Villas|ap||||||||mo
+Tamarind Bay|ap|||Piper Way 37|||||mo
+Tonacia Gill|ap||||||||mo
+Tundra Complex|ap||||||||mo
+Turnberry Villas East|ap||||||||mo
+Wind and Sea|ap|||Breezy Ridge Road|||||mo

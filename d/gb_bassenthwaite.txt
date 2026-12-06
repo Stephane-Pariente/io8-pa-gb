@@ -1,0 +1,28 @@
+@gb_bassenthwaite|54.5|-3.4|gb|Bassenthwaite
+Armathwaite Hall|h||||CA12 4RE||1eb|1at|o
+Barn Cottage|mh||||CA12 4QP||1dx|1kg|o
+Bassenfell Manor Christian Centre|ah|||North Row|CA12 4RL||1et|1fh|o
+Bassenthwaite Parish Rooms|mh||||||1d1|1kn|o
+Brook House Holiday Cottage|mh||||CA12 4QP||1dy|1kk|o
+Highside Farm B&B|mh||||CA12 4QG||19s|1my|o
+Kiln Hill Barn|mh||||CA12 4RG||1eg|1el|o
+Lakeland Cottage Holidays|mh||||||1cy|1qk|o
+Lowmoor Farm House|mh||||||1os|142|o
+Peterhouse Self Catering Cottages|mh||||CA12 4QX||1ee|1t8|o
+Puddleduck Cottages|mh||||CA12 4QP||1dz|1kl|o
+Ravenstone Lodge|h||||CA12 4QG||17p|1n3|o
+Ravenstone Manor|h||||CA12 4QG||17j|1nd|o
+South View|mh|||North Row|CA12 4RG||1ei|1ez|o
+YHA Skiddaw Bunkhouse|ah||||CA12 4QX||169|29n|o
+Chalet (nom non renseigné)|ch||||||1ma|193|mo
+Chalet (nom non renseigné)|ch||||||1me|189|mo
+Chalet (nom non renseigné)|ch||||||1m4|17u|mo
+Chalet (nom non renseigné)|ch||||||1lz|18j|mo
+Chalet (nom non renseigné)|ch||||||1lu|17a|mo
+Chalet (nom non renseigné)|ch||||||1m1|19n|mo
+Chalet (nom non renseigné)|ch||||||1ci|1ik|mo
+Dash|ch||||||1cy|1qi|mo
+Dodd|ch||||||1cy|1qi|mo
+Randel|ch||||||1cy|1ql|mo
+Skiddaw|ch||||||1cz|1qj|mo
+Uldale|ch||||||1cz|1qj|mo

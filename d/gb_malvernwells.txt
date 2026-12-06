@@ -1,0 +1,7 @@
+@gb_malvernwells|51.9|-2.5|gb|Malvern Wells
+Cottage In The Wood Hotel & Restaurant|h|3||Holy Well Road|WR14 4LG||1ej|19s|o
+The Dell House|mh|||Green Lane|WR14 4HU||1dj|1au|o
+Welland Court|mh||||||163|1r1|o
+Wellingtonia Guest House|mh||||||1hk|18d|o
+Pixie Steps Cottage|ch|||Old Wyche Road 81|WR14 4EP||1h5|199|mo
+The Lodge|ch||||||1ck|17m|mo

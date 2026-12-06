@@ -1,0 +1,24 @@
+@gb_bridport|50.6|-3.0|gb|Bridport
+The Bull Hotel|h||19|East Street 34|DT6 3LF||110|1vq|o
+The Bridge House Hotel|h||10|East Street 115|DT6 3LB||10x|1wu|o
+A Place at Pilsdon|mh|||Batts Lane|DT6 5NY||1g6|19b|o
+Ammonite Cottage|mh||||||10u|1wi|o
+Beachcroft B&B|mh||||||v1|1td|o
+Berehayes Holiday Cottages|h|||Gassons Lane|||172|136|o
+Bredy House|mh|||West Bay Road 122|DT6 4AZ||xi|1v3|o
+Britmead House|mh||||||wv|1v7|o
+Durbeyfield House|mh|||10|DT6 4EL||ux|1uj|o
+Eype's Mouth Country Hotel|h|||Mount Lane|DT6 6AL||x9|1of|o
+Little Burtonwood|mh||||||w8|1wt|o
+Lucy's B&B and Tea house|mh||||||1wc|16j|o
+New House Inn|mh||||||15v|21u|o
+Seacroft B&B|mh||||||v3|1tb|o
+Seadale|mh||||||w7|1v7|o
+The Old George|mh|||West Street|||1p8|1jg|o
+Tiger Cottage|mh||||||10t|1wi|o
+Warren House Bed & Breakfast|mh|||Main Street Chideock Bridport Dorset|DT6 6JW||10u|1dg|o
+Crepe Farm Cottage|ch||4|Mill Lane|DT6 6EY||12u|1p1|mo
+Ash Cottage.|ch||||||zl|15k|mo
+Lewesdon Farm Holiday Cottages|ch||||||1ks|1m3|mo
+St Gabriels Cottage|ch||||||zp|156|mo
+Westpoint Beach Apartments|ap||||||uw|1t4|mo

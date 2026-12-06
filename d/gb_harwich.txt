@@ -1,0 +1,7 @@
+@gb_harwich|51.8|1.1|gb|Harwich
+The Bottle Kiln|h||9|60|CO12 3JR||11v|1e9|o
+Ocean View B&B|mh|||86|CO12 3LH||131|1fq|o
+Saint Christopher's Place|mh|||62|CO12 3DS||14l|1ga|o
+Shakers B&B|mh||||CO12 3DB||14d|1g3|o
+Swan Guesthouse|mh|||14|CO12 3EE||14v|1fv|o
+The Pier Hotel|h|||The Quay|CO12 3HH||155|1fy|o

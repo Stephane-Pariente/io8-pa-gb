@@ -1,0 +1,4 @@
+@gb_egham|51.3|-0.7|gb|Egham
+Great Fosters|h|||Stroude Road|TW20 9UR||wi|172|o
+The Runnymede Hotel on Thames|h|||Windsor Road|TW20 0AG||12a|193|o
+Travelodge|h|||Church Road|TW20 9HZ||10m|16t|o

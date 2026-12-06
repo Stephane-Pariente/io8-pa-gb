@@ -1,0 +1,14 @@
+@gb_retford|53.1|-1.2|gb|Retford
+Old Retford Police Station|h|||Exchange Street|DN22 6BL||1pi|1yz|o
+Old Station House B&B|mh|||Thrumpton Lane|DN22 6HQ||1nu|20b|o
+Rooms At The Inn|h||||||1p2|1zp|o
+The Elms Hotel|h||||DN22 7DX||1ne|21j|o
+The Lawns|h||||||1ns|21x|o
+Travelodge|h||||||170|248|o
+West Retford Hotel|h|||Great North Road 24|DN22 7XG||1qs|1xi|o
+Ye Olde Bell|h|||Great North Road|DN22 8QS||1yj|1hv|o
+Blaco Hill Cottages|ch||||||273|1w5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1t3|1xz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tf|1xo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tr|1xb|mo
+Wild Acre Village|ch||||||1kn|30p|mo

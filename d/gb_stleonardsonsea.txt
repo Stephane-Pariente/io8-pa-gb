@@ -1,0 +1,6 @@
+@gb_stleonardsonsea|50.7|0.4|gb|St. Leonards-On-Sea
+Beauport Park Hotel|h||||TN38 8EA||1hw|13i|o
+Eagle House Hotel|h|||Pevensey Road 12|TN38 0JZ||178|17q|o
+Livadia|h|||Charles Road 29|TN38 0QH||185|178|o
+Royal Victoria Hotel|h|||Marina|TN38 0BD||15y|16v|o
+The Bank Hotel & Bistro|h|||Grand Parade 28 - 29|||167|192|o

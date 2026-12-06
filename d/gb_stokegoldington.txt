@@ -1,0 +1,4 @@
+@gb_stokegoldington|52.0|-0.9|gb|Stoke Goldington
+Church End Cottage B&B|mh|||Church Lane|MK16 8NY||117|w5|o
+Hillside Bed & Breakfast|mh|||Church Lane|MK16 8LN||121|w5|o
+The Old Post Office|mh|||High Street 45|MK16 8NP||10d|xy|o

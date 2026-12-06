@@ -1,0 +1,4 @@
+@gb_nrnewtonmore|56.9|-4.3|gb|Nr Newtonmore
+Crubenbeg Country House|mh||4|Falls of Truim|PH20 1BE||ti|zc|o
+Chalet (nom non renseigné)|ch||||||zf|ya|mo
+Highland Holiday Cottages|ch||||||tn|z7|mo

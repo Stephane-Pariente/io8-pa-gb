@@ -1,0 +1,6 @@
+@gb_bainbridge|54.2|-2.3|gb|Bainbridge
+Lodge Yard|h||||||w4|1p2|o
+Riverside Bed & Breakfast|mh||||||tk|1j0|o
+Yorebridge House|h||||||v1|1io|o
+Rose Cottage|ch||||||wb|1pj|mo
+The Barn|ch||||||wb|1p0|mo

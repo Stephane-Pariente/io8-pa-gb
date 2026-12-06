@@ -1,0 +1,10 @@
+@gb_beverley|53.7|-0.6|gb|Beverley
+Eastgate Guest House|mh||||||137|1cg|o
+Hunter's Hall|mh|||The Leases 23|HU17 8LG||12n|1a0|o
+Lairgate Hotel (Closed)|h|||Lairgate 30-34|HU17 8EP||13g|1ag|o
+Premier Inn|h|||Flemingate|HU17 0NQ||12n|1e1|o
+The Beverley Arms|h|||North Bar Within 25-27|HU17 8DD||13x|19y|o
+The Inn on the Bar|h||||||14c|19j|o
+Tickton Grange Hotel|h||||||19y|1rf|o
+Trinity Guest House|mh|||Trinity Lane|HU17 0AR||13j|1cv|o
+Beverley Holiday Home|ch||||||1dm|1m9|mo

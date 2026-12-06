@@ -1,0 +1,7 @@
+@gb_armagh|54.2|-6.8|gb|Armagh
+The Meadows|mh||4|Monaghan Road 18|BT60 4DA||12d|11a|o
+Charlemont Arms|h|||Upper English Street 57-65|BT61 7LB||15s|14a|o
+Hillview Lodge B&B|mh||||||yj|154|o
+The Armagh City Hotel|h|||Friary Road 2|BT60 4FR||149|15h|o
+Allistraigh Cottages|ch||||||1fb|102|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||15b|13d|mo

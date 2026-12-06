@@ -1,0 +1,15 @@
+@gb_edinburghofthesevenseas|0|0|gb|Edinburgh of the Seven Seas
+Bungalow Italia|mh|||Queen's Road|TDCU 1ZZ||||o
+Camogli Lodge (Doctor's House)|mh||||TDCU 1ZZ||||o
+Canary Lodge|mh||||TDCU 1ZZ||||o
+Fair View|mh|||Anchorstock Road|TDCU 1ZZ||||o
+Gaetano Lodge|mh|||Harris Street|TDCU 1ZZ||||o
+Harbour View|mh|||Calshot Crescent 1|TDCU 1ZZ||||o
+Lane Retreat|mh|||Station Lane|TDCU 1ZZ||||o
+Mabel Clark Guest House|mh||||TDCU 1ZZ||||o
+Mountain Lodge|mh|||St Mary's Road|TDCU 1ZZ||||o
+Rockhopper Cottage|mh|||Hillside Road|TDCU 1ZZ||||o
+Sea View|mh||||TDCU 1ZZ||||o
+Traveller's Lodge|mh|||Elliot Road|TDCU 1ZZ||||o
+William Glass Guest House|mh|||Station Lane|TDCU 1ZZ||||o
+Maison d'hôtes (nom non renseigné)|mh|||Elliot Road 2A|TDCU 1ZZ||||mo

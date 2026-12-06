@@ -1,0 +1,6 @@
+@gb_howtown|54.4|-3.0|gb|Howtown
+Howtown Hotel|h||||CA10 2ND||1ar|11y|o
+Chalet (nom non renseigné)|ch||||||1da|14z|mo
+Howtown Cottages|ch||||||1aq|11x|mo
+Low Gale|ch||||CA10 2ND||1at|128|mo
+The Flat|ch||||||1au|126|mo

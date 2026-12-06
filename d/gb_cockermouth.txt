@@ -1,0 +1,16 @@
+@gb_cockermouth|54.5|-3.5|gb|Cockermouth
+14 Limetree|mh|||Limetree Crescent 14|CA13 9HW||1am|145|o
+Allerdale Court Hotel|h|||Market Place 20|CA13 9NQ||19n|12o|o
+Bank Cottage|mh|||Victoria Court|CA13 9PD||19m|11t|o
+Croft Guest House|mh|||Challoner street 6-8|CA13 9QS||195|121|o
+Graysonside Guest House|mh|||Lorton Road|CA13 9TQ||15f|178|o
+Hundith Hill Hotel|h||||||14y|1ap|o
+Low Hall cottage|mh||||CA13 0RE||10x|13x|o
+Manor House Hotel and Restaurant|h|||Crown Street|CA13 0EJ||199|10j|o
+Premier Inn|h|||Egremont Road|CA13 0QX||167|zl|o
+Shatton Lodge Farm|mh||||||13j|1cb|o
+Six Castlegate|mh|||Castlegate 6|CA13 9EU||19p|12l|o
+The Trout Hotel|h|||Crown Street 1|CA13 0EH||19g|10i|o
+Tithe Barn Hotel|h|||Station Street 41|CA13 9QW||193|11s|o
+Travelodge|h|||Europe Way|CA13 0DP||16y|yv|o
+Wordsworth Hotel and Bar|h|||Main Street|CA13 9JS||19f|11h|o

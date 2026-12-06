@@ -1,0 +1,130 @@
+@gb_liverpool|53.2|-3.2|gb|Liverpool
+Maldron Hotel|h|4|268|Park Lane 2|L1 8AW||1jp|1ne|o
+Novotel Liverpool Paddington Village|h||221|Paddington Village 3|L7 3FA||1li|1ug|o
+Hilton Liverpool City Centre|h|4|215|Thomas Steers Way 3|L1 8LW||1k9|1ms|o
+Hampton by Hilton Liverpool/John Lennon Airport|h|3|160|Speke Hall Avenue|L24 1YD||12g|2nz|o
+Hampton|h|3|151|Hurst Street 7|L1 8DA||1j5|1ne|o
+The Halyard Liverpool|h||133|Duke Street 123|L1 4JR||1jz|1p0|o
+Hard Days Night Hotel|h||110|North John Street 41|L2 6RR||1l8|1mu|o
+The Resident Liverpool|h||106|Seel Street 29|L1 4AU||1kb|1p0|o
+Travelodge Liverpool John Lennon Airport|h||100|Speke Hall Avenue 1|L24 1UX||152|2kx|o
+DoubleTree by Hilton Hotel & Spa Liverpool|h|4|87|Sir Thomas Street 6|L1 6BR||1lu|1n7|o
+The Shankly Hotel|h||80|Victoria Street 60|L1 6JD||1lt|1nz|o
+The Lord Nelson Hotel|h||55|Hotham Street 15-17|L3 5PD||1ly|1q3|o
+157 Duke Street|h||||||1jt|1pn|o
+44 Renshaw Apart Hotel|h|||Renshaw Street 42;44|L1 4EF||1kl|1pw|o
+62 Castle Street Hotel|h|||Castle Street 62|L2 7LQ||1l3|1m6|o
+Abbeyfield Guesthouse|mh||||||18z|2am|o
+Adagio|h||||||1kw|1pb|o
+Aloft Liverpool Hotel|h|||North John Street 1|L2 5QW||1ln|1mi|o
+Arena House|h|||Duke Street 82-84|L1 5AA||1jz|1or|o
+Atlantic Tower Hotel|h|4||Chapel Street|L3 9RE||1ln|1kw|o
+Baltic Hotel|h||||||1in|1oo|o
+Beech Mount|mh|||Beech Street|||1mq|1zd|o
+Bling|h||||||1kq|1oe|o
+Boutique 56|h||||||1lc|1ng|o
+Cabbage Hall Hotel|h|||Breck Road 20|L4 2RB||1r3|1x0|o
+Campanile|h||||||1i9|1ns|o
+Castle Lodge Guest House|mh||||||1o4|1yp|o
+City B&B|mh||||||1oe|1jp|o
+Crowne Plaza|h||||||151|2gp|o
+Crowne Plaza|h|||St Nicholas Place 2|L3 1QW||1ln|1ke|o
+Dolby Hotel|h||||L3 4DE||1hz|1nz|o
+Duke Street Boutique Hotel|h||||||1jn|1q1|o
+Embassie|ah||||||1j6|1tm|o
+Epic Apart Hotel|h|||Seel Street 25-27|L1 4AU||1kd|1ov|o
+Everton Hostel|ah||||||1o0|1tb|o
+Gateway Lodge|mh|||Speke Church Road 1|L24 3TA||146|2mw|o
+Green Park Hotel|h||||||1gq|22x|o
+Hanover Hotel|h|||Hanover Street 62|L1 4AF||1kn|1oj|o
+Harrison's Aparthotel|h|||North John Street 23|L2 5QU||1lf|1mq|o
+Hatters Hostel|ah|||Mount Pleasant|L3 5SD||1km|1qn|o
+Heeton Concept Hotel|h|||James Street 28|L2 7PQ||1kw|1lr|o
+Hillcrest City Central|h|||Gradwell Street 12|L1 4JH||1ka|1o5|o
+Holiday Inn Express|h|||Britannia Pavilion|L3 4AD||1j9|1lh|o
+Holiday Inn Express - Liverpool Central|h||||||1jy|1p5|o
+Holiday Inn Liverpool City Centre|h||||||1le|1p2|o
+Hope Street Hotel|h||||||1jv|1rm|o
+Hotel Indigo|h||||||1lr|1le|o
+INNSiDE by Meliá|h||||||1m9|1kw|o
+Ibis Styles|h|||Dale Street 67|L2 2HJ||1lx|1mz|o
+Innkeeper's Collection Liverpool City Centre|h||||||1kx|1m2|o
+International Inn|ah|||South Hunter Street|L1 9JG||1k5|1rj|o
+Leonardo Hotels|h|||Keel Wharf 31|L3 4FN||1j1|1md|o
+Liverpool Gateway B&B|mh|||St Oswalds Street 95|L13 5SB||1md|26n|o
+Liverpool Inn|h|||Mount Pleasant|L3 5TF||1kn|1ri|o
+Liverpool Inn|h|||Mount Pleasant 4 - 8|L3 5RY||1kw|1pu|o
+Liverpool Marriott Hotel City Centre|h|||Queen Square 1|L1 1RH||1lr|1oj|o
+Liverpool Party Pad|h||||||1tb|1r8|o
+Liverpool YMCA|ah||||||1n5|1lu|o
+Lock & Key|h|||Duke Street 15-17|L1 5AP||1ka|1nv|o
+Malmaison|h||||||1lv|1ka|o
+Maple Hotel|h|||Edge Lane 91|L7 2PD||1lo|1wq|o
+Monument Building Pierhead Housing|ah||||||1m2|1rj|o
+Newsham Park Guest House|mh|||Sheil Road 86-88|||1o0|1yr|o
+Novotel|h|||Hanover Street 40|L1 4LN||1kd|1ny|o
+Parr Street Hotel|h||||||1jz|1pf|o
+Phoenix Hotel|h|||Foley Street 46 & 48|L4 4BN||1s5|1pl|o
+Posh Pads|h|||Hanover Street 16-20|L1 4AA||1kc|1nq|o
+Premier Inn|h|||Britannia Pavilion|L3 4AD||1jd|1lw|o
+Premier Inn|h||||||28h|1vi|o
+Premier Inn|h||||||24h|1wh|o
+Premier Inn|h|||Wilson Road|L36 6AD||1jf|2z8|o
+Premier Inn|h|||Speke Hall Avenue 57|L24 1YD||13n|2n4|o
+Premier Inn|h|||Bolton Street 4|L3 5LX||1la|1pi|o
+Premier Inn|h|||Queens Drive|L13 0DL||1qy|263|o
+Premier Inn Liverpool City Centre (Liverpool One)|h|||Hanover Street 48|L1 4AF||1kl|1of|o
+Premier Inn Liverpool City Centre (Moorfields)|h|||Vernon Street 3|L2 2AY||1m3|1mw|o
+Premier Suites Liverpool|h|||Hatton Garden 7|L3 2FE||1ma|1n9|o
+Pullman Hotel|h||||||1ig|1mb|o
+Radisson Blu|h|||Old Hall Street 107|L3 9BD||1mj|1kj|o
+Radisson RED|h|||Lime Street|||1lu|1pg|o
+Royal Chambers|h||||||1mi|1sw|o
+Russell Hotel|h||||||1m4|1eb|o
+Sir Thomas Street Hotel|h|||Sir Thomas Street 24|L1 6JB||1lo|1nd|o
+Snooze Liverpool|h||||||1jh|245|o
+Somersby Guest House|mh|||Green Lane 100|||1gb|2bu|o
+Staybridge Suites|h|||Keel Wharf 21|L3 4FN||1ix|1mf|o
+The Adelphi|h||||||1l4|1pw|o
+The Arc Hotel|h|||Anfield Road 95|||1rt|1vo|o
+The Devonshire Hotel|h||||||1ma|1zv|o
+The Dixie Dean Hotel|h|||Victoria Street 57-59|L1 6DG||1lx|1ny|o
+The Glebe Hotel|h||||||1vz|1s4|o
+The Liner Hotel|h|||Lord Nelson Street|L3 5QB||1lu|1q7|o
+The Park Hotel|h|||Dunnings Bridge Road 5|L30 6YN||26d|1sm|o
+The Pod|h|||County Road 50-52|L4 3QL||1uk|1rp|o
+The Podworks|h|||Henry Street 32-34|L1 5BS||1jx|1og|o
+The Racquet Club|h|||Chapel Street|L3 9AG||1ll|1l7|o
+The Richmond|h|||Hatton Garden 24|L3 2AA||1me|1nd|o
+The White Star Line Hotel|h||||||1kv|1lq|o
+Titanic Hotel|h|||Regent Road 22|L3 0AN||1po|1k0|o
+Travelodge|h||||||1ft|1ov|o
+Travelodge|h|||Edge Lane 371|L7 9LQ||1m0|22z|o
+Travelodge|h|||Strand Street 17|L2 0PP||1kp|1lw|o
+Travelodge|h|||Aigburth Road 531|L19 9DN||19g|26z|o
+Travelodge - Liverpool Central|h|||Old Haymarket 25|L1 6ER||1m2|1nr|o
+Travelodge Liverpool Central Exchange Street|h|||Exchange Street East 38|L2 3PS||1lv|1m0|o
+Travelodge Liverpool StoneyCroft|h|||Queens Drive 502|L13 0AS||1p9|28l|o
+Trivelles Seaforth|h|||Linacre Road 54|L21 6NT||21u|1jm|o
+Tune Hotel - Liverpool, City Centre|h|||Castle Street 3-19|L2 4SX||1lg|1m2|o
+Village Hotel|h||||||1k7|30d|o
+Woodlands Guest House|mh|||Haigh Road 10|||24u|1ea|o
+Yha|ah|||Tabley Street 25|L1 8EE||1iz|1ni|o
+Z Hotel|h|||North John Street 2A|L2 4SA||1lm|1mf|o
+easyHotel Liverpool City Centre|h|||Castle Street 47|L2 9UB||1l5|1mb|o
+ibis Liverpool Centre Albert Dock|h|||Wapping 27|L1 8LY||1jm|1n7|o
+Appartement touristique (nom non renseigné)|ap||||||1w1|1qm|mo
+BridgeStreet Apartments|ap||||||1kk|1nj|mo
+Citadines|ap|||Church Street 72|||1kw|1oj|mo
+Hôtel (nom non renseigné)|h||||||1jz|1p4|mo
+Hôtel (nom non renseigné)|h||||||1mo|1zf|mo
+Hôtel (nom non renseigné)|h||||||1oe|20u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k6|1pw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1n4|1yw|mo
+Morton|ch||||||1dg|251|mo
+Phoenix Pods|ap|||Vauxhall Road 131|L3 6BN||1nk|1mb|mo
+Unite Students - Atlantic Point Reception|ap||||||1nk|1nn|mo
+Unite Students - Moorfield Reception|ap||||||1mi|1mz|mo
+Unite Students - Paddington Park House (Liberty Park)|ap|||Paddington 1|L7 3RG||1l4|1ve|mo
+Unite Students - Prospect Point|ap||||||1mp|1t8|mo
+York Street Studios|ap|||York Street 7|L1 5BN||1k0|1ob|mo

@@ -1,0 +1,15 @@
+@gb_rotherham|53.2|-1.5|gb|Rotherham
+Fitzwilliams Arms Hotel|h||40|Taylors Lane|S62 6EE||1xi|16h|o
+Brentwood Hotel|h||||||1ok|16j|o
+Carlton Park Hotel|h||||||1ov|167|o
+Garner Hotels|h|||Moorhead Way|S66 1YY||1pw|1we|o
+George Wright Boutique Hotel|h|||Snail Hill|S60 2DJ||1rw|142|o
+Hellaby Hall Hotel|h|4||Hellaby Hall Road|S66 8EX||1qj|208|o
+Holiday Inn|h||||||1lb|14v|o
+Holiday Inn Express Rotherham North|h|||Manvers Way|S63 7EQ||2du|154|o
+Home|mh|||Roundwood Grove 10|S62 5HN||20g|1as|o
+Mercure Sheffield Parkway Hotel|h|||Britannia Way|S60 5BD||1hz|z4|o
+Premier Inn|h||||||1p5|1hd|o
+The Consort Hotel|h|||Brampton Road 8|S66 9JA||1jh|1td|o
+The Welcome Inn|h|||Wortley Road|S61 1QN||1u3|u3|o
+Travelodge|h|||Bridge Street|S60 1QJ||1sa|12u|o

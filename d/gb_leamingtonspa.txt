@@ -1,0 +1,13 @@
+@gb_leamingtonspa|52.1|-1.7|gb|Leamington Spa
+Episode Hotel|h||32|Upper Holly Walk 64|CV32 4JL||1h3|1bt|o
+Avenue Lodge Guest House|mh|||Park Drive 61|CV31 3PF||1fo|17z|o
+Charnwood guest House|mh|||Park Drive 47|CV31 3PF||1fn|188|o
+Hedley Villa Guest House|mh||||||1fh|1bn|o
+Holiday Inn|h|||Olympus Avenue|CV34 6RJ||1cz|14z|o
+Jephson Hotel|h|||Warwick New Road 16-20|CV32 5JQ||1gs|15y|o
+Lansdowne Hotel|h|||Clarendon Street 87|CV32 4PF||1hd|1au|o
+Premier Inn|h|||Parade 154-156|CV32 4BQ||1ge|19p|o
+The Angel Hotel|h|||Regent Street 143|CV32 4NZ||1h0|1am|o
+The Regent Hotel|h|||Livery Street 25|CV32 4NP||1gq|19u|o
+Thomas James Hotel|h|||Bath Street 45-47|CV31 3AG||1f9|1am|o
+Victoria Park Guest House|mh|||Adelaide Road 12|CV31 3PW||1fy|18d|o

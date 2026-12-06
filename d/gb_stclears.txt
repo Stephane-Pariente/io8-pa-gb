@@ -1,0 +1,7 @@
+@gb_stclears|51.6|-4.8|gb|St. Clears
+Smoke & Dough|h||18|A40|SA33 4NA||1qb|2jd|o
+Green Bridge Inn|mh||||SA33 4PL||16h|1pw|o
+Savoy Country Inn|h|||Tenby Road|SA33 4JP||1mw|27z|o
+Coastal Wood|ch||||||15x|1fd|mo
+Dairy Cottage|ch||||||15z|1fd|mo
+The Buttery|ch||||||15z|1fe|mo

@@ -1,0 +1,121 @@
+@gb_portree|57.2|-6.6|gb|Portree
+The Thistle|mh||7||||1qi|2k7|o
+The Isles Inn|h||6||||1nb|34l|o
+Shorefield House|h||3||IV51 9PW||237|1az|o
+Kilmuir House|mh||2||||3bc|1pr|o
+Alderburn|mh||||||1nu|35v|o
+An-Airidh|mh||||||1lc|32v|o
+Askival B&B|mh|||Viewfield Road|IV51 9ES||1mn|32u|o
+Auch-an Doune Bed & Breakfast|mh|||Viewfield Road|IV51 9ES||1me|32o|o
+Avonlea B&B|mh|||Sluggans|IV51 9LY||1p5|2z6|o
+Ballintoy|mh|||Staffin Road|||1pl|35f|o
+Ben Tianavaig|mh|||Bosville Terrace 5|IV51 9DG||1n6|35o|o
+Benlee|mh|||Bosville Terrace 8|IV51 9DG||1n6|35i|o
+Bracken Hide Resort|h||||||1na|2yh|o
+Braeside|mh|||Stormyhill|IV51 9DL||1n8|35a|o
+Breton House|mh|||Coolin Hills Estate|IV51 9LU||1ny|37n|o
+Cleadale Guesthouse|mh|||Annishader Road 5-6|IV51 9XQ||24x|2f5|o
+Conusg|mh|||Coolin Hills Gardens|IV51 9NB||1ob|376|o
+Coolin View|mh|||Bosville Terrace 2|IV51 9DG||1n7|35t|o
+Cuillin Hills Hotel|h||||IV51 9QU||1o2|37a|o
+Dalriada Guesthouse|mh||||||1rv|36m|o
+Drumorell B&B|mh|||Fraser Crescent 15|IV51 9DS||1o8|354|o
+Dunborrodale|mh||||||1nz|368|o
+Easdale|mh||||||1n7|346|o
+Foreland|mh|||Stormyhill Road|||1ok|34n|o
+Fuaran|mh||||||1mi|32p|o
+Garybuie b&b|mh|||Glenhinnisdal|IV51 9UX||2mj|245|o
+Glendaruel|mh|||Viewfield Road|IV51 9EU||1kr|331|o
+Greenacres Guesthouse|mh||||||1kp|33p|o
+Kiltaraglen House|mh||||||1p9|34t|o
+Lochview Bed and Breakfast|h|||Eyre Croft 6|||28c|27b|o
+Medina|mh||||||1o5|36y|o
+Milivaig|mh||||||1pn|35o|o
+Monkstadt House|h||||||38x|1mc|o
+Orchard House|mh|||East Park 1|IV51 9NW||1og|370|o
+Owlswood|mh||||IV51 9PW||22q|1b1|o
+Peinmore House|mh||||||1ga|34j|o
+Pier Hotel|h|||Quay Street|IV51 9DE||1mq|35g|o
+Portree Guest House|mh|||Viewfield Road|IV51 9ES||1m9|32l|o
+Portree Hotel|h|||Somerled Square|IV51 9EH||1n4|34v|o
+Portree Independent Hostel|ah|||The Green|IV51 9BT||1n2|34e|o
+Portree Youth Hostel - SYHA (Bayfield Backpackers)|ah|||Lisigarry Court|IV51 9EW||1n0|349|o
+Riverside|mh||||||1py|35z|o
+Rosedale Hotel|h|||Beaumont Crescent|IV51 9DF||1my|35c|o
+Sandgrounder Bed and Breakfast|mh|||Matheson Place 13|IV51 9JA||1o4|304|o
+School House Bernisdale|mh||||||25b|1zq|o
+Sea Haze|mh|||Cullen Hills Estate|IV51 9LU||1o2|37m|o
+Seawinds|mh|||Bosville Terrace 4|IV51 9DG||1n7|35q|o
+Sgiathan Mara|mh||||||1pw|35o|o
+Sidhean Dubha|mh||||||1nz|35j|o
+Skeabost Country House Hotel|h||||||1yq|27c|o
+Skeabostview B&B|mh||||||1zv|2ah|o
+Taigh Duitseach|mh||||||1mh|32i|o
+Tarradale|mh|||Viewfield Road 8|IV51 9ES||1ma|337|o
+The Bosville Hotel|h|||Bosville Terrace 9-11|IV51 9DG||1n7|35e|o
+The Caledonian Hotel|h|||Wentworth Street|IV51 9EJ||1n6|34y|o
+The Gables Bed & Breakfast|mh|||Viewfield Road|IV51 9EU||1kt|33g|o
+The Glenview|ah||||||2yl|3em|o
+The Kilted Fox|mh||||||1mo|32j|o
+The Marmalade|h|||Home Farm Road|IV51 9LX||1o4|33g|o
+The Orchard|mh||||||28n|279|o
+The Pink House|mh|||Quay Street 1|IV51 9DE||1mp|35i|o
+The Red Red Robin Cottage B&B|mh||||||1qz|2jp|o
+The Royal Hotel|h|||Bank Street|IV51 9BU||1n0|356|o
+The Sheiling|mh||||||1n8|356|o
+The Stormy|mh||||||1nn|354|o
+Tigh A Raoin|mh|||Borve 14|||1z6|2mt|o
+Tongadale Hotel|h|||Wentworth Street|IV51 9EJ||1n3|354|o
+Viewfield House|h||||||1lp|325|o
+Whitehurst|mh||||||1p5|35n|o
+WoodsideB&B|mh||||||1mk|32c|o
+The Oberoi House|ch||4|Staffin Road|IV51 9HP||1o3|35g|mo
+Air an Oir|ch||3|Viewfield Road|IV51 9EU||1ki|33v|mo
+Storr Apartments|ap||2||||213|37b|mo
+1 Grealin|ch|||Grealin 1|||2w9|3bt|mo
+57 Degrees North|ch|||Annishader 2|IV51 9XQ||24w|2cz|mo
+Allt Yelkie Pods Skye|ch||||||2s5|1tk|mo
+Almondbank Cottage|ch||||||21k|226|mo
+Antlers Rest|ch|||Borve 32|||1ww|2rb|mo
+Ardenlee Self Catering Apartment|ap||||||1zu|2kt|mo
+Chalet (nom non renseigné)|ch|||Beech Gardens 5|IV51 9UR||1nu|320|mo
+Chalet (nom non renseigné)|ch||||||1rx|37i|mo
+Chalet (nom non renseigné)|ch||||||3cb|1q2|mo
+Chalet (nom non renseigné)|ch||||||223|1au|mo
+Chalet (nom non renseigné)|ch||||||1pb|2lk|mo
+Chalet (nom non renseigné)|ch||||||1nm|2yi|mo
+Chalet (nom non renseigné)|ch||||||1n4|2y9|mo
+Chalet (nom non renseigné)|ch||||||25f|1bk|mo
+Chasing The Moon Skye|ch||||||2z1|3fh|mo
+Cnoc Ard|ch||||||1y5|2ot|mo
+Druimard Wee House Cottage|ch||||||1na|33v|mo
+Elysium Skye|ch||||||2z3|3fi|mo
+Escape|ch||||||2pi|4te|mo
+Glenhinnisdal Pods|ch||||||2kp|1yx|mo
+Hamara|ap||||||1nh|35h|mo
+Holly's House|ch||||IV54 8XX||2dj|5od|mo
+Hôtel (nom non renseigné)|h|||Staffin Road|||1od|35g|mo
+Hôtel (nom non renseigné)|h|||Struan Road|IV51 9EG||1ne|2yn|mo
+Kantara|ch|||Viewfield Road|IV51 9ES||1mt|32w|mo
+Lawries Thatched Cottage|ch||||||34t|1nm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||27r|28z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Martin Crescent 10|||1no|35e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Viewfield Road|IV51 9ES||1mk|32s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Borve|||1yc|2pc|mo
+Mission House|ch||||||2p4|4te|mo
+Old Nurses Cottage|ap|||Bernisdale 22|||20v|22z|mo
+Pods on the Croft|ch||||||1zv|2ki|mo
+Raasay Schoolhouse|ch||||||21l|4jz|mo
+Skeabost View Pods|ch||||||1tx|2ew|mo
+Skye Earth House|ch||||||2o1|1ox|mo
+Skye Holiday Home 7 Borve|ch|||Borve 7|||1zx|2km|mo
+Skye Lodges|ch||||||1e1|34u|mo
+Skye Red Fox Retreat|ch||||||2wo|3bj|mo
+Stags View Holiday Home|ch|||Borve 29|||1wv|2rz|mo
+Storr Lochs Lodge, The Lodge in the Loch|ch||||IV51 9HX||215|37e|mo
+Tarven Cottage|ap||||||1p6|35u|mo
+The Barn|ch|||2|IV51 9JH||2yt|3fm|mo
+The Old Schoolhouse|ch||||IV54 8XX||2f3|5p8|mo
+The Quarterdeck|ch|||Camustianavaig|IV51 9LQ||1d9|3ho|mo
+Tigh Ruaraidh|ch||||IV54 8XX||2e0|5on|mo
+Wigwam Holidays|ch||||||1rv|37e|mo

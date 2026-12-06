@@ -1,0 +1,10 @@
+@gb_cookstown|54.5|-7.1|gb|Cookstown
+Annie‘s Cottage|mh|||Springhill Road 39|||1dd|3g9|o
+Avondale Bed & Breakfast|mh|||Killycolp Road 31|BT80 8UL||ta|2pl|o
+Glenavon House Hotel|h||||||117|2ou|o
+Global Village|ah|||University Street 87|||1hq|3gm|o
+Greenvale Hotel|h||||||11j|2np|o
+Royal Hotel|h|||Coagh Street 64 - 72|BT80 8NG||15a|2re|o
+Chalet (nom non renseigné)|ch||||||1q1|3ah|mo
+Chalet (nom non renseigné)|ch||||||1le|18v|mo
+The Stables Guest Apartment|ap|||Loy Street 9D|||141|2qi|mo

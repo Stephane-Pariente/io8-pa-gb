@@ -1,0 +1,5 @@
+@gb_dagenham|51.4|0.0|gb|Dagenham
+Premier Inn|h|||Chequers Lane|RM9 6YS||10g|15e|o
+Travelodge|h|||Yew Tree Avenue|RM10 7FN||14j|1aa|o
+Travelodge|h|||Cook Road|RM9 6UQ||10p|116|o
+Will Perrin Court|ah||||||10s|1he|o

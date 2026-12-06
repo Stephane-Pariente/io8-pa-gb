@@ -1,0 +1,103 @@
+@gb_newquay|50.2|-5.3|gb|Newquay
+Hotel Sunnyside|h||55|The Crescent 5-7|TR7 1DT||1ni|1o1|o
+Black Lion Inn|h||9|Glanmor Terrace|SA45 9PT||fj1|79e|o
+Penwig Hotel|h||7|South John Street|SA45 9NN||fjr|79j|o
+Cambrian Inn & Restaurant|mh||4|New Road|SA45 9SE||fhb|7dj|o
+Sup Shack B&B|mh||3|Wellington Place|SA45 9NR||fjw|796|o
+ABreakAway|mh||||||1n2|1p2|o
+Airdale|mh||||||1n4|1pf|o
+Alderberry Lodge|h|||Trenance Road 6|TR7 2LT||1mw|1pd|o
+Atlantic Hotel|h|||Dane Road|TR7 1EN||1p1|1mf|o
+Avalon Guest House|h|||Edgecumbe Gardens 4|||1nz|1r2|o
+Bee & Bee Newquay|mh|||Crantock Street 59|TR7 1JL||1n9|1md|o
+Beresford Hotel|h|||Narrowcliff|TR7 2PR||1o3|1qx|o
+Degembris|mh||||||1bt|25b|o
+Elemental Surf Lodge|h||||||1nq|1lz|o
+Eliot Hotel (Leisureplex)|h||||||1nw|1qy|o
+Ffynnon Feddyg|mh||||SA45 9SH||fih|7eb|o
+Geckos Rest|mh||||||1mp|1nz|o
+Glendorgal Hotel|h||||||1q9|1tx|o
+Godolphin Arms|h||||||1om|1v2|o
+Golant Hotel|mh|||Mount Wise 43|TR7 2BL||1mt|1oi|o
+Gratton Lodge|mh|||Mount Wise 119|TR7 1QR||1mm|1mr|o
+Great Western Hotel|h|||Cliff Road 29|TR7 2NE||1o4|1qd|o
+Harrington Guest House|mh|||Tolcarne Road 25|TR7 2NQ||1ns|1qs|o
+Headland Hotel|h|||Headland Road|TR7 1EW||1p9|1ke|o
+Hepworth Guest House|mh||||||1nq|1r6|o
+Hillcrest|mh||||||1mw|1on|o
+Hotel Bristol|h|||Narrowcliff|TR7 2PQ||1od|1rk|o
+Invernook Hotel|h|||Berry Road 8|TR7 1AT||1nc|1pj|o
+Ivydale|h||||||1or|1ss|o
+Kirribilli|mh||||||1mq|1mk|o
+Longbeach Hotel|h|||Trevose Avenue 11|TR7 1NJ||1ni|1lj|o
+Lowena|h||||||1mk|1nd|o
+Magnuson Hotel Sandy Lodge Newquay|h|||Hilgrove Road 8–10|TR7 2QY||1of|1s8|o
+Meadow View|mh||||||1mr|1m6|o
+Môr Lodge|ah||||||1mo|1nv|o
+Newquay Beach Hotel|h||||||1o1|1qs|o
+Newquay International Backpackers|ah|||Tower Road 69-73|||1nm|1lv|o
+Pentire Hotel|h|||Pentire Avenue 60|TR7 1NU||1mr|1gt|o
+Pine Lodge|h||||||1or|1v4|o
+Porth Beach Hotel|h|||Alexandra Road|TR7 3NB||1r0|1vz|o
+Porth Veor Manor Hotel|h|||Porth Way|TR7 3LW||1ps|1v8|o
+Premier Inn|h|||Narrowcliff|TR7 2PR||1o5|1r3|o
+Premier Inn|h||||||1kb|23h|o
+Priory Lodge Hotel|h|||Mount Wise 30|TR7 2BN||1my|1oe|o
+Reef Lodge|h||||||1nr|1oy|o
+Sea Bed - Guest house|mh|||Berry Road 13|TR7 1AU||1nd|1pn|o
+Seagrove|mh|||Trenance Road 25|TR7 2LT||1mv|1pg|o
+Sonrisa Bed & Breakfast|ah|||Higher Tower Road 8|TR7 1QL||1n2|1lo|o
+Spencer House|mh||||||fha|7d8|o
+Spindrift apartments x6|mh|||Watergate Road flat 6|TR7 3LX||1ri|1wb|o
+St Bernards Guesthouse|mh|||Berry Road 9|TR7 1AU||1ne|1pn|o
+St Breca House|mh|||Mount Wise 22|TR7 2BG||1n0|1ou|o
+St. Christopher's Inns Newquay|ah||||||1nu|1nc|o
+St. George's|mh||||||1mq|1o2|o
+Summer Breeze|mh|||Mount Wise 20|TR7 2BG||1n1|1oy|o
+Surf Lodge|h||||||1wu|247|o
+Surf Side Stop|ah||||||1mw|1om|o
+Sutherland Hotel|h|||Mount Wise 29|||1mx|1ov|o
+The Bay Hotel|h||||||1mx|1hr|o
+The Blue Door|h||||||1mt|1oj|o
+The Croft|mh||||||1mu|1ok|o
+The Escape Surf Lodge|h|||Mount Wise 1|TR7 2BQ||1n1|1pd|o
+The Esplanade Hotel|h|||Esplanade Road|TR7 1PS||1mw|1il|o
+The Glendeveor|h||||||1mx|1oy|o
+The Kernow Trek Lodge B&B|mh||||||1z6|234|o
+The Quies Hotel|h|||Mount Wise 26|TR7 2BJ||1mz|1om|o
+The Ridge|h||||||1mu|1oe|o
+The Scarlet|h|||Tredragon Road|TR8 4DQ||22l|23b|o
+Tir Conail|mh||||||1mn|1mu|o
+Tolcarne Guest House|h|||Edgcumbe Avenue 6|TR7 2NH||1ny|1qp|o
+Top House|mh||||||1mm|1n3|o
+Town Lodge|mh|||Berry Road 10-12|TR7 1AR||1nb|1pi|o
+Treheveras Guest House|h||||||1os|1mb|o
+Trenarren Wing|h||||||1o5|1qf|o
+Vacation Lodge|mh|||Berry Road 14|TR7 1AR||1na|1ph|o
+Victoria Hotel|h|||East Street|TR7 1DB||1nl|1pg|o
+Watergate Bay Hotel|h|||Trevarrian Hill|TR8 4AA||1w1|1zy|o
+Waves|mh||||||1n3|1p9|o
+Wenden|mh|||Berry Road 11|TR7 1AU||1nd|1pn|o
+Pen y Cae|ch||5||SA45 9TU||fhb|74z|mo
+Louvain|ch||4|Church Street 3, Spring Gardens|SA45 9NX||fjq|798|mo
+Arwel|ch||3|Marine Terrace 2|SA45 9PJ||fk2|78t|mo
+Prospect Cottage|ch||3|Prospect Place|SA45 9PH||fk1|790|mo
+Seagull View Holiday Apartment|ap||3|Island Crescent 3|TR7 1DZ||1np|1ok|mo
+The Captain's Rendezvous|ch||3|Church Street|SA45 9NT||fjv|799|mo
+Chalet (nom non renseigné)|ch||2|Albion Terrace|SA45 9PA||fjs|78s|mo
+Appartement touristique (nom non renseigné)|ap||||||1wb|207|mo
+Captain's Walk|ch||||||1nh|1mw|mo
+Chalet (nom non renseigné)|ch|||Tregurrian Hill|||1wj|221|mo
+Chalet (nom non renseigné)|ch||||||1m8|1ra|mo
+Cosy Corner Holiday Park|ch||||||21l|23i|mo
+Crogal Stable|ch||||SA45 9TX||fie|73x|mo
+Emrys|ch|||Church Street 8|SA45 9NX||fjo|78z|mo
+Hôtel (nom non renseigné)|h||||||1nz|1r2|mo
+Hôtel (nom non renseigné)|h||||||1n7|1r3|mo
+Newquay View Resort|ch||||||1rw|1zm|mo
+Newquay View resort, Reception|ch||||||1s7|1z3|mo
+Smugglers Haven, Camp Site|ch||||||1rk|211|mo
+Sun Valley Caravan Park|ch||||||20w|27a|mo
+Sun Valley Caravan Park|ch||||||20p|27t|mo
+The Wriggly Tin|ch||||||1o1|2gq|mo
+Tregustick Holiday Park|ch||||||1rm|21n|mo

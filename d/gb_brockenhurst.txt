@@ -1,0 +1,21 @@
+@gb_brockenhurst|50.7|-1.8|gb|Brockenhurst
+Meerut B&B|mh||3|Fibbards Road|SO42 7RD||xj|1pv|o
+Balmer Lawn Hotel|h|4|1|Balmer Lawn Road|SO42 7ZB||zi|1s4|o
+Annerley Bed & Breakfast|mh||||||xz|1qo|o
+Bridge House B&B|mh||||SO42 7TR||yn|1rd|o
+Careys Hotel and Senspa|h||||SO42 7RH||y4|1rs|o
+Cottage Lodge House|mh||||||ww|1q1|o
+Crossings Cottage Bed & Breakfast|mh||||||ws|1rd|o
+Daisybank Cottage Boutique Bed and Breakfast|mh||||||ur|1pa|o
+Forest Park Hotel & Colonial Bar|h||||||y0|1ni|o
+Graceland Farm B&B|mh||||||t3|1q3|o
+New Park Manor Hotel and Spa|h||||||12j|1oo|o
+Rhinefield House|h||||||10m|1ce|o
+Seraya B&B|mh||||||xp|1qi|o
+Thatched Cottage Hotel|h|||Brookley Road 16|SO42 7RR||wx|1r1|o
+The Blacksmiths House B&B|mh||||||x1|1rg|o
+The Cloud B&B|mh||||||yj|1qg|o
+The Cloud Hotel & Encore Restaurant|h||||||yj|1qg|o
+The Huntsman|mh||||||xc|1rk|o
+The Pig|h||||||yl|1wf|o
+Chalet (nom non renseigné)|ch|||Lyndhurst Road 6|SO42 7RL||x0|1re|mo

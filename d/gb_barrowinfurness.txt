@@ -1,0 +1,29 @@
+@gb_barrowinfurness|54.0|-3.4|gb|Barrow-in-Furness
+Dunes Hotel|h||47||||189|1gm|o
+West Point House|h||37|Solway Drive|LA14 3XN||wb|12l|o
+King Alfred|h||10|Ocean Road|LA14 3DX||t0|16k|o
+Abbey House|h|||Abbey Road|LA13 0PA||12j|1ji|o
+Abbey House Extension|h||||||12n|1jm|o
+Ambrose Hotel|h|||Duke Street|LA14 1XT||w9|19u|o
+Brow Head Hotel|h||||||st|16p|o
+Chequers Hotel|h||||||16y|1nl|o
+Clarence|h||||||17m|1mr|o
+East Mount House|mh|3||East Mount 55|LA13 9AD||yx|1fd|o
+Escape Hotels|h||||||ut|1b9|o
+Holiday Inn Express|h|||Market Street|LA14 2LE||uu|1by|o
+Jefferson's Hotel|h|||Duke Street 60-64|LA14 1RX||v9|1bn|o
+Majestic Hotel|h|||Duke Street|LA14 1HP||ur|1c2|o
+OYO Imperial Hotel|h||||||uz|1bc|o
+Ormsgill Inn|h|||Park Road|LA14 4BG||10y|1a4|o
+Premier Inn|h|||North Road|LA14 2PW||va|18l|o
+St. David Aparthotels|h||||||vi|1au|o
+The Chetwynde Hotel|h|||Abbey Road|LA13 9JS||10r|1gs|o
+The Devonshire|h|||Ramsden Dock Road|LA14 2TH||sk|1al|o
+The Furness Railway|h|||Abbey Road 76-80|LA14 5UB||w4|1bs|o
+The Garden|mh|||Glasgow Street 10|||ux|1eq|o
+The Lodge Hotel|h||||||us|1bb|o
+Travelodge|h|||Walney Road|LA14 5UG||y7|18q|o
+Victoria Park Hotel|h|||Victoria Road|LA14 5JS||yh|1dr|o
+Hôtel (nom non renseigné)|h||||||ur|1be|mo
+Jefferson's Serviced Apartments|ap|||Duke Street 59-61|LA14 1RW||v7|1bi|mo
+Waterview Apartments|ap|||Michaelson Road|LA14 2HA||uk|1c2|mo

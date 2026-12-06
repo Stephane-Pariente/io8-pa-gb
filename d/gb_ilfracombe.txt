@@ -1,0 +1,76 @@
+@gb_ilfracombe|51.0|-4.3|gb|Ilfracombe
+Langleigh Guest House|mh||6||||1jt|1tp|o
+Newberry Wood|mh||3|Newberry Hill|EX34 9SS||1l6|1ys|o
+Acorn Lodge|mh|||St James's Place 4|||1mk|1ee|o
+Acorns|mh||||||1l0|1zw|o
+Berry Mill House B&B|mh||||||1ky|1tj|o
+Burnside|mh||||||1jv|1cj|o
+Cairn House|mh|||Saint Brannock's Road 53|||1jl|1ce|o
+Cairn House|mh|||Saint Brannock's Road 43|EX34 8EH||1j9|1cm|o
+Channel Vista|mh||||||1kz|1zv|o
+Collingdale Guest House|mh|||13|||1lq|1gk|o
+Dilkhusa Grand Hotel|h|||Wilder Road|EX34 9AH||1m4|1cw|o
+Dorchester|mh||||||1js|1cd|o
+Grand Harbour Hotel|h||||||1mh|1ey|o
+Harcourt Hotel|h||||||1m8|1e7|o
+Imperial Hotel|h|||Wilder Road|EX34 9AL||1m7|1df|o
+Laston House|mh||||||1lb|1gq|o
+Lyncott|mh|||Saint Brannock's Road 56|||1jp|1cd|o
+Marine Court|h|||Hillsborough Road|EX34 9QQ||1lf|1h0|o
+Mellstock House|mh||||||1l1|1zu|o
+Mullacott Farm|mh||||||1fu|1bj|o
+Newberry Beach Lodge|mh|||Newberry Road|||1l7|1zu|o
+Ocean Backpackers|ah||||||1mg|1es|o
+Palm Court Hotel|h|||Wilder Road|EX34 9AS||1m5|1cc|o
+Poplars Hotel|h||||||1l2|1zv|o
+Rainbow Ridge|mh||||||1jl|1cf|o
+Saffron House|mh||||||1ku|22b|o
+Score Valley Country House Hotel|h||||EX34 8NA||1gy|1do|o
+Sea Breeze|mh||||||1jj|1cf|o
+Sherborne Lodge|mh||||||1lo|1bf|o
+Strathmore|mh|||Saint Brannock's Road 57|||1jq|1cd|o
+Sunnymeade|mh||||||191|194|o
+The Carlton Hotel|h||||||1m7|1c8|o
+The Earlsdale|mh|||Saint Brannock's Road 51|EX34 8EQ||1jj|1cf|o
+The Harbour Lights|h||||||1mi|1f2|o
+The Lodge Country House|h||||||1jx|1tq|o
+The Olive Branch Guest House|mh|||Fore Street 56|EX34 9DJ||1m8|1ec|o
+The Rocky Cove|mh||||||1mk|1ec|o
+The Royal Britannia Hotel|h||||||1mh|1f7|o
+The Towers|h|||Chambercombe Park Road|EX34 9QN||1l7|1hz|o
+Torrs Hotel|h||||||1lk|1b2|o
+Trimstone Manor Hotel|h||||||1b8|16q|o
+Two Ways|mh||||||1jf|1cm|o
+Varley House|h|||Chambercombe Park Terrace 13|EX34 9QW||1l8|1ie|o
+Wildercombe Guest House|mh||||||1ie|1d9|o
+Wildwood Bed & Breakfast|mh|||Saint Brannock's Road 15|||1kq|1c7|o
+Apartments 1 - 6|ch||||||1ju|1fm|mo
+Apartments 13-18|ch||||||1js|1ft|mo
+Apartments 19-24|ch||||||1js|1fm|mo
+Apartments 25 - 26|ch||||||1js|1fi|mo
+Apartments 28 - 31|ch||||||1jr|1fj|mo
+Apartments 32 - 35|ch||||||1jr|1fo|mo
+Apartments 36 - 40|ch||||||1jr|1fu|mo
+Apartments 61 - 64|ch||||||1ju|1ff|mo
+Apartments 65 - 68|ch||||||1jv|1fc|mo
+Apartments 7-12|ch||||||1ju|1ft|mo
+Chalet (nom non renseigné)|ch||||||1jh|1g6|mo
+Chalet (nom non renseigné)|ch||||||1k2|1fy|mo
+Chalet (nom non renseigné)|ch||||||1i5|25d|mo
+Chalet (nom non renseigné)|ch|||Quayfield Road|||1m4|1f7|mo
+Chalet (nom non renseigné)|ch|||Granville Road|||1m8|1bx|mo
+Dune Cottage Holidays|ch||||||17k|1iw|mo
+Hele Valley Holiday Park.|ch||||||1kv|1j3|mo
+Hôtel (nom non renseigné)|h||||||1lq|1e3|mo
+Hôtel (nom non renseigné)|h||||||1l2|1zv|mo
+Hôtel (nom non renseigné)|h||||||1lg|20s|mo
+Hôtel (nom non renseigné)|h||||||1lp|1we|mo
+Hôtel (nom non renseigné)|h||||||1gz|1dm|mo
+Ilfracombe Holiday Park|ap||||||1jx|1fn|mo
+Lincombe House|ap||||||1hm|15n|mo
+Manleigh Park|ch||||||1i3|25j|mo
+Miller's Cottage|ch||||||1lt|1jw|mo
+Olde Lantern Holiday Apartments|ap||||||1me|1f1|mo
+The Admiral's House|ap||||||1m5|1f5|mo
+The Cabin|ch||||||1j8|24p|mo
+Westaway|ap||||||1m2|1by|mo

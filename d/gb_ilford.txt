@@ -1,0 +1,24 @@
+@gb_ilford|51.4|-0.1|gb|Ilford
+Aberdeen Guest House|mh||||||18m|1ah|o
+Arran Guest House|mh|||Argyle Road 7|IG1 3BH||18h|1af|o
+Banks Hotel|h|||Park Avenue 1-9|IG1 4RS||19j|1am|o
+Best Inn Hotel|h|||Argyle Road 10|IG1 3BQ||18k|1ai|o
+Best Western|h|||Cranbrook Road 60|IG1 4NH||18l|1b7|o
+Best Western|h||||IG1 3AD||18d|1an|o
+Cedar Hotel|h||||||18e|1ah|o
+City Best Hotel|h|||Mansfield Road 31-37|IG1 3BB||190|1ab|o
+Cranbrook Hotel|h||||||19f|1bf|o
+Cranford Hotel|h|||Argyle Road 22-26|IG1 3BQ||18s|1ac|o
+Ibis Styles|h|||Cameron Road|IG3 8LG||19l|1ii|o
+Lucky8 Hotel|h|||York Road 21-25|IG1 3AD||189|1at|o
+Mayfair Hotel|h|||Balfour Road 13|||18o|1bh|o
+Orchid Apartments|h||||||18n|1am|o
+Park Hotel|h|||Cranbrook Road 327|IG1 4UE||1al|19v|o
+Premier Inn|h|||Eastern Avenue 713|IG2 7RH||1cg|1fm|o
+Redbridge Hotel|h|||Balfour Road|||18t|1bn|o
+Rossmore Hotel|h|||Cranbrook Road 301-309|IG1 4UA||1a8|1a3|o
+Shabi Inn|h|||Argyle Road 28|IG1 3BQ||18u|1ab|o
+Travelodge|h|||Clements Road|IG1 1BP||17p|1c4|o
+Travelodge|h||||||1d7|187|o
+York Hotel|h||||||18c|1ax|o
+Hôtel (nom non renseigné)|h||||||18r|1a6|mo

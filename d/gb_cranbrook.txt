@@ -1,0 +1,6 @@
+@gb_cranbrook|50.9|0.4|gb|Cranbrook
+Sissinghurst Castle Farmhouse|mh|5|9|Biddenden Road|TN17 2AB||1nu|1e0|o
+Ramsden Farm|mh|||Ramsden Lane|TN17 4JT||186|1i1|o
+The George Hotel|h||||TN17 3HE||1ik|11p|o
+Waters End Farm B&B|mh||||||129|1ec|o
+2 Bettenham Cottages|ch||2|Dig Dog Lane|TN27 8LT||1pl|1ib|mo

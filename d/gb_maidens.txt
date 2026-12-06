@@ -1,0 +1,7 @@
+@gb_maidens|55.1|-5.0|gb|Maidens
+Malin Court (Hotel)|h||||||1s3|1cn|o
+Seasons Holidays at Brunston Castle|h||||||1de|211|o
+Strathalus Guest House|mh||||||1d2|21b|o
+Turnberry Hotel|h||||||1ni|1bm|o
+Wildings|h|||Harbour Road 21-23|KA26 9NR||1sj|1cv|o
+Woodland Bay Hotel|h||||||wi|z7|o

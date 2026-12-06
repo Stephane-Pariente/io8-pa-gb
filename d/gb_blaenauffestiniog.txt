@@ -1,0 +1,18 @@
+@gb_blaenauffestiniog|52.7|-4.1|gb|Blaenau Ffestiniog
+Bryn Elltyd Guest House|mh||||||273|113|o
+Cae Du Farmhouse B&B|mh||||||24p|1d3|o
+Cae'r Blaidd Country House|mh||||||220|1b4|o
+Capel Pisgah|mh|||Heol Maenofferen 18|LL41 3DL||29i|1a0|o
+CellB|ah|||Sgwâr Y Parc|LL41 3AD||29v|1ab|o
+Dan Y Mynydd|ah|||Ffordd Cwmorthin 18|LL41 3ST||285|12d|o
+Dolawel Guest House|mh|4|||LL41 3HS||2at|17p|o
+Gwesty Ty Gorsaf Hotel|h|||High Street 1|LL41 3ES||29t|19l|o
+Old Mill Farmhouse|mh||||LL41 4UN||1in|1ep|o
+Rhiw Goch Bunkhouse|ah||||||1as|1it|o
+The Commercial Hotel|h||||||2a2|181|o
+The Grapes|h||||LL41 4HN||1w9|ux|o
+The Oakeley Arms Hotel|h||||LL41 3YU||1xa|t7|o
+Treks Bunkhouse|ah||||||20f|1f0|o
+gwesty seren hotel|h|||Bryn llewelyn|LL41 4NS||207|18b|o
+Ty Isaf|ch||3|High Street 165|||28h|1bp|mo
+Coed-y-Bleiddiau|ch||||||1z9|un|mo

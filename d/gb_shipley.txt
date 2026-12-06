@@ -1,0 +1,8 @@
+@gb_shipley|53.7|-2.0|gb|Shipley
+Abbey Lodge Hotel|mh|||Kirkgate 60-62|BD18 3EL||112|1oi|o
+Bracken Hall House B&B|mh|||Glen Road|BD17 5EA||14w|1j5|o
+Ford House Farm Bed & Breakfast|mh|||Buck Lane|BD17 7RW||15j|1yi|o
+Hollins Hall Hotel|h|||Hollins Hill|BD17 7QW||192|214|o
+Homeleigh Hotel|mh|||Bradford Road 72-76|BD18 3DL||109|1oa|o
+Ibis|h|||Salts Mill Road|BD18 3ST||11r|1q5|o
+Aspect 88|ap||||||10y|1qh|mo

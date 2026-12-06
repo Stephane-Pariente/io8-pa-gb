@@ -1,0 +1,4 @@
+@gb_duirinish|57.2|-5.8|gb|Duirinish
+Duirinish Lodge|h||||||w6|zg|o
+Duirinish Bothy|ch||||IV40 8BE||xd|xo|mo
+Duirinish Pods|ch||||IV40 8BE||xf|xl|mo

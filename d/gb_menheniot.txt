@@ -1,0 +1,9 @@
+@gb_menheniot|50.2|-4.6|gb|Menheniot
+ELNOR Guest House|mh||||||1xv|118|o
+Eliot House Hotel|h||||||1yl|12g|o
+Pencubitt House|mh||||||1wg|yz|o
+Premier Inn|h||||||1x1|15o|o
+Sportsmans Valley Hotel|h|||Lower Clicker Road|PL14 3PJ||1qp|1h3|o
+Wheal Tor Hotel|h||||PL14 5PJ||2d0|1b2|o
+Cider Cottage|ch|4|||||225|z6|mo
+East Trenean Farm Luxury Holiday|ch||||||1hc|1f5|mo

@@ -1,0 +1,106 @@
+@gb_nottingham|52.7|-1.5|gb|Nottingham
+Hilton Nottingham|h|4|176|Milton Street|NG1 3PZ||1za|2pt|o
+The Jubilee|h||100|Triumph Road|NG8 1DH||1xg|2f4|o
+Holiday Inn|h||92|Bostocks Lane|NG10 5NJ||1oq|1j1|o
+Bowman Inn|h||35|Nottingham Road|NG15 7PY||2io|2ds|o
+The Old School House and Rooms|h||1|High Pavement 4-8|NG1 1HN||1xm|2qj|o
+Balmoral Hotel|h|||Loughborough Road|NG2 7LA||1sw|2t4|o
+Beeches Guest House|mh|||Main Street 16|NG10 1GR||1i2|1t1|o
+Bennetts|h|||Derby Road 20-22|NG10 1LW||1jo|1qq|o
+Bentinck Hotel|h|||Station Street 1|NG2 3AJ||1ws|2q0|o
+Best Western Nottingham Derby|h|||Bostocks Lane|NG10 4EP||1m5|1jr|o
+Bestwood Lodge Hotel|h|||Bestwood Lodge Drive|NG5 8HT||2ex|2oh|o
+Bingham Townhouse|h|||Market Street 15|NG13 8AB||1xu|483|o
+Blotts Country Club|h|||Adbolton Lane|NG12 2LU||1w4|3ah|o
+Britannia Hotel|h|||Saint James's Street|NG1 6BN||1y3|2o6|o
+Chantry B&B Cottage|mh||||||1sx|5mz|o
+Clarence Hotel|h|||Alfreton Road 284|NG7 5LS||20w|2j0|o
+Cockliffe Country House Hotel|h|||Burntstump Hill|NG5 8PQ||2of|2tz|o
+Colwick Hall|h|||Racecourse Road|NG2 4BH||1w5|31i|o
+Commodore Hotel|h|||Nuthall Road 432|NG8 5DQ||25d|2ds|o
+Cotswold Hotel|h|||Mansfield Road 330-332|NG5 2EF||23k|2on|o
+Crowne Plaza|h|||Wollaton Street 17|NG1 5RH||1yz|2ob|o
+Delta Hotels by Marriott Nottingham Belfry|h|4||Mellor's Way|NG8 6PY||26a|21d|o
+DoubleTree by Hilton Hotel Nottingham - Gateway|h|4||Nuthall Road|NG8 6AZ||27h|2b2|o
+East Bridgford Hill|mh|||Kirk Hill 4|NG13 8PE||263|425|o
+Eastwood Hall|h|||Mansfield Road|NG16 3SS||2i5|1gg|o
+Fairhaven|h|||Meadow Road 19|NG9 1JP||1oz|2a4|o
+Far Baulker Farm|mh||||||2yk|37z|o
+Four Points Flex by Sheraton|h|||Rutland Street 1|NG1 6FL||1xx|2o1|o
+Garner Hotels|h|||Wollaton Street 17-21|NG1 5FW||1yu|2oh|o
+Hart's Hotel|h|||Park Row|NG1 6FN||1xv|2ne|o
+Haven In The Vale|h|||Grantham Road|NG13 9EU||1u9|4t3|o
+Hillcrest Bed & Breakfast|mh|||Shelford Road 106|NG12 1BA||1yk|3mp|o
+Holiday Inn|h|||Castle Bridge Road 12|NG7 1GX||1vz|2l7|o
+Home|mh|||Castle View 2|NG16 4GH||2i4|184|o
+Hylands Hotel|h|||Queens Road 307-309|NG9 1JB||1pk|287|o
+Ibis|h|||Fletcher Gate 16|NG1 2FZ||1y7|2qc|o
+Igloo Hostel|ah|||Mansfield Road 110|NG1 3HL||20j|2p7|o
+Igloo Hybrid|ah|||Eldon Chambers 4-6|NG1 2NS||1y2|2p2|o
+Jerico Farm|mh|||Fosse Way|NG12 3HG||1ba|3mf|o
+Lace Market Hotel|h|4||High Pavement 29-31|NG1 1HE||1xr|2qw|o
+Lakeside|h||||NG12 2LU||1uz|35h|o
+Langar Hall|h|||Church Lane|NG13 9HG||1ku|4ei|o
+Leonardo Hotel|h||||NG2 3BJ||1x0|2rs|o
+Little Langar Lodge|mh|||Harby Road|NG13 9HQ||1gt|4js|o
+Mama's Inn|h|||Mansfield Road 124-126|NG1 3HL||20n|2p5|o
+Manor House Farm|mh|||Bakers Lane|NG12 3FG||1h7|466|o
+Mercure Nottingham City Centre Hotel|h|||George Street 2|NG1 3BP||1yh|2qr|o
+Mercure Nottingham Sherwood Hotel|h|||Mansfield Road 296|NG5 2BT||231|2of|o
+Midtown Hostel|ah|||Thurland Street 5a|NG1 3DR||1yl|2q5|o
+Mour|h|||Lake View Drive|NG15 0EA||2ug|1wx|o
+Novotel|h|||Bostocks Lane|NG10 4EP||1mh|1k3|o
+Orchard Hotel|h||||NG7 2RJ||1uh|2as|o
+Paramount Hotel|h|||Mansfield Road 328|NG5 2EF||23i|2om|o
+Park Hotel|h|||Waverley Street 5-7|NG7 4HH||208|2mt|o
+Park Plaza Hotel|h|||Maid Marian Way 41|NG1 6GD||1y8|2oc|o
+Premier Inn|h|||Chapel Quarter, Chapel Bar 7|NG1 6JS||1yl|2ny|o
+Premier Inn|h|||Goldsmith Street|NG1 5LT||1zq|2ni|o
+Premier Inn|h|||Castle Bridge Road 10|NG7 1GX||1w2|2kw|o
+Premier Inn|h|||Millennium Way West|NG8 6AS||282|297|o
+Premier Inn|h|||City Link|NG2 4UU||1x7|2s0|o
+Premier Inn|h|||Loughborough Road|NG11 6LS||1lu|2qf|o
+Premier Inn|h|||Mansfield Road|NG5 6BH||2bf|2sc|o
+Primrose House B&B|mh|||Scrimshire Lane 18|NG12 3JD||1m8|3iz|o
+River Rooms|h|||Radcliffe Road 4-6|NG2 5FW||1u5|2ur|o
+Robin 7 Rooms|h|||Saint James's Terrace 9|NG1 6FW||1xz|2nv|o
+Roomzzz|h|||Stanley Place 1|NG1 5GS||1z9|2ny|o
+Rufford Court Bed & Breakfast|mh|||The Cliff 3|NG6 8SA||28e|2at|o
+Shed|ah|||Eldon Chambers 6|NG1 2NS||1y1|2p2|o
+Stage Hotel|h|||Gregory Boulevard 1-5|NG7 6LB||22h|2ng|o
+Station Hotel|h||||NG15 7TQ||2m3|2bu|o
+Strathdon Hotel|h|||Derby Road 44|NG1 5FT||1yw|2n8|o
+Sunny Mount|mh|||Porchester Road 310|NG3 6GR||25q|2w7|o
+Swancar Farm Country House|mh|||Nottingham Road|NG9 3PQ||1xc|1t8|o
+The Beeches Hotel|h|||Wilford Lane 65|NG2 7RN||1rz|2r8|o
+The Coach House|mh|||Radcliffe Road 50|NG2 5HH||1u4|2vp|o
+The Cottage Hotel|h|||Easthorpe Street 12|NG11 6LA||1hl|2ps|o
+The Gamston Lock|h||||NG2 6NP||1sa|32n|o
+The Grange|mh|||Sutton Lane|||1uw|4xg|o
+The Grove Guest House|h|||Grove Street 8|NG9 1JL||1pl|28f|o
+The Haven Bed & Breakfast|mh|||Awsworth Lane 2|NG16 2RZ||264|1nk|o
+The Hen House|mh|||Colston Bassett Lane|NG12 3SF||1gl|3xq|o
+The Hideaway at Peacock Farm|mh|||Main Street 27|NG13 0EP||1zl|5g4|o
+The Hogs Head Hotel|h|||Awsworth Lane|NG16 2RN||2ar|1q7|o
+The Linden Leaf Hotel|h|||Station Road 205-207|NG9 2AB||1pr|28w|o
+The Lodge|mh|||Wilford Road 148|NG11 6FB||1j7|2p5|o
+The Paddock|mh|||Main Road|NG13 0GQ||1nq|57p|o
+The Village Hotel|h|||Brailsford Way|NG9 6DL||1ke|200|o
+The Walton Hotel|h|||North Road 2|NG7 1AG||1yp|2kk|o
+Travelodge|h|||Waterloo Lane|NG9 3PL||20v|1sf|o
+Travelodge|h|||Wollaton Vale|NG8 2NR||1ul|270|o
+Travelodge|h|||Tottle Road|NG2 1RT||1t4|2ln|o
+Travelodge Nottingham Central|h|||Maid Marian Way 63|NG1 6AJ||1xw|2oo|o
+Tudor Lodge Hotel|h|||Nuthall Road 400|NG8 5DS||251|2e5|o
+Vine Lodge|mh|||Highbury Road 8|NG12 5JB||1dh|359|o
+Westminster Hotel|h|||Mansfield Road 312|NG5 2EF||23b|2oh|o
+Whiteley Mill Hotel|h|||Nottingham Road 39|NG9 8AD||1s3|1rc|o
+Woodhouse Bed & Breakfast|mh|||Forest Road 9|NG17 9BE||2x2|1yn|o
+The Woodpecker Snug|ch||1||||1oj|2vf|mo
+16 Pilcher Gate|ap|||Pilcher Gate 16|NG1 1QE||1y1|2qo|mo
+Devonshire Court|ap||||NG2 5PG||1u2|2vx|mo
+Hôtel (nom non renseigné)|h||||||2uh|1l7|mo
+The Elms|ch||||||1v7|360|mo
+The Lister Building|ap|||Lister Gate 25|||1xo|2pm|mo
+The Stay Company|ap|||Friar Lane 25|NG1 6DA||1y2|2or|mo
+Woodview Holiday Accommodation|ap||||NG12 3GE||1ff|3q1|mo

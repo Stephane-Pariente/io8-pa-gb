@@ -1,0 +1,11 @@
+@gb_hitchin|51.8|-0.5|gb|Hitchin
+Offley Place Country House Hotel|h|4|16|Kings Walden Road|SG5 3DX||100|19o|o
+Hitchin Priory|h||||SG5 2DL||14b|1pe|o
+Lodge Farm B&B|h||||||t7|1aa|o
+Needham House Hotel|h|||Blakemore End Road|SG4 7JJ||10c|1zf|o
+Premier Inn|h|||Portmill Lane|SG5 1DJ||15e|1q5|o
+Redcoats Farmhouse Hotel|h||||||ym|1yu|o
+The Lord Lister Hotel|h|||Park Street 1|||14a|1q0|o
+The Sun|h||||SG5 1AF||14s|1pm|o
+Tudor Oaks Lodge|h|||Taylors Road|SG5 4AZ||1rz|26y|o
+Hôtel (nom non renseigné)|h||||SG5 2TY||16u|1nn|mo

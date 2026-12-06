@@ -1,0 +1,7 @@
+@gb_hatfield|51.6|-0.4|gb|Hatfield
+Hatfield Hostel|ah|4||Comet Way|AL10 9NG||196|182|o
+Lawn House|mh|||Hatfield Park|AL9 5NG||181|1g8|o
+Mercure Hatfield Oak Hotel|h|||Roehyde Way|AL10 9AF||14j|18a|o
+Premier Inn|h|||Wellfield Road|AL10 0DA||1at|1aa|o
+The Comet|h|||St Albans Road West|AL10 9RH||18j|17b|o
+Travelodge Hatfield Central|h|||Comet Way|AL10 0XR||19h|18i|o

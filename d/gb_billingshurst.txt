@@ -1,0 +1,7 @@
+@gb_billingshurst|50.9|-0.6|gb|Billingshurst
+Random Hall Hotel|h||||||1ca|1fh|o
+Travelodge|h|||Stane Street|RH14 9AE||12d|180|o
+Chalet (nom non renseigné)|ch||||||1gd|1cs|mo
+Chalet (nom non renseigné)|ch||||||1h9|1cu|mo
+Chalet (nom non renseigné)|ch||||||1go|1du|mo
+Valewood Barn|ch||||||za|1ju|mo

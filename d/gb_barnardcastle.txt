@@ -1,0 +1,24 @@
+@gb_barnardcastle|54.3|-2.4|gb|Barnard Castle
+Belvedere House|mh|||Market Place 54|DL12 0QH||2if|2ft|o
+Brunswick House|mh||||DL12 0QH||2ig|2ft|o
+East Underhurth Farm B&B|mh||||DL12 0HB||2ur|1fn|o
+High Force Hotel|h|||Alston Road|DL12 0XH||2q1|1p5|o
+Homelands Guest House|mh|||Galgate 85|DL12 8ES||1wi|3pb|o
+Hunter House Farm|mh||||||265|26d|o
+Langdon Beck Hotel|h||||DL12 0XP||2wg|1bf|o
+Langdon Beck Youth Hostel|ah||||DL12 0XN||2uk|1eh|o
+Lily Hill Farm|mh||||DL12 9SF||1ku|3ve|o
+Runa Farm|h|||Darlington Road|DL12 8TA||1x0|3ws|o
+The Forresters|h|||Market Place 52-53|DL12 0QH||2ie|2ft|o
+The Morritt Hotel & Garage Spa|h|||The Street|DL12 9SE||1no|433|o
+The Teesdale Hotel|h||||DL12 0QG||2ic|2fz|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1yh|3sg|mo
+Bank Top Cottage|ch|||Bank Top 3|DL12 0JH||2dq|2pc|mo
+Blackton Grange|ch||||DL12 9UX||1zd|28x|mo
+Dairy Cottage|ch||||||26f|361|mo
+Garden Cottage|ch||||||2e5|2ka|mo
+Scargill Castle|ch||||||1hb|3pn|mo
+The Coach House|ch||||||2if|2fr|mo
+The Tithe Barn|ch||||||1l7|3xr|mo
+Westfield Cottage|ch||||||2e5|2k9|mo
+Wodencroft Cottage|ch||||||26i|35z|mo

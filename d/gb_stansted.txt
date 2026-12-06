@@ -1,0 +1,9 @@
+@gb_stansted|51.7|0.1|gb|Stansted
+Hampton by Hilton London Stansted Airport|h|3|357|Bassingbourn Road|CM24 1QW||1g3|17u|o
+Bury Lodge Hotel|h||||||1f0|vo|o
+Great Hallingbury Manor Hotel|h||||||1ad|uk|o
+Holiday Inn Express|h|||Thremhall Avenue|CM24 1PY||1d0|14x|o
+Novotel|h||||||1d2|v0|o
+Novotel Stansted Airport|h|||Round Coppice Road|CM24 1SF||1d3|v1|o
+Premier Inn London Stansted Airport|h|||Thremhall Avenue|CM24 1PY||1cr|14b|o
+Radisson Blu|h||||CM24 1PP||1hf|19t|o

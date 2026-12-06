@@ -1,0 +1,13 @@
+@gb_amlwch|53.2|-4.6|gb|Amlwch
+Bryn Arfor Guest House|mh||||||1n0|1ye|o
+Dinorben Arms|h|||Stryd y Frenhines|LL68 9AL||1mc|1ym|o
+Lastra Farm Hotel|h||||LL68 9TF||1kk|1ue|o
+Leafy Lane Guest House|mh||||LL68 9SG||1pt|1rf|o
+Pretty Cottage|h|||Ffordd Penybonc|LL68 9DU||1nl|1zi|o
+The Anchorage|mh||||LL68 9SG||1pt|1re|o
+The Moorings|mh||||LL68 9SG||1ps|1rd|o
+Trecastlle Hotel|h|||Ffordd Porth Llechog|LL68 9SA||1oy|1sn|o
+Chalet (nom non renseigné)|ch|||Cemaes|LL67 0LL||1oe|16b|mo
+Hôtel (nom non renseigné)|h|||Penrhyd|LL68 9TF||1kj|1ud|mo
+The Lodge at Eryl Mor|ch|||Ffordd Porth Llechog|LL68 9ED||1mv|1vx|mo
+Tŷ Coch|ch||||LL66 0AW||1j2|1o5|mo

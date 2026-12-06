@@ -1,0 +1,6 @@
+@gb_rickmansworth|51.5|-0.7|gb|Rickmansworth
+Latimer Place|h||||||1dt|145|o
+North Hill Farm|mh|||North Hill|WD3 6HA||19n|1gl|o
+Premier Inn|h|||Church Street|WD3 1JB||11n|1sz|o
+Springwell Barn|mh|||Springwell Lane|WD3 8UW||yd|1kx|o
+The Bedford Arms|h|||Village Road|WD3 6EQ||1cd|1bo|o

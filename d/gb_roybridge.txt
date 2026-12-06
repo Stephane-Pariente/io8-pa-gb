@@ -1,0 +1,7 @@
+@gb_roybridge|56.6|-5.0|gb|Roybridge
+Glenspean Lodge|h||||PH31 4AW||28p|1kw|o
+Grey Corries Lodge|ah||||||28n|187|o
+Loch Ossian Youth Hostel|ah||||||1ac|2kp|o
+Roy Bridge Hotel|h|||A86|PH31 4AN||28p|188|o
+Àite Cruinnichidh|ah|||Achluachrach|PH31 4AW||28f|1lz|o
+Moy Cottage|ch||||PH31 4AR||2fx|3db|mo

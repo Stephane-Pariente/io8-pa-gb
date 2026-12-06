@@ -1,0 +1,53 @@
+@gb_swindon|51.3|-2.2|gb|Swindon
+Leonardo Hotel Swindon|h||229|Fleming Way|SN1 2NG||20v|38p|o
+DoubleTree by Hilton Hotel|h|4|171|Great Western Way|SN5 8UZ||1wm|2oe|o
+Landmark Hotel Swindon|mo||18|Station Road|SN4 0PW||1o5|3mh|o
+The White Hart Hotel|h||11|High Street|SN6 6AA||2mz|2np|o
+B&b|mh|||Swindon Street 6|SN6 7AH||2jo|3rn|o
+Blunsdon House Hotel|h|4||The Ridge|SN26 7AS||2f4|367|o
+Bradford Guest House|mh|||Devizes Road 40|SN1 4BG||1xn|39d|o
+Brewery Farm House|mh||||||261|3gv|o
+Chiseldon House Hotel and Restaurant|h|||New Road|SN4 0NE||1nr|3md|o
+Cricklade Hotel & Country Club|h||||SN6 6HA||2lj|2ic|o
+Delta Hotels by Marriott|h|4||Pipers Way|SN3 1SH||1w7|3aj|o
+Emlyn Guest House|mh|||Sheppard Street 9|SN1 5DB||215|369|o
+Fir Tree Lodge|mh|||Highworth Road|SN3 4QL||28a|3ha|o
+Heritage Bed & Breakfast|mh|||1|SN11 0JH||11z|1id|o
+Highworth House|mh|||Highworth Road|SN3 4QL||27h|3gy|o
+Holiday Inn Express Swindon - West M4, Jct 16|h|||Frankland Road|SN5 8UD||1w2|2p9|o
+Holiday Inn Express Swindon City Centre|h|||Bridge Street|SN1 1BT||211|36h|o
+Holiday Inn Swindon|h|||Marlborough Road|SN3 6AQ||1w8|3jh|o
+Hotel Campanile Swindon|h|||Great Western Way|SN5 7XG||1z8|2yy|o
+Ibis Budget Swindon|h|||Henry Street 1|SN1 5BX||20z|36f|o
+Jessamine Cottage|mh||||||1ze|3ae|o
+Lansdowne Strand Hotel|h|||The Strand|SN11 0EH||12c|1hz|o
+Lower Shaw Farm|h|||Old Shaw Lane|SN5 5PJ||22y|2t4|o
+Lydiard Park Hotel & Conference Centre|h||||SN5 3PA||20q|2oo|o
+Marsh Farm Hotel|h||||SN4 8ER||1ya|2di|o
+Orchard House|mh|||Highworth Road|SN3 4QL||27v|3h1|o
+Overtown Manor Bed and Breakfast|mh|||Overtown Lane|SN4 0SJ||1nu|38p|o
+Premier Inn|h|||Regent Street 43-44|SN1 1JS||201|37v|o
+Premier Inn Swindon Central|h|||Larch Close 2|SN2 8YS||258|3an|o
+Premier Inn Swindon North Hotel|h|||Ermin Street|SN26 8DJ||2dt|36u|o
+Premier Inn Swindon West|h||||||1wz|2on|o
+Radnor Lodge|ah|||Radnor Street 61|SN1 3PS||1z4|354|o
+SW Bed & Breakast|mh||||SN2 1AR||23x|38y|o
+Stanton House Hotel|h|||The Avenue|SN6 7SE||2du|3j4|o
+Suite Life Luxury Serviced Apartments|h|||Newport Street 3A|SN1 3DX||1xi|39v|o
+Swandown Hotel|h|||Victoria Road 36-37|SN1 3AS||1za|393|o
+The Angel Hotel|h|||High Street|SN4 7AQ||1vf|2ae|o
+The Great Western Hotel|h|||Station Road 73|SN1 1DH||21n|37h|o
+The Highworth|h|||Lechlade Road|SN6 7HJ||2ju|3rg|o
+The Kings Arms|h|||Wood Street 20|SN1 4AB||1y5|39u|o
+The Saracen's Head Hotel|h|||High Street 5|SN6 7AG||2js|3sb|o
+The School House Hotel|h||||||20q|2f5|o
+Travelodge Swindon Central|h|||Princes Street|SN1 2DF||20n|38o|o
+Travelodge Swindon West|h|||Barnfield Close|SN2 2FZ||22f|31b|o
+Village Hotel|h||||SN5 7DW||20c|2to|o
+Waterhay Farm|mh|||Waterhay|SN6 6QY||2lk|27o|o
+Guild House|ap||89|Farnsby Street|SN1 5AH||20d|362|mo
+Appartement touristique (nom non renseigné)|ap||67|Farnsby Street|SN1 5AY||208|369|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1gz|2cp|mo
+Chalet (nom non renseigné)|ch||||||1uk|1lz|mo
+Chalet (nom non renseigné)|ch||||||1u6|1ll|mo
+Hôtel (nom non renseigné)|h||||||2lo|2i7|mo

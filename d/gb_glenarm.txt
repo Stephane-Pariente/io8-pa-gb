@@ -1,0 +1,10 @@
+@gb_glenarm|54.8|-6.3|gb|Glenarm
+B & B Riverside|mh||||||25v|1tg|o
+Ballyeamon Barn|ah||||||1pu|174|o
+Garron View|mh||||||267|1mt|o
+Glens Hotel|h|||Coast Road|||25v|1u5|o
+The Burn B&B|mh||||||23q|1o7|o
+The Meadows|mh|||Coast Road 81|BT44 0QW||245|1w0|o
+The Nest|mh||||||1hn|2e3|o
+Water's Edge Glenarm B&B|mh|||The Cloney 11-13|BT44 0AB||1b6|2n2|o
+Appartement touristique (nom non renseigné)|ap||||||25r|1ta|mo

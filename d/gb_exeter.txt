@@ -1,0 +1,89 @@
+@gb_exeter|50.5|-3.9|gb|Exeter
+Leonardo Hotel Exeter|h||170|Western Way|EX1 2DB||1qq|2x4|o
+Hampton by Hilton Exeter Airport|h|3|160||EX5 2LJ||1rp|3ts|o
+Voco Zeal Hotel|h||142|Exeter Science Park|EX5 2FN||1s3|3fg|o
+Gipsy Hill Hotel|h|3|37|Gipsy Hill Lane|EX1 3RN||1sm|3d1|o
+Grange Court Hotel|mh||12|London Road|EX5 2FP||1wp|40k|o
+Long Range Hotel|h||8||EX5 2QT||1zl|4ek|o
+The Salutation Inn|h||6|Fore Street 68|EX3 0HL||1ey|3cn|o
+Jarvishayes Farm B&B|mh||3|Slaparse Lane|EX5 3AD||204|3hr|o
+Blytheswood Hostel|ah|||Steps Bridge|EX6 7EQ||1ei|1kf|o
+Briar House Bed & Breakfast|mh||||EX5 2LZ||1sm|3kv|o
+Church Cottage|mh||||EX6 7AA||1gr|1ok|o
+Courtbrook Farm|mh||||EX3 0NT||1it|3iy|o
+Courtyard Sandy Park|h|||Sandy Park Way|EX2 7JP||1li|3bx|o
+Culm Vale Bed and Breakfast|mh|||Stoke Road|EX5 4EG||21u|31e|o
+Drakes Farm|mh||||||1ks|2mw|o
+Dunmore B & B|mh|||Blackall Road 22|EX4 4HE||1rk|2uy|o
+Eastcote Luxury B&B|mh||||||1m5|3if|o
+Exeter Court Hotel|h|||Exeter Road|EX6 7UX||18b|2sx|o
+Fair Oak House B & B|mh||||||1rq|3qo|o
+Fingle Glen Golf Hotel|h||||EX6 6AF||1re|1xp|o
+Globe Backpackers Hostel|ah|||Holloway Street 71|EX2 4JD||1ov|2v9|o
+Hayne House B & B|mh||||||2d9|3bp|o
+Headweir Mill House Hotel|h||||||1pm|2s7|o
+Hillside House Hotel & Spa|h||||||1j6|4ja|o
+Holiday Inn Express|h|||Guardian Road|EX1 3PE||1qu|3b5|o
+Holiday Inn Express Exeter - City Centre|h|||Tudor Street|EX4 3FL||1p1|2sr|o
+Hotel Indigo|h|||Catherine Street 3|EX1 1EU||1q5|2us|o
+Hotel du Vin|h|||Magdalen Street|EX2 4HY||1p4|2vq|o
+Killerton Park Cottage|mh||||||292|3fy|o
+Lower Thornton Farm|mh||||||14g|2xo|o
+Melbury Rooms & Studios|h|||Queens Crescent 4|EX4 6AY||1rh|2w4|o
+Mercure Hotel|h|||Southernhay|EX1 1QF||1pb|2v7|o
+Morwenna B&B|mh|||Alphington Street|||1nz|2t3|o
+Oakcliffe Hotel|h|||St Davids Hill 73|EX4 4DW||1r9|2rx|o
+Oke Lodge Hotel|h|||Okehampton Road 43-47|EX4 1EB||1p0|2qz|o
+Park View Hotel|h|||Howell Road 7|EX4 4LG||1ro|2sw|o
+Pegasus|mh||||||1st|370|o
+Poachers Inn|mh|||High Street 55|EX2 9RW||1k2|2mk|o
+Premier Inn|h|||Topsham Road 398|EX2 6HE||1jm|34o|o
+Premier Inn|h|||Southernhay Gardens 2|EX1 1SG||1pg|2vt|o
+Premier Inn|h|||Bonhay Road|EX4 4BG||1rp|2ri|o
+Premier Inn|h|||Fitzroy Road|EX1 3LJ||1qh|3ai|o
+Rougemont Hotel|h|||Queen Street|EX4 3SP||1qm|2tq|o
+Rydon Bed & Breakfast|ah||||||1cc|3q9|o
+Shute Cottage B&B|mh||||||19q|25a|o
+Southernhay House|h|||Southernhay East 36|EX1 1NX||1po|2vr|o
+St Andrews Hotel|h|||Alphington Road 28|EX2 8HN||1n8|2ss|o
+St Nicholas House Hotel|h|||Alphington Road 20|EX2 8HH||1nf|2sw|o
+St Olaves Hotel|h|||Mary Archers Street|EX4 3AZ||1pr|2td|o
+Stile Farm B&B|mh||||||117|3f8|o
+Straightway Head House|mh||||EX5 2QS||204|4ed|o
+Telstar Guest House|h|||St Davids Hill 77|EX4 4DW||1ra|2rw|o
+The Arlington Guest House|mh||||||2e7|3og|o
+The Blue Ball|mh||||||1lz|3d3|o
+The City Gate|h|||Iron Bridge 1|EX4 3RB||1q4|2te|o
+The Clock Tower Hotel|h|||New North Road 16|EX4 4HF||1r9|2ti|o
+The Devon Hotel|h|||Old Matford Lane|EX2 8XU||1hd|2y5|o
+The Georgian Lodge|mh|||Bystock Terrace 5|EX4 4HY||1r1|2sy|o
+The Globe|h|||Fore Street|EX3 0HR||1el|3ct|o
+The Old Devon Smithy|mh||||||1yj|4c1|o
+The Queens Court Hotel|h|3||Bystock Terrace 8|EX4 4HY||1r2|2sw|o
+The Red House|mh|||The Strand|EX6 8PA||zh|3hi|o
+The Seven Stars Hotel|h|||Alphington Road|EX2 8JB||1m2|2sg|o
+The Silverton Inn|mh|||Fore Street 5|EX5 4HP||2fu|37k|o
+The White Hart Hotel|h|||South Street 66|EX1 1EE||1pa|2uo|o
+Townhouse|mh|||St Davids Hill 54|EX4 4DT||1r0|2sb|o
+Travelodge|h||||EX2 7HF||1nh|3d1|o
+Whitemoor Farm B&B|mh||||||1ak|27q|o
+Woodbine Guest House|mh|||Woodbine Terrace 1|EX4 4LJ||1rb|2ta|o
+Woodbury Park & Golf Club|h||||EX5 1JJ||1fn|43n|o
+Woodhayes Country House Hotel|h|||Woodhayes Lane|EX5 2TQ||216|47e|o
+Woodleigh Coach House|mh||||EX6 6JL||1qv|1b4|o
+Appartement touristique (nom non renseigné)|ap||8||EX5 4DE||2f8|3dd|mo
+Hues Piece|ap||3|Elbury Lane|EX5 3BJ||20b|3oa|mo
+Maison d'hôtes (nom non renseigné)|mh||3||EX5 2PL||1x4|44g|mo
+Appartement touristique (nom non renseigné)|ap|4|1||EX5 3BQ||20s|3r4|mo
+Appartement touristique (nom non renseigné)|ap|||Buddle Lane 16|||1o3|2px|mo
+Appartement touristique (nom non renseigné)|ap||||||1iv|3j0|mo
+Appartement touristique (nom non renseigné)|ap||||||22h|3n8|mo
+Appartement touristique (nom non renseigné)|ap|5||Moor Lane|EX5 3JH||246|3iy|mo
+Appartement touristique (nom non renseigné)|ap||||EX5 3LW||26s|3ht|mo
+Chalet (nom non renseigné)|ch||||||1y0|2xm|mo
+Cofford Farmouse|ch||||||w9|3di|mo
+Exeterselfcatering.com - Highly rated serviced apartment.|ap|||Clifton Hill 3 Clifton Court|EX1 2EL||1rc|2yy|mo
+Horselake Farm|ch||||||1sb|18e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g1|3o1|mo
+The Granary|ch||||||w9|3df|mo
+The Hayloft|ch||||||w9|3dg|mo

@@ -1,0 +1,8 @@
+@gb_grange|54.4|-3.3|gb|Grange
+Borrowdale Gates Hotel|h||||CA12 5UQ||15i|132|o
+Bybeck House|mh||||||14v|143|o
+Crag Lea|mh||||||14v|13m|o
+GrayRigg Bed and Breakfast|h||||||150|12y|o
+Hollows Farm Bed and Breakfast|mh||||CA12 5UQ||13y|11i|o
+Grange Bridge Cottage|ch||||CA12 5UQ||14t|143|mo
+Hollows Cottage|ch||||CA12 5UQ||13z|11i|mo

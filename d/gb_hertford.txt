@@ -1,0 +1,8 @@
+@gb_hertford|51.6|-0.3|gb|Hertford
+Salisbury Arms Hotel|h||35|Fore Street 24-26|SG14 1BZ||1ig|1ps|o
+The White Horse|h||7|Hertingfordbury Road 234|SG14 2LB||1h9|1hq|o
+Apple Tree B&B|mh|||Fordwich Rise 27|SG14 2BW||1il|1l1|o
+Baker Arms|h||||||189|1iv|o
+Cinnabar|h|||Fore Street 88-96|SG14 1AB||1ij|1qa|o
+Hale Court|ah|||Hale Road|SG13 8AU||1hz|1px|o
+Hertford House Hotel|h|||Fore Street 1|SG14 1DA||1ih|1pl|o

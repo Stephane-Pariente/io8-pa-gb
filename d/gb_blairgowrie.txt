@@ -1,0 +1,22 @@
+@gb_blairgowrie|56.4|-3.7|gb|Blairgowrie
+Altamount Hotel|h||||||1fp|2t0|o
+Angus Hotel|h|||Wellmeadow 46|PH10 6NH||1h5|2t6|o
+Belmont Arms|h||||||1c3|48f|o
+Bridge of Cally Hotel|h||||PH10 7JJ||1wd|2a7|o
+Dalmunzie Hotel|h||||PH10 7QG||39p|1m6|o
+Glenisla Hotel|h|||Kirkton of Glenisla|PH11 8PH||2jn|37h|o
+Kinloch Arms Hotel|h|||The Square|PH12 8RN||1ga|45b|o
+Kinloch House Hotel|h||||||1gx|280|o
+Lochside Lodge|h||||||24x|42n|o
+Log Cabin Hotel|mh|||Hotel Road|PH10 7NA||2gi|1e3|o
+The Kirkmichael Hotel|h||||PH10 7NT||2hw|1if|o
+Victoria Hotel|h|||Lower Mill Street|PH10 6NF||1hd|2sv|o
+Altamount Chalets|ch||||||1fs|2tc|mo
+Blair Beag|ch||||||2r4|2ci|mo
+Brooklinn Mill|ch||||||1ki|2pf|mo
+Cairnhill Lodge|ch|||Glenisla|PH11 8PG||2ka|3bn|mo
+Chalet (nom non renseigné)|ch||||||2q5|2c9|mo
+Ericht Holiday Lodges|ch||||||1im|2sn|mo
+Glenisla View|ch||||||2hs|335|mo
+The Neids Cottage|ch|||Kilry|PH11 8PT||2dg|3hw|mo
+Toll House|ch||||||1wc|2ad|mo

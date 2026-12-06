@@ -1,0 +1,6 @@
+@gb_brentwood|51.4|0.1|gb|Brentwood
+Brentwood Hotel|h|||Rose Valley 75-77|CM14 4JH||1nk|1jy|o
+Holiday Inn|h|||Brook Street|CM14 5NF||1mn|1az|o
+Premier Inn, Brentwood|h|||Kings Road|CM14 4EF||1np|1jb|o
+The Marygreen Manor Hotel|h||||||1n3|1do|o
+Travelodge|h||||||1e0|1yq|o

@@ -1,0 +1,5 @@
+@gb_aldershot|51.1|-0.9|gb|Aldershot
+Premier Inn|h||84|Wellington Avenue 7|GU11 1SQ||15y|y8|o
+The Queen Hotel|h||7|High Street 1|GU11 1BH||15m|10t|o
+Potters International Hotel|h||||||18c|zx|o
+Travelodge|h|||Alexandra Road|GU11 1WF||15i|10f|o

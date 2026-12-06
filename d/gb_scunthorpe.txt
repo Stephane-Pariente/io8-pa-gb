@@ -1,0 +1,13 @@
+@gb_scunthorpe|53.4|-1.0|gb|Scunthorpe
+Acasa|mh|||Cottage Beck Road 88|DN16 1LG||1f8|2pw|o
+Bridge Hotel|h|||Station Road|DN15 6PY||1fn|2oa|o
+Briggate Lodge Hotel|h||||||15p|3et|o
+Danby House|mh||||||103|2pd|o
+Grange Park Log Cabins|h||||||za|2dw|o
+Hirst Priory|h||||DN17 4BU||1es|1cc|o
+Premier Inn|h|||Lakeside Parkway|DN16 3UA||19d|2z4|o
+San Pietro Hotel|h||||||1gg|2rz|o
+The Royal Hotel|h|||Doncaster Road 74|DN15 7DE||1h1|2m3|o
+Travelodge Scunthorpe|h|||Doncaster Road|DN15 8TE||1ge|2cl|o
+Wortley House Hotel|h|||Rowland Road 61|DN16 1SU||1fd|2pq|o
+The Stables at Owlett Hall|ch|||Church Lane 2|DN17 4LQ||1lz|1a1|mo

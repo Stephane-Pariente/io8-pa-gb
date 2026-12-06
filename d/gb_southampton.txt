@@ -1,0 +1,118 @@
+@gb_southampton|50.7|-1.8|gb|Southampton
+Hilton Southampton - Utilita Bowl|h|4|171|Botley Road|SO30 3XH||1qf|3p3|o
+DoubleTree by Hilton Hotel Southampton|h|4|135|Bracken Place|SO16 3RB||1yb|32k|o
+Macdonald Botley Park Hotel & Spa|h|4|130|Winchester Road|SO32 2UA||1s9|405|o
+Quiet Large room with bathroom En-suit|mh||1||||1mj|2zx|o
+Shepherd's Cabin|mh||1||||216|2rn|o
+The Mini Log Cabin|mh||1||||213|2rl|o
+Aaldon House B&B|mh||||||1n6|2x6|o
+Abbey Lodge Guest House|mh|||The Polygon 37|SO15 2BP||1m8|303|o
+Addenro House Hotel|mh|||Howard Road 40-42|SO15 5BL||1nr|2xt|o
+Alcantara Guest House|mh|||Howard Road 20|SO15 5BN||1nq|2y8|o
+Amberley Guest House|mh|||Howard Road 1|SO15 5BB||1nn|2ym|o
+Argyle Lodge Guest House|mh|||Landguard Road 13|SO15 5DL||1my|2yc|o
+Ashdene Guest House|mh|||Beaulieu Road|SO45 4PT||16b|2yj|o
+Asmere Bed & Breakfast|mh||||||1li|20j|o
+Atlantic Hotel|mh|||Hill Lane 28-30|SO15 5AY||1mj|2yp|o
+Bramble Hill Hotel|h||||||1ux|1ba|o
+Brimar Guest House|mh|||High Street|SO40 9HN||1o4|2ft|o
+Carmel Guest House|mh|||Winchester Road 306|SO16 6TU||1sk|2wr|o
+Chilworth Manor|h|||Manor Road|SO16 7PT||212|2w2|o
+Circle Guest House|mh|||The Polygon 24-26|||1m5|30a|o
+City Park Guest House|mh|||The Polygon 4-6|||1m7|30k|o
+Claremont Guest House|mh|||The Polygon 33-35|SO15 2BP||1m9|305|o
+Cliffden Guest House|mh|3||The Polygon 43|||1ma|301|o
+Copythorne Lodge Bed & Breakfast|mh||||||1ru|1tf|o
+Cosy Cottage B&B|mh||||||1pb|1p3|o
+Dale Farm House|mh||||||1aw|2qk|o
+Days Inn|h|||Rownhams Services|SO16 8AP||1ze|2q2|o
+Dean Farm|mh||||||2jh|4yn|o
+Eaton Court|mh|||Hill Lane 32|SO15 5AY||1ml|2yo|o
+Elizabeth House Hotel|h|3||The Avenue 42-44|SO17 1XP||1oy|325|o
+Ellenborough House Hotel|mh|3||Hill Lane 172|SO15 5DB||1og|2yr|o
+Ellington Lodge at The Concorde|h|||Stoneham Lane|||1z4|3b9|o
+Englewood B&B|mh||||||23i|196|o
+Eversley B&B|mh||||||1m8|3oa|o
+Fenland Guest House|mh|||Hill Lane 79|SO15 5AD||1nm|2yy|o
+Forest Gate Lodge|mh|||Lyndhurst Road 161|SO40 7AW||1hg|259|o
+Fountain Court Hotel|h||||||179|35a|o
+Four Seasons B&B|mh|||Howard Road 74|SO15 5BH||1nq|2wy|o
+Four Winds Guest House|mh|||Station Road 17|SO31 7GJ||1c5|43f|o
+Glenmore Guest House|mh|||Hill Lane 34|SO15 5AY||1mm|2yo|o
+Harbour Hotel|h||||||1i8|358|o
+Harbour Hub Hotel|h||||||1j6|341|o
+Heatherdene Bed & Breakfast|mh||||||16d|2yv|o
+Highfield House Hotel|h|||Highfield Lane 119|SO17 1AQ||1ra|35f|o
+Hillbrooke Hotels|h||||||1jz|1yl|o
+Holiday Inn Express|h||||SO30 3HA||1qy|3og|o
+Holiday Inn Express Southampton West|h|||Adanac Park|SO16 0YP||1t7|2j4|o
+Hunters Lodge Hotel|mh|||Landguard Road 25|SO15 5DL||1mz|2y4|o
+Ibis|h|||West Quay Road 9|SO15 1RA||1l5|2z4|o
+Ibis Budget|h|||West Quay Road 3|SO15 1RA||1ky|2z7|o
+Irving Guest House|mh|||Roberts Road 15|SO15 5DF||1mi|2y6|o
+Jean's House|mh|||Anglesea Road 100-104|SO15 5QS||1r3|2tz|o
+Juniper Berry|h|||Castle Square|SO14 2EE||1jv|31g|o
+Kingsbridge House B&B|mh||||||1pe|1p3|o
+Landguard House B&B|mh|||Landguard Road 44|SO15 5DP||1n3|2xp|o
+Landguard Lodge Guest House|mh|||Landguard Road 21|SO15 5DL||1my|2y7|o
+Leonardo Hotel Southampton|h|||Charlotte Place 1|SO14 0TB||1mj|32u|o
+Leonardo Royal Hotel|h|4||West Quay Road|SO15 1AG||1jh|30z|o
+Linden Guest House|mh|3||The Polygon 53-51|SO15 2BP||1mc|2zy|o
+Mayview|mh|3||The Polygon 30|SO15 2BN||1m5|308|o
+Meon Valley Hotel|h|||Sandy Lane|SO32 2HQ||1pk|4ju|o
+Montagu Arms Hotel|h||||||wv|2ou|o
+Moxy Southampton|h||||||1k3|30p|o
+New Forest Lodge Hotel|h||||||25j|1a8|o
+New Place|h|||High Street|SO32 2JY||1os|4no|o
+Novotel|h|||West Quay Road 1|SO15 1RA||1l5|2yv|o
+Polygon Villas Guest House|mh|||The Polygon 8-10|SO15 2BN||1m7|30i|o
+Premier Inn|h||||SO18 2XU||1x1|3cz|o
+Premier Inn|h|||New Road|SO14 0AB||1lk|33j|o
+Premier Inn|h|||Romsey Road|SO51 6ZJ||1y5|20v|o
+Premier Inn (Cumberland Place)|h|||Cumberland Place|SO15 2BG||1me|311|o
+Premier Inn - West Quay|h|||Harbour Parade 96|SO15 1BA||1k4|30u|o
+Premier Inn Southampton North|h|||Romsey Road|SO16 0XJ||1w1|2lw|o
+Premier Inn, Fareham|h|||Southampton Road|SO31 6AF||1ag|474|o
+Rivendell Guest House|mh|||Landguard Road 19|SO15 5DL||1my|2y9|o
+Ronald McDonald House|ah|||Tremona Road|SO16 6HU||1sc|2tw|o
+Savoy Guest House|mh|||Landguard Road 6|SO15 5DJ||1n2|2yh|o
+Southampton Harbour Hotel and Spa|h||||||1i7|35a|o
+Squirrels Chase|mh|||Romsey Road|SO40 2NN||1q2|1pv|o
+The Bartley Lodge Hotel|h|||Lyndhurst Road|SO40 2NR||1o5|1pw|o
+The Bucks Head|mh|||Bucks Head Hill|SO32 3NA||251|569|o
+The Four Seasons Bed and Breakfast|mh||||||15d|34f|o
+The Legacy Botleigh Grange Hotel|h||||||1p6|3wq|o
+The Lodge - at the Solent|h||||||1e1|48q|o
+The Madison|mh|3||Hill Lane 137|SO15 5AF||1oj|2yz|o
+The Maples Guest House|mh|||St John's Street 21|SO45 6BZ||1ax|33w|o
+The Mayfair Guest House|mh|||Landguard Road 11|SO15 5DL||1my|2yd|o
+The Old Stables|mh|||Canton Street 2A|SO15 2DH||1n5|316|o
+The Regent Guest House|mh|||Regents Park Road 206|SO15 8NY||1pg|2t2|o
+The Solent Hotel|h||||||1dy|48z|o
+The Stable|mh||||||1ye|3v7|o
+The Star Hotel|h|||High Street 26|SO14 2DF||1js|323|o
+The Well House|mh||||||249|1rn|o
+Travelodge|h|||Castle Way|SO14 2BW||1jt|31u|o
+Travelodge Southampton|h|||Lodge Road 144|SO14 6QR||1ou|327|o
+Travelodge Stoney Cross Lyndhurst|h||||||1l8|1cr|o
+Twin Oaks|mh||||||1pa|1n8|o
+Twin Oaks Guest House|mh||||||1n0|3sa|o
+Walcot Guest House|mh|||Blackfield Road|SO45 1ED||yn|3dy|o
+White House|mh||||||1hu|25p|o
+Woodlands Lodge New Forest Hotel|h||||||1jr|1y0|o
+Wrens Farm B&B|mh||||||24m|2ul|o
+Wych Green Cottage Bed & Breakfast|mh||||||1wk|1e8|o
+voco|h|||Herbert Walker Avenue|SO15 1AG||1jf|30h|o
+Abodus Student Living - The Walls|ap||79||SO14 3AY||1jg|32k|mo
+Ben's house|ap||||||1lk|45d|mo
+Bow Square, Southampton|ap||||||1iy|32n|mo
+Bridge Court|ap|||Bernard Street 13|||1jb|32l|mo
+Canute Studio|ap|||Canute Road 23|SO14 3TN||1it|354|mo
+Heald House|ap||||||1lt|45p|mo
+Hôtel (nom non renseigné)|h||||||20z|2w8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fb|2oy|mo
+Maison d'hôtes (nom non renseigné)|mh|||The Polygon 38-42|SO15 2BN||1m5|304|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lepe Road|SO45 1XR||ty|3c4|mo
+Market Quarter|ap|||Bernard Street 13|||1jc|32c|mo
+Merchants Quarter|ap||||||1j3|328|mo
+The Stables|ap||||GU32 1JH||2dj|5je|mo

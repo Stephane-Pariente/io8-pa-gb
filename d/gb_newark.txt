@@ -1,0 +1,17 @@
+@gb_newark|52.9|-1.2|gb|Newark
+Acers Serviced Accommodation|mh|||London Road 150|||18a|36s|o
+Beaumond Cross Inn|h|||London Road 13|NG24 1TN||1ce|30i|o
+Bridge House Bed and Breakfast|mh|||London Road 4|NG24 3AJ||1a0|354|o
+Clumber Park Hotel and Spa|h||||||2tc|1br|o
+Deincourt Hotel|h|||London Road|NG24 1TF||1bq|31f|o
+Grange Hotel|h|||London Road 71-73|NG24 1RZ||1b8|33b|o
+Millgate House Hotel|h||||||1cd|2yn|o
+Newark Lodge Guest House|h|||Bullpit Road 5|NG24 3PT||17d|38z|o
+Premier Inn|h|||Lincoln Road|NG24 2DB||1hg|35t|o
+The Hollies|mh||||||1bt|2yr|o
+The WHITE DOVE BED and BREAKFAST|mh|||Drove Lane 8|NG24 2RA||1gh|3fy|o
+Thoresby Hall Hotel|h|||Thoresby Park|NG22 9WH||2ko|170|o
+Travelodge|h|||Beaumond Cross|NG24 1XG||1cj|30a|o
+Willow Tree Cottages|mh||||||19a|3p1|o
+The Sherwood Hideaway|ch||||||2fj|1aa|mo
+Walled Kitchen Garden Cottage|ch||||S80 3AY||2u2|11p|mo

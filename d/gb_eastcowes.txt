@@ -1,0 +1,6 @@
+@gb_eastcowes|50.6|-1.4|gb|East Cowes
+Albert Cottage Hotel|h|||York Avenue|PO32 6BD||16m|y2|o
+Annie's B&B|mh|||Cambridge Road 49|PO32 6AH||18r|vr|o
+Bosun's Lodge B&B|mh|||Old Road 51B|PO32 6AP||18h|wc|o
+Crossways House|h|4||Crossways Road|PO32 6LJ||159|yg|o
+Prince of Wales|mh|||York Avenue|PO32 6JT||15k|yd|o

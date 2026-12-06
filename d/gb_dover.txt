@@ -1,0 +1,21 @@
+@gb_dover|51.0|1.1|gb|Dover
+Dover Marina Hotel & Spa, Tapestry Collection by Hilton|h|4|122|Waterfront, Waterloo Crescent|CT17 9BP||y0|1nm|o
+Castle House|mh||6||||z5|1oi|o
+St Albans Guest House, Dover|mh||6|Folkestone Road 71|CT17 9RZ||yt|1l6|o
+ATIS The Park Inn|h|||Park Place 1-2|CT16 1DQ||zt|1m3|o
+Bell Rose Guest House|mh||||||z1|1qo|o
+Bleriot's Guest House|mh|||Park Avenue 47|CT16 1HE||117|1m5|o
+Churchill|mh|||Castle Hill Road 6|CT16 1QN||z8|1od|o
+Clare House|mh|||Folkestone Road 167|CT17 9SJ||yf|1jh|o
+Dover Adventure Backpackers|ah|||East Cliff 57-58|||z3|1qk|o
+East Cliff Hotel|h||||||z4|1qx|o
+Longfield|mh|||Folkestone Road 203|CT17 9SL||yd|1iz|o
+Maison Dieu Guest House|mh|||Maison Dieu Road 89|CT16 1RU||zw|1n0|o
+Number One Guest House|mh|||Castle Street 1|CT16 1QH||z8|1o7|o
+Premier Inn|h|||Marine Parade|CT16 1LW||yr|1pe|o
+Premier Inn Dover (A20)|h||||||us|18a|o
+Sandown|mh|||Folkestone Road 229|CT17 9SL||ya|1in|o
+St. Martin's Guest House|mh||||||z4|1ol|o
+The Castle Inn|ah||||||yu|1ny|o
+Travelodge|h|||St James Street|CT16 1QD||yu|1oh|o
+West Bank|mh||||||y9|1ig|o

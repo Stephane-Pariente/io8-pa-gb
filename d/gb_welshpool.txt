@@ -1,0 +1,6 @@
+@gb_welshpool|52.5|-3.5|gb|Welshpool
+Red Lion|mh||||SY21 9AL||135|211|o
+The Royal Oak|h|||The Cross|SY21 7DG||18c|2q4|o
+Maison d'hôtes (nom non renseigné)|mh|||Brookfield Road|SY21 7PY||19v|2ps|mo
+Oakwood Holiday Lodges|ch||||||13n|1kc|mo
+Squires Rest|ch||||||19l|1af|mo

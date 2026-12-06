@@ -1,0 +1,5 @@
+@gb_harleston|52.2|1.1|gb|Harleston
+Foxhole B&B at Fox Cottage|mh|||Fox Hill|IP20 0NX||1m2|24q|o
+JD Young Hotel|h|||Market Place 2-4|IP20 9AD||1k0|1j8|o
+The Sir Alfred Munnings|h|||The Street|IP20 0NH||1iw|1tl|o
+The Swan Hotel|h|||The Thoroughfare 19|IP20 9AS||1k9|1jg|o

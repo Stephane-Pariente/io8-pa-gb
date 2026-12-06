@@ -1,0 +1,32 @@
+@gb_staustell|50.1|-5.0|gb|St Austell
+Gwyndra House|mh||3|King's Avenue 7|PL25 4TT||1ub|1n9|o
+The Engine House|mh||2||||128|15i|o
+Bosinver Farm Cottages|h||||||1qw|1e4|o
+Carbis Wharf B&B|mh||||||2bz|1fz|o
+Carlyon Bay Hotel|h|||Sea Road|PL25 3RD||1tl|20f|o
+Cornerways Guest House|mh|||Penwinnick Road|PL25 5DS||1t7|1j1|o
+Holiday Inn Express Bodmin|h||||||2ip|1fg|o
+Ivy House|mh|||North Hill Park|PL25 4BJ||1uw|1lh|o
+Langdale House|mh|||Southbourne Road 1A|PL25 4RU||1t3|1nc|o
+Porth Avallen Hotel|h|||Sea Road 51|PL25 3SG||1ss|1y3|o
+Premier Inn|h||||||1zm|1oy|o
+Scholten Lodge|mh|||Pentonvale|PL26 8HR||29t|1bc|o
+T'Gallants|mh||||||1sn|1v7|o
+The Chapel Guest House|mh||||||22i|1hs|o
+The Cornwall Hotel|h|||Pentewan Road|PL26 7AB||1ra|1kd|o
+The Waterwheel Inn|mh|||Bodmin Road|||1ws|1ks|o
+Travelodge|h|3||Pentewan Road|PL25 5BU||1sw|1lo|o
+Travelodge|h||||||2h0|1ah|o
+Tregilgas Farm B&B|mh||||||19i|15v|o
+Tregorran Guest House|h|||Cliff Street|||1bs|1n7|o
+Trevalsa Court|h|||School Hill|PL26 6TH||1ce|1ng|o
+White Hart|h|||Church Street 2-3|PL25 4AT||1u5|1lx|o
+YHA Boswinger|ah|||Gorran|PL26 6LL||11m|1e9|o
+Ancient Cob Barn|ch||||||1pf|1n7|mo
+Caveview Meadow|ch||||||121|1ek|mo
+Chalet (nom non renseigné)|ch|||Duporth Bay 7|||1rr|1tz|mo
+Cotna Eco Retreat|ap||||||15w|1i9|mo
+Duporth Lodge|ch||||||1ru|1ro|mo
+Granny's|ch||||||102|1hx|mo
+Hôtel (nom non renseigné)|h||||||1y9|1pi|mo
+The Dovecote|ch||||||11o|1j1|mo

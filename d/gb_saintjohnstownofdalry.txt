@@ -1,0 +1,5 @@
+@gb_saintjohnstownofdalry|54.9|-4.3|gb|Saint Johns Town of Dalry
+The Lochinvar Hotel|h||14|Main Street 3|DG7 3UP||1ky|11f|o
+Ken Bridge Hotel|h||||||1e6|1b4|o
+The Cross Keys Hotel|h||||||1cc|186|o
+Chalet (nom non renseigné)|ch||||||12a|1ix|mo

@@ -1,0 +1,15 @@
+@gb_mansfield|52.9|-1.5|gb|Mansfield
+Bridleways Guest House|mh||9|Newlands Road|NG19 0HU||1yz|2ty|o
+Appleby Guest House|mh||||NG19 7PF||25q|1ve|o
+Holly Lodge|mh|||Ricket Lane|NG21 0NQ||1ii|2jl|o
+Mansfield Lodge Hotel|h|||Woodhouse Road 28|NG18 2AF||1xn|2d3|o
+Midland Hotel|h|||Station Road|NG18 1LP||1vd|2bq|o
+Sherwood Forest Youth Hostel|ah|||Forest Corner|NG21 9RN||2ao|3c7|o
+Sherwood Lodge|mh||||||257|342|o
+Travelodge Mansfield Town Centre|h||||||1va|2cs|o
+Twinoaks Motel|h||||||2b6|1e4|o
+Chalet (nom non renseigné)|ch|||66|||22v|35s|mo
+Chalet (nom non renseigné)|ch||||||22p|353|mo
+Chalet (nom non renseigné)|ch||||||220|347|mo
+Ploughman's Cottage|ch|||Newlands Road|NG19 0HU||1z0|2u1|mo
+Redbrick Woodland Lodges|ch||||||26u|2p7|mo

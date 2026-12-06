@@ -1,0 +1,7 @@
+@gb_heaton|53.0|-2.2|gb|Heaton
+Heaton House Farm|mh||||||173|xt|o
+Hill Top Farm|mh||||||1h9|13w|o
+Chels Barn|ch||||||18i|11m|mo
+Toft Barn|ch||||||18h|11j|mo
+Toft Hall|ch||||SK11 0SJ||18f|11m|mo
+Toft Nook|ch||||||18h|11p|mo

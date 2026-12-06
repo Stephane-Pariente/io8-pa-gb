@@ -1,0 +1,5 @@
+@gb_kinlochfarm|56.1|-3.3|gb|Kinloch Farm
+Brae Cottage|mh||||||1p6|288|o
+Cantrip Cottage Bed And Breakfast|mh||||KY15 7TE||1d7|1vi|o
+Mansfield Bed And Breakfast|mh|||South Road 52|KY15 5JF||1mz|288|o
+Maison d'hôtes (nom non renseigné)|mh||||KY15 7UT||1ij|11l|mo

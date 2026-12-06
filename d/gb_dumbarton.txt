@@ -1,0 +1,3 @@
+@gb_dumbarton|55.8|-4.7|gb|Dumbarton
+Abbotsford Hotel|h|||Stirling Road|G82 2PJ||13j|180|o
+Premier Inn Dumbarton Loch Lomond|h|||Lomondgate Drive|G82 2QU||17g|134|o

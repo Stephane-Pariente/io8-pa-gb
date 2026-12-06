@@ -1,0 +1,23 @@
+@gb_christchurch|50.6|-2.0|gb|Christchurch
+Avoncliffe Bed & Breakfast|mh|||Southbourne Overcliff Drive 107|||xp|1iz|o
+Beautiful South Bed & Breakfast|mh|||Barrack Road 87|BH23 2AJ||12l|1md|o
+Brantwood Guest House|mh|||Stour Road 55|BH23 1LN||11m|1ni|o
+Bure Lodge B&B|mh|||Bure Haven Drive 18|BH23 4BS||10q|20l|o
+Captains Club Hotel|h||||||107|1oo|o
+Christchurch Harbour Hotel|h||||||zm|1yu|o
+Druid House|mh|5|||||118|1p1|o
+Grosvenor Lodge Guest House|mh|||Stour Road 53|BH23 1LN||11n|1nj|o
+Premier Inn|h||||||126|1mn|o
+Premier Inn Christchurch (East)|h|||Somerford Road|BH23 3QG||13n|1zd|o
+Riversmead Bed & Breakfast|mh|||Stour Road 61|BH23 1LN||11k|1ng|o
+Salmons Reach|mh||||||11e|1uo|o
+Seapoint Bed & Breakfast|mh||||||zj|200|o
+Southern Comfort Guest House|mh|||Stour Road 51|BH23 1LN||11o|1nk|o
+Stour Lodge Guest House|mh|||Stour Road 54|BH23 1LW||11o|1nq|o
+The Kings Arms Hotel|h|||Castle Street 18|BH23 1DT||119|1qm|o
+Travelodge Christchurch|h|||Saxon Square 20|BH23 1QA||11q|1pr|o
+Village Hotel Bournemouth|h|||Deansleigh Road|BH7 7DU||14n|1el|o
+Water's Edge Bed & Breakfast|mh|||Bure Lane 8|BH23 4DW||zt|20u|o
+Waters Reach Guest House|mh||||||11k|1nh|o
+Windy Willums B&B|mh||||||10d|21r|o
+Brook End|ch|5|||||162|1r5|mo

@@ -1,0 +1,3 @@
+@gb_moulin|56.6|-3.9|gb|Moulin
+Moulin Hotel|h|||Kirkmichael Road 11-13|PH16 5EW||ve|1c3|o
+Balnakeilly Gardeners Cottage|ch||||||wy|1cy|mo

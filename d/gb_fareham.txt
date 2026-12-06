@@ -1,0 +1,6 @@
+@gb_fareham|50.7|-1.4|gb|Fareham
+Lysses House Hotel|h|||High Street 51|PO16 7BQ||171|1qz|o
+The Bugle Hotel|h|||The Square 42|PO14 4RT||15h|1a3|o
+The Roundabout Hotel|h|||Wallington Shore Road|PO16 8SB||16s|1so|o
+Trevarner Guest House|mh|||Hill Head Road 56|PO14 3JL||wf|1an|o
+Voco Fareham|h|||Cartwright Drive 2,4,6,8|PO15 5RJ||175|17u|o

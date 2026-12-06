@@ -1,0 +1,5 @@
+@gb_alresford|50.9|-1.3|gb|Alresford
+The Bell Inn|h||||||1gx|129|o
+The Flower Pots Bed & Breakfast|mh||||||15y|ze|o
+The Pink House|mh|||Broad Street 25|||1h6|12d|o
+The Swan Hotel|h|||West Street 11|SO24 9AD||1gt|12e|o

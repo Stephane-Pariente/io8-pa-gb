@@ -1,0 +1,4 @@
+@gb_coleraine|55.0|-6.8|gb|Coleraine
+Bushtown Hotel|h|||Drumcroone Road 283|BT51 3QT||su|ud|o
+Lodge Hotel & Travelstop|h|||Lodge Road 152a|BT52 1NF||z1|14a|o
+Riverside Hotel|h|||Riverside Retail Park|||xo|zq|o

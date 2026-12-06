@@ -1,0 +1,12 @@
+@gb_yfali|53.1|-4.7|gb|Y Fali
+Bugeildy|ch|||Lon Spencer|LL65 3AB||1f7|zl|mo
+Caravan Cleifiog Uchaf|ch|||Lon Spencer|LL65 3AB||1f8|zi|mo
+Chalet (nom non renseigné)|ch|||Lon Spencer|||1fb|zq|mo
+Chalet (nom non renseigné)|ch|||Cleifiog Fawr 1|LL65 3FJ||1gz|13f|mo
+Rhiwal|ch|||Lon Spencer|LL65 3AB||1fa|zm|mo
+Sgubor Ŷd|ch|||Lon Spencer|LL65 3AB||1f8|zo|mo
+The Granary|ch|||Lon Spencer|LL65 3AB||1f9|zp|mo
+The Hayloft|ch|||Lon Spencer|LL65 3AB||1fa|zk|mo
+The Hen House|ch|||Lon Spencer|LL65 3AB||1f4|zh|mo
+Tŷ Beti|ch|||Lon Spencer|LL65 3AB||1f7|zj|mo
+Y Felin Yd|ch|||Cleifiog Fawr 2|LL65 3FJ||1gx|13f|mo

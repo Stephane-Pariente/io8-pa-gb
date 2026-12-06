@@ -1,0 +1,10 @@
+@gb_parkend|51.6|-2.7|gb|Parkend
+Deanfields|mh||||||1bc|12h|o
+Edale House B&B|mh||||||1b9|12g|o
+Forest Gate Motel|mo||||||y8|18r|o
+Millbrook Lodge|mh||||||vr|14d|o
+Speech House Hotel|h||||||1lb|154|o
+Castlemain Mill Holiday Cottages|ch||||GL15 4HH||1b4|14j|mo
+Danby Lodge|ap||||||1br|1fg|mo
+Deanwood Holiday Cottages|ap||||||164|19u|mo
+Whitemead Park|ch||||||1af|12e|mo

@@ -1,0 +1,4 @@
+@gb_woodfordgreen|51.5|-0.1|gb|Woodford Green
+Best Western Plus Epping Forest|h|||Oak Hill 30|IG8 9NY||sp|us|o
+London Chigwell Prince Regent Hotel|h|4||Manor Road|IG8 8AE||ti|185|o
+Travelodge|h|||Chigwell Road 735|IG8 8AS||ub|18c|o

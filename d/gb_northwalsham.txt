@@ -1,0 +1,6 @@
+@gb_northwalsham|52.6|1.2|gb|North Walsham
+Beechwood Hotel & Restaurant|h|4||Cromer Road 20|NR28 0HD||1pv|1et|o
+Garden Cottage Guest House|mh||||NR28 0EB||1ob|1e8|o
+Kings Arms Hotel|h|||Kings Arms Street|NR28 9JX||1pf|1fn|o
+Appartement touristique (nom non renseigné)|ap||||||1er|1my|mo
+Cockerel House|ch|||North Street 6|NR28 9DH||1pu|1g0|mo

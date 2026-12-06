@@ -1,0 +1,30 @@
+@gb_elgin|57.4|-3.6|gb|Elgin
+Laichmoray Hotel|h||34|Maisondieu Road|IV30 1QR||1vt|293|o
+Mansion House Hotel & Country Club|h|4|25|The Haugh|IV30 1AW||1xj|24l|o
+Ardgye Guest House|mh|4||West Road / A96|IV30 8UP||1wt|1fc|o
+Belleville B&B|mh|||South College Street 14|IV30 1EP||1x5|28v|o
+Braelossie Hotel|h||||||1ww|21e|o
+Eight Acres Hotel and Spa|h|||Morriston Road|IV30 6UL||1x6|1ye|o
+Elgin Central Torr House Hotel|h|||Moss Street 8|IV30 1LU||1ws|27x|o
+Elgin Guest House|mh|||Trinity Road|IV30 1UL||1xe|26e|o
+Kilmorie House|mh|||Institution Road 6|IV30 1RP||1wp|29h|o
+Mansefield Salon|h|||Mayne Road|IV30 1NY||1w9|25w|o
+Premier Inn Elgin|h|||Linkwood Way 15|IV30 1HY||1wm|2ep|o
+Richmond Bed & Breakfast|mh||||||1w6|28h|o
+South Bank Bed & Breakfast|mh|||Academy Street 36|IV30 1LP||1wc|27z|o
+St Micheals Guest House|mh||||||1wm|25z|o
+The Bothy|h||||||1wa|261|o
+The Lodge Elgin|mh|||Duff Avenue 20|IV30 1QS||1vz|29k|o
+The Mansefield Hotel|h|||Mayne Road|IV30 1NY||1wb|25x|o
+The Mansfield|h||||||1wg|25x|o
+The Royal Hotel Elgin|h|||Station Road|IV30 1QW||1vq|28q|o
+The Sunninghill|h|||Hay Street|IV30 1NH||1w2|26b|o
+The milton|h|||Main Street 57|IV30 6BH||1tt|2a6|o
+Travelodge|h|||Coxton Park 5|IV30 8AZ||1up|2ma|o
+parrandier|mh||||||1yg|336|o
+Elgin Studios|ap||1|Moss Street 9|IV30 1LU||1wu|27o|mo
+Callie Bothy|ap||||||1fs|1c9|mo
+Chalet (nom non renseigné)|ch||||||1uq|19e|mo
+Hôtel (nom non renseigné)|h||||||1wd|25u|mo
+Millstone Cottage Caravan|ch||||||1um|1a8|mo
+Stag & Barrel|ap|||North Guildry Street 1|IV30 1JH||1wo|26p|mo

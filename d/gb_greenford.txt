@@ -1,0 +1,6 @@
+@gb_greenford|51.4|-0.5|gb|Greenford
+Bridge Hotel|h||||||11x|16y|o
+Premier Inn|h|||Western Avenue|UB6 8TE||10x|1dd|o
+The Fusilier|mo||||||164|1gi|o
+Whysdyn Guesthouse|mh||||UB6 0ND||169|1dt|o
+Windmill Guest House|mh||||||y4|143|o

@@ -1,0 +1,9 @@
+@gb_thorntoncleveleys|53.7|-3.2|gb|Thornton-Cleveleys
+Briardene Hotel|h|||Kelso Avenue 56|FY5 3JG||1c9|17p|o
+Rushlands|mh|||Victoria Road East 98|FY5 5HH||1bt|1gu|o
+The Regal Hotel|h||||FY5 1AG||1d7|17t|o
+Cleveleys Holiday Apartments|ap|||South Promenade 9-10|FY5 1BZ||1da|16i|mo
+Fairhaven Holiday Flats|ap|||South Promenade 2|FY5 1BZ||1de|16i|mo
+Garlands Holiday Apartments|ap|||South Promenade 3|FY5 1BZ||1dd|16i|mo
+Highcliffe Holiday Apartments|ap|||South Promenade 8|FY5 1BZ||1da|16i|mo
+Restlands Holiday Apartments|ap|||South Promenade 7|FY5 1BZ||1db|16i|mo

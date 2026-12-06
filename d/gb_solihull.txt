@@ -1,0 +1,79 @@
+@gb_solihull|52.2|-2.0|gb|Solihull
+Moxy Birmingham NEC|h||224|Perimeter Road|B40 1AD||1xn|25w|o
+The Regency Hotel|h||111|Stratford Road|B90 4EB||1h4|1hp|o
+Station Approach Bed and Breakfast|mh||11|Streetsbrook Road 654|B91 1LB||1nq|1nh|o
+Hay Lane Lodge|mh||3|Hay Lane 27|B90 4EG||1g4|1k1|o
+Acers|mh|||Buryfield Road 99|B91 2DQ||1qj|1n2|o
+Achill Guest House|mh|||Hampton Road 35|B93 0NR||1hb|21c|o
+Arden House Hotel|mh|||Maple Leaf Drive 74|B37 7JB||22s|1zq|o
+Blythewood Guest House|mh||||||2by|2a9|o
+Boxtrees Farm Guest House|mh|||Stratford Road|B94 6EA||1a1|1oo|o
+Calvert's|mh|||Gillott Close 6|B91 2QY||1n5|1uf|o
+Castle Bromwich Hall Hotel|h|||Chester Road|B36 9DE||2cv|1m1|o
+Chard'e Guest House|mh||||||25h|1rs|o
+Chelsea Lodge B&B|mh|||Meriden Road 48|B92 0BT||1s5|2cd|o
+Clovelly Guest House|mh|||Coleshill Heath Road 269|B37 7HY||22k|23v|o
+Coleshill Hotel & Restaurant|h||||||2aa|29u|o
+Conifer Cottage|mh|||Coventry Road 10|B26 3QS||1w7|1yg|o
+Cranmore Guest House|mh|||Cranmore Road 69,71|B90 4PU||1j0|1gl|o
+Crowne Plaza|h|||Homer Road 61|B91 3QD||1mh|1p3|o
+Cuttle Bridge Inn|h|||Kingsbury Road|B76 9DP||2k6|1wf|o
+East Woodhay|mh|||Bickenhill Road|B37 7EU||20z|21r|o
+Eden End Bed and Breakfast|mh|||Stratford Road 2447|B94 6NN||17r|1pe|o
+Elm Cottage|mh|||Coventry Road 9|B26 3QS||1w7|1yi|o
+G & G Bed And Breakfast|mh|||Needlers End Lane 68|CV7 7AB||1gv|2m3|o
+Gatehouse|mh|||Barston Lane|B92 0JN||1kf|2a9|o
+Gilson Country House|h||||||2dm|26i|o
+Greswolde Hotel|h|||High Street 1657|B93 0LL||1gr|21j|o
+Grimscote Manor Hotel|h||||||2dd|27p|o
+Highfield Farm Guest House|mh||||||2l2|22a|o
+Hilton B & B|mh|||Kelsey Lane 112|CV7 7GT||1f9|2t9|o
+Hocley House|h||||||12z|1qr|o
+Hogarth's Hotel|h|4||Four Ashes Road|B93 8QE||1e2|1qb|o
+Holiday Inn|h|||Coventry Road|B26 3QW||1wp|1x2|o
+Holiday Inn Express|h||||||2e3|1k3|o
+Ibis Styles|h|||Bickenhill Lane|B40 1PQ||1yl|23w|o
+Lachaim|mh|||St Peters Lane|B92 0DP||1ty|24n|o
+Lavender Hall Guest Lodge|mh|||Lavender Hall Lane|CV7 7BN||1jo|2pd|o
+Lea Marston Hotel|h||||||2nz|2a9|o
+Nailcote Hall|h|||Nailcote Lane|CV7 7DE||1hp|2zg|o
+Northwick B&B|mh|||Stratford Road 2190|B94 6NU||17q|1p6|o
+Nuthurst Grange|h||||||12z|1p6|o
+Oaks Hotel|h|||School Road|B90 2BB||1l3|1co|o
+Pebble Cottage Guest House|mh|||Holly Lane 44|B37 7AL||22s|1vy|o
+Premier Inn|h|||Stratford Road 2166-2168|B94 6NX||17y|1ow|o
+Premier Inn|h|||Stratford Road|B90 4EP||1fk|1jl|o
+Premier Inn|h||||||1jc|2nh|o
+Premier Inn|h|||Station Road 68|B91 3RX||1np|1om|o
+Ramada by Wyndham|h|||The Square|B91 3RF||1my|1qe|o
+Ravenhusrt Guest House|mh|||Lode Lane 56|B91 2AW||1p3|1qb|o
+Redwings Lodge|h|||Stratford Road|B90 3AG||1mv|1bw|o
+Richmond House Hotel|mh|||Richmond Road 45-47|B92 7RP||1v7|1il|o
+Royal Square Hotel|h|||Coleshill Road 117|B37 7HT||230|23x|o
+St John's Hotel|h|||Warwick Road 651|B91 1AT||1o8|1p1|o
+Swan Hotel|h||||||2b1|29b|o
+The Airport Lodge|h|||Old Damson Lane 1|||1w9|1y6|o
+The Barns - B & B|mh|||Shadowbrook Lane|B92 0DG||1rs|27n|o
+The Coach Hotel|h||||||2ad|29v|o
+The Forest Hotel|h|||Station Approach|B93 8JA||1by|1wp|o
+The Hollies Guest House|mh|||Kenilworth Road|B92 0LW||1ms|2iu|o
+The Leaded Light|mh|||Warwick Road 283|B92 7AB||1sn|1jq|o
+The Limes Country Lodge|mh|||Forshaw Heath Road|B94 5JZ||18y|104|o
+The Oaks|mh|||Cheswick Way 92|B90 4HG||1eb|1h1|o
+The Stables|mh||||||18y|23i|o
+The White House Bed and Breakfast|mh|||Elmdon Road 33|B37 7BU||21h|1yh|o
+Travelodge|h||||||2eb|1gq|o
+Travelodge|h|||Chester Road|B36 0AG||2c1|1qi|o
+Travelodge|h|||Streetsbrook Road|B91 1QY||1o4|1m9|o
+Travelodge Birmingham Airport|h|||Coventry Road 1|B26 3RF||1wl|1xg|o
+TriStar Hotel|h|||Coventry Road|B26 3QR||1wd|1yq|o
+Tudor Court Hotel|h|||Kineton Green Road 77|B92 7DX||1t2|1ge|o
+Willow House Bed and Breakfast|mh|||Needlers End Lane 64|CV7 7AB||1gt|2m0|o
+Maison d'hôtes (nom non renseigné)|mh|||Meriden Road 34|B92 0BT||1s0|2c1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Church Lane|B92 0DN||1uh|247|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kixley Lane|B93 0JF||1h3|23y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Old Station Road 8|B92 0EY||1rw|2b8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Diddington Lane 1|B92 0BY||1sd|2db|mo
+Maison d'hôtes (nom non renseigné)|mh|||Church Lane|B92 0DT||1va|266|mo
+Maison d'hôtes (nom non renseigné)|mh|||Station Road|CV7 7EE||1ht|2r1|mo
+Maison d'hôtes (nom non renseigné)|mh|||St Bernards Road 1|B92 7AU||1ty|1hu|mo

@@ -1,0 +1,33 @@
+@gb_penrith|54.4|-3.1|gb|Penrith
+Abbey House|mh|||Victoria Road 7|CA11 8HR||20j|2pk|o
+Abbotsbank Supported Housing|ah|||Friargate|CA11 7XR||21f|2pm|o
+Acorn Guesthouse|mh|||Scotland Road|CA11 9HL||231|2mh|o
+Agricultural Inn|h|||Castlegate|CA11 7JE||214|2nd|o
+Albany House|mh|||Portland Place 5|CA11 7QN||228|2ny|o
+Ashberry|mh|||Victoria Road|CA11 8BD||209|2pq|o
+Bank House|mh|||Graham Street|CA11 9LE||23b|2oe|o
+Brandelhow|mh||||||22a|2o2|o
+Brooklands|mh|||Portland Place 2|CA11 7QN||229|2o0|o
+Edenhall Country Hotel|h||||CA11 8SX||27d|39r|o
+Fellfoot Youth Hostel|ah||||||21w|2pk|o
+Foundry 34|h|||Burrowgate 34|CA11 7TA||21n|2ow|o
+Glendale|mh|||Portland Place 4|CA11 7QN||228|2nz|o
+Kings Arms Hotel|h||||CA10 1SB||1u2|3tt|o
+Kirkby Thore Hall|mh||||||1qb|46u|o
+Norcroft Guest House|mh|||Graham Street|CA11 9LQ||22l|2nh|o
+North Lakes Hotel & Spa|h|||Ullswater Road|CA11 8QT||1yu|2mz|o
+Penrith Truckstop|h||||CA11 9EH||1zq|2ks|o
+Premier Inn|h|||Common Garden Square 2|CA11 7FG||20n|2p1|o
+Roundthorn Country House|h||||||23l|2x5|o
+School House B&B|mh||||CA11 0NL||11u|194|o
+Stafford House|h||||CA11 0TQ||23e|1rv|o
+Station Hotel|h|||Castlegate|CA11 7JB||20z|2ne|o
+Temple Sowerby House Hotel & Restaurant|h||||CA10 1RZ||1to|3tz|o
+The George Hotel|h|||Devonshire Street|CA11 7SU||21g|2oj|o
+The Limes Country Guest House|mh|||Redhills Lane|CA11 0DT||1xc|2ij|o
+The Lounge Hotel|h|||King Street|CA11 7AJ||215|2oz|o
+Travelodge|h|||Redhills Lane|CA11 0DT||1xh|2jp|o
+Villa Bianca|h|||Corney Square|CA11 7PX||21x|2o1|o
+Blencowe Hall|ch||||CA11 0DF||27b|1w7|mo
+Greengill Bunk Barn|ch|||Morland|CA10 3AX||1ij|3n8|mo
+The Annexe|ch|||Thacka Lane|CA11 9NG||235|2jr|mo

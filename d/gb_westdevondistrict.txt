@@ -1,0 +1,3 @@
+@gb_westdevondistrict|50.4|-4.1|gb|West Devon District
+Duchy House B&B|h|||Tavistock Road|PL20 6QF||14c|tk|o
+Ramblers' Rest|mh||||||140|ui|o

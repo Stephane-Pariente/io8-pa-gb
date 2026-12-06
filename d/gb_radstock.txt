@@ -1,0 +1,5 @@
+@gb_radstock|51.1|-2.7|gb|Radstock
+The Court|h||||||18b|1b4|o
+Cosy Cabin at Lake View|ap||||||113|1ig|mo
+The Lodge at Gales Court|ap||||||11a|1ia|mo
+The Old Coach House|ap|||Nettlebridge, Oakhill|BA3 5AA||11i|1i2|mo

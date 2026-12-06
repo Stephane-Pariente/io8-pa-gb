@@ -1,0 +1,8 @@
+@gb_welton|51.1|-2.6|gb|Welton
+Babington House|h||||||17u|1cj|o
+Centurion Hotel|h||||||1d1|zl|o
+Laurel Barn|mh||||BA2 8AN||1pl|19v|o
+Miners Rest|h|||Market Place|BA3 3AD||1hq|164|o
+The Old Malt House|h||||BA2 0QF||1od|zg|o
+The Old Priory|mh||||BA3 2HX||1ft|vt|o
+Welton Manor Farm|mh||||BA3 2BW||1hs|ys|o

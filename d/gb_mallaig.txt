@@ -1,0 +1,21 @@
+@gb_mallaig|56.8|-6.0|gb|Mallaig
+Calvay Bed & Breakfast|mh||2|Annie's Brae|PH41 4QY||1kl|1be|o
+Ard na Mara|mh||||||1jc|1b8|o
+Ashdale B&B|mh||||||1ke|1bf|o
+Chlachain Inn|mh|||Davies Brae|PH41 4QY||1kw|1be|o
+Cornerstone B&B|mh||||||1l0|1bk|o
+Fair Winds B&B|mh||||||196|1b8|o
+Knoydart Foundation Bunkhouse|ah||||||1se|2k8|o
+Knoydart Lodge|mh||||||1sk|2k5|o
+Lochside Knoydart Holiday Cottage|mh||||||1ui|2ew|o
+Mallaig Backpackers|ah|||Davie's Brae|PH41 4PU||1l3|1bi|o
+Marine Hotel|h|||Station Road|PH41 4PY||1l5|1bf|o
+Morar Hotel|h||||PH40 4PA||1ay|1d3|o
+Old Byre Bunkhouse|ah||||||1sf|2kl|o
+Seaview Guesthouse|mh|||East Bay|PH41 4QS||1kw|1bm|o
+Springbank Guest House|mh|||East Bay|PH41 4QF||1kq|1d7|o
+The Gathering|mh||||||1ui|2f9|o
+The Mission Bunkhouse|ah||||||1l9|1bg|o
+The Moorings B&B|mh||||||1kq|1bt|o
+West Highland Hotel|h||||PH41 4QZ||1kq|1bg|o
+Wee Hooses|ch||||||1uu|2dl|mo

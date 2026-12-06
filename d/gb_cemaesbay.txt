@@ -1,0 +1,6 @@
+@gb_cemaesbay|53.3|-4.6|gb|Cemaes Bay
+Gwesty Gadlys Hotel|h||14||LL67 0LH||wd|182|o
+Drws Gwyn|mh||||||ve|15c|o
+Harbour Hotel|h|||Stryd y Pont|LL67 0NN||v7|15p|o
+Treddolphin|mh||||||vk|14q|o
+Maison d'hôtes (nom non renseigné)|mh||||||ur|14q|mo

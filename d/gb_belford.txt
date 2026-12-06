@@ -1,0 +1,27 @@
+@gb_belford|55.4|-2.0|gb|Belford
+Farm House Guest House|mh|||West Street|||1j2|1ar|o
+HPB Lucker Hall|h||||NE70 7JG||1aa|1u9|o
+Lucker Hall Steadings|h||||||1a3|1ug|o
+Market Cross Guest House|mh|||Church Street 1|NE70 7LS||1jc|1bm|o
+Middleton Hall|h||||NE70 7LF||1n5|15c|o
+Purdy Lodge|h||||NE70 7JU||1a1|1lt|o
+The Outchester Ducket|mh||||||1i2|1sa|o
+Blue Bell House|ap||||||1j5|1bd|mo
+Chalet (nom non renseigné)|ch||||||1i5|1te|mo
+Cobblers Cottage|ch|||High Street 7|NE70 7NG||1j6|1bl|mo
+Curlew|ch|||4|NE70 7EB||1id|1qb|mo
+Dovecote|ch|||6|NE70 7EB||1ic|1q8|mo
+East Lifeguard Cottage|ch||||||1rf|1nh|mo
+Eiderduck|ch|||7|NE70 7EB||1id|1q7|mo
+Hedgehope|ch|||5|NE70 7EB||1id|1qa|mo
+Kittiwake|ch|||3|NE70 7EB||1id|1qd|mo
+Oystercatcher|ch||||||1r2|1m0|mo
+Oystershell|ch|||1|NE70 7EB||1if|1qd|mo
+Puffin|ch|||2|NE70 7EB||1ie|1qd|mo
+Sandpiper|ch||||||1r1|1ly|mo
+Shepherd’s|ch|||8|NE70 7EB||1ie|1q6|mo
+Skylark|ch||||||1r1|1lw|mo
+The Beacons|ch||||||1r3|1m1|mo
+The Old Court House|ap||||||1iy|1bn|mo
+Wagtail|ch||||||1qw|1lz|mo
+West Lifeguard Cottage|ch||||||1rf|1ng|mo

@@ -1,0 +1,25 @@
+@gb_salford|53.3|-2.5|gb|Salford
+The Lowry Hotel|h|5|165|Dearmans Place 50|M3 5LH||1ew|1x9|o
+Travelodge Manchester Central Riverside|h||104|Ordsall Lane 55|M5 4RS||1cy|1tk|o
+The Ainscow Hotel|h||70|Trinity Way|M3 5HY||1ep|1v6|o
+AC Hotel|h|||Trafford Road 17|M5 3AW||1b6|1oe|o
+Copperhead Hotel|h||||||1ex|1w0|o
+Dreamhouse Apartments|h|||Bloom Street 2|M3 6DF||1f2|1w0|o
+Holiday Inn|h|||White|M50 2HT||1c6|1jq|o
+Holiday Inn|h|||Liverpool Street|M5 4LT||1dy|1s0|o
+Holiday Inn Express|h|||Waterfront Quay|M50 3XW||1ba|1mr|o
+Ibis Budget Manchester Salford Quays|h|||Trafford Road 17-19|M5 3AW||1b3|1of|o
+Maldron Hotel Manchester Cathedral Quarter|h|4||Chapel Street 30|M3 7NH||1fh|1y1|o
+Premier Inn|h|||The Quays 11|M50 3SQ||1bl|1n1|o
+Premier Inn|h|||Victoria Bridge Street|M3 5AS||1fe|1yd|o
+Premier Inn|h|||Irwell Street|M60 9HL||1e7|1vo|o
+Premier Inn - MediaCity|h|||Blue|M50 2AB||1c9|1j5|o
+Premier Inn - Old Trafford|h|||Sir Alex Ferguson Way|M17 1WS||1a2|1mq|o
+Stay Inn|h|3||Blackfriars Road 55|M3 7DB||1fv|1w7|o
+The Black Lion Hotel|h|||Chapel Street 65|M3 5BZ||1fb|1xl|o
+Travelodge Hotel Salford Quays|h|||Markendale Place 18|M5 3GW||1c3|1on|o
+Travelodge Manchester Central|h|||Blackfriars Street 11|M3 5AL||1f7|1y0|o
+Trivelles Eccles|h|||Eccles New Road|M5 5ED||1el|1i2|o
+Weaste Hotel|h||||||1ga|1g6|o
+Appartement touristique (nom non renseigné)|ap||||||1fp|1x5|mo
+The Interchange|ap|||Langworthy Road 6|M6 5SW||1e8|1l2|mo

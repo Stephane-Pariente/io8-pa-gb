@@ -1,0 +1,8 @@
+@gb_holmfirth|53.4|-2.0|gb|Holmfirth
+Lane Farm Holiday Cottages|mh|||Woodhead Road|HD9 2QF||14s|16q|o
+Maythorn Yurt|ch||1||||172|1ur|mo
+Rowan Yurt|ch||1||||176|1ut|mo
+Beechwood Shepherds Hut|ch||||||170|1um|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dunford Road 127|HD9 2RR||187|1pg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Woodhead Road 146|HD9 2NL||18i|1g8|mo
+Sheveling Wine Estate|ap|||Woodhouse Lane|HD9 2QR||16s|1gc|mo

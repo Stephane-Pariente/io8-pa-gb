@@ -1,0 +1,9 @@
+@gb_tayinloan|55.5|-5.9|gb|Tayinloan
+Achamore House|h||||PA41 7AD||1ad|15o|o
+Balure Country House|mh|||Tarbert Road / A83|PA29 6XG||1fg|21e|o
+Ferry Farm B&B|mh|||Ferry Road|PA29 6XQ||16x|1sp|o
+Gigha Hotel|h||||||1ci|181|o
+Killean Estate|h||||||12h|1v3|o
+The Ferry Inn|mh||||||17t|1si|o
+Tigh na Vinish|mh||||||1d9|18q|o
+the Smithy House Holiday Cottage|mh||||||16b|1ub|o

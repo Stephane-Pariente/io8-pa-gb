@@ -1,0 +1,11 @@
+@gb_kinlochewe|57.4|-5.5|gb|Kinlochewe
+Taransay B&B|mh||3||IV22 2PE||1ki|1ik|o
+Kinlochewe Bunkhouse|ah||||||1kp|1ja|o
+Kinlochewe Hotel|h||||||1kp|1je|o
+Anancaun Cottages|ch||||||1ky|1iz|mo
+Cairn Shiel|ch||||||1ik|1ht|mo
+Incheril Lodge|ch||||||1l1|1n4|mo
+Kinlochewe Lodge|ch||||||1kr|1kv|mo
+Kinlochewe Mountain Chalets|ch||||IV22 2PA||1kk|1j7|mo
+Mansefield|ch||||||1l1|1ib|mo
+The Pines|ch||||||1l3|1i4|mo

@@ -1,0 +1,24 @@
+@gb_campbeltown|55.2|-5.8|gb|Campbeltown
+Argyll Arms|h||||PA28 6RP||wf|195|o
+Ashbank Hotel|h||||PA28 6RY||30d|2jx|o
+Carradale Hotel|h||||PA28 6RY||30h|2k5|o
+Craigard House - Hotel|h|||Low Askomil|PA28 6EP||1rg|1mx|o
+Dellwood Hotel|h|||Dalaruan Street|PA28 6HD||1sd|1gh|o
+Drumfearne Guesthouse|mh|||Lochpark Carradale|PA28 6SG||30u|2kv|o
+Dunvalanree|h||||||2yr|2l4|o
+Earadale Bed And Breakfast|mh|||Shore Street 26|PA28 6BS||1q5|1ij|o
+Feorlin Guest House|mh|||Millknowe Road|PA28 6EX||1r5|1h3|o
+Grammar Lodge Guesthouse|h|||Saint John Street 32|PA28 6AU||1pt|1hy|o
+Loch Park Bed And Breakfast|mh|||Lochpark Carradale|PA28 6SG||30r|2kn|o
+Saddell Castle|mh|||Saddell|PA28 6QS||2iy|2a3|o
+Saddell House|mh|||Saddell|PA28 6QS||2jn|2ay|o
+The Argyll Arms|h|||Main Street|PA28 6AB||1q6|1hv|o
+The Bunk House|ah|||Big Kiln Street|||1q3|1hj|o
+The Hall|mh|||High Street|||1rn|1jf|o
+The Royal Hotel|h|4||Main Street|PA28 6AG||1qi|1ie|o
+Torrisdale Castle Estate|mh||||||2ug|2az|o
+Wellhouse Bed & Breakfast|mh|||Long Row|||1qq|1hf|o
+Westbank Guest House|mh|||Dell Road|||1qc|1gs|o
+Double Decker Bus|ch||||||1k3|13p|mo
+Kilchrist Castle Cottages|ch|||Southend Rd|PA28 6PH||1jm|171|mo
+Maison d'hôtes (nom non renseigné)|mh|||Crosshill Avenue 6|PA28 6LH||1ou|1hb|mo

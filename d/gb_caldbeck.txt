@@ -1,0 +1,4 @@
+@gb_caldbeck|54.6|-3.3|gb|Caldbeck
+High Greenrigg House|mh||3||CA7 8HD||zp|1hz|o
+Paddigill Farm|mh||||||168|1nb|o
+Swaledale Watch|ch||||||14o|1q6|mo

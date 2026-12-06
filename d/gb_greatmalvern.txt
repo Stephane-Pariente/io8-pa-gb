@@ -1,0 +1,5 @@
+@gb_greatmalvern|52.0|-2.5|gb|Great Malvern
+Cowleigh Park Farm|mh||3||WR13 5HJ||z1|17v|o
+Great Malvern Hotel|h||||||v2|1bz|o
+The Foley Arms Hotel|h|||Worcester Road 14|WR14 4QS||v9|1b9|o
+Hôtel (nom non renseigné)|h||||||10y|1d2|mo

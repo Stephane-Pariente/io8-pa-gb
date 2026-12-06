@@ -1,0 +1,31 @@
+@gb_abergavenny|51.6|-3.2|gb|Abergavenny
+The Hardwick|h||8|Old Raglan Road|NP7 9AA||1iu|1ky|o
+Duffryn Mawr|h||7|Common Road|NP7 0EE||1tl|ul|o
+Celyn Farm Bed & Breakfast|mh||3|Forest Coal Pit|NP7 7LW||26g|13z|o
+Abergavenny Hotel|h|||Monmouth Road 21|NP7 5HF||1ow|1fl|o
+Allt Yr Ynys|h||||||2cr|1sm|o
+Holiday Cottages|mh||||||1sk|1n9|o
+Kings Arms Hotel|h|||Nevill Street 29|NP7 5AA||1pk|1dx|o
+Kings Head Hotel|h|||Cross Street 59-60|NP7 5EU||1pm|1el|o
+Lancaster Arms|mh||||||28u|1rs|o
+Lower Stanton Farm|mh||||||26r|1kd|o
+Pen-y-dre Farm|mh|3|||NP7 8DH||25a|1o9|o
+Premier Inn Abergavenny hotel|h|||Westgate|NP7 9LH||1nj|1ci|o
+Regency|h|||Cross Street 59 - 60|NP7 5EU||1pl|1en|o
+The Angel|h|||Cross Street 15|NP7 5EN||1pg|1ep|o
+The Old Post Office|h||||NP7 8RR||24k|23x|o
+The Old Rectory|mh||||||24i|234|o
+The Roadhouse, Llanwenarth|h|||Brecon Road|NP7 1EP||1u8|vs|o
+Maes Y Berllan Barn|ap||4|Glangrwyney Road|NP7 0EE||1t5|sp|mo
+Appartement touristique (nom non renseigné)|ap||||||1pz|1dq|mo
+Ash|ch||||||1z7|1ex|mo
+Chalet (nom non renseigné)|ch||||||1td|188|mo
+Crossroads Cottage|ch||||||1qn|vj|mo
+Elm|ch||||||1z7|1ey|mo
+Fforest Farmhouse|ch|||Forest Coal Pit|NP7 7LT||28w|17e|mo
+Oak|ch||||||1z8|1ew|mo
+The Bakehouse|ch|3|||NP7 8DH||25c|1o9|mo
+The Cow Byre|ch|3|||NP7 8DH||25b|1o6|mo
+The Longbarn|ap|||Cae Meldon|NP7 0AY||1s5|uv|mo
+The Stable|ch|3|||NP7 8DH||259|1o5|mo
+Yr Hen Stabl|ch||||||29z|16g|mo

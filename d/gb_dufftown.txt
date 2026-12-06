@@ -1,0 +1,10 @@
+@gb_dufftown|57.2|-3.4|gb|Dufftown
+Conval House Bed & Breakfast|mh|||Conval Street 60B|AB55 4AH||1vs|222|o
+Davaar B&B|mh|||Church Street 17|AB55 4AR||1vu|23h|o
+Dunvegan Bed & Breakfast|mh|||Macduff Place 21|AB55 4AA||1wa|22v|o
+Fernbank House|mh||||||1z1|267|o
+Fife Arms Hotel|h|||The Square 2|AB55 4AD||1w3|23k|o
+Glenrinnes Church|mh||||||1g5|1iw|o
+Tannochbrae|h|||Fife Street 22|AB55 4AL||1w2|23x|o
+Whisky Capital Inn|h|||Church Street|AB55 4AR||1vw|23j|o
+Maison d'hôtes (nom non renseigné)|mh||||||1w7|23d|mo

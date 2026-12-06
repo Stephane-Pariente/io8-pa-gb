@@ -1,0 +1,11 @@
+@gb_holyisland|55.5|-2.0|gb|Holy Island
+Bamburgh View|mh|||Fenkle Street|TD15 2SR||1be|1ji|o
+Belmont|mh|||Marygate|TD15 2SD||1bl|1j1|o
+Belvue|mh|||Chare Ends|TD15 2SE||1c2|1jb|o
+Crown and Anchor Inn|h||||||1b7|1jg|o
+Manor House Hotel|h|||Market Place|TD15 2RX||1b6|1j8|o
+Rose Villa|mh|||Fiddlers Green|TD15 2RZ||1bg|1ip|o
+The Bungalow|mh|||Chare Ends|TD15 2SE||1c0|1jc|o
+The Lindisfarne Hotel|h|||Green Lane|TD15 2SQ||1bs|1je|o
+The Open Gate|mh|||Marygate|TD15 2SD||1bj|1j6|o
+St. Oswald's Cottage|ch||||TD15 2SP||1bi|1k4|mo

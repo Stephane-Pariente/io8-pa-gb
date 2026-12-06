@@ -1,0 +1,4 @@
+@gb_crossford|55.9|-3.7|gb|Crossford
+Adamson Hotel|h|3||Main Street 25;27|KY12 8NJ||19g|1kt|o
+Keavil House Hotel|h|4|||KY12 8NN||180|1j8|o
+Pinewood Lodge|mh|||Main Street 2|KY12 8NJ||19x|1ml|o

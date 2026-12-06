@@ -1,0 +1,84 @@
+@gb_taunton|50.8|-3.5|gb|Taunton
+Holiday Inn Taunton M5 J25|h||99|Deane Gate Avenue|TA1 2UA||1oq|3cj|o
+Holiday Inn Express|h||92|Blackbrook Park Avenue|TA1 2PX||1oc|3bu|o
+The Castle Hotel|h|4|44|Castle Green|TA1 1NF||1nv|323|o
+Taunton House Hotel|h||17|Billetfield 14|TA1 3NN||1n6|33e|o
+The Old Rectory|mh|4|5|Rectory Road|TA2 6SE||1sa|2o9|o
+The Anchor Inn|h||4||TA4 1AW||1nt|2de|o
+Hartwood House|mh||3|The Avenue|TA4 4BS||2b5|20v|o
+Swallowfields B&B|mh||3||TA4 2RU||26d|1hf|o
+Wick House|mh|4|3|Wiveliscombe Road|TA4 1BT||1rc|2l5|o
+Cridlands Barn|mh||2||TA4 2RU||26n|1ho|o
+The Mount|mh|3|2|Mount Street 32|TA4 3AN||1zx|2f0|o
+Westleigh Farm|mh||2||TA4 3RE||224|1vl|o
+Acorn Lodge|mh|||Wellington Road 22|TA1 4EQ||1ni|2zu|o
+Arden Cottage|mh|||Long Street 33|TA4 4QU||2ss|1ec|o
+Bashfords Farmhouse|mh|||West Bagborough Road|TA4 3EF||29n|2ff|o
+Beauford Lodge|mh|||Wellington Road 18|TA1 4EQ||1ng|2zv|o
+Blorenge House Hotel|h|4||Staplegrove Road 57 & 59|TA1 1DG||1oz|30j|o
+Bridge House|mh|||Bridgwater Road 2|TA1 2DS||1oq|3am|o
+Brookfield House|mh|||Wellington Road 16|TA1 4EQ||1nf|2zw|o
+Canonsgrove Farm B&B|mh||||TA3 7PD||1ej|2vc|o
+Cherry Orchard House B&B|mh||||TA4 4DW||2uw|1o6|o
+Corner House Hotel|h|||Wellington Road|TA1 4DQ||1na|305|o
+Days Inn|h||||TA3 7PF||1cr|2q5|o
+Fairfield House|mh|||Long Street 51|TA4 4QY||2sw|1ev|o
+Farrington Bed & Breakfast|mh|4||Gore Square 9|TA4 3BW||1yx|2ei|o
+Farthings|h|||Village Road|TA3 6SG||1du|3vq|o
+Halcon Lodge B&B|mh|||Hamilton Road 167|TA1 2EU||1ol|3ad|o
+Hartnells|mh|||Long Street 28|TA4 4QU||2sp|1ec|o
+Hatch Inn|mh|||Village Road|TA3 6SG||1e1|3wa|o
+Heathercroft Guesthouse|mh|||Wellington Road 118|TA1 5LA||1ne|2wc|o
+Langaller Manor House|mh|||Langaller Lane|TA2 8DA||1tk|3if|o
+Lower Marsh Farm|mh|4|||TA2 8AB||1w3|30v|o
+Meryan House Hotel|h|||Bishops Hull Road|TA1 5EG||1o1|2su|o
+Premier Inn|h|||Bridgwater Road|TA1 2DU||1pq|3ao|o
+Premier Inn|h|||Ruishton Lane|TA3 5LU||1ok|3ep|o
+Premier Inn - Taunton Central (North)|h|||Massingham Park|TA2 7RX||1r1|35p|o
+Royal Ashton Hotel|h|||Station Road 90-92|TA1 1PD||1pi|32b|o
+Sherlands Bed & Breakfast|mh|||Stonegallows 54|TA1 5JS||1ln|2qv|o
+St Audries Park|h|||Church Road|TA4 4DS||2vp|1qv|o
+The Great Western Hotel|h|||Station Approach|TA1 1QW||1pv|32b|o
+The Old Bookshop|mh|||High Street 6|TA4 4NW||2rv|1e4|o
+The Old Stags Head|mh|||Seven Ash Lane|TA4 3EX||29e|27w|o
+The White Hart Hotel|h|||West Street 2-6|TA4 2JP||1vc|1fy|o
+The White House Guesthouse|mh|||Long Street 11|TA4 4QW||2sl|1dv|o
+Travelodge|h|||Heron Gate Office Park|TA1 2LR||1pi|3d0|o
+West View Bed & Breakfast|mh|2||Minehead Road 13|TA4 3BS||1z5|2ee|o
+Wick House|mh|||Brook Street 2|TA4 3SZ||2iv|1ls|o
+Yallands Farmhouse|mh|||Speke Close|TA2 6PZ||1r6|2uq|o
+Oakhampton Park|ap||12||TA4 2RW||20o|1lw|mo
+Penbridge Court|ap||10||||28j|26y|mo
+Appartement touristique (nom non renseigné)|ap||6||TA4 3HA||28h|26z|mo
+Appartement touristique (nom non renseigné)|ap||6|New Road|TA4 3EP||27v|2a5|mo
+Oak Cottage|ap||4||TA4 3NA||201|254|mo
+Stag Lodge|ch||4||||249|1ku|mo
+Badger Lodge|ch||3||||248|1ks|mo
+Buzzard Lodge|ch||3||||243|1ju|mo
+Elm Cottage|ap||3||TA4 3NA||201|252|mo
+Fox Lodge|ch||3||||24b|1kx|mo
+Hawk Lodge|ch||3||||245|1ju|mo
+Kestrel Lodge|ch||3||||248|1ju|mo
+Appartement touristique (nom non renseigné)|ap||2||TA4 2SE||26i|1hw|mo
+Appartement touristique (nom non renseigné)|ap||2||TA4 2RY||27y|1g1|mo
+Appartement touristique (nom non renseigné)|ap||2||TA4 3SW||28o|23n|mo
+Cider Cottage|ap||2||TA4 3NA||201|250|mo
+Deckhouse Cabin|ap||2||TA4 2RT||23s|1ju|mo
+Stable Cottage|ap||2||TA4 2RT||23x|1js|mo
+Appartement touristique (nom non renseigné)|ap|4|1|Langford Lane|TA2 6NZ||1ts|2rj|mo
+Appartement touristique (nom non renseigné)|ap||1|Pickney Lane|TA2 8AF||1xf|2yk|mo
+Chalet (nom non renseigné)|ch||1||||27j|2a7|mo
+The Annex|ap||1|Pickney Lane|TA2 8AG||1xk|2x2|mo
+The Barn|ch|4|1||||1vk|2tu|mo
+Chalet (nom non renseigné)|ch||||||1s2|3d0|mo
+Chalet (nom non renseigné)|ch||||||1q8|15l|mo
+Hôtel (nom non renseigné)|h||||||1os|3ck|mo
+Maison d'hôtes (nom non renseigné)|mh|4||Cheddon Road|TA2 7QX||1uj|34t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Watts Lane|TA4 3HU||242|2bn|mo
+Mill Meadow Eco-Lodges|ch||||TA2 8HL||1z6|2zw|mo
+The Apple Press|ch|||Sweethay Lane|TA3 7FB||1fl|2u7|mo
+The Barn|ch||||||2m5|1pv|mo
+The Lighthouse|ch|||Gipsy Lane|TA1 5LQ||1ni|2w4|mo
+The Mill|ch||||||2m8|1pt|mo
+The Old Rectory|ch|||West Quantoxhead|TA4 4DS||2uf|1s9|mo
+The Wagon House|ch||||||2m6|1pv|mo

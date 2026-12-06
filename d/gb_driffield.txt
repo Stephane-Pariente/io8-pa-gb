@@ -1,0 +1,4 @@
+@gb_driffield|53.9|-0.6|gb|Driffield
+Bell Hotel|h|||Market Place 46|YO25 6AN||td|18j|o
+Blacksmiths Cottage|mh|||Driffield Road|YO25 4SN||19j|1py|o
+Old Mill|h|||Mill Lane|YO25 3BQ||1j6|124|o

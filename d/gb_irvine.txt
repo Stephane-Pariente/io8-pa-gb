@@ -1,0 +1,4 @@
+@gb_irvine|55.4|-4.8|gb|Irvine
+Gailes Hotel|h|||Marine Drive|KA11 5AE||1hh|13n|o
+Harbourside Hotel|h||||||1mm|yh|o
+Riverside Lodge Hotel Irvine|h|||Annick Road 46|KA11 4LD||1mv|15t|o

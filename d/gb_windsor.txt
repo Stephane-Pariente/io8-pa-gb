@@ -1,0 +1,23 @@
+@gb_windsor|51.3|-0.8|gb|Windsor
+Bulkeley House Accomodation|mh||||TW20 0JU||117|1r2|o
+Cedar Tree Guest House|h|||St Leonards Road SL4 3DA|||1d3|1fv|o
+De Vere Beaumont Estate|h|||Burfield Road|SL4 2JJ||15d|1pz|o
+Fairmont Windsor Park|h|||Bishopsgate Road|TW20 0YL||11k|1m9|o
+Holiday Inn Express Windsor|h|3||Alma Road 71|SL4 3HD||1da|1et|o
+LEGOLAND Castle Hotel|h||||||19x|16i|o
+LEGOLAND Windsor Resort Hotel|h|||Winkfield Road|SL4 4AY||19s|16u|o
+Macdonald Windsor Hotel|h|4||High Street 23|SL4 1LH||1ek|1he|o
+Oakley Court Hotel|h|||Windsor Road|SL4 5UR||1gv|zg|o
+Oscar Lodge|h|||Vansittart Road 65|SL4 5DB||1es|1e1|o
+Royal Adelaide Hotel|h|||Kings Road 46|SL4 2AG||1d0|1ht|o
+Sir Christopher Wren Hotel|h|||Thames Street|SL4 1PX||1fi|1ha|o
+The Castle Hotel|h|4||High Street 18|SL4 1LJ||1ei|1hh|o
+The Christopher|h|||High Street 110|SL4 6AN||1gb|1gz|o
+The Crown and Cushion|h|||High Street 84|SL4 6AF||1fw|1h2|o
+The Eton Mess|h||||||1fx|1h5|o
+The Harte And Garter|h|||High Street 31|SL4 1PQ||1er|1ha|o
+The Manor Hotel|h||||||1f2|1p9|o
+The Union Inn|mh||||||17l|1m2|o
+Travelodge|h|||King Edward Court 36|SL4 1TG||1et|1gh|o
+Maison d'hôtes (nom non renseigné)|mh||||||1bn|1et|mo
+Mellor House|ap|||Charles Street|SL4 5DS||1e6|1g7|mo

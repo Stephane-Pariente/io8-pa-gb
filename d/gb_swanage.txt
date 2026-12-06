@@ -1,0 +1,21 @@
+@gb_swanage|50.4|-2.2|gb|Swanage
+Amber Lodge Guest House|mh|||Victoria Avenue 34|BH19 1AP||1mz|1tj|o
+Amberlea Guest House|mh|||Victoria Avenue 36|BH19 1AP||1mz|1ti|o
+Arbour House|mh|||Walrond Road 19|BH19 1PB||1n8|1u6|o
+Chiltern Lodge B&B|mh|||Newfoundland Close 8|BH19 3LX||1je|19q|o
+Firswood Guest House|mh|||Kings Road West 29|BH19 1HF||1m3|1um|o
+Glenlee Guest House|mh|||Cauldon Avenue 6|BH19 1PQ||1o1|1ul|o
+Grand Hotel|h|||Burlington Road|BH19 1LU||1ox|1vp|o
+Millbrook Bed & Breakfast|mh|||Kings Road West 56|BH19 1HR||1m6|1tv|o
+Purbeck House Hotel|h||||||1lt|1un|o
+Rivendell Guest House|mh|||Kings Road West 58|BH19 1HR||1m6|1tt|o
+Robertsbrook Guest House|mh|||Kings Road West 35|BH19 1HF||1m3|1uh|o
+Southover Bed & Breakfast|mh|||Southcliffe Road|BH19 2JF||1k2|1v5|o
+St Michael's Holiday Apartments|mh||||||1m3|1uk|o
+Swanage Haven Boutique B&B|mh|||Victoria Road|||1p5|1v6|o
+Tall Trees|mh||||||1qq|1su|o
+The Castleton Hotel|h|||Highcliffe Road 1|BH19 1LW||1om|1v7|o
+The Pines|h|||Burlington Road 34-36|BH19 1LT||1ph|1vz|o
+The Rookery|mh|||Highcliffe Road 5|BH19 1LW||1om|1vb|o
+YHA Swanage|ah|||Cluny Crescent 20|BH19 2BS||1l8|1v8|o
+Beachcomber Swanage Holiday Apartments|ap|||Ulwell Road 7|BH19 1LE||1ok|1v4|mo

@@ -1,0 +1,14 @@
+@gb_grimsby|53.3|-0.4|gb|Grimsby
+Holiday Inn Express|h||80|Wellowgate 3-9|DN32 0RA||212|2es|o
+Humber Royal Hotel|h|4|58|Little Coates Road|DN34 4LX||209|25j|o
+Regent Guesthouse|mh||5|Catherine Street 1|DN32 9LE||20v|2i5|o
+Hall Farm Hotel and Restaurant|h|||Ashby Lane|DN37 0RT||1h7|28m|o
+Inglewood B&B|mh|||Brighowgate 46|DN32 0QW||20m|2e4|o
+Millfields Hotel|h|||Bargate 53|DN34 5AD||1za|2dy|o
+NTM Guesthouse|mh|||Kenneth Campbell Road|DN36 5XU||1jy|3jw|o
+Oaklands Hall Hotel|h|||Barton Street|DN37 7LE||1sa|1p8|o
+Premier Inn|h|||Appian Way|DN31 2UT||25h|295|o
+Saint James Hotel|h|||Saint James Square|DN31 1EP||21i|2e7|o
+Stallingborough Grange Hotel|h|||Riby Road|DN41 8BU||25b|1hy|o
+Station Hotel|h||||||2zq|2x9|o
+The Landings Hotel|h|||Cleethorpe Road 2-4|DN31 3LQ||24b|2h5|o

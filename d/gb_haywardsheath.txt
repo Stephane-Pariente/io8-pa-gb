@@ -1,0 +1,9 @@
+@gb_haywardsheath|50.8|-0.3|gb|Haywards Heath
+Premier Inn Haywards Heath|h||72|Perrymount Road 38 - 42|RH16 3DN||1kp|1ip|o
+Chownesmead Hotel - Under Construction|h||14|Chownes Mead Lane|RH16 4BS||1j2|1cm|o
+Ardingly Inn|mh||7|Street Lane|RH17 6UA||1x1|1ph|o
+Den's Cottage|mh||3|Ardingly Road|RH16 2QY||1rt|1sz|o
+Highley Manor|h|||Crawley Lane|RH17 6LA||23b|171|o
+Ockenden Manor Hotel & Spa|h|||Ockenden Lane|RH17 5LD||1ld|175|o
+The Birch Hotel|h|||Lewes Road 5|RH17 7SF||1he|1n3|o
+The Granary|ch|||Paddockhurst Lane|RH17 6QZ||22g|1gf|mo

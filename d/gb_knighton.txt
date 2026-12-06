@@ -1,0 +1,8 @@
+@gb_knighton|52.2|-3.4|gb|Knighton
+Hundred House Inn|mh||||||tw|1ti|o
+Radnor Revivals Holiday Lodges & Events|h||||||16x|td|o
+The Cottage|mh||||||tu|1ta|o
+Llugwy Farm|ch||||||14z|1k4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m3|1nz|mo
+Mill Race Lodges|ch||||LD7 1SP||121|1tx|mo
+Roundwood Holiday Lets|ch||||||194|20y|mo

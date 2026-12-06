@@ -1,0 +1,8 @@
+@gb_scourie|58.2|-5.3|gb|Scourie
+Scourie Lodge B&B|mh||4|Scourie Lodge|IV27 4TE||16z|14q|o
+Eddrachilles Hotel|h||||||zi|19b|o
+Fourwinds Bed & Breakfast|mh|||Moffat Square 6|IV27 4TW||163|15n|o
+Greenhill B&B|mh||||||167|162|o
+Scourie Guest House|h|||55|IV27 4TE||15t|15u|o
+Scourie Hotel|h||||IV27 4SX||16b|151|o
+Spindrift B&B|mh||||||15k|136|o

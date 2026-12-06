@@ -1,0 +1,10 @@
+@gb_rosthwaite|54.4|-3.3|gb|Rosthwaite
+Hazel Bank Country House Hotel|h||||CA12 5FA||ys|175|o
+Kiln How|mh|||Howe Lane|CA12 5XB||y9|166|o
+Nook Farm|mh||||CA12 5XB||y4|15r|o
+Rose Cottage|mh||||CA12 5XB||yg|16h|o
+Royal Oak Hotel|h||||CA12 5XB||yc|16l|o
+The Scafell Hotel|h||||CA12 5XB||ya|16o|o
+Yew Craggs|mh||||CA12 5XB||yz|15n|o
+Yew Tree Farm|mh||||CA12 5XB||y5|15v|o
+Hazel Bank Barn|ch||||CA12 5FA||yo|17e|mo

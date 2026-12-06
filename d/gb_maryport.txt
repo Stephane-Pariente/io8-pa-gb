@@ -1,0 +1,3 @@
+@gb_maryport|54.6|-3.6|gb|Maryport
+The Golden Lion Hotel|h|||Senhouse Street|CA15 6AB||vu|rt|o
+Waverley Hotel|h|||Curzon Street 57|CA15 6LW||vc|sv|o

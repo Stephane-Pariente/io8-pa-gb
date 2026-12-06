@@ -1,0 +1,91 @@
+@gb_cardiff|51.3|-3.5|gb|Cardiff
+Hilton Cardiff|h|4|197|Kingsway|CF10 3HH||1es|2ha|o
+Marriott|h|4|181|Mill Lane|CF10 1EZ||1d9|2i5|o
+Holiday Inn|h|3|157|Castle Street|CF10 1XD||1e8|2fp|o
+Clayton Hotel|h||156|Saint Mary Street|CF10 1GD||1cy|2hs|o
+Leonardo Hotel Cardiff|h||142|Park Place 1|CF10 3DN||1es|2ih|o
+The Cardiff North Hotel by Mecure|h||132|Circle Way East|CF23 9XF||1lu|2px|o
+The Angel Hotel|h|4|102|Castle Street|CF10 1SZ||1e8|2g6|o
+The Exchange Hotel|h||100|Mount Stuart Square|CF10 5FQ||19y|2k6|o
+Holiday Inn Cardiff - North M4, Jct.32|h||95|Merthyr Road|CF15 7AD||1rl|1zq|o
+Four Points Flex by Sheraton|h||74|Saunders Road|CF10 1RH||1cx|2hn|o
+Neighbourhood Kitchen & Bedrooms|mh||3|Tudor Street 80|CF11 6AL||1d6|2ee|o
+Abbey Hotel|h|||Cathedral Road 149|CF11 9PJ||1g0|2bz|o
+Anchorage Guest House|mh|||Fitzhamon Embankment 45-47|CF11 6AN||1de|2fh|o
+Arts at the Old Mill|mh|||St. Lythans Road|CF5 6SU||11m|1hu|o
+Austin's Guest House|mh|||Coldstream Terrace 11|CF11 6LJ||1dy|2f7|o
+Bunkhouse|mh|||St Mary Street 93,94|CF10 1DX||1dl|2hc|o
+CF Eleven|h|||Cathedral Road 151|CF11 9PJ||1g0|2by|o
+Cardiff Guest House|mh||||||1at|2ei|o
+Church Guest House|h|||Cathedral Road 109|CF11 9PH||1fp|2ci|o
+Citrus Hotel|h||||||1dh|2j8|o
+Copthorne Hotel Cardiff|h|||Copthorne Way|CF5 6DH||19k|1rc|o
+Courtfield Hotel|h|||Cathedral Road 101|CF11 9PH||1fo|2cl|o
+Elgano Hotel|h|||Cathedral Road 58|CF11 9LL||1fi|2d3|o
+Future Inn|h|||Hemingway Road|CF10 4AU||1ap|2mu|o
+Gelynis Farm Guest House|mh|||Tŷ Nant Road|CF15 8LB||1r1|1w6|o
+Great Barn|mh||||||19l|143|o
+Holiday Inn Express|h|||Longueil Close|CF10 4EE||1bw|2la|o
+Hotel Indigo|h|||Dominions Arcade|CF10 2AR||1em|2hq|o
+Hotel One Hundred|mh|||Newport Road 100|CF24 1DG||1g3|2mq|o
+Ibis|h|||Churchill Way|CF10 2HA||1dx|2jg|o
+Ibis Budget|h|||Tyndall Street|CF10 4BE||1cx|2jy|o
+Jolyons Boutique Hotel|h||||||19n|2l1|o
+Lincoln House Hotel|h|||Cathedral Road 118-120|CF11 9LQ||1fz|2ca|o
+ML Lodge|h||||||1dt|2h6|o
+Manor Parc Country Hotel & Restaurant|h|||Thornhill Road|CF14 9UA||1vh|28y|o
+Mayfair Guest House|mh|||Newport Road 134|CF24 1DJ||1gk|2n6|o
+Mercure Holland House Hotel & Spa|h|||Newport Road 24-26|CF24 0DD||1f1|2kg|o
+Mrs Potts Hostel|mh|||St Mary Street 109|CF10 1DX||1du|2h6|o
+New House Country Hotel|h|||Thornhill Road|CF14 9UA||1xe|27q|o
+No 73 by Coffi Co|h|||Cathedral Road 73|CF11 9HE||1fg|2cy|o
+Nortlands Lifehouse|ah||||||1jx|2cn|o
+Novotel|h|||Schooner Way|CF10 4RT||1cz|2ka|o
+Parador 44|h|||Quay Street 14-15|||1e1|2gr|o
+Park Inn|h|||Mary Ann Street|CF10 2JH||1dj|2iy|o
+Park Lane Guest House|mh||||||1gr|2n4|o
+Park Plaza|h|||Greyfriars Road|CF10 3AL||1f0|2hy|o
+Premier Inn|h|||Bute Place|CF10 5AL||19y|2ly|o
+Premier Inn|h|||Churchill Way 10|CF10 2HE||1ec|2ja|o
+Premier Inn|h|||Keen Road|CF24 5JT||1d7|2mp|o
+Premier Inn|h|||Custom House Street|CF10 1AP||1cz|2i3|o
+Premier Inn|h||||CF3 2UQ||1wi|38z|o
+Premier Inn Cardiff North|h|||Pentwyn Road|CF23 8XA||1r2|2th|o
+Premier Inn Cardiff West|h|||Nant Isaf|CF5 6DD||16n|1t4|o
+Radisson Blu|h|||Bute Terrace|CF10 2FL||1d6|2io|o
+Rhodri's By The Lake|h|||Heol Pant-y-gored|CF15 9NF||1nv|1gl|o
+Riverside Bed and Breakfast|mh|||Coldstream Terrace 1|CF11 6LJ||1e5|2f5|o
+Sandringham Hotel|h|||Saint Mary Street 21|CF10 1PL||1dr|2hc|o
+Scott's Motel|mo||||||1xt|16v|o
+St. David's Hotel|h|||Havannah Street|CF10 5SD||18l|2kh|o
+Staybridge Suites|h|||Longueil Close|CF10 4EE||1bw|2l8|o
+Sunbury Hotel|mh|||Newport Road 126|||1gc|2n1|o
+Tanes Hotel|mh|||Newport Road 148|CF24 1DJ||1gp|2na|o
+The Avala Guest House|mh|||Newport Road 156|CF24 1DJ||1gs|2nc|o
+The Beacon Hotel|h||||||1rd|2ti|o
+The Laurels B&B|h|||Cardiff Road 1|||1fv|1sr|o
+The Old Post Office|h||||||1g1|1si|o
+The Parkgate Hotel|h|||Westgate Street|CF10 1DA||1dm|2gx|o
+The Penrhys Hotel|mh|||Cathedral Road 127|CF11 9QP||1fu|2c9|o
+The Riverhouse|mh|||Fitzhamon Embankment 59|CF11 6AN||1dl|2fc|o
+The Royal Hotel|h|||Saint Mary Street 88|CF10 1DW||1dg|2he|o
+Travelodge|h|||The Friary|CF10 3FA||1em|2hl|o
+Travelodge|h|||Hemingway Road|CF10 4JY||1am|2la|o
+Travelodge|h|||Saint Mary Street 65-76|CF10 1FA||1d3|2hq|o
+Travelodge|h|||Tyn-y-parc Road|CF14 6BH||1oi|26s|o
+Travelodge|h||||||1nn|2qu|o
+Travelodge|h||||CF23 8RA||1un|2up|o
+Ty Mynydd Lodge|mh|||Heol Isaf|CF15 8AF||1oz|1vm|o
+Ty Rosa|mh|||Clive Street 118|CF11 7JE||19w|2et|o
+Ty'r Winch Guest House|mh|||Ty'r Winch Road|CF3 5UW||1qn|2zl|o
+Village Hotel|h|||Pendwyallt Road 29|CF14 7EF||1qb|20a|o
+Warren Hill|mh||||||1c6|110|o
+Wynford Hotel|h|||Clare Street 1-15|CF11 6BD||1d9|2em|o
+YMCA Ambassador Hotel|ah|||Oakfield Street 2,4|CF24 3RD||1go|2mr|o
+ZIP by Premier Inn|h||||||1ki|2qe|o
+easyHotel|h|||Fitzalan Place|||1ew|2ke|o
+Barn 1|ch|||Ty Groes Barns, Bonvilston|CF5 6TQ||17j|141|mo
+Barn 2|ch|||Ty Groes Barns, Bonvilston|CF5 6TQ||17m|140|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brynfedw 199|CF23 9PW||1oj|2nt|mo
+Motel (nom non renseigné)|mo||||||1xs|16w|mo
+Ty Groes Barns|ch||||CF5 6TQ||17l|141|mo

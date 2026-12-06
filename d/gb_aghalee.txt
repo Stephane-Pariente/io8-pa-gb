@@ -1,0 +1,4 @@
+@gb_aghalee|54.3|-6.4|gb|Aghalee
+Moira Guest House|mh||6|Main Street 65|BT67 0LQ||1e8|1cf|o
+Clenaghans|mh|||Soldierstown Road 48|BT67 0ES||1ki|18o|o
+Kilcreeny Lodge|mh|||Crewe Road 5A|||21j|1pi|o

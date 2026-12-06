@@ -1,0 +1,9 @@
+@gb_longtown|54.9|-3.1|gb|Longtown
+Graham Arms Hotel|h|||English Street|CA6 5SE||u6|zo|o
+Chalet (nom non renseigné)|ch||||||x8|1uw|mo
+Chalet (nom non renseigné)|ch||||||wt|1tw|mo
+Chalet (nom non renseigné)|ch||||||w5|1td|mo
+Chalet (nom non renseigné)|ch||||||w2|1s9|mo
+Coop House|ch||||CA6 5PA||118|12k|mo
+Glingerbank House|ch|||Glingerburn|CA6 5NW||11o|102|mo
+Hidden Rive|ch||||CA6 5TU||xf|1uj|mo

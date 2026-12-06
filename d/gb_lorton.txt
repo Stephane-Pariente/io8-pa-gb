@@ -1,0 +1,4 @@
+@gb_lorton|54.5|-3.5|gb|Lorton
+High Swinside Holiday Cottages|mh|||High Swinside|CA13 9UA||uj|1mw|o
+Low Swinside|mh||||||up|1lo|o
+New House Farm Country Guest House|mh||||CA13 9UU||st|1hg|o

@@ -1,0 +1,19 @@
+@gb_bushmills|55.0|-6.7|gb|Bushmills
+Aird Cottages|mh||||||1tc|1jr|o
+Bushmills Youth Hostel|ah|||Main Street 49|BT57 8QA||1lb|1cq|o
+Carnside Guesthouse|mh||||||1rp|1gx|o
+Causeway Hotel|h|||Causeway Road 40|BT57 8SU||1sv|1em|o
+Causeway Smithy|mh||||||1pl|1nd|o
+Charly's Self Catering|mh|||Carrowreagh Road 58|BT53 8RS||13h|2nd|o
+Cottesmore B&B|mh|||Castlecat Road 28|BT57 8QY||1iy|1e3|o
+Craigalappan Cottages B&B|mh|||Craigalappan Rd 41|BT57 8XY||1km|2dt|o
+Finn McCools Giants Causeway Hostel|ah|||Causeway Road 32|BT57 8SU||1s3|1f9|o
+Gortnacapple|mh||||||1lv|176|o
+Lisnagalt Lodge|mh||||||11o|zu|o
+Molly's Cottage|h||||||1oa|1i2|o
+The Bushmills Inn|h||||||1lj|1cq|o
+The Hedges Hotel|h|||Ballinlea Road 139B|BT53 8TU||12k|2fp|o
+Welcome Rest Bed and Breakfast|mh|||Craigalappan Rd 43|BT57 8XY||1kl|2dp|o
+White Park Bay Youth Hostel|ah||||||1rt|29b|o
+hilltop hideaway|mh||||||136|1u9|o
+Drum Gate Lodge|ch|||Riverside Road|BT57 8TP||1cu|1dy|mo

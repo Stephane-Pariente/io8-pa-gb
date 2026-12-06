@@ -1,0 +1,15 @@
+@gb_maenclochog|51.7|-5.0|gb|Maenclochog
+Brynhaul|mh||||||1ol|1qb|o
+Twmpath|mh||||SA66 7RL||1lp|1hw|o
+Ty Pren Bach|mh||||||1ok|1lp|o
+Carthouse Cottage|ch||||||1ew|168|mo
+Corner Cottage|ch||||||1er|167|mo
+Granary Cottage|ch||||||1ew|166|mo
+Knap Cottage|ch||||||1eq|166|mo
+Lake Cottage|ch||||||1es|161|mo
+Preseli Hills Cottages|ch||||||1pe|1vs|mo
+Rafters Cottage|ch||||||1ep|161|mo
+Shippen Cottage|ch||||||1ev|164|mo
+Stable Cottage|ch||||||1ev|165|mo
+Swallows Cottage|ch||||||1es|162|mo
+The Roses|ch||||||1ey|16l|mo

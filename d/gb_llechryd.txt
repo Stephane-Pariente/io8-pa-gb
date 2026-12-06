@@ -1,0 +1,6 @@
+@gb_llechryd|51.9|-4.8|gb|Llechryd
+Hammet House|h||15||SA43 2QA||18q|1hb|o
+Flambards Hotel & Tea Rooms|h||7||SA43 2NT||19f|1iz|o
+Fernhill Lodge|mh||4||SA43 2QL||195|1mj|o
+Pencraig Lodge|ch||3||SA43 2NR||19k|1iz|mo
+Hafod Lôn Holiday Cottage|ch||1||SA43 2NH||1bv|1dj|mo

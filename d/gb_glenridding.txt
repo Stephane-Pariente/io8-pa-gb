@@ -1,0 +1,18 @@
+@gb_glenridding|54.4|-3.1|gb|Glenridding
+Almond Lodge|ah|||Greenside Road|CA11 0QR||151|wf|o
+Bury Jubilee Outdoor Pursuits Centre|ah|||Greenside Road|CA11 0QR||152|wi|o
+Fairlight Guest House|mh||||CA11 0PD||144|15b|o
+Glenridding House Hotel|h||||CA11 0PH||14u|15w|o
+Seldom Seen|mh||||||17w|12x|o
+The Inn on the Lake|h||||CA11 0PE||14e|15z|o
+The Ullswater Inn|h||||CA11 0PB||13w|160|o
+YHA Helvellyn|ah|||Greenside Road|CA11 0QR||151|wy|o
+Cruck Barn|ch||||||za|zx|mo
+Elm How|ch||||||z9|zu|mo
+Helvellyn Cottage|ch|||Low Rake 1|CA11 0QN||14h|12e|mo
+Maison d'hôtes (nom non renseigné)|mh||||CA11 0PF||14w|15m|mo
+Moss Crag|ch||||CA11 0PA||13v|15m|mo
+Striding Edge Cottage|ap||||CA11 0QR||155|wg|mo
+Swirral Edge Cottage|ap||||CA11 0QR||155|wg|mo
+Tower Cottage|ap||||CA11 0QR||155|wf|mo
+Ullswater View Cottage|ch|||Halton Terrace 7|CA11 0QH||14f|132|mo

@@ -1,0 +1,27 @@
+@gb_burystedmunds|52.0|0.3|gb|Bury St Edmunds
+Granary Suite & Terrace Rooms|mh||5|Melford Road|IP29 4PX||16i|35q|o
+Abbey Hotel|h|||Southgate Street 35|IP33 2AZ||1ua|39a|o
+Angel Hotel|h|||Angel Hill 3|IP33 1LT||1vy|37g|o
+Chantry Hotel|h|||Sparhawk Street|IP33 1RY||1v7|387|o
+Church Farmhouse Bed & Breakfast|mh||||IP28 6ST||2bm|1oz|o
+Church Farmhouse Bed and Breakfast|mh||||||1eb|3lj|o
+Craufurd House B & B|mh|||Howe Lane|IP30 0HA||17x|3rn|o
+Dragonfly Hotel|h|3||Symonds Road|IP32 7DZ||1ut|3c1|o
+Nether Hall Farmhouse|mh||||||224|41f|o
+Northview B&B|mh||||||2l7|3wv|o
+Old Brewery House Bed & Breakfast|mh||||||1v3|37t|o
+Orchard House B&B|mh||||||1z8|4d4|o
+Premier Inn|h|||Raingate Street|IP33 1RX||1vb|38s|o
+Premier Inn|h|||Etna Road|IP33 1JF||1ya|37w|o
+Priory Hotel|h|||Mildenhall Road|IP32 6EH||20k|361|o
+Riverside House Hotel|h|||Mill Street 17|IP28 7DP||2ms|1lx|o
+Roundwood House|mh||||||181|3ll|o
+The Bull Inn|h|||The Street|IP28 6AA||2l4|1s1|o
+The Court|mh|||Melford Road|IP29 4PX||16k|35q|o
+The Glen|mh||||||1x3|3av|o
+The Grange Hotel|h|||Barton Road|IP31 3PQ||218|3v9|o
+The Ickworth|h||||IP29 5QE||1p7|2rh|o
+The Willow B&B|mh||||||2l7|3w5|o
+Wayside Bed & Breakfast|mh|||Kingsway|IP28 7HP||2nr|1oj|o
+Worlington Hall|h|||Mildenhall Road|IP28 8RX||2lc|1gt|o
+The Shooting Lodge|ch||||||28b|4et|mo

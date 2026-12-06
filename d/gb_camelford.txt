@@ -1,0 +1,11 @@
+@gb_camelford|50.4|-4.9|gb|Camelford
+Countryman Hotel|h|||Victoria Road 7|PL32 9XA||1q7|1qb|o
+Culloden Farmhouse|mh||||||1q3|1qb|o
+Lanteglos Country House Hotel|ch||||PL32 9RF||1me|1jf|o
+Treveighan Farm B&B|mh||||||1ev|1dk|o
+Chalet (nom non renseigné)|ch||||||18s|1g1|mo
+Chalet (nom non renseigné)|ch||||||1sl|1o5|mo
+Great Tregath|ch||||||1sl|1o2|mo
+Helsbury Park|ch||||||1fy|1j1|mo
+Hengar Manor|ch||||||18l|1g1|mo
+Hôtel (nom non renseigné)|h||||||1ma|1j0|mo

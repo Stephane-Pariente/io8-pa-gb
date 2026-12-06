@@ -1,0 +1,8 @@
+@gb_lanark|55.5|-3.9|gb|Lanark
+Cartland Bridge Hotel|h||||||1ej|tp|o
+Delves Park House|mh||||||1bp|xi|o
+New Lanark Mill Hotel|h|||New Lanark Mills Mill No.1|ML11 9DB||19h|wk|o
+Scottish Equi Complex|ah||||||19z|15y|o
+St. Catherines B&B|mh|3||Kenilworth Road 1|ML11 7BL||1co|zo|o
+Wee Row Youth Hostel|ah||||||19n|wj|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ak|13r|mo

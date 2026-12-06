@@ -1,0 +1,12 @@
+@gb_burtonbradstock|50.5|-2.9|gb|Burton Bradstock
+Chesil Beach Lodge|mh||||DT6 4RJ||1ih|1fc|o
+The Seaside Boarding House|h|||Cliff Road|||1iv|1cx|o
+Bramble Cottage|ch|||High Street 71|DT6 4QS||1kf|1bv|mo
+Chalet (nom non renseigné)|ch||||||1kd|1bw|mo
+Cliff Farm|ch||||||1jh|1bx|mo
+Dormouse Cottage|ch|||Donkey Lane 62|DT6 4QS||1kg|1bx|mo
+Horseshoe Cottage|ch|||High Street 73|||1kb|1bz|mo
+Lilac Cottage|ch|||High Street 68|DT6 4QS||1kg|1bv|mo
+Little Thatches|ch|||High Street 70|DT6 4QS||1ke|1bw|mo
+Rock House|ch|||High Street 72|||1kd|1by|mo
+Variety|ch|||Donkey Lane 57|DT6 4QB||1kh|1by|mo

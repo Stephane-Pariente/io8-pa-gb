@@ -1,0 +1,84 @@
+@gb_skipton|53.8|-2.5|gb|Skipton
+Wharfedale Lodge|ah||10|Kilnsley|BD23 5PT||2fn|3ir|o
+Grassington House Hotel|h||9|The Square 5|BD23 5AQ||23k|3vm|o
+Devonshire Hotel|h||8|Main Street 27|BD23 5AD||23o|3vj|o
+Halton Gill Bunk Barn|ah||8||BD23 5QN||2yi|2g7|o
+River House Hotel|mh||8|Chapel Gate|BD23 4DA||20f|2oc|o
+Old Hall Inn|h||7|Main Street|BD23 5HB||22g|3pw|o
+The Foresters Arms|h||7|Main Street 20|BD23 5AA||23r|3vo|o
+Back O' Th' Hill|ah||||BD23 6HU||1fj|4sv|o
+Beamsley Project|h|||Harrogate Road|BD23 6JA||1c7|4td|o
+Beck Hall|mh|||Cove Road|BD23 4DJ||215|2o7|o
+Boutique 25|mh|||Newmarket Street 25|BD23 2JE||18n|3qq|o
+Bridge End Farm|mh||||||22t|3tk|o
+Carlton House|mh||||||17p|3pi|o
+Chinthurst|h||||||18y|3s2|o
+Conistone Hostel|ah||||BD23 5HS||2c2|3mn|o
+Court Croft Farmhouse|mh||||||20z|45m|o
+Craiglands|mh|||Brooklyn 1|BD23 5ER||236|3sr|o
+Grassington Lodge|h|||Wood Lane 8|BD23 5LU||23k|3v6|o
+Green Grove Country House|mh|||Bell Busk|BD23 4DU||1jb|2pb|o
+Hag Dyke Scout Hostel|ah||||||2qu|3q7|o
+Herriots Hotel|h|||Broughton Road|BD23 1RT||189|3nr|o
+Highfield House|mh||||||17k|3pg|o
+Hill Top Farm Bunk Barn|ah||||||215|2nt|o
+Holly? Tree Farm|mh||||||1xw|3zz|o
+Kettlewell Youth Hostel|ah||||||2oi|3hy|o
+Kirkfield Guest House|mh||||||22j|3vy|o
+Lindon Guest House|mh||||BD23 4BE||1s8|2om|o
+Linton Laithe Luxury B&B|mh||||||201|3tl|o
+Lister Barn|mh||||||20t|2o9|o
+Little Gate Farm|mh||||||1rf|4gw|o
+Low Raisgill Bed & Breakfast|mh||||BD23 5JQ||341|2qh|o
+Miresfield Bed & Breakfast|mh||||BD23 4DA||20h|2on|o
+Moon NJF Residential|h||||||21e|2nn|o
+New Laithe House|mh||||||23n|3ux|o
+Newfield Hall|h||||BD23 4AA||1ov|2sz|o
+Premier Inn|h|||Hellifield Road|BD23 3NB||1f1|2ye|o
+Raikes Acre Bed & Breakfast|mh||||||1xj|4b0|o
+Raines Close|mh|||Station Road 13|BD23 5NA||236|3ul|o
+Scargill House|h||||||2ld|3kk|o
+Springroyd House|mh||||||23g|3v2|o
+Station House|mh||||||237|3sj|o
+Sweetbriar Cottage|mh||||||2up|3a0|o
+The Barn Guest House|mh|||Main Street|BD23 4ND||1ot|1we|o
+The Black Horse Hotel|mh|||Gisburn Road|BD23 4HU||1kq|258|o
+The Corncrake Guest House|mh||||||1tv|3lc|o
+The Devonshire Arms|h||||BD23 6AJ||1ce|4oa|o
+The Devonshire Hotel & Restaurant|h||||||1vs|47u|o
+The Gamekeeper's Inn|h|||The Drive|BD23 5RX||25d|3lg|o
+The George Inn|mh|||Stubbing Lane|BD23 5JE||32y|2z3|o
+The Green Burnsall|mh||||||1wg|47y|o
+The Lister Arms Hotel|h|||Finkle Street|BD23 4DB||20s|2ok|o
+The Manor House|mh||||||1wt|48a|o
+The Old Station, Bell Busk Bed & Breakfast|mh||||||1kq|2ow|o
+The Pinfold guest house|mh|||The Pinfold, Chapel Hill|BD23 1NL||19i|3pw|o
+The Racehorses|h||||BD23 5QZ||2oc|3h5|o
+The Red Lion Hotel|h||||||1wj|48b|o
+The Skipton Hotel|h|||Keighley Road|BD23 2TA||13z|3rh|o
+The Tennants Arms|h||||BD23 5PS||2d6|3jo|o
+Three Peak View Cottage|mh||||||1h0|1j1|o
+Town Head Bed & Breakfast|mh||||||23y|3vy|o
+Travelodge|h|||Gargrave Road|BD23 1UD||19z|3iz|o
+Village Square B&B|mh||||||1or|1w9|o
+Wharfe View B&B|mh||||||1x6|48d|o
+Youth Hostel Association Malham|ah||||||20y|2oo|o
+Bowland Fell Park|ch||||||1ih|19s|mo
+Chalet (nom non renseigné)|ch||||||23r|44p|mo
+Chalet (nom non renseigné)|ch||||||18h|4ed|mo
+Dalesway Caravan Park|ch||||||1dq|2x5|mo
+Flat House Barn|ap||||||1x7|2op|mo
+Littondale Country & Leisure Park|ch||||||2j9|38n|mo
+Milton Park Lodges|ch||||||1ee|2y5|mo
+Newton Grange Holiday Cottages|ch|||Bank Newton|BD23 3NT||1as|2ti|mo
+Old Sawmill Caravan Park|ch||||||1e4|2wt|mo
+Pinfold Holiday Cottage|ch||||BD23 4SQ||1jj|14k|mo
+Sandywood Cottage|ch||||||1wh|4ah|mo
+Stonelands Farmyard Cottages|ch||||||2r7|2u6|mo
+The Old Cobblers|ch||||||1wq|483|mo
+Valley View|ap||||||1wu|487|mo
+Walker Fold|ch||||||1xv|4b6|mo
+West Calf Cottage|ch||||||3bl|2al|mo
+Wharfedale View|ap||||||2fv|3ij|mo
+Wharfedene|ch|||Linton Falls 25|BD23 6BQ||21l|3v6|mo
+Wharfeside House|ch||||||2oc|3hn|mo

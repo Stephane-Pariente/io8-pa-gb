@@ -1,0 +1,9 @@
+@gb_lynmouth|51.1|-4.0|gb|Lynmouth
+Captain's House|mh||||||zx|1c7|o
+Glenville House|mh||||||zw|1c8|o
+Heatherville Hotel|h||||||106|1cf|o
+Lorna Doone House|mh|||Tors Road 4|EX35 6ET||zv|1cb|o
+Lyn Valley Guest House|mh||||||103|1bb|o
+National Trust bunkhouse|ah||||||10l|1kb|o
+Oakland's Large Period House|mh||||||ve|1ph|o
+Shelley's|h||||||zx|1bi|o

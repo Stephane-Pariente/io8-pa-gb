@@ -1,0 +1,14 @@
+@gb_dornoch|57.7|-4.2|gb|Dornoch
+Marine & Lawn Dornoch|h|5|89|Grange Road|IV25 3LF||1ed|1d8|o
+Royal Golf Hotel|h||22|Grange Road|IV25 3LG||1dv|1d7|o
+Burghfield House Hotel|h|||Cnoc-an-Lobht|IV25 3HN||1eg|1aw|o
+Dornoch Castle Hotel|h|||Castle Street|IV25 3SD||1dz|1b9|o
+Fourpenny Cottage|mh||||||1oz|1ct|o
+Links House|h|||Golf Road|IV25 3LW||1dr|1cs|o
+Strathview Lodge Bed & Breakfast|mh||||||1us|vt|o
+The Eagle Hotel|h|||Castle Street|IV25 3SR||1e8|1ad|o
+The Old Manse B&B|mh|||Sutherland Road IV25 3SX|||1e5|19c|o
+Trentham Hotel|h||||IV25 3HZ||1m1|13u|o
+Woodlands B&B|mh|||Stafford Road|IV25 3PH||1ev|1ci|o
+Chalet (nom non renseigné)|ch||||||1hh|17s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e7|1a1|mo

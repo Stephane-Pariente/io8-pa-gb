@@ -1,0 +1,6 @@
+@gb_brereton|53.0|-2.5|gb|Brereton
+Alexandra Court Hotel|h|||Newcastle Road 7|CW12 4HN||19i|22s|o
+Chimney House Hotel|h|||Congleton Road|CW11 4ST||16j|19d|o
+Lion and Swan|h|||Swan Bank|CW12 1AH||19c|277|o
+The Bear's Head|h|||Newcastle Road South|CW11 1RS||1cw|196|o
+Hôtel (nom non renseigné)|h||||||1cu|19b|mo

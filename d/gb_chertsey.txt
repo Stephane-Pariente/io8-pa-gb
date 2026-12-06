@@ -1,0 +1,8 @@
+@gb_chertsey|51.2|-0.7|gb|Chertsey
+Thorpe Shark Cabins|h||90||||1l8|1g1|o
+The Olde Swan Hotel|h||7|Windsor Street 27|KT16 8AY||1hi|1i5|o
+Fornham Guest House|mh|||Stonehill Road|KT16 0ER||18t|10s|o
+Foxhills|h||||||1c1|14r|o
+The Bridge Hotel|h|||Bridge Road|KT16 8JZ||1gl|1mw|o
+The Crown|h|||London Street 7|KT16 8AP||1hf|1is|o
+Travelodge|h||||||1gq|1hv|o

@@ -1,0 +1,4 @@
+@gb_kirbymisperton|54.1|-1.0|gb|Kirby Misperton
+Dewars Restaurant & Rooms|h||||YO17 6UU||t9|1hi|o
+Ashfield Caravan Park|ch||||YO17 6UU||sz|1go|mo
+Holiday Home Sales|ch||||||v3|1h9|mo

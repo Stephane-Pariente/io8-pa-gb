@@ -1,0 +1,13 @@
+@gb_freshwater|50.5|-1.7|gb|Freshwater
+Albion Hotel|h|||Gate Lane|PO40 9RA||1b9|1ga|o
+Buttercup House|mh|||Camp Road|PO40 9HL||1dp|1d5|o
+Ruskin Lodge|mh|||Guyers Road|||1cs|1ew|o
+Seagulls Rest|mh|||Colwell Chine Road|PO40 9NP||1g9|19a|o
+The Orchards|mh|||Princes Road|PO40 9ED||1fh|1bg|o
+Weston Manor|h|||Moons Hill|PO39 0HF||1c8|18l|o
+Bramble Farm|ch||||||1hp|1af|mo
+Brambles Chine|ch||||||1i8|1b0|mo
+Camp Tapnell|ch||||||1dh|1rt|mo
+Dairyman's Cottage|ch||||||1do|1rd|mo
+Longbeach Apartments|ap|||Colwell Chine Road|PO40 9NP||1gl|193|mo
+Sunset Bungalows|ch||||||1gd|190|mo

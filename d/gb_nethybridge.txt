@@ -1,0 +1,11 @@
+@gb_nethybridge|57.1|-3.8|gb|Nethy Bridge
+Nethybridge Hotel|h||70|Main Street|PH25 3DP||1a2|13z|o
+Mountview Hotel|h||11|Grantown Road|PH25 3EB||1ai|14h|o
+Abernethy Bunkhouse|ah||||||1a6|13d|o
+Nethy House Café & Rooms|mh||||PH25 3EB||19z|13o|o
+Creggan|ch||||||19e|183|mo
+Hôtel (nom non renseigné)|h||||||yw|1d1|mo
+Old Smithy|ch||||||19e|187|mo
+The Ben|ch||||||19e|183|mo
+The Grey House|ch||||PH25 3EB||1aw|14r|mo
+Travellers Cottage|ch||||||19f|1ao|mo

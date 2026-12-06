@@ -1,0 +1,6 @@
+@gb_star|51.8|-4.7|gb|Star
+The Falls Bed & Breakfast|mh||3||SA35 0AW||1fl|14c|o
+Star Mill|ch||4||SA35 0AW||1fh|13o|mo
+Star Mill Cottage|ch||3||SA35 0AW||1fi|13n|mo
+Chalet (nom non renseigné)|ch||||||asg|3lz|mo
+Chalet (nom non renseigné)|ch|||Bryn Ffynnon|LL60 6AY||b01|3my|mo

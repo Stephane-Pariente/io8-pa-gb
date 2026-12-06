@@ -1,0 +1,121 @@
+@gb_bournemouth|50.6|-2.0|gb|Bournemouth
+Hilton Bournemouth|h|4|177|Terrace Road|BH2 5EL||x1|x2|o
+Hampton by Hilton Bournemouth|h|3|120|Upper Terrace Road|BH2 5NW||x1|wt|o
+Amarillo Hotel|mh|||Frances Road 52|BH1 3SA||yu|13n|o
+Babbacombe Court Hotel|h||||||wq|vq|o
+Balmoral Hotel|h|||Kerley Road 11-13|BH2 5DW||wc|x0|o
+Bamboo Guesthouse|mh|||Upper Terrace Road 7|BH2 5NW||x4|wj|o
+Bay View Court Hotel|h|||East Overcliff Drive 35|BH1 3AH||x9|130|o
+Beacon Hotel|h|||Beacon Road|BH2 5DB||wf|wx|o
+Bonnington Beach|h|||Tregonwell Road 44|BH2 5NT||wi|wk|o
+Bourne Hall Hotel|h|||Priory Road 14|BH2 5DN||we|wu|o
+Bournemouth Backpackers Hotel|ah|||Frances Road 3|||yt|12r|o
+Bournemouth Sands|h|||West Cliff Gardens|BH2 5HR||wa|ve|o
+Bournemouth West Cliff Hotel|h|||Durley Chine Road 7|BH2 5JS||wz|uf|o
+Britannia Hotel|h|||Meyrick Road 5|BH1 3DP||x7|113|o
+Brooklands|h|||Kerley Road 1|BH2 5DW||wd|wo|o
+Burley Court Hotel|h|||Bath Road 29|BH1 2NP||xl|10u|o
+Carisbrook Hotel|h|||Tregonwell Road 42|BH2 5NT||wl|wj|o
+Carlton Hotel|h|||East Overcliff Drive|BH1 3DN||x0|11n|o
+Cavendish Bed and Breakfast|h|||Durley Chine Road 20|BH2 5LF||wt|uz|o
+Cecil Court Hotel|h|2||Durley Road 4|||ww|vc|o
+Charlesworth Hotel|h||||||wk|wn|o
+Chelsea Hotel|mh|||St. Swithun's Road 32|BH1 3RH||yt|12o|o
+Chequers Hotel|h||||||we|uu|o
+Connaught Lodge|h|||West Hill Road 32|BH2 5PH||wj|vx|o
+Cottonwood Boutique Hotel|h|||Grove Road 81|BH1 3AP||xa|138|o
+Court Royal|h||||||wc|y4|o
+Cransley|mh|||Knyveton Road 11|||yg|139|o
+Dolphins Hotel|h|||Tregonwell Road 19|BH2 5NR||x5|wg|o
+Durley Dean|h||||||w9|v5|o
+East Cliff Cottage Hotel|h|||Grove Road 57|BH1 3AT||x5|124|o
+Eurostay Bournemouthh Central|h|||Holdenhurst Road 179|||zl|12q|o
+Gervis Court Hotel|mh|||Gervis Road 38|||xe|10l|o
+Glendevon Hotel|h|||West Hill Road 85-89|BH2 5PQ||wt|vs|o
+Havana Beach House|h||||||wa|ww|o
+Heathlands Hotel|h|||Grove Road 12|BH1 3AY||xa|11o|o
+Holiday Inn|h|||Bath Road 22|BH1 2NS||xo|10c|o
+Hotel Amelia|mh|||Frances Road 6|BH1 3RZ||yq|12t|o
+Hotel Celebrity|h|||Gervis Road 47|BH1 3DD||x7|10z|o
+Hotel Collingwood|h|||Priory Road 11-13|BH2 5DF||wi|wu|o
+Hotel Fairmount|h|||Priory Road 15|BH2 5DF||wh|wq|o
+Hotel Miramar|h|||Grove Road 19|BH1 3AL||ww|10i|o
+Hotel Piccadilly|h|3||Bath Road 23|BH1 2NN||xg|10j|o
+Ibis Styles|h|||Gervis Road 16|BH1 3EQ||xl|11z|o
+Jordan's Place|mh||||||12t|tp|o
+Kensington Hotel|h|||Durley Chine Road 18|BH2 5LE||wv|ux|o
+Kensington Lodge|h||||||wt|uq|o
+Kings Langley|h||||||wi|wi|o
+Laguna|h|||Suffolk Road South 6|BH2 6AZ||y5|u8|o
+Lea Hurst Hotel|mh|||Frances Road 8|BH1 3RZ||yq|12u|o
+Mansfield Hotel|h||||||w5|v8|o
+Marlins Hotel|h||||||wf|wn|o
+Marriott Highcliff|h|||Saint Michaels Road 99-107|BH2 5DU||w6|wu|o
+Marsham Court Hotel|h||||||wu|zz|o
+Mayfair|h|||Bath Road 27|BH1 2NW||xj|10p|o
+Mayfield B&B|mh|||Frances Road 46|BH1 3SA||yt|13i|o
+Menzies East Cliff Court Hotel|h|||Grove Road|||x2|11y|o
+Montague Hotel|h||||||wg|v1|o
+Mount Stuart Hotel|h|||Tregonwell Road 31|BH2 5NT||wo|wm|o
+Nici Hotel|h|||West Hill Road|BH2 5EJ||w7|w4|o
+No. 5|h|||Durley Road 5|BH2 5JQ||wt|v4|o
+OY Kingsley Hotel|h||||||we|uy|o
+Ocean View Hotel|h|||Grove Road 83|BH1 3AP||xb|13d|o
+Parkcentral Hotel|h||||||wk|xz|o
+Parkfield B&B|mh|||Frances Road 54|||yu|13n|o
+Parkside|mh||||BH1 3SR||yz|136|o
+Pinedale|h||||||wn|wi|o
+Pinewood Bed & Breakfast|mh|||Holdenhurst Road 197|BH8 8DG||zs|132|o
+Premier Inn|h|||Westover Road|BH1 2BZ||wv|z5|o
+Premier Inn|h|||Poole Road 6-8|BH2 5QU||xm|u3|o
+Premier Inn|h|||West Cliff Road 11|BH2 5EP||wh|vs|o
+Premier Inn Bournemouth East Cliff|h|||Christchurch Road 24a|||y3|12h|o
+Queens Hotel|h|||Meyrick Road 9|BH1 3DL||x9|11f|o
+Raemur House|mh|||Holdenhurst Road 188|||zl|12x|o
+Riviera Hotel|h|||Burnaby Road 14|BH4 8JF||v7|ru|o
+Royal Bath Hotel|h|||Bath Road|BH1 2EW||wr|zk|o
+Royal Exeter Hotel|h|||Exeter Road 59|BH2 5AG||wq|xp|o
+Russell Court Hotel|h|||Bath Road 19|BH1 2EP||x2|zs|o
+Safari Bistro Hotel|h||||||wj|wd|o
+Shirley Hotel|h||||||wn|wa|o
+Silver How Hotel|h|||West Cliff Gardens|BH2 5HN||w8|vl|o
+St Michaels Hotel|h|||Saint Michael's Road 67-71|BH2 5DR||wt|w6|o
+The Applewood Hotel|h|||Durley Road 7|BH2 5JQ||wr|v3|o
+The Blue Palms Hotel|h|||Tregonwell Road 26|BH2 5NS||x1|wd|o
+The Claremont Hotel|h||||||wl|wc|o
+The Cliffeside|h|||East Overcliff Drive 31|||x6|12v|o
+The Connaught Hotel|h|||West Hill Road 30|BH2 5PH||wl|vu|o
+The Croham Hotel|h||||||wk|v4|o
+The Cumberland Hotel|h|||East Overcliff Drive 27|BH1 3AF||x5|12l|o
+The Green House|h|||Grove Road 4|BH1 3AX||x6|10l|o
+The Grove Hotel|h|||Grove Road 2|BH1 3AU||x6|10e|o
+The Hedley Hotel|h|||West Hill Road 125|BH2 5PH||wj|w4|o
+The Hermitage Hotel|h|||Exeter Road|BH2 5AH||wk|y5|o
+The Kove|h||||||wc|w9|o
+The Lodge|h|||West Hill Road 123|BH2 5PH||wj|w3|o
+The Lodge|mh|||Southcote Road 4|||yw|12q|o
+The Manchester Hotel|h|||Saint Michael's Road 56|BH2 5EB||ws|w1|o
+The New Westcliff Hotel|h|||Chine Crescent 27-29|BH2 5LB||wm|uu|o
+The Newbury Hotel|h||||||wn|wb|o
+The Norfolk Royale Hotel|h|||Richmond Hill|BH2 6EN||xs|xj|o
+The Orchid Hotel|h|4||Gervis Road 34|BH1 3DH||xg|10w|o
+The Pavilion Arms|h|||Wimborne Road 41|BH2 6NB||10f|z3|o
+The Suncliff|h|||East Overcliff Drive 29|BH1 3AG||x7|12r|o
+The Trouville Hotel|h|||Priory Road 5-7|BH2 5DH||wk|x3|o
+The Water Garden Hotel|h|||Annerley Road 2B|BH1 3PG||y4|13a|o
+Tiffanys|mh||||||wj|us|o
+Topaz Hotel|h|||Saint Michael's Road 79|BH2 5DR||wo|wa|o
+Tower House Hotel|h|||West Cliff Gardens|BH2 5HP||w4|ve|o
+Travelodge Bournemouth Seafront|h|||West Hill Road|BH2 5EG||w9|wd|o
+Tregonholme Hotel|h||||||wm|wn|o
+Trouville Lodge|h||||||wi|wy|o
+Tudor Grange Hotel|h|||Gervis Road 31|BH1 3EE||xd|11x|o
+Ullswater Hotel|h|||West Cliff Gardens|BH2 5HW||w8|v7|o
+Washington House|h|||Durley Road 3|BH2 5JQ||ww|v5|o
+Westover Gardens Hotel|h||||||x9|yd|o
+White Heather|mh|||Southcote Road 11|||yz|12q|o
+Whitely Court|h||||||wb|vk|o
+Winter Dene|mh|||Durley Road South 11|BH2 5JH||wh|v5|o
+Wood Lodge Hotel|h|||Manor Road 10|BH1 3EY||xp|13g|o
+Yenton Hotel|mh|||Gervis Road 5|BH1 3ED||xi|12w|o
+Hôtel (nom non renseigné)|h||||||ws|vu|mo

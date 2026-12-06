@@ -1,0 +1,3 @@
+@gb_blyth|55.0|-1.7|gb|Blyth
+The Commissioners Quay Inn|h|3|40|Quay Road|NE24 3AF||z7|1jl|o
+Marlow Lodge|h||||||z2|1es|o

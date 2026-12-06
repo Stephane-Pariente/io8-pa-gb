@@ -1,0 +1,4 @@
+@gb_scalby|54.2|-0.6|gb|Scalby
+Low Moor Holiday Cottages|mh|||Barmoor Lane|YO13 0DN||yg|103|o
+Scalby Hayes|mh||||YO13 0PG||ur|116|o
+The Station House|mh||||||10t|16s|o

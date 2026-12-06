@@ -1,0 +1,7 @@
+@gb_highlorton|54.5|-3.5|gb|High Lorton
+Armaside Cottage|mh||||||11t|1eq|o
+Meadow Bank|mh||||CA13 9UG||xm|1iy|o
+Midtown Cottage|mh||||||x4|1jb|o
+Swinside End Farm Bed & Breakfast|mh||||CA13 9UA||wm|1lx|o
+Terrace Farm|mh||||CA13 9TX||xw|1jk|o
+Whitbeck|mh||||CA13 9UL||wm|1j9|o

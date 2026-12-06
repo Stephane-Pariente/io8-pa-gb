@@ -1,0 +1,113 @@
+@gb_troutbeck|54.3|-3.1|gb|Troutbeck
+Askew Rigg Farm|mh||||||2n9|yj|o
+Broadoaks Country House Hotel|h|||Bridge Lane|LA23 1LA||sd|1ex|o
+Heads Cottage|mh||||||10e|20f|o
+High Fold B&B|mh||||LA23 1PG||wf|1fx|o
+Lane Head Farm Country Guest House|mh||||CA11 0SY||2l0|103|o
+Lisco Farm Bed & Breakfast|mh||||CA11 0SY||2lg|xt|o
+Netherdene B&B|mh||||CA11 0SJ||2l3|168|o
+Rawe Cottage|mh||||||10h|218|o
+Windermere Youth Hostel|ah|||Bridge Lane|LA23 1LA||sv|1ep|o
+Yew Grove|mh||||||we|1fx|o
+B2|ch||||||2ok|1eu|mo
+B3|ch||||||2ol|1eu|mo
+B4|ch||||||2ol|1et|mo
+B5|ch||||||2om|1eu|mo
+B6|ch||||||2om|1ex|mo
+B7|ch||||||2on|1ev|mo
+Bc|ch||||||2oi|1f0|mo
+Boxwood|ch|||Birkhead Cottages 1|LA23 1PQ||wu|1fz|mo
+C1|ch||||||2oi|1eu|mo
+C2|ch||||||2oh|1et|mo
+C3|ch||||||2oh|1es|mo
+C4|ch||||||2om|1ev|mo
+C5|ch||||||2om|1ew|mo
+C6|ch||||||2ok|1eu|mo
+D1|ch||||||2on|1ex|mo
+D2|ch||||||2oo|1ex|mo
+D3|ch||||||2oo|1ex|mo
+D4|ch||||||2op|1ew|mo
+D5|ch||||||2op|1ev|mo
+E1|ch||||||2om|1ez|mo
+E2|ch||||||2ol|1f0|mo
+E3|ch||||||2ol|1f0|mo
+Fellside Studios|ap|||Greengate|LA23 1NN||w9|1g7|mo
+G1|ch||||||2ok|1ey|mo
+G2|ch||||||2oj|1ez|mo
+G3|ch||||||2oj|1f1|mo
+G4|ch||||||2op|1eu|mo
+Granary Cottage|ch|||Greengate|LA23 1PF||w6|1fm|mo
+K01|ch||||||2oq|1eu|mo
+K02|ch||||||2or|1eu|mo
+K03|ch||||||2or|1eu|mo
+K04|ch||||||2os|1et|mo
+K05|ch||||||2os|1et|mo
+K06|ch||||||2ot|1es|mo
+K07|ch||||||2ou|1es|mo
+K08|ch||||||2ou|1er|mo
+K09|ch||||||2ou|1er|mo
+K10|ch||||||2ot|1eq|mo
+K11|ch||||||2ot|1ep|mo
+K12|ch||||||2ot|1eo|mo
+K13|ch||||||2os|1ep|mo
+K14|ch||||||2or|1ep|mo
+K16|ch||||||2or|1ep|mo
+K17|ch||||||2oq|1eq|mo
+K18|ch||||||2op|1er|mo
+K19|ch||||||2on|1el|mo
+K20|ch||||||2om|1el|mo
+K21|ch||||||2om|1el|mo
+K22|ch||||||2ol|1em|mo
+K23|ch||||||2op|1ep|mo
+K24|ch||||||2op|1eo|mo
+K25|ch||||||2op|1en|mo
+K26|ch||||||2oo|1em|mo
+K27|ch||||||2oo|1el|mo
+K28|ch||||||2oo|1ek|mo
+K29|ch||||||2oo|1ej|mo
+Ls3|ch||||||2oi|1ev|mo
+M1|ch||||||2oj|1ew|mo
+M2|ch||||||2oj|1ew|mo
+M3|ch||||||2oj|1ev|mo
+M4|ch||||||2oj|1ev|mo
+S1 & S3|ch||||||2oo|1et|mo
+S2 & S4|ch||||||2oo|1es|mo
+S5|ch||||||2on|1er|mo
+S6|ch||||||2on|1eq|mo
+S7 & S8|ch||||||2on|1ep|mo
+T01|ch||||||2og|1ee|mo
+T02|ch||||||2og|1ef|mo
+T03|ch||||||2oh|1ef|mo
+T04|ch||||||2oh|1eg|mo
+T05|ch||||||2oh|1eh|mo
+T06|ch||||||2oh|1ei|mo
+T07|ch||||||2oi|1ek|mo
+T08|ch||||||2oi|1el|mo
+T09|ch||||||2oh|1el|mo
+T10|ch||||||2oh|1em|mo
+T11|ch||||||2og|1en|mo
+T12|ch||||||2og|1en|mo
+T13|ch||||||2of|1eo|mo
+T14|ch||||||2of|1eo|mo
+T15|ch||||||2oe|1ep|mo
+T16|ch||||||2oe|1ep|mo
+T17|ch||||||2od|1en|mo
+T18|ch||||||2od|1em|mo
+T19|ch||||||2od|1el|mo
+T20|ch||||||2oc|1el|mo
+T21|ch||||||2oc|1ek|mo
+T22|ch||||||2oc|1ej|mo
+T23|ch||||||2of|1ek|mo
+T24|ch||||||2of|1ek|mo
+T25|ch||||||2of|1ej|mo
+T26|ch||||||2oe|1ei|mo
+T27|ch||||||2oe|1eh|mo
+T28|ch||||||2oe|1eg|mo
+T29|ch||||||2oe|1ef|mo
+T30|ch||||||2od|1ef|mo
+Ullswater Suites|ap||||||2og|1f8|mo
+W1|ch||||||2oi|1ex|mo
+W2|ch||||||2oh|1ey|mo
+W3|ch||||||2oh|1ew|mo
+W4|ch||||||2oh|1ew|mo
+Whitbarrow Village|ch||||||2om|1ev|mo

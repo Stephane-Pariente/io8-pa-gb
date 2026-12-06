@@ -1,0 +1,18 @@
+@gb_sunderland|54.8|-1.6|gb|Sunderland
+Hilton Garden Inn Sunderland|h|3|141|Vaux Brewery Way|SR5 1SN||w5|1n5|o
+Roker Hotel|h||43|Roker Terrace|SR6 9ND||yg|1sp|o
+April Guest House|mh|||St George's Terrace 12|SR6 9LX||y6|1se|o
+Boars Head|h||||||ur|1s2|o
+Comfort Inn (closed to public)|h||||||wz|1bg|o
+Grand Hotel|h|||Queens Parade|SR6 8DB||114|1sa|o
+Holiday Inn Sunderland|h|||Keel Square|SR1 3DS||tv|1ne|o
+Marina View|mh||||||xo|1sn|o
+Premier Inn|h|||Hind Street 1-3|SR1 3QD||th|1m0|o
+Queen Victoria Hotel|h|||Harbour View|SR6 0PQ||xr|1sy|o
+Roker View Guesthouse|mh||||||xm|1se|o
+The Lemonfield|mh||||SR6 8EE||10u|1rr|o
+The Mayfield|mh||||||10v|1rr|o
+The Seaburn Inn|h||||||11r|1s4|o
+Travelodge|h|||Low Row|SR1 3PY||t8|1mh|o
+Lighthouse Keeper's Cottage 1|ch||||||1bb|1tf|mo
+Lighthouse Keeper's Cottage 2|ch||||||1bb|1th|mo

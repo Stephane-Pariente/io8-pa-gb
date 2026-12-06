@@ -1,0 +1,37 @@
+@gb_doncaster|53.3|-1.4|gb|Doncaster
+Hilton Garden Inn Doncaster Racecourse|h|4|154|Leger Way|DN2 6BB||1oy|29c|o
+Balmoral Hotel|h|||Thorne Road 129|DN2 5BH||1rw|26s|o
+Beech Grove Lodge|mh|||Station Road|DN9 3AF||1hv|35u|o
+Campanile Hotel|h|||Booth Avenue|DN4 5JN||1nj|2c5|o
+Danum Hotel|h|||High Street 32|DN1 1DN||1pt|226|o
+Doncaster International Hotel|h|||Decoy Bank South|DN4 5PD||1kz|27a|o
+Fishlake Mill|mh|||East Field Road|DN7 5LH||2gg|2x8|o
+HEX Hotel|h||||||1iy|2vj|o
+Holiday Inn Doncaster A1|h|||High Road|DN4 9UX||1jg|1pw|o
+Holiday Inn Express|h|||Bullrush Grove|DN4 8SJ||1iz|257|o
+Marston's Inn|h||||||2g2|39q|o
+Mount Pleasant Hotel|h|||Great North Road|DN11 0HW||1bk|2sq|o
+Premier Inn|h|||Herten Way|DN4 7NW||1mw|2a7|o
+Premier Inn|h|||Wilmington Drive|DN4 5PJ||1lh|281|o
+Premier Inn|h|||High Fisher Gate 1|DN1 1QZ||1qn|222|o
+Prime Lodge|h|||Ten Pound Walk|DN4 5HX||1ng|22p|o
+Ramada|h|||First Avenue|DN9 3GP||1f5|2z7|o
+Regent Hotel|h|||Regent Square|DN1 2DS||1pn|23s|o
+Rigsbys|mh|||Thorne Road 84|DN2 5BL||1rk|26i|o
+Rossington Hall|h|||Great North Road|DN11 0HR||199|2rv|o
+Rutland House|mh|||Rutland Street|DN1 2BF||1qg|255|o
+Self Catering|h||||||1bx|2sb|o
+The Beverley Inn|h|||Thorne Road 117|DN3 2JE||1y9|2k7|o
+The Crown Hotel|h||||DN10 6JW||107|2xa|o
+The Earl of Doncaster|h|||Bennetthorpe|DN2 6AD||1oy|25v|o
+The Fair Green Hotel|h||||||2ea|3di|o
+The Kellett Hotel|h|||Thorne Road 87,89|DN1 2ES||1qt|250|o
+The Moorends Hotel|h||||||2jd|3gh|o
+Thorne Central Guest House|mh|||Queen Street 11A|DN8 5AA||2en|3d0|o
+Travelodge|h|||Junction 5|DN8 5GS||292|356|o
+Travelodge - Doncaster Lakeside|h|||Lakeside Boulevard|DN4 5PL||1le|29d|o
+Travelodge Doncaster|h|||Leys Lane|DN6 8LR||285|1f9|o
+Wheatley Hotel|h||||||1v5|2ch|o
+Chalet (nom non renseigné)|ch||||||2a3|39m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Balby Road 228|DN4 0NE||1m4|1yb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tickhill Road 44|DN4 8QE||1jp|1wl|mo

@@ -1,0 +1,11 @@
+@gb_wrexham|52.9|-3.3|gb|Wrexham
+Belmont Hotel|h|||Belmont Road|||12t|2bl|o
+Holt Lodge|h||||||19w|2xn|o
+Premier Inn - Wrexham Town Centre|h|||Jacques Way|LL11 2BY||15h|2al|o
+Premier Inn Wrexham|h||||||1dy|2g2|o
+Ramada Plaza Hotel|h||||||15n|280|o
+The Wynnstay Arms Hotel - Marston's Inn|h|||Yorke Street|LL13 8LP||14a|2du|o
+Travelodge|h||||||zi|22y|o
+The Grousemoor|ch||7|Ruthin Road|LL11 3AB||17t|w3|mo
+Cefn Park|ch||||||133|2m9|mo
+Llys Nantgarw|ap|||Llys Nantgarw|||14s|2aj|mo

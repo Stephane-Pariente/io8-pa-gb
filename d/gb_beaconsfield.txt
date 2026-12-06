@@ -1,0 +1,7 @@
+@gb_beaconsfield|51.4|-0.8|gb|Beaconsfield
+Ibis Budget Beaconsfield|h||105|ExtraMSA Beaconsfield Services|HP9 2SE||1g5|1c2|o
+Crazy Bear|h|||Wycombe End 73|HP9 1LX||1k3|192|o
+Crowne Plaza|h|||Oxford Road|HP9 2XE||1i9|1kb|o
+Pinfield Hotel|h||||||1ah|1i5|o
+Travelodge Beaconsfield Central|h|||Aylesbury End|HP9 1LW||1kb|19b|o
+YHA Jordans Hostel|ah||||||1md|1lp|o

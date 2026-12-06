@@ -1,0 +1,57 @@
+@gb_sandown|50.5|-1.3|gb|Sandown
+Altavia Hotel|h|||Beachfield Road 18|PO36 8NA||16a|134|o
+Ashleigh|mh|||Sandown Road 81|PO36 9LE||14j|10g|o
+Bayshore Hotel|h|||Pier Street 12,14,16|PO36 8JX||16g|13z|o
+Bell Lodge Hotel|h|||Melville Street 52|PO36 8LF||16u|139|o
+Belmore B&B|mh|||Station Avenue 99,101|PO36 8HD||17b|14q|o
+Bertram Lodge|h|||Leed Street 3|PO36 9DA||17c|12z|o
+Burlington Hotel|h|||Avenue Road 5,7,9|PO36 8BN||17k|15h|o
+Caprera Hotel|h|||Melville Street 9|PO36 8LE||16q|13d|o
+Carisbrooke House Hotel|h|||Beachfield Road 11|PO36 8NA||16f|138|o
+Chad Hill Hotel|h|||Hill Street 7|PO36 9DD||16z|12o|o
+Channel View Hotel|h|||Royal Street 4,6,8|PO36 8LP||16m|13d|o
+Chaston Manor Hotel|h|||Broadway 72|PO36 9AA||181|13z|o
+Cherrylee|mh|||Beachfield Road 15|PO36 8LT||16k|13l|o
+Chester Lodge Hotel|h|||Beachfield Road 7|PO36 8NA||16e|133|o
+Claremont Hotel|h|||Leed Street 8|PO36 8JQ||176|13g|o
+Cliff Lodge|h|||Cliff Path 13|PO36 8PL||14h|116|o
+Denewood|h|||Victoria Road 7,9|PO36 8AL||17g|151|o
+Fernside Hotel|h|||Station Avenue 30|PO36 9BW||17f|137|o
+Friends Hotel|h|||Hill Street 8|PO36 9DD||175|12m|o
+Haytor Lodge|h|||Cliff Path 16|PO36 8PL||14d|116|o
+High Pines|mh|||Lower Road|PO36 0HL||1a8|zl|o
+Hotel Maria|h|||Culver Parade 3,5,7|PO36 8AS||17g|15u|o
+Inglewood|h|||Avenue Road 15|PO36 8BN||17o|15h|o
+Lyndhurst House|mh|||Royal Crescent 8|PO36 8LZ||16m|133|o
+Malvern Hotel|h|||Leed Street 18,20|PO36 8JG||175|13t|o
+Marina|h|||Culver Parade 17|PO36 8AT||17k|164|o
+Melville Hall Hotel|h|||Melville Street|PO36 9DH||16o|12j|o
+Montague House B&B|mh|||Station Avenue 109|PO36 8HD||17b|14v|o
+Montpelier|h|||Pier Street 5|PO36 8JR||16o|144|o
+Oaklands House|h|||Morton Road|PO36 0BP||1cb|170|o
+Osterley Lodge|mh|||Sandown Road 62|PO36 9JX||14c|10l|o
+Piers View|h|||Cliff Path 20|PO36 8PL||14a|114|o
+Premier Inn|h|||Newport Road|PO36 9PE||14u|xn|o
+Premier Inn|h|||Esplanade 2,6,8|PO36 8LA||16n|14d|o
+Rooftree Hotel|h|||Broadway 26|PO36 9BY||16w|132|o
+Royal Pier Hotel|h|||Pier Street 10|PO36 8JP||16j|141|o
+Sandhill Private Hotel|h|||Hill Street 6|PO36 9DB||17b|12n|o
+Sandown Hotel|h|||Culver Parade 1|PO36 8AS||17e|15q|o
+Sandown Manor Hotel|h|||Yaverland Road|PO36 8QS||19s|1a6|o
+Sandringham Hotel|h|||High Street|PO36 8AH||178|15l|o
+Sands Hotel|h|||Culver Parade 19,21|PO36 8AT||17m|165|o
+St Austell Guest House|mh|||Station Avenue 22|PO36 9BW||17g|12z|o
+The Berney Hotel|h|||Victoria Road 24|PO36 8AL||17k|152|o
+The Caledonian|h|||Melville Street|PO36 9DJ||16i|11y|o
+The Lodge On The Marsh|mh|||Quay Lane|PO36 0BD||1el|1aj|o
+The Lorron|h|||Sandown Road 90|PO36 9JX||13v|10h|o
+The Westfield|mh|||Broadway 17A|PO36 9BY||176|130|o
+The Wight Hotel|h|4||Avenue Road 11|PO36 8BN||17o|15c|o
+The Wight Orchid Island Hotel|h|||Leed Street 33|PO36 8JE||178|146|o
+Trouville Hotel|h|||Esplanade 10,12,14,16|PO36 8LB||16q|14j|o
+Victoria Lodge Hotel|h|||Victoria Road|PO36 8AL||17i|15d|o
+White House Hotel|h|||Leed Street 9|PO36 8JQ||17a|13a|o
+Whitecliff View|h|||Leed Street 14|PO36 8JG||176|13p|o
+Wight Bay Hotel|h|||Royal Street 2|PO36 8LP||16j|13e|o
+Wighthill Hotel|h|||Leed Street 2|PO36 9DA||178|12t|o
+Sandown Bay Holiday Centre|ch|||Yaverland Road|PO36 8QR||19u|1b5|mo

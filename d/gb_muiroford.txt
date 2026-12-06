@@ -1,0 +1,10 @@
+@gb_muiroford|57.4|-4.6|gb|Muir of Ord
+Carndaisy House|mh||||||12n|w6|o
+Glebe Cottege|mh|||Marybank Muir Of Ord Highlands IV6 7UL|||13m|st|o
+Home Farm Bed and Breakfast|mh||||IV6 7XN||10v|yg|o
+Muir Bank|mh||||IV6 7TD||wq|139|o
+Ord Arms Hotel|h|||Great North Road|IV6 7XR||ya|12e|o
+Ord House Hotel|h|||Ord Drive|IV6 7UH||xb|wt|o
+The Dower House|mh||||IV6 7XN||10e|11g|o
+Big Skye Lodges|ch||||||107|1fv|mo
+Chalet (nom non renseigné)|ch||||||z2|19w|mo

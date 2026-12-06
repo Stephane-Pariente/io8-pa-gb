@@ -1,0 +1,32 @@
+@gb_harrogate|53.8|-2.0|gb|Harrogate
+DoubleTree by Hilton Harrogate Majestic Hotel & Spa|h|4|184|Ripon Road|HG1 2HU||1iq|3ip|o
+Bewerley Hall Farm Holidays|mh||||||24s|1x6|o
+Cairn Hotel|h||||||1iu|3hn|o
+Crowne Plaza|h|||King's Road|HG1 1XX||1iu|3jf|o
+Grassfield Hall|mo||||||282|1s5|o
+Green Acres Bed & Breakfast|mh||||||1n0|2no|o
+Hotel du Vin|h|||Prospect Place W Pk 11|HG1 1LB||1h4|3jj|o
+Nidd Hall|h|||Town Street|HG3 3BN||1vd|3js|o
+Premier Inn|h||||||1e5|3ns|o
+Premier Inn|h||||||1in|3j3|o
+Roslyn House|mh||||||27r|1uf|o
+Rudding Park Hotel|h||||HG3 1JH||1c7|3wp|o
+Talbot House|mh||||||27k|1uv|o
+The Boar's Head|h|||Main Street|HG3 3AY||1up|3c2|o
+The Cedar Court Hotel|h||||||1h8|3mn|o
+The Crown Hotel|h||||HG1 2RZ||1ht|3i5|o
+The Harrogate Inn|h|||Ripon Road 1|HG1 2SY||1i9|3id|o
+The Inn at Cheltenham Parade|h|||Cheltenham Parade 26-30|HG1 1DB||1i5|3jg|o
+The Kestrel|h||||||1e6|41k|o
+The Old Swan|h||||HG1 2SR||1id|3hl|o
+The West Park Hotel|h|||West Park 19|HG1 1BJ||1ge|3jr|o
+The Yorkshire|h|||Prospect Pl W Pk|HG1 1LA||1he|3je|o
+Travelodge|h||||||1ht|3io|o
+Travelodge West Park|h||||||1gj|3k3|o
+White Hart Hotel|h||||||1hj|3i3|o
+Cardale Escapes|ch||||||1dt|362|mo
+Chalet (nom non renseigné)|ch||||||16a|42c|mo
+Helme Pasture Lodges and Cottages|ch||||HG3 4DR||20e|2em|mo
+Hôtel (nom non renseigné)|h||||||267|1wn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1iz|3jz|mo
+Reservoir View|ch||||||2k3|1et|mo

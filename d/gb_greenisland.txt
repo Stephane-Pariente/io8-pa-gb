@@ -1,0 +1,4 @@
+@gb_greenisland|54.5|-6.0|gb|Greenisland
+Beechgrove|mh|3|7||||1np|16h|o
+Coastguard Boathouse|mh||||||1c7|ss|o
+Rose Cottage B&B|mh|||Shore Road 160|BT38 8TT||1ij|13s|o

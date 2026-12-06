@@ -1,0 +1,6 @@
+@gb_cannock|52.5|-2.2|gb|Cannock
+Days Inn|h||||||19v|1ss|o
+Holiday Inn|h|||Bridge Street|WS11 0DQ||1c7|1cl|o
+Oak Farm Hotel|h|||Watling Street|WS11 1SB||1fl|y5|o
+Premier Inn|h||||||1cj|1da|o
+Travelodge|h||||||13n|14m|o

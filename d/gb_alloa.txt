@@ -1,0 +1,5 @@
+@gb_alloa|56.0|-4.0|gb|Alloa
+Alba Claremont|h|||Kellie Place 23|FK10 2DW||wp|1k0|o
+Dunmar House Hotel|h|||Dunmar Drive|FK10 2EN||z0|1eu|o
+Garvally House Guest House|mh|||Grange Road 13|FK10 1LR||vs|1j3|o
+Inglewood House|h|||Tullibody Road|FK10 2HU||z6|1ii|o

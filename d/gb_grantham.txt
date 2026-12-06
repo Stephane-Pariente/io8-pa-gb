@@ -1,0 +1,24 @@
+@gb_grantham|52.6|-0.9|gb|Grantham
+Allington Manor|h|||Bottesford Road|NG32 2DH||2pr|1bz|o
+Ancaster Bed & Breakfast|mh|||Ermine Street 63|NG32 3QJ||2yh|2t6|o
+Belton Wood Hotel|h|||Grantham Road|NG32 2LN||2nn|22v|o
+Black Bull Inn|mh|||Woolleys Lane|NG33 5LL||1e9|28f|o
+Eden House Hotel|h||||||2gp|1ye|o
+Kelling House Bed and Breakfast|mh|||West Street 17|NG32 2NL||2t1|268|o
+Olde Barn Hotel|h|||Tollbar Road|NG32 2HT||2wn|1ou|o
+Premier Inn|h|||Harlaxton Road|NG31 7JT||2ae|1tj|o
+Red House Guest House|mh|||North Parade 74|NG31 8AN||2g9|1yh|o
+Stoke Rochford Hall|h||||NG33 5EJ||1vb|20q|o
+The Angel And Royal Hotel|h|||High Street 3-5|NG31 6PN||2f2|1zg|o
+The Avenue Hotel|h|||Avenue Road 32-34|NG31 6TH||2eg|20i|o
+The Fox|mh|||Great North Road|NG33 5LN||1a1|28e|o
+The Manners|h|||Croxton Road|NG32 1RH||23o|zb|o
+The Studio|mh|||Glen Road 63|NG33 4RJ||18b|2sq|o
+Tollemache Arms|h|||Main Street|NG33 5SA||1ii|1ks|o
+Travelodge|h|||Old Great North Road|NG32 2AB||2op|1pk|o
+Travelodge Colsterworth|h||||||1k6|28r|o
+Travelodge New Fox|h|||Great North Road|NG33 5LN||19h|27w|o
+Urban Leisure Hotel|h|||Swingbridge Road|NG31 7XT||2bc|1uf|o
+Auberge de jeunesse (nom non renseigné)|ah|||Station Road 19|NG33 4RA||13x|359|mo
+Fulbeck Gardens Cottage|ch||||||3fr|2h1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2g3|13n|mo

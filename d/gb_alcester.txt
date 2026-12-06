@@ -1,0 +1,5 @@
+@gb_alcester|52.0|-2.1|gb|Alcester
+Broom Hall|h|||Bidford Road|B50 4HE||1cy|1sj|o
+Kings Court Hotel|h||||B49 5QQ||1sf|1p4|o
+Travelodge Stratford Alcester|h||||B49 6PQ||1kl|1q3|o
+The Lodge at the Old Windmill|ch||||||1mg|uy|mo

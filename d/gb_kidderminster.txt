@@ -1,0 +1,9 @@
+@gb_kidderminster|52.2|-2.4|gb|Kidderminster
+Brockencote Hall Hotel|h||||||17m|1sn|o
+Gainsborough Hotel|ah|||Bewdley Hill 23|DY11 6BS||1f5|10x|o
+Premier Inn|h|||Weavers Wharf|DY10 1AA||1fu|157|o
+Travelodge|h|||Park Lane|DY11 6TL||1e6|14e|o
+Travelodge Hartlebury|h||||||x6|1a4|o
+Chalet (nom non renseigné)|ch||||||y8|10u|mo
+Chalet (nom non renseigné)|ch||||||xf|115|mo
+Hôtel (nom non renseigné)|h||||||1ap|1ji|mo

@@ -1,0 +1,28 @@
+@gb_portellen|55.5|-6.4|gb|Port Ellen
+40 Pier Road|mh|4|2|Frederick Crescent 40|PA42 7DJ||zn|1mn|o
+Ardbeg House|h|||Charlotte Street 18|PA42 7DF||zx|1mt|o
+Askernish|mh|||Frederick Crescent 49|PA42 7DJ||zu|1mq|o
+Balaclava Croft|mh||||||12m|1k0|o
+Cala Sith|mh|||Frederick Crescent 39|PA42 7DJ||zp|1mh|o
+Caladh Sona|mh|3||Frederick Crescent 53|PA42 7BD||zw|1my|o
+Carraig Fhada|mh||||PA42 7AX||xd|1fo|o
+Eilidh's Guest House|mh|||Frederick Crescent|PA42 7BD||102|1nk|o
+Glenegedale House|mh||||PA42 7AS||1fn|16k|o
+Glenmachrie Guest House|mh||||||1dr|17d|o
+Moorburn Bed and Breakfast|mh|||Glenedale Lotts|PA42 7DD||1k6|1em|o
+No.1 Charlotte Street|h|||Charlotte Street 1|PA42 7DF||10f|1ml|o
+The Dower House|mh||||||182|2h9|o
+The Grange|mh||||||10e|1os|o
+The Machrie|h|4|||||18w|15f|o
+The Old Excise House|mh||||PA42 7DS||10i|1u3|o
+The Trout Fly|mh|||Charlotte Street 8|PA42 7DF||107|1mr|o
+Tigh-na-Suil|mh|3|||||11w|24q|o
+Chalet (nom non renseigné)|ch||||||18r|15s|mo
+Coillabus Cottage|ch||||||w9|13n|mo
+Emerivale Cottage|ch||||||11f|1hz|mo
+Juniper Cottage|ap||||||1k8|1ep|mo
+Lagavulin Hall|ch||||||113|221|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z3|1dt|mo
+Muran Cottage|ap||||||16v|12l|mo
+Sgeir Cottage|ap||||||16v|12k|mo
+Tràigh Cottage|ch||||||16w|11r|mo

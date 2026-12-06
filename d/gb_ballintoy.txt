@@ -1,0 +1,8 @@
+@gb_ballintoy|55.0|-6.5|gb|Ballintoy
+Cosy Cottage on the Causeway coast and Glens|h|3|2||||1h1|1ef|o
+Ballintoy B&B|mh|||Main Street|||1to|141|o
+Ropebridge House B&B|mh|||Whitepark Road|||1tt|15b|o
+Sheep Island View Hostel|ah|||Main Street 42a|BT54 6LX||1ti|12n|o
+The Castle B&B|mh||||||1u6|11d|o
+The Whins B&B|mh|||Straid Road 58|BT54 6NP||1k7|15w|o
+Knocklayde View|ap|||Lagavara Road 4A|||1op|19r|mo

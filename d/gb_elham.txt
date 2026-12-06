@@ -1,0 +1,4 @@
+@gb_elham|51.0|1.0|gb|Elham
+Abbot's Fireside Hotel|h|||High Street|CT4 6TD||16k|ur|o
+Chalet (nom non renseigné)|ch|||Cock Lane|CT4 6TL||16h|v7|mo
+Chalet (nom non renseigné)|ch||||||19z|sy|mo

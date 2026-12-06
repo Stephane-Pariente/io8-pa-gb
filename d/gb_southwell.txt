@@ -1,0 +1,7 @@
+@gb_southwell|52.9|-1.2|gb|Southwell
+Old Vicarage Hotel|h||||NG25 0NB||1d0|1sr|o
+Saracen's Head|h|||Market Place|NG25 0HE||1dg|1vv|o
+The Crown Hotel|h|||Market Place 11|NG25 0HE||1de|1vz|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ir|1gy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cj|1vd|mo
+Oxton Hill Cottages|ch||||||18g|19b|mo

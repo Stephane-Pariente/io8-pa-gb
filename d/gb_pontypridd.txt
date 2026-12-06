@@ -1,0 +1,6 @@
+@gb_pontypridd|51.5|-3.6|gb|Pontypridd
+Blueberry|h|||Market Street 7-8|CF37 2ST||sg|201|o
+Heritage Park Hotel|h||||||um|1m7|o
+Llechwen Hall Hotel|h||||||136|291|o
+Rheola Hotel|h||||||vv|1gs|o
+Ty Gwyn Guest House|h||||||u8|1p9|o

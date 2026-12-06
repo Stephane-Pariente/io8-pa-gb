@@ -1,0 +1,4 @@
+@gb_moretonhampstead|50.5|-3.9|gb|Moretonhampstead
+Cookshayes B & B|mh||||TQ13 8LG||18g|10c|o
+The Walled Garden B & B|mh|||Mount Pleasant|TQ13 8NY||18d|10w|o
+The White Hart Hotel|h|||George Street|TQ13 8NL||18n|11h|o

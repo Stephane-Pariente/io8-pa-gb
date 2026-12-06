@@ -1,0 +1,32 @@
+@gb_portrush|55.0|-6.9|gb|Portrush
+The Marcus Portrush, Tapestry Collection by Hilton|h||80|Main Street 39 - 41|BT56 8BN||1lh|1we|o
+Marine & Lawn Portrush|h||34|Main Street 67-71|BT56 8BN||1lo|1w4|o
+Dunluce Lodge|h||7|Dunluce Road 109|BT56 8NB||1k6|275|o
+Albany Lodge|h|||Eglinton Street 2|BT56 8DX||1l5|1wq|o
+All Seasons B&B|mh|||Coleraine Road 126|BT56 8HN||1gr|1vd|o
+Antique House|mh|||Portstewart Road 24|BT56 8EQ||1iq|1vf|o
+Antrim House|h|||Eglinton Street 14|BT56 8DX||1l1|1wq|o
+Anvershiel House|mh|||Coleraine Road 16|BT56 8EA||1iy|1w2|o
+Avarest House|mh|||Mark Street 64|BT56 8BU||1ll|1w0|o
+Beulah House|mh||||||1kx|1x5|o
+Cromore Halt Restaurant and B&B|mh|||Station Road 168|BT55 7PU||1eq|1kc|o
+Cul-Erg House|mh||||||1gc|1ec|o
+Elephant Rock Hotel|h|||Landsdowne Crescent 17|||1mb|1vk|o
+Golflinks Hotel|h|||Bushmills Road|BT56 8JF||1iz|21s|o
+Harbour Heights|mh|||Kerr Street 17|BT56 8DG||1l6|1w6|o
+Magherabuoy House Hotel|h|||Magheraboy Road 41|BT56 8NX||1fw|1w5|o
+North Coast B&B and Motel|mo|||Coleraine Road 122|BT56 8HN||1gu|1vi|o
+Portrush Holiday Hostel|ah|||Princess Street 24|||1m3|1vc|o
+Prospect B&B|mh||||||1mc|1vj|o
+Rambler Inn|h||||||1f5|1eq|o
+Rick's Causeway Coast Hostel|ah|||Victoria Terrace 4|||1gc|1ep|o
+Royal Court Hotel|h||||||1kt|298|o
+The Marcus Portrush|h|||Main Street 39-41|BT56 8BN||1li|1wg|o
+The Port Hotel|h|||Main Street 53-57|BT56 8BN||1lm|1w9|o
+The Portrush Atlantic Hotel|h|||Main Street 73|BT56 8BN||1lr|1w2|o
+Wanderin' Height B&B|mh||||||1g4|1ew|o
+Ashlea Bungalow|ch|||Magheraboy Road 39|BT56 8NX||1fs|1wl|mo
+Ashlea Cottages|ch|||Magheraboy Road 39|BT56 8NX||1fu|1wg|mo
+Chalet (nom non renseigné)|ch||||||1j1|2bk|mo
+Strathroy Mews|ch||||||1jm|1yz|mo
+The Rosses|ch|||Dunluce Road 111|||1jv|26l|mo

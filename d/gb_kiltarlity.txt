@@ -1,0 +1,8 @@
+@gb_kiltarlity|57.3|-4.8|gb|Kiltarlity
+Broomhill|mh||||IV4 7JH||11h|2fd|o
+Cherry Trees|mh|4||11|IV4 7JQ||zn|2ce|o
+The Cnoc Hotel|h|3|||IV4 7JU||zp|131|o
+Culmill Lodges|ch||||||11b|2go|mo
+Glenview Chalet Park|ch||||||v2|2hs|mo
+Highland Premier Pods|ch||||||wa|27g|mo
+Kiltarlity Lodges|ch|3|||IV4 7HR||wj|2i2|mo

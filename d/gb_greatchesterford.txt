@@ -1,0 +1,7 @@
+@gb_greatchesterford|51.9|0.0|gb|Great Chesterford
+Cross Keys Hotel|h||||||y8|1uf|o
+Crown House|h|||London Road|CB10 1NY||19i|1i2|o
+Premier Inn|h||||||v3|1zz|o
+The Saffron Hotel|h|||High Street 8-12|CB10 1AZ||yg|1u7|o
+Maison d'hôtes (nom non renseigné)|mh|||Newmarket Road|CB10 1NS||193|1hp|mo
+The Dutch Barn|ch||||||14l|2gb|mo

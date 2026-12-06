@@ -1,0 +1,26 @@
+@gb_loughborough|52.6|-1.4|gb|Loughborough
+Elite Athlete Centre and Hotel|h||44||||1aq|1an|o
+The Cedars Hotel|h|2|36|Cedar Road|LE11 2AB||18p|1l4|o
+Burleigh Court|h|||Loughborough University (West Park)|LE11 3TD||18x|18s|o
+Caravelli|h|||Sparrow Hill 11|||1cc|1iq|o
+Charnwood Regency|mh||||||1a5|1jy|o
+Falcon Inn Rooms|mh|||Main Street|LE12 5DG||1lb|u0|o
+Great Central Hotel|h||||||1au|1k2|o
+Guest House at Rempstone|mh|||Main Street|LE12 6RH||1nj|1yd|o
+Holywell House|mh|||Leicester Road 68A|||1av|1j6|o
+Jaylets|mo||||||1hc|14o|o
+Number 88|mh||||||1am|1je|o
+Premier Inn|h|||Southfield Road|LE11 9SA||1au|1i1|o
+Quora Meadows|mh||||||1d8|1j1|o
+Quorn Country Hotel, Charnwood House|h|4||Leicester Road 66|LE12 8BB||13h|1tb|o
+Quorn Grange Hotel|h|||Wood Lane 88|LE12 8DB||122|1uf|o
+Ramada Loughborough|h|||High Street|LE11 2QL||1bi|1i7|o
+Sheba B&B|mh||||LE12 6LW||1rz|1oe|o
+The Forge Guest Rooms|mh|||Main Street 14|LE12 5DG||1lq|t5|o
+The Link Hotel|h||||||196|151|o
+The Mountsorrel Guest House|h||||||11k|1xr|o
+The Royal Oak|mh|||The Green 26|LE12 5DB||1kl|w6|o
+Travelodge|h||||||1ch|1gp|o
+David Collett Hall|ap||||||196|18y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c5|253|mo
+Motel (nom non renseigné)|mo||||||1hd|14n|mo

@@ -1,0 +1,19 @@
+@gb_inverurie|57.1|-2.8|gb|Inverurie
+Ardennan House Hotel|h|||Ardennan Road|AB51 3XD||1bg|3a6|o
+Banks Of Ury|h|||High Street 20|AB51 3XQ||1en|3am|o
+Bennachie Lodge|h||||||113|2st|o
+Broadsea Farmhouse|mh||||||1di|2ff|o
+Earlsmohr Bed & Breakfast|mh|||High Street 85|AB51 3QJ||1ds|3av|o
+Grant Arms Hotel|h||||||z8|24h|o
+Kintore Arms|h|||High Street 83|AB51 3QJ||1du|3as|o
+Meldrum House Hotel|h||||||1xw|3rd|o
+Morris‘s Hotel|h||||||1t9|3p7|o
+Pittodrie House Hotel|h||||||1l1|2aa|o
+Rothney House B&B|mh||||||1tw|1ds|o
+Strathburn Hotel|h|||Burghmuir Drive|AB51 4GY||1g7|340|o
+Thainstone House|h||||||17w|38l|o
+The Commercial Hotel|h||||||1vf|1g1|o
+The Redgarth|h||||||1tl|3qy|o
+The Sidings|h|||Loco Works Road|AB51 4FY||1ge|39g|o
+White Heather Bed and Breakfast|mh|||Meikle Wartle|AB51 5AA||21z|2mt|o
+Hôtel (nom non renseigné)|h||||||2j6|34c|mo

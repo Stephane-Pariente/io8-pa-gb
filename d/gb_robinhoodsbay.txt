@@ -1,0 +1,8 @@
+@gb_robinhoodsbay|54.3|-0.7|gb|Robin Hood's Bay
+Glen-Lyn|mh|||Station Road|YO22 4RA||11d|19m|o
+North Ings B&B|mh|||Station Road North Ings|||11j|19k|o
+Northcliff B&B|mh|||Mount Pleasant North|YO22 4RE||11t|1a0|o
+Olsen Cottage Sunnyside|mh|||6|YO22 4SR||108|1ac|o
+The Bay Hotel|h|||The Dock|YO22 4SJ||108|1an|o
+The Villa B&B|h|||Station Road|YO22 4RA||11j|19p|o
+Station Waiting Rooms Loft|ap|||Station Road|YO22 4RA||11k|18s|mo

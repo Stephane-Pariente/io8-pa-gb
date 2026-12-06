@@ -1,0 +1,6 @@
+@gb_greatlangdale|54.3|-3.3|gb|Great Langdale
+New Dungeon Ghyll Hotel|h||||LA22 9JX||15d|1mr|o
+Old Dungeon Ghyll Hotel|h||||LA22 9JY||14e|1ir|o
+Long House|ch||||||15u|1rf|mo
+Raven Crag|ch||||||14k|1is|mo
+Yan, Tan & Tethera cottages|ch||||||15v|1re|mo

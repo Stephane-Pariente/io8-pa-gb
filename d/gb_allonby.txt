@@ -1,0 +1,10 @@
+@gb_allonby|54.6|-3.6|gb|Allonby
+Baywatch Hotel|h||||||1ba|1b3|o
+Blue Dial Caravan Park|ch||||||16c|199|mo
+Chalet (nom non renseigné)|ch||||||1db|1br|mo
+Manor House Park|ch|||Edderside Road|CA15 6RA||1h1|1gc|mo
+Mayfair Caravan Park|ch||||||1sf|1ft|mo
+Moordale Caravan Park|ch||||CA7 4JZ||1xz|1ka|mo
+Springlea holiday Centre|ch||||CA15 6QF||1cv|1cg|mo
+Vicarage Fields Caravan Park|ch|||Beach Road|CA15 6PE||1as|1bl|mo
+Westville Holiday Park|ch||||CA15 6QA||1cb|1bz|mo

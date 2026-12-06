@@ -1,0 +1,19 @@
+@gb_lairg|57.8|-5.4|gb|Lairg
+Lairg Highland Hotel|h||10|Main Street|IV27 4DB||1q2|7q3|o
+Carnbren Bed & Breakfast|mh||||||1oz|7oy|o
+Inver Lodge Hotel|h||||||2p8|1a2|o
+Kinlochbervie Hotel|h||||IV27 4RP||53p|2oy|o
+Oak Lodge Bed & Breakfast|mh||||||2ui|5gp|o
+Overscaig Hotel|h||||||2uo|5gf|o
+Oykel Bridge Hotel|h||||||1ao|55g|o
+Rhiconich Hotel|h||||||4tb|362|o
+Sallachy Estate Lodge|h||||||1vi|79f|o
+The Old School|mh||||||50l|32f|o
+Tigh Na Sith|mh||||IV27 4LD||2p7|18l|o
+Chalet (nom non renseigné)|ch|||67|IV27 4DQ||1mn|7vm|mo
+Chalet (nom non renseigné)|ch|||Saval|IV27 4ED||1tz|7ty|mo
+Chalet (nom non renseigné)|ch||||IV27 4ED||1tn|7wb|mo
+Chalet (nom non renseigné)|ch||||||1jw|7rj|mo
+Loch Shin Luxury Pods|ch|||Achfrish|IV27 4DN||243|7ef|mo
+The Challenger Bothy|ch||||IV27 4ED||1sz|7zk|mo
+The Challenger Lodge|ch|||The Challenger Estate|IV27 4ED||1t1|7zs|mo

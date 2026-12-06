@@ -1,0 +1,13 @@
+@gb_malton|53.9|-1.0|gb|Malton
+The Old Lodge|h||29|Old Maltongate|YO17 7EG||1tg|1lj|o
+Beansheaf|h|||Malton Road|YO17 6UE||2em|1rf|o
+Burythorpe House|h||||YO17 9LB||1dd|1lk|o
+The Talbot|h|||Yorkersgate 43|YO17 7AJ||1t0|1jh|o
+Chalet (nom non renseigné)|ch||||||1i3|1io|mo
+Deerholme Farm|ch||||||29w|1wk|mo
+Dutch Blues|ch||||||1di|1lh|mo
+High Grundon Farm|ch||||||2ep|23g|mo
+Hôtel (nom non renseigné)|h||||||1df|1lj|mo
+Richmond|ch||||||1di|1lj|mo
+Summertree Farm Holiday lets|ch|||Thornton Lane|YO17 6UH||2cy|227|mo
+Troodos|ch||||||1di|1lg|mo

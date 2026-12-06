@@ -1,0 +1,6 @@
+@gb_crossaig|55.5|-5.7|gb|Crossaig
+Clisham Bed and Breakfast|mh||||KA27 8HP||149|2gd|o
+Crossaig Lodge|mh|||B842 / 78|PA29 6YQ||1kp|1wd|o
+Auchnabreac Cottage|ch||||||12l|1d7|mo
+Poppies|ch||||||17f|2h2|mo
+Westview Cottage|ch||||KA27 8HP||14a|2ge|mo

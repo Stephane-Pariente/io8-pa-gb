@@ -1,0 +1,5 @@
+@gb_crook|54.6|-1.9|gb|Crook
+Dowfold House Bed and Breakfast|mh||3|Low Jobs Hill|DL15 9AB||wq|19t|o
+Fir Tree Country Hotel|h||||DL15 8DD||su|ws|o
+Foresters Guest House|mh|||Railway Terrace 7|DL15 9RY||10m|194|o
+High Job's Hill House|ch||||DL15 0SF||u0|1al|mo

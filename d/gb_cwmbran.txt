@@ -1,0 +1,5 @@
+@gb_cwmbran|51.5|-3.2|gb|Cwmbran
+Parkway Hotel|h|4|80|Cwmbran Drive|NP44 3UW||10n|1es|o
+Cwrt Henllys|h|||Henllys Village Road|NP44 6JZ||12z|12o|o
+Somerton House Hotel|mh||||||11e|1is|o
+Chalet (nom non renseigné)|ch|||Pentre Lane|NP44 7AR||y5|1bf|mo

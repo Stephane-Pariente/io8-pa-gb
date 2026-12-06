@@ -1,0 +1,12 @@
+@gb_rhayader|52.1|-3.7|gb|Rhayader
+Bryncoed Guest House|mh||3|Dark Lane|LD6 5DA||1k7|1gm|o
+Apple tree|mh||||||191|1pm|o
+Crown Inn|h||||||1jq|1gj|o
+Elan Valley Hotel|h||||LD6 5HN||1e0|13j|o
+Lion Royal Hotel|h||||||1jn|1gi|o
+Mid Wales Inn|mh||||||20l|1lc|o
+The Lodge|h||||LD6 5HP||1bs|11c|o
+Ty Morgans|h||||||1jp|1gq|o
+Chalet (nom non renseigné)|ch||||||1pl|1lu|mo
+Oakwood Lodge Park|ch||||LD6 5NT||1ot|1s7|mo
+Pontbren-ddu|ch||||||yc|186|mo

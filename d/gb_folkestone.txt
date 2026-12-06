@@ -1,0 +1,27 @@
+@gb_folkestone|50.9|0.9|gb|Folkestone
+Chando's Guest House|mh||10|Cheriton Road 77|CT20 1DG||1ea|240|o
+10 to 12|h||||CT20 2EA||1d4|23r|o
+Best Western Plus Burlington Hotel|h|||Earls Avenue 3-5|CT20 2HR||1cs|21q|o
+Cherry Garden B&B|ah|||Cherry Garden Lane 28|||1gx|1y9|o
+Gran Canaria Hotel|h|||Marine Parade 4-7|||1dh|26y|o
+Holiday Inn Express|h|||Cheriton High Street|CT18 8AN||1gs|1q6|o
+Lennard House|mh|||Lennard Road 5-6|CT20 1PD||1f4|27t|o
+Merchant 39|mh|||Bouverie Road West 39|CT20 2SZ||1di|23t|o
+Portland Hotel|h|||Langhorne Gardens 2 - 4|CT20 2EA||1cz|23u|o
+Premier Inn Folkestone Channel Tunnel|h||||||1hw|1zd|o
+Stay2a|h|||Bouverie Road West 2a|CT20 2RX||1dq|24c|o
+Sunny Lodge|mh|||Cheriton Road|CT20 2QL||1ee|23m|o
+The Carlton Hotel|h|||The Leas 16-19|CT20 2DU||1d4|24i|o
+The Clifton Hotel|h|||Clifton Gardens 1-6|CT20 2EB||1cx|23m|o
+The Hamlet Hotel|h|||Shakespeare Terrace 5 - 6|CT20 2DX||1d5|24b|o
+The London & Paris|h|||Harbour Street 28-30|||1dx|27a|o
+The Relish|h|||Augusta Gardens 4|CT20 2RR||1d5|22r|o
+The Southcliff Hotel|h|||The Leas 22-26|CT20 2DY||1d2|24b|o
+The Windsor|h|||Langhorne Gardens 5 - 6|CT20 2EA||1d1|23t|o
+The Wycliffe Guest House|h|||Bouverie Road West 63|CT20 2RN||1dd|229|o
+Wards Hotel|h|||Earls Avenue 39|CT20 2HB||1do|21j|o
+Westward Ho Hotel|h|||Clifton Crescent 13|CT20 2EL||1cq|22i|o
+Appartement touristique (nom non renseigné)|ap||||||1t0|1f6|mo
+Hôtel (nom non renseigné)|h|||Clifton Gardens 30 - 32|CT20 2EF||1cr|22z|mo
+Hôtel (nom non renseigné)|h||||||1gq|1q6|mo
+Sibton Park|ap|||Longage Hill|CT18 8HB||1t0|1f9|mo

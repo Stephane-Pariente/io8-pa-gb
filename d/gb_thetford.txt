@@ -1,0 +1,17 @@
+@gb_thetford|52.2|0.5|gb|Thetford
+Broom Hall|h|||Richmond Road 98|IP25 7EX||2we|2ci|o
+College Farm B&B|mh|||College Farm Lane|IP24 1QG||2kh|2ok|o
+Crown Hotel|h|||High Street 25|IP25 6AB||2v5|2ib|o
+Grange Farm House|mh||||IP24 2QG||1dp|27d|o
+Premier Inn|h|||Maine Street|IP24 3PG||1nm|1rb|o
+Sycamore House|mh||||||2tl|20z|o
+The Bell Inn|h|||King Street|IP24 2AZ||1nh|1wk|o
+The Thomas Paine Hotel|h|||White Hart Street 33|IP24 1AA||1o0|1wt|o
+Thetford Hive|mh|||White Hart Street 24|IP24 1AD||1nx|1wv|o
+Travelodge|h|||Bridge Street|IP24 3AF||1n8|1we|o
+Appartement touristique (nom non renseigné)|ap||||||1hp|17f|mo
+Breckland Apartments|ap||||||1hj|17r|mo
+Clermont Hall|ch||||IP25 6LY||2r0|22n|mo
+Deer Cottage|ch|||Watton Road|IP24 1PJ||2l5|2io|mo
+Forest Holidays Thorpe Forest|ch|||Shadwell|IP24 2RX||1om|2r4|mo
+Waterfront Apartments|ap||||||1hc|14t|mo

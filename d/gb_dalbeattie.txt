@@ -1,0 +1,18 @@
+@gb_dalbeattie|54.7|-4.0|gb|Dalbeattie
+Kerr Cottage Bed & Breakfast|mh||3|Port Road|DG5 4AZ||1s0|1bt|o
+Allonby Cottage|mh||||||1d2|1fv|o
+Anchor Hotel|h||||||1d7|1fv|o
+Balcary Bay Hotel|h||||||zd|19c|o
+Croftdean|mh||||||1c8|1w7|o
+Forest Way|mh||||||1c3|1t0|o
+Magnet Cottage|mh||||||1d3|1fu|o
+Sanderling|mh||||||19x|1yg|o
+The Mariner Hotel, Bar and Restaurant|h||||||1dr|1fp|o
+Chalet (nom non renseigné)|ch||||||1f6|20f|mo
+Chalet (nom non renseigné)|ch||||||1il|179|mo
+Chalet (nom non renseigné)|ch|||75|||1f8|21e|mo
+Chalet (nom non renseigné)|ch|||13|||1fe|1zv|mo
+Chalet (nom non renseigné)|ch|||51|||1ew|20z|mo
+Hôtel (nom non renseigné)|h||||||1aq|1ka|mo
+Kippford Holiday Park|ch||||||1g5|1in|mo
+Steadstone cottage air bnb|ap|||Port Road|||1ki|1f2|mo

@@ -1,0 +1,14 @@
+@gb_johnogroats|58.4|-3.3|gb|John O'Groats
+A Castle View Bed&Breakfast|mh||||||14o|1im|o
+Hamnavoe|mh||||||1sc|1s2|o
+John o' Groats Guest House|mh||||||1rq|1q0|o
+Okolnir|mh||||||1v8|1kn|o
+Puffin Cottage B&B|mh||||||1u0|1sk|o
+Retreat on the 500|mh||||||1u7|18r|o
+Seaview Hotel|h||||KW1 4YR||1ua|1sb|o
+The Inn at John O’Groats|h|||Wick|KW1 4YR||1vr|1rj|o
+Windy Ha|mh||||||1v3|1q2|o
+Chalet (nom non renseigné)|ch||||||1a3|1ph|mo
+Hillside Camping Pods|ch||||||1b8|1kk|mo
+Hillside Camping Pods and Shepherd's Hut|ch||||||1b8|1kl|mo
+Shepherd's Hut|ch||||||1b9|1km|mo

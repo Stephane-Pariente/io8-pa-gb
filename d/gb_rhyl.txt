@@ -1,0 +1,25 @@
+@gb_rhyl|53.1|-3.7|gb|Rhyl
+Anchor House|mh|||River Street 40|LL18 1PT||1oc|1k5|o
+Barratt's Ty'n Rhyl|h|||Vale Road 167|LL18 2PH||1o0|1pt|o
+Berwyn Guesthouse|mh|||River Street 35|LL18 1PY||1of|1k7|o
+Bexley Guest House|mh|||Conwy Street 8|LL18 3ET||1qj|1o8|o
+Faenol Fawr Hotel|h|||Rhuddlan Road|LL18 5UN||1cn|1jl|o
+Fiorenzo Cazari Hotel|h|||East Parade|||1q3|1mp|o
+Imperial Hotel|h|||Bodfor Street 34|LL18 1AU||1ow|1mg|o
+Kensington Hotel|h|||East Parade 17|LL18 3AG||1py|1mf|o
+Kilkee Guest House|mh||||||1oa|1kb|o
+Manor Guest House|mh|||River Street 22|LL18 1PT||1og|1jz|o
+Marlborough Hotel|h|||East Parade 16|LL18 3AG||1py|1me|o
+Medeor House|mh|||Elwy Street 3|LL18 1BS||1oo|1ll|o
+Melbourne Guest House|mh|||Beechwood Road 8|LL18 3EU||1qp|1oi|o
+Nuts End Bed and Breakfast|mh|||St Asaph Avenue 129|LL18 5HA||1ja|1fb|o
+Pier Hotel|h|||East Parade 23|LL18 3AL||1q2|1mm|o
+Portland Hotel|h|||East Parade 15|LL18 3AG||1px|1md|o
+Premier Inn|h||||||1gb|1rj|o
+Premier Inn Rhyl Seafront|h||||||1pc|1l1|o
+Snowden Guest House|mh|||River Street 46|LL18 1PT||1ob|1k8|o
+The Cove Guest House|mh||||||1ob|1k9|o
+The Promenade|mh|||Marine Drive 38|LL18 3AY||1rm|1qt|o
+Travelodge|h|||East Parade|LL18 3AF||1qn|1ng|o
+Wavecrest Guest House|mh|||River Street 28|LL18 1PT||1of|1k1|o
+Westminster Hotel|h|||East Parade 11-12|LL18 3AH||1pv|1m9|o

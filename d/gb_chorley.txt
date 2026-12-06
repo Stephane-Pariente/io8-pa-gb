@@ -1,0 +1,13 @@
+@gb_chorley|53.5|-2.9|gb|Chorley
+Parr Hall Farm|mh|4|18|Parr Lane|PR7 5SL||15s|1bg|o
+Hartwood Hall Hotel|h|3|10|Preston Road|PR6 7AX||1ap|22a|o
+Theatre Hotel|h||8|Dole Lane 10|PR7 2RL||16l|21x|o
+The Ridges|mh||4|Weavers Brow|PR6 9EB||13y|28u|o
+Inglewood Boutique B&B|mh|||Southport Road 19|PR7 1LB||16l|20f|o
+Park Hall Hotel & Leisure Club|h||||||116|1ky|o
+Plaza Hotel|h|||Bolton Road|PR7 4AB||12w|26l|o
+Premier Inn Chorley North|h|||Moss Lane|PR6 8AB||1dc|25t|o
+Ramada Chorley South Hotel|h|||Mill Lane|PR7 5LR||103|1ll|o
+Shaw Hill|h|||Shaw Hill|PR6 7PP||1er|1zq|o
+Travelodge Preston Chorley|h||||||1k0|20n|o
+Hôtel (nom non renseigné)|h||||||1k5|2m1|mo

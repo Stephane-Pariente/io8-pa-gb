@@ -1,0 +1,55 @@
+@gb_isleoflewis|57.9|-7.3|gb|Isle of Lewis
+Suainaval|mh||1|Crowlista 3|HS2 9JF||2a2|20m|o
+11 Eagleton|mh||||||29t|8cr|o
+Auberge Carnish|mh||||||24t|1xt|o
+Baile-na-Cille|mh||||HS2 9JD||29z|24c|o
+Borve Bungalow|mh|||Fivepenny 37|HS2 0RX||3z8|6nx|o
+Borve Country House Hotel|h|4|||HS2 0RX||3ze|6oo|o
+Clearview B&B|mh||||HS2 9PT||1h2|5ar|o
+Doune Braes Hotel|h||||HS2 9AA||2ry|3zs|o
+Galson Farm House|mh||||||47d|6zi|o
+Gledfield B&B|mh||||HS2 9PN||1ij|5k3|o
+Loch Erisort House|mh|||Sheildinish 1|HS2 9RA||1e5|5ax|o
+Otter Bunkhouse|ah|||Uig 2|HS2 9ER||29f|2re|o
+Planasker Old School|mh||||||1fi|70w|o
+Ravenspoint|ah||||||1hc|62q|o
+Ravenstar Bed & Breakfast|mh|||Vatisker 24|||2uu|7r4|o
+Rockvilla Bead And Breakfast|mh||||||3jh|633|o
+SEAcroft|mh|||Aird 3A|HS2 9JA||2kb|23j|o
+Scaliscro Lodge|h||||HS2 9EL||1ur|3bd|o
+Seaside Villa B&B|mh|4|||||2yq|7uo|o
+Taigh a' Chreagain|mh|||15|HS2 9HR||2ic|2oa|o
+The Decca|mh||||HS2 0XB||4lo|82q|o
+The Inn Between|h||||||3br|4yb|o
+Tigh na Bruaich|mh||||||1ia|5jc|o
+Uig Lodge|mh||||HS2 9ET||28c|27j|o
+Westend Bed & Breakfast|mh|||Achmore 16B|HS2 9DU||23b|5hz|o
+6 Cromore|ch|||Cromore 6|||1ke|6tv|mo
+Aird Cottage|ch||||||2my|8t9|mo
+Aite Alainn|ap||||||2pn|8vu|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||325|3wz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||47d|6zh|mo
+Bridge House|ch||||HS2 9HB||1o8|1gq|mo
+Chalet (nom non renseigné)|ch|||30a|HS2 9HR||2hv|2oy|mo
+Chalet (nom non renseigné)|ch||||||3zh|6od|mo
+Chalet (nom non renseigné)|ch||||||1vp|6cw|mo
+Chalet (nom non renseigné)|ch||||||2od|8se|mo
+Chalet (nom non renseigné)|ch||||||2u8|3xf|mo
+Chalet (nom non renseigné)|ch||||||24y|1xy|mo
+Chalet (nom non renseigné)|ch||||||1oa|1gj|mo
+Chalet (nom non renseigné)|ch||||||237|1n9|mo
+Eagle Bay Cottages|ch||||||1jg|68k|mo
+Hamanavay House|ch||||||1bx|25f|mo
+Hebridean Huts|ch||||||486|730|mo
+Hôtel (nom non renseigné)|h||||||3bt|4yb|mo
+Hôtel (nom non renseigné)|h||||HS2 0SN||4f9|7u9|mo
+Hôtel (nom non renseigné)|h||||||1e3|5ay|mo
+Loch Cromore Holiday Pods|ch||||||1js|6tq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||47b|6zh|mo
+Mission House Self Catering Holiday Cottage|ch|||Marbhig|HS2 9QP||1ec|71d|mo
+Shiantview Cottage|ch||||HS2 9RG||x3|6fl|mo
+The Bunker|ch||||||2qq|8qr|mo
+The Nicolson House|ch|||21|||wp|6od|mo
+The Old Post Office|ch|||Marvig|HS2 9QP||1eu|71b|mo
+Unique luxurious cabin on sea view working croft|ch|||10|HS2 0PU||2l8|8hk|mo
+rbnb Lewis|ap||||||1vs|6wr|mo

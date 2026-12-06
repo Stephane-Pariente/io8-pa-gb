@@ -1,0 +1,23 @@
+@gb_warwick|52.1|-1.8|gb|Warwick
+Tudor House Inn (Now Closed)|h||10|West Street 90-92|CV34 6AW||1d8|1lb|o
+Ashburton Guest House|mh|||Emscote Road 74|CV34 5QG||1fs|1s8|o
+Avon Guest House|mh|||Emscote Road 7|CV34 4PH||1fj|1qh|o
+Black Horse Inn|mh||||||1fc|1lp|o
+Cambridge Villa Hotel|h|||Emscote Road 20a-20b|CV34 4PP||1fj|1r1|o
+Castle Limes Hotel|h|||Coventry Road 2-4|CV34 4LJ||1f4|1p1|o
+Chesterfields|mh|||Emscote Road 84|CV34 5QJ||1fw|1sl|o
+Days Inn|h||||CV35 0AA||x7|2av|o
+Fergies Canal Side Cottage|h|||60|||1he|1kt|o
+Holiday Inn Express|h|||Stratford Road|CV34 6TW||18d|1gu|o
+Jersey Villa|mh|||Emscote Road 69|CV34 5QR||1g2|1su|o
+Old Fourpenny Shop Hotel|mh|||Crompton Street|CV34 6HG||1dn|1la|o
+Park Cottage|mh|||West Street 113|CV34 6AH||1d2|1le|o
+Park House Guest House|mh|||Emscote Road 17|CV34 4PH||1fl|1qn|o
+Pillows and Porcelain|mh|||Smith Street 8|CV34 4HH||1eo|1nw|o
+Polo Club Hotel|h||||||179|2y3|o
+Premier Inn|h|||Haywood Road Opus 40|CV34 5AH||1h8|1ie|o
+Warwick Arms Hotel|h|||High Street 17;19;21|CV34 4AT||1e7|1ms|o
+Westham|mh|||Emscote Road 76|CV34 5QG||1fs|1s9|o
+Hôtel (nom non renseigné)|h||||||1d3|1m2|mo
+Knights Village|ch||||||1cq|1m6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15i|18u|mo

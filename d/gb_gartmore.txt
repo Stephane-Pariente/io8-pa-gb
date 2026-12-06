@@ -1,0 +1,13 @@
+@gb_gartmore|55.9|-4.5|gb|Gartmore
+Gartmore House|h||26||FK8 3RS||1wy|102|o
+Black Bull Hotel|h||||||1vx|xa|o
+Gartmore B'n'B|mh|||Seallad Breagha|FK8 3RP||1vq|wj|o
+Lower Balwill|mh||||||1ln|18q|o
+The Old Manse|mh||||FK8 3RP||1vd|x2|o
+Arnvicar|ch||||||1yh|1q2|mo
+Ash|ch||||||1yh|1px|mo
+Gartur Bothy|ap||||||1z0|1jv|mo
+Hawthorn|ch||||||1yi|1py|mo
+The Old School Bike Shed|ch||||||1y8|1ub|mo
+Upper Ballaird Farm Bothy|ap||||G63 0QX||1j0|1cs|mo
+Yew Tree|ch||||||1ya|1uh|mo

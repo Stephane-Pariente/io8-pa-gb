@@ -1,0 +1,7 @@
+@gb_stair|54.4|-3.3|gb|Stair
+Ellas Crag|mh|||Newlands Hause|CA12 5TS||1de|vj|o
+Mill Cottage|mh||||||1e4|vl|o
+Parrock Cottage|mh||||||1e3|vk|o
+Rowling End & The Mouse House|mh|||Newlands Hause|CA12 5TS||1cf|vs|o
+Stoneygill A, Stoneygill B, & Stoneyacre|ap|||Newlands Hause|CA12 5TS||1ef|ur|mo
+The Byre|ap|||Newlands Hause|CA12 5TS||1ee|uv|mo

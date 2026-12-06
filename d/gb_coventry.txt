@@ -1,0 +1,49 @@
+@gb_coventry|52.2|-1.7|gb|Coventry
+DoubleTree by Hilton Hotel Coventry|h|4|172|Paradise Way|CV2 2ST||1ts|228|o
+Ramada Hotel & Suites Coventry|h|4|166|The Butts|CV1 3GG||1l1|1dk|o
+DoubleTree by Hilton Coventry Building Society Arena|h|4|121|Judds Lane|CV6 6AQ||1x3|1kl|o
+Ibis Coventry Central|h||90|Mile Lane|CV1 2LN||1kh|1hk|o
+Allesley Hotel|h|||Birmingham Road|CV5 9GT||1pw|12v|o
+Axholme House|ah|||Axholme Road|||1nk|1wg|o
+Brandon Hall Hotel|h|||Main Street|CV8 3FW||1ex|292|o
+Britannia Hotel|h||||||1m8|1hj|o
+Chace Hotel|h|||London Road 428|||1ew|1r3|o
+Charter Hotel Coventry|h||||||1su|2bp|o
+Churchill Hotel|h|||Walsgrave Road 62|CV2 4EB||1mc|1nj|o
+Citrus Hotel Coventry South|h|||Southam Road|CV8 3DY||1ce|1ul|o
+Cocked Hat|h|||Brandon Road|||1i6|225|o
+Coombe Abbey Hotel|h||||||1nl|296|o
+Coventry Hill Hotel|h|||Rye Hill|CV5 9PH||1qt|za|o
+Croft on the Green|h|||Stoke Green 23|||1km|1p5|o
+Featherbed Cottage B&B|mh|||79|||1f6|z8|o
+Godiva Hotel|h|||Holyhead Road 80-90|CV1 3AS||1mi|1dl|o
+Holiday Inn|h|||Hinckley Road|CV2 2HP||1s5|21u|o
+Hotel Indigo|h||||||1k9|1fp|o
+Hylands Hotel|h|||Warwick Road 153|CV3 6AU||1j1|1f5|o
+Ibis Coventry South|h||||||1gg|1mh|o
+Merrick Lodge Hotel|h|||St Nicholas Street|||1nw|1fo|o
+No53 Bed & Breakfast|mh|||Charter Avenue 53|CV4 8EJ||1gy|131|o
+Novotel|h||||||1zl|1mw|o
+Premier Inn|h|||Kenpas Highway|CV3 6PB||1ds|1er|o
+Premier Inn|h|||Upper Well Street 12|CV1 4BF||1mi|1fg|o
+Premier Inn|h||||||1iq|22g|o
+Premier Inn|h|||Gielgud Way|CV2 2SZ||1t5|23f|o
+Premier Inn|h|||Butts Road 53|CV1 3BH||1l4|1cy|o
+Quality Hotel|h||||||1re|yj|o
+Radcliffe House|h||||CV4 7AL||1e7|11f|o
+Scarman House|mh||||CV4 7SH||1en|10n|o
+Telegraph Hotel|h|||Corporation Street 157|CV1 1GU||1mg|1fv|o
+The Crossway Hotel|h|||Gielgud Way|CV2 2SZ||1s9|20i|o
+The Jacobean|h|||Holyhead Road|CV5 8HX||1p6|15a|o
+The Old Hall|h||||||1uu|18t|o
+The Old Mill|h||||||1ch|1iw|o
+Travelodge|h|||Brinklow Road|||1k7|1yv|o
+VILLAGE Urban Resorts Coventry|h||||||1kd|16p|o
+Windmill Village Hotel, Golf Club & Spa Coventry, BW Signature Collection|h|||Birmingham Road|CV5 9AL||1qy|yg|o
+Belgrade Plaza|ap||||||1mg|1fe|mo
+Collegiate Burges House|ap|||Trinity Street 1|CV1 1FJ||1m5|1gw|mo
+Hôtel (nom non renseigné)|h||||||1m6|1em|mo
+Hôtel (nom non renseigné)|h||||||21h|18g|mo
+Hôtel (nom non renseigné)|h||||||1w3|188|mo
+Hôtel (nom non renseigné)|h||||||1vn|1a6|mo
+Market Way by UNIVERSE.CITY|ap|||Market Way 10-12|CV1 1DL||1ln|1fw|mo

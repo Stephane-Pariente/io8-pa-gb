@@ -1,0 +1,9 @@
+@gb_highcliffe|50.6|-1.9|gb|Highcliffe
+Beechwood Place B&B|mh||||||12z|1ew|o
+Castle Lodge Bed & Breakfast|mh||||||12r|1gh|o
+Chewton Edge Bed & Breakfast|mh|3|||||15z|1jw|o
+Premier Inn|h|||Lymington Road 266|BH23 5ET||13e|1iq|o
+The Lord Bute Hotel|h||||||12u|1gw|o
+The Old Vicarage|h||||||16y|1fo|o
+The Rothesay Licensed Bed and Breakfast|mh||||||12r|1gl|o
+The White House Guest House|mh|4|||||13q|1l1|o

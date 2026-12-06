@@ -1,0 +1,3 @@
+@gb_thoringtonstreet|51.8|0.8|gb|Thorington Street
+Chalet (nom non renseigné)|ch|||Mill Lane|||1ed|105|mo
+Thorington Hall|ch|||Mill Lane|||1eb|105|mo

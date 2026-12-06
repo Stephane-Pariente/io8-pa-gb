@@ -1,0 +1,6 @@
+@gb_galashiels|55.5|-3.0|gb|Galashiels
+Binniemyre|mh||7|Hayward Drive 23|TD1 3JB||ts|1kt|o
+Craigielea Bed and Breakfast|mh||||||vp|1hn|o
+Kingsknowes Hotel|h||||TD1 3HY||st|1o6|o
+Monorene|mh|||Stirling Street 23|TD1 1BY||wp|1hs|o
+Watson Lodge Guest House|mh|||Bridge Street 15-16|TD1 1SW||wu|1gm|o

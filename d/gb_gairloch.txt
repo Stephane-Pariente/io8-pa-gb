@@ -1,0 +1,15 @@
+@gb_gairloch|57.5|-5.9|gb|Gairloch
+Airdhill|mh|||Badachro|IV21 2AB||1jf|1ad|o
+Apronhill House Holiday Cottage|mh||||||1u2|1hc|o
+Easan Beag|mh|||Fasaich 4|IV21 2DH||1se|1ad|o
+Gairloch Highland Lodge|h||||IV21 2AH||1m6|1qd|o
+Gairloch Hotel|h|||Achadesdale 5|IV21 2BL||1ps|1n9|o
+Millcroft Hotel|h||||IV21 2BT||1s9|1iu|o
+Myrtle Bank Hotel|h|3||Low Road|IV21 2BS||1r8|1li|o
+Shieldaig Hotel|h||||||1gk|1oq|o
+The Old Armory Guesthouse Self Catering|mh|||Low Road|IV21 2BS||1r5|1lg|o
+Wayside|mh||||||1sc|1im|o
+Bayview Cottage|ch||||IV21 2AA||1j2|1ay|mo
+Blacksmith's Cottage|ch||||IV21 2AA||1j2|1b0|mo
+Chalet (nom non renseigné)|ch|||Pier Road|IV21 2BQ||1mg|1mf|mo
+Shore Cottage|ch|||Pier Road|IV21 2BQ||1mk|1m7|mo

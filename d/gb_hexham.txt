@@ -1,0 +1,67 @@
+@gb_hexham|54.7|-2.7|gb|Hexham
+George Hotel|h||47||NE46 4EW||2jp|4f5|o
+Allenheads Lodge|ah||||NE47 9HW||ug|3mm|o
+Anchor Hotel|h|||John Martin Street|NE47 6AB||23q|3ia|o
+Battlesteads Hotel & Restaurant|h|||Hexham Road|NE48 3LS||2z8|3p5|o
+Beaumont Hotel|h|||Beaumont Street|NE46 3LT||231|4ls|o
+Black Bull Hotel|h|||Front Street|NE48 2JP||3f6|3fc|o
+Braefoot Bed & Breakfast|mh||||NE48 1AA||3pm|219|o
+Brandy Bank House|mh||||NE48 2RA||3ni|440|o
+Burnhouse|mh||||||23k|4j3|o
+Chesters Bridge Bed and Breakfast|mh||||NE46 4ER||2jk|4e0|o
+County Hotel|h|||Priestpopple|NE46 1PS||230|4nb|o
+Fairshaw Rigg|mh||||||230|461|o
+Falstone Barns|mh||||NE48 1AA||3p8|21t|o
+Gibbs Hill Farm|mh||||NE47 7AP||2fr|2dd|o
+Greenlee Farm|mh|||Bardon Mill|NE47 7AS||2jb|2kn|o
+Hollyberry Cottage|h|||Cruddas Terrace 2|NE48 2BU||3fi|3gq|o
+Hunter Crook BB|mh||||||25h|2jo|o
+Langley Castle|h||||NE47 5LU||1za|3ec|o
+Linden House BB|mh||||||2lp|4ei|o
+Lyndale Guest House|mh|||East View|NE48 2AW||3f2|3fe|o
+Old Repeater Station|mh||||NE47 6NQ||2i9|367|o
+Reading Rooms|mh|||Church Street 2|NE47 6JQ||23z|3hu|o
+Riverdale Hall Country House Hotel|h||||NE48 2JT||3fj|3d0|o
+Slaley Hall|h||||NE47 0BX||1ig|59o|o
+Snabdough Farm B&B|mh||||||3iq|2t3|o
+Tarset Tor bunkhouse|ah||||||3lb|2ve|o
+The Allenheads Inn|h||||NE47 9HJ||sk|3pc|o
+The Cheviot Hotel|h|||Front Street|NE48 2AU||3fe|3fn|o
+The Gallery Cafe|mh||||||239|4ms|o
+The Hadrian|h|||Front Street|NE46 4EE||2fc|4dj|o
+The Station Inn|mh|||Station Road|NE46 1EZ||23l|4o3|o
+Travelodge|h||||NE46 3PJ||24b|4mx|o
+Vallum Lodge|mh||||NE47 7AN||2a4|2cn|o
+YHA The Sill|ah||||NE47 7AN||2a6|2eh|o
+Yellow House|mh||||NE48 2SB||3oq|44m|o
+Chalet (nom non renseigné)|ch||||||2xj|2wx|mo
+Chalet 1|ch||||||3ky|1aw|mo
+Chalet 10|ch||||||3ky|1a8|mo
+Chalet 2|ch||||||3kw|1at|mo
+Chalet 3|ch||||||3ku|1ar|mo
+Chalet 4|ch||||||3kt|1ao|mo
+Chalet 5|ch||||||3kr|1al|mo
+Chalet 6|ch||||||3l9|1ah|mo
+Chalet 7|ch||||||3l7|1ad|mo
+Chalet 8|ch||||||3l5|1ab|mo
+Chalet 9|ch||||||3l0|1a9|mo
+Chesters Stables|ch||||NE46 4EU||2ja|4a9|mo
+Heavenfield Cottage|ch||||NE46 4HB||2gq|4nw|mo
+High Shield Cottage|ap||||NE47 7AJ||2b2|2lu|mo
+Peel Cottage|ch||||NE47 7AW||2bk|2ep|mo
+Ridley Cottage|ch||||||2gq|4o1|mo
+Shepherds Retreat|ch||||NE46 4DB||2ks|3ko|mo
+Sky Den|ch||||||3km|1af|mo
+Southlands Farm Cottages|ap|||Gunnerton|NE48 4EA||2um|49a|mo
+Spingwell Cottage|ch||||NE47 7AW||2ao|2em|mo
+St Oswald's Farm|ch||||NE46 4HB||2gq|4nz|mo
+Static 1. 4 berth caravan for hire|ch||||||453|vl|mo
+Static 2. 4 berth to hire|ch||||||453|vm|mo
+The Bradbury|ch||||||3ks|1a2|mo
+The Dale Manor|ch|||Market Place|NE47 9BD||1iu|3fk|mo
+The Hytte|ch||||NE46 4HR||2nu|50y|mo
+The Mcardle|ch||||||3kq|19z|mo
+The Spedding|ch||||||3l8|19v|mo
+The Spoor|ch||||||3l6|19s|mo
+The Stargazer|ch||||||3l4|19r|mo
+The Straker|ch||||||3ku|1a6|mo

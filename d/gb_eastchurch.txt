@@ -1,0 +1,46 @@
+@gb_eastchurch|51.3|0.7|gb|Eastchurch
+Dunmow House|mh|4||Church Road 9|ME12 4DG||tj|17v|o
+The Shurland Hotel|h|||High Street 79-81|ME12 4EH||tp|17z|o
+1|ch||||||wh|1ao|mo
+10|ch||||||wo|1av|mo
+11|ch||||||wo|1aw|mo
+12|ch||||||wp|1ax|mo
+13|ch||||||wq|1ay|mo
+14|ch||||||wp|1b0|mo
+15|ch||||||wp|1b1|mo
+16|ch||||||wo|1b1|mo
+17|ch||||||wn|1b0|mo
+18|ch||||||wm|1az|mo
+19|ch||||||wm|1az|mo
+2|ch||||||wi|1ap|mo
+20|ch||||||wl|1ay|mo
+21|ch||||||wk|1ax|mo
+22|ch||||||wk|1aw|mo
+23|ch||||||wj|1av|mo
+24|ch||||||wi|1au|mo
+25|ch||||||wi|1at|mo
+26|ch||||||wh|1at|mo
+27|ch||||||wg|1as|mo
+28|ch||||||wf|1at|mo
+29|ch||||||wg|1au|mo
+3|ch||||||wj|1aq|mo
+30|ch||||||wg|1av|mo
+31|ch||||||wh|1av|mo
+32|ch||||||wi|1aw|mo
+33|ch||||||wi|1ax|mo
+34|ch||||||wj|1ay|mo
+35|ch||||||wk|1az|mo
+36|ch||||||wk|1b0|mo
+37|ch||||||wl|1b1|mo
+38|ch||||||wm|1b1|mo
+39|ch||||||wm|1b2|mo
+4|ch||||||wj|1ar|mo
+40|ch||||||wn|1b3|mo
+5|ch||||||wk|1ar|mo
+6|ch||||||wl|1as|mo
+7|ch||||||wm|1at|mo
+8|ch||||||wm|1au|mo
+9|ch||||||wn|1av|mo
+Chalet (nom non renseigné)|ch|||Hazeldene Close 37-38|||vz|1c4|mo
+Chalet (nom non renseigné)|ch||||||w3|1cq|mo
+Chalet (nom non renseigné)|ch|||3|||vu|1a1|mo

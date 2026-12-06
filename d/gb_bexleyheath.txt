@@ -1,0 +1,7 @@
+@gb_bexleyheath|51.3|0.0|gb|Bexleyheath
+1st Bed Guest House|mh|||Heathfield Road 17,19|DA6 8NP||17a|12a|o
+Bexleyheath Marriott Hotel|h|||Broadway 1|DA6 7JZ||171|169|o
+Crook Log Guest House|mh|||Crook Log 6|DA6 8BW||184|10j|o
+Holiday Inn|h|||Southwold Road|DA5 1ND||14n|16u|o
+Premier Inn|h||||||17b|13r|o
+Travelodge London Belvedere|h|||Clydesdale Way|DA17 6FP||1iw|175|o

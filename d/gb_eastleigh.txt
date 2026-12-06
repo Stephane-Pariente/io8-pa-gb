@@ -1,0 +1,7 @@
+@gb_eastleigh|50.8|-1.6|gb|Eastleigh
+Holiday Inn|h|||Passfield Avenue|SO50 9PG||1bl|1s4|o
+Premier Inn|h||||SO50 9YX||1c0|1qw|o
+The Potters Heron Hotel|h||||||1le|1fm|o
+Travelodge|h|||Twyford Road|SO50 4LF||1ez|1xd|o
+Travelodge Eastleigh Central|h|||Southampton Road|SO50 9FJ||1b5|1x9|o
+Village Hotel Club|h|||Bournemouth Road|SO53 3YJ||19z|1m2|o

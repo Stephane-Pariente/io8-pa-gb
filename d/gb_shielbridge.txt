@@ -1,0 +1,9 @@
+@gb_shielbridge|57.0|-5.6|gb|Shiel Bridge
+Fisherbeck B&B|mh||||||1p9|16b|o
+Grants at Craigellachie|h||||||1pl|168|o
+Kinlochhourn Farm|mh||||||t2|1nh|o
+Shiel House|mh||||IV40 8HW||1na|1dj|o
+Skiary|mh||||||u1|1cp|o
+Maison d'hôtes (nom non renseigné)|mh||||||1nd|1ee|mo
+The Old Manse|ch||||||1no|1df|mo
+Woodlands|ch||||||1ng|1ei|mo

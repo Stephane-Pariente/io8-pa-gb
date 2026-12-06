@@ -1,0 +1,6 @@
+@gb_otley|53.7|-1.9|gb|Otley
+Chevin Country Park Hotel And Spa|h|||York Gate|LS21 3NU||1gy|1pi|o
+Dowgill House|mh|||Bondgate 5-7|LS21 3AB||1kn|1lc|o
+Scaife Hall Farm|ah|||Hardisty Hill|LS21 2PL||2av|16n|o
+The Black Horse Hotel|mh|||Westgate 2|LS21 3AS||1l5|1l0|o
+West End Outdoor Centre|ah||||||2f3|xk|o

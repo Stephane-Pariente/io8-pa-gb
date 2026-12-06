@@ -1,0 +1,14 @@
+@gb_kirkbystephen|54.3|-2.6|gb|Kirkby Stephen
+Augill Castle|h|||Leacett Lane|CA17 4DE||1oy|2ay|o
+Black Bull Hotel|h|||Market Street 38|CA17 4QW||1bz|1xq|o
+Bollam Cottage|mh|||Nateby Road|CA17 4JN||1an|1y4|o
+Fletcher House|mh|||Market Street|CA17 4QQ||1br|1xr|o
+Kirkby Stephen Hostel|ah|||Market Street|CA17 4QQ||1bp|1xr|o
+Lockholme Bed and Breakfast|mh|||South Road 48|CA17 4SN||1a9|1wh|o
+The Jolly Farmers|mh|||High Street 63|CA17 4SH||1b8|1x9|o
+The Old Croft House|mh|||Market Street|CA17 4QW||1c3|1xq|o
+The Pennine Hotel|h|||Market Square|CA17 4QT||1c5|1xp|o
+Croglin Castle Apartments|ch||||CA17 4SY||19e|1vx|mo
+Redmayne House|ch||||||1ch|1xb|mo
+The Cottage|ap||||||1qg|1vf|mo
+The Green Cumbria|ch||||CA17 4NW||wi|1df|mo

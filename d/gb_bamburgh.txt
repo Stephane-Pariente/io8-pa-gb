@@ -1,0 +1,5 @@
+@gb_bamburgh|55.5|-1.9|gb|Bamburgh
+Sunningdale Hotel|h|||Lucker Road 21-23|NE69 7BS||td|1el|o
+Victoria Hotel|h|||Front Street 1|NE69 7BP||tm|1ev|o
+Castle View|ch|||Lindisfarne Avenue 5|NE69 7BX||tg|1ff|mo
+Wynding Down|ch|||The Wynding 20|NE69 7DB||ub|1f9|mo

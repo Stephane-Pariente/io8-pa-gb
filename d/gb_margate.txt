@@ -1,0 +1,20 @@
+@gb_margate|51.2|1.2|gb|Margate
+Clifton Lodge|h||||||1gt|1jx|o
+Fort Road Hotel|h|||Fort Road 18|CT9 1HF||1h2|1ev|o
+Hussar Hotel|h|||Canterbury Road 219|CT9 5JP||1dw|171|o
+Innsbrook Hotel|h|||Dalby Square|||1h1|1hd|o
+Nayland Rock Hotel|h|||Royal Crescent 1-5|CT9 5AJ||1fu|1be|o
+Nigel House Hotel|h|||Dalby Square|||1h3|1hc|o
+No. 42 by Guesthouse|h|||High Street 42|CT9 1DS||1ge|1dz|o
+Premier Inn|h|||Station Approach|CT9 5AD||1fk|1c8|o
+Rosslyn Court|h|||Sweyn Road 62|CT9 2DD||1gh|1ii|o
+Selina Margate & Cowork|h|||Eastern Esplanade 21-27|CT9 2HL||1gz|1iz|o
+Somerville Hotel|h|||Canterbury Road 9|CT9 5AQ||1fs|1bo|o
+The Bay Guest House|mh|||Fort Crescent 23|CT9 1HX||1h7|1ft|o
+The Burlington|mh|||Buenos Ayres 8|CT9 5AE||1fr|1by|o
+The Happy Dolphin|mh|||Buenos Ayres 11|CT9 5AE||1fq|1bz|o
+The Reading Rooms|h|||Hawley Square 31|CT9 1PH||1fq|1f2|o
+Walpole Bay Hotel|h|||Fifth Avenue|CT9 2JJ||1h5|1kq|o
+Westbrook Lodge Guest House|mh|||Westcliff Gardens 9|CT9 5DS||1f5|191|o
+Hôtel (nom non renseigné)|h||||||1gs|1eu|mo
+Leko Holiday Apartments|ap|||Marine Gardens 7|CT9 1UN||1fz|1dy|mo

@@ -1,0 +1,11 @@
+@gb_menaibridge|53.1|-4.3|gb|Menai Bridge
+Coed y Berclas Guest Room|mh|||Allt Bryn Mel|LL59 5PF||146|1am|o
+Coed y Berclas luxury holiday accommodation|mh|||Allt Bryn Mel|LL59 5PF||146|1ak|o
+Gazelle Hotel|h||||LL59 5PE||143|1bh|o
+Ynys Castell|mh|||Cadnant Road|LL59 5NN||10n|152|o
+Chalet (nom non renseigné)|ch|||Beaumaris Road|LL59 5PE||14a|1bj|mo
+Chalet (nom non renseigné)|ch|||Lon Plas|LL59 5SB||161|14q|mo
+Chalet (nom non renseigné)|ch|||Lon Plas|LL59 5SB||15n|14l|mo
+Chalet (nom non renseigné)|ch|||Lon Plas|LL59 5SB||158|13x|mo
+Fodol Cottages|ch||||||15m|11t|mo
+Gwredog|ch|||Bryn Afon 6|LL59 5HA||y8|126|mo

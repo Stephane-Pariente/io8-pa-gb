@@ -1,0 +1,5 @@
+@gb_bishopscastle|52.3|-3.1|gb|Bishop's Castle
+Bank House Bed & Breakfast|mh|||High Street 4|SY9 5BQ||1hr|se|o
+Castle Hotel|h|||Market Square|SY9 5BN||1i6|sb|o
+Boars Head|ch|||Union Street|SY9 5AE||1h5|sd|mo
+Hôtel (nom non renseigné)|h||||||1gz|s8|mo

@@ -1,0 +1,12 @@
+@gb_gosport|50.6|-1.3|gb|Gosport
+Alverbank Hotel|h|||Stokes Bay Road|PO12 2QT||1fk|12k|o
+Anglesey Hotel|h|||Crescent Road 24|PO12 2DH||1en|178|o
+Briar Glen Bed & Breakfast|mh|||Fareham Road 110|PO13 0AQ||1se|zt|o
+Domaine Guest House|mh|||Bury Road 5|PO12 3UE||1hf|18d|o
+Haven Guest House|mh|||Bury Road 3|PO12 3UE||1hf|18e|o
+Premier Inn|h|||Forest Way|||1ny|131|o
+Spring Garden Guest House|mh|||Spring Garden Lane|PO12 1LP||1j3|1bd|o
+The Old Lodge|h|||The Avenue 81|PO12 2JX||1fn|15p|o
+The Olive Tree|mh|||Beatty Drive 22|PO12 2JZ||1gc|157|o
+Travelodge|h|||High Street 12|PO12 1BX||1ia|1d0|o
+Maison d'hôtes (nom non renseigné)|mh|||Ashburton Road 24|PO12 2LJ||1f9|15c|mo

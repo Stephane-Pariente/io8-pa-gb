@@ -1,0 +1,5 @@
+@gb_boveytracey|50.4|-3.8|gb|Bovey Tracey
+Edgemoor Hotel|h|||Haytor Road|TQ13 9LE||1h6|sa|o
+Hyner Farm B&B|mh||||||1qx|17j|o
+The Dolphin|h|||Station Road|TQ13 9AL||1h5|xu|o
+Finlake Holiday Park|ch||||||1j3|1bm|mo

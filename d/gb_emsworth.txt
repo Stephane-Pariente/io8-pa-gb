@@ -1,0 +1,8 @@
+@gb_emsworth|50.7|-1.1|gb|Emsworth
+Havant Travelodge|h||||||1f6|10q|o
+Millers House|mh|||Northlands Park 8|PO10 7EY||16k|19o|o
+Ropemaker Hotel|h|||Havant Road 93|PO10 7LF||15e|14g|o
+The Jingles|h||||||188|171|o
+Travelodge|h||||||16q|16v|o
+Travelodge|h||||||1f6|10r|o
+Varr House At Meadow View|mh|||Woodmancote Lane|PO10 8RF||19v|1hv|o

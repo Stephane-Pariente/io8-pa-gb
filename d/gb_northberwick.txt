@@ -1,0 +1,9 @@
+@gb_northberwick|55.8|-2.9|gb|North Berwick
+35a Quality Street|mh|||Quality Street 35a|EH39 4HR||1zz|1er|o
+Folly Hotel|h||||||1zs|1bu|o
+Marine & Lawn North Berwick|h|||Cromwell Road 18|EH39 4LZ||202|18t|o
+Nether Abbey Hotel|h|||Dirleton Avenue 20|EH39 4BQ||1zp|19s|o
+Scripture Union|ah||||||1sy|27m|o
+Chalet (nom non renseigné)|ch||||||1sy|1y1|mo
+The Log Cabin|ch||||||1ih|1uv|mo
+West Links Golf Cottage|ap|||Westgate 28|EH39 4AH||1zt|1c5|mo

@@ -1,0 +1,3 @@
+@gb_scone|56.3|-3.6|gb|Scone
+Scone Arms|h||6|Cross Street 2|PH2 6LR||w0|1i7|o
+Murrayshall Country Estate|h||||PH2 7PH||x8|1rt|o

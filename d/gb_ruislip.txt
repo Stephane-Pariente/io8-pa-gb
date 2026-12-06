@@ -1,0 +1,4 @@
+@gb_ruislip|51.4|-0.6|gb|Ruislip
+Premier Inn|h|||Ickenham Road|HA4 7DR||1c3|1av|o
+Ramada South Ruislip|h|||Long Drive|||17p|1k4|o
+The Barn Hotel|h||||||1bb|1dg|o

@@ -1,0 +1,11 @@
+@gb_symondsyatwest|51.7|-2.8|gb|Symonds Yat West
+Forest View Guest House|mh||||||12u|18z|o
+Garth Cottage B&B|mh||||||12x|18y|o
+Norton House B&B|mh||||||16c|139|o
+Rose Cottage|mh||||||12y|18x|o
+The Old Court Hotel and Dining Room|h||||||16p|15f|o
+The Paddocks|ah||||||14z|16x|o
+The Royal Lodge|h||||||12l|190|o
+The Saracens Head|mh||||HR9 6JL||130|18x|o
+Wye Knot Inn|mh||||HR9 6BJ||15j|164|o
+The Chalet|ch||||||12y|196|mo

@@ -1,0 +1,43 @@
+@gb_plymouth|50.2|-4.3|gb|Plymouth
+Leonardo Hotel Plymouth|h||247|Exeter Street 50|PL4 9AZ||1bm|19w|o
+Hearts Together|h||26||PL6 8BE||1o9|1hn|o
+Worswell Barton Farm|mh||5|Noss Mayo|PL8 1HB||tg|1ve|o
+Admirals House by Maison Pierre|h|||Royal William Yard|||18x|126|o
+Alma Lodge Guest House|mh||||||1ea|14x|o
+Boringdon Hall|h|5|||PL7 4DP||1k2|1vq|o
+Caledonia|mh||||||1ag|16w|o
+Caprera Guest House|mh||||||1d4|17f|o
+City Express Guest House|mh|||Union Street 94-96|PL1 3EZ||1b7|14o|o
+Copthorne Hotel Plymouth|h|||Armada Way|PL1 1AR||1cg|17i|o
+Crowne Plaza|h||||||1ai|180|o
+Duke of Cornwall|h||||||1al|15q|o
+Eastern Lodge|mh||||||tx|2ax|o
+Elfordleigh Hotel, Golf and Leisure|h||||||1m6|1y0|o
+Future Inn|h|||William Prance Road 1|PL6 5ZD||1nh|1ch|o
+Grosvenor Hotel|h|||Elliot Street 11|PL1 2PP||1a5|16x|o
+Home Park Home Stay|mh|||Alma Road|||1dy|15j|o
+Hotel Mount Batten|h||||||18k|1bb|o
+Ibis|h|||Longbridge Road|PL6 8LD||1if|1ks|o
+Invicta|h||||||1aa|17e|o
+Mount Batten Centre|ah||||||18d|1bz|o
+Moxy Hotel|h|3||Millbay Road 14|||1aq|15b|o
+Plymouth Backpackers|ah|||Union Street 102|||1b6|14j|o
+Plymouth Central|h||||||1bn|17e|o
+Premier Inn|h||||PL3 6RW||1h0|1mn|o
+Premier Inn Lockyers Quay|h||||||1ao|1bo|o
+Premier Inn Plymouth Central|h||||||1be|16x|o
+Premier Inn Sutton Harbour|h|||Sutton Road|PL4 0HT||1at|1bh|o
+Rainbow Lodge|mh||||||1af|16w|o
+Stable Cottage B&B|mh||||||w9|21h|o
+The Barley House|h|||Lipson Road 26|||1cq|1bl|o
+The Caraneal|mh||||||19p|161|o
+The George Guest House|mh||||||1ae|187|o
+The Moorland Hotel|h||||PL7 5HP||1uk|20g|o
+The New Continental|h||||||1au|15z|o
+The Tudor Guest House|mh|||Citadel Road 105|||1ad|177|o
+Travelodge|h||||||1b2|16t|o
+Travelodge Derriford|h||||||1om|1dw|o
+Travelodge Roborough|h||||||1rf|1fx|o
+Briar Hill Farm Holiday Lodges|ch||||||wi|20r|mo
+Chalet (nom non renseigné)|ch||||||wd|20w|mo
+Emma’s|ap||||||1bv|1f8|mo

@@ -1,0 +1,4 @@
+@gb_pevensey|50.7|0.2|gb|Pevensey
+Priory Court|h|||Castle Road|BN24 5LG||xg|11g|o
+Windmill Hill Place|h||||||1ep|162|o
+Seaview Cottage|ap||2|Normans Bay Road|BN24 6PT||z4|1i5|mo

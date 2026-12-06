@@ -1,0 +1,4 @@
+@gb_winchelsea|50.7|0.5|gb|Winchelsea
+Strand House|mh|||The Strand|TN36 4JT||1qq|1n7|o
+The Lodge at Winchelsea|mo|||Hastings Road|TN36 4AD||1pi|1k8|o
+Chalet (nom non renseigné)|ch||||||1i1|1ek|mo

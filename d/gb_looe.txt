@@ -1,0 +1,13 @@
+@gb_looe|50.2|-4.6|gb|Looe
+Kantana Guest House|mh||6|Trelawney Terrace 7|PL13 2AG||17k|13a|o
+Bucklawren Farm B&B|mh||||||1c4|1d3|o
+Rivercroft Hotel|h||||||17m|14c|o
+The Old Bridge House|h||||||179|13s|o
+The Portbyhan Hotel|h||||||16u|13w|o
+Treworgey Cottages|mh|||Duloe|||1f5|yx|o
+lttle harbour|mh||||||16e|13o|o
+Chalet (nom non renseigné)|ch||||||19w|1mr|mo
+Haven House|ap||||||170|14u|mo
+Looe Bay Holiday Park|ch||||PL13 1NX||1ca|18a|mo
+Old Museum Apartments|ap||||||16b|14r|mo
+Summercourt Cottages|ch||||||19q|1c1|mo

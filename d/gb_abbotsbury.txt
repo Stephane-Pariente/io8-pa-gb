@@ -1,0 +1,11 @@
+@gb_abbotsbury|50.5|-2.8|gb|Abbotsbury
+Abbotsbury Tea Rooms|mh||||||1a1|1jq|o
+Churchview House|mh||||||1n7|1zt|o
+Cowards Lane Farmhouse|mh||||||1a6|1hj|o
+East Farm B&B|mh||||||1a2|1k8|o
+Patricia's B&B|mh||||||1a0|1jr|o
+Peach's B&B|mh||||||1a3|1jn|o
+Swan Lodge Guest House|mh||||||1a1|1km|o
+The Abbey House|mh|||Church Street|DT3 4JJ||19p|1k0|o
+Top Parts B&B|mh||||||1ge|1or|o
+Upalong|mh||||||1a7|1ib|o

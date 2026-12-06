@@ -1,0 +1,17 @@
+@gb_tyndrum|56.3|-4.9|gb|Tyndrum
+By the Way|ah||||||11a|1fr|o
+Camping cabin 2|ah||||||117|1fr|o
+Clifton Cottage B&B|mh||||||12a|1fm|o
+Dalkell Cottage|mh||||FK20 8RY||11j|1gh|o
+Glengarry House|mh||||FK20 8RY||10h|1iu|o
+Kilbride Lodge|mh||||||11d|1gb|o
+Muthu Ben Doran Hotel|h||||||11r|1fz|o
+Muthu Royal Hotel|h||||||11e|1go|o
+Strathfillan House|mh||||FK20 8RU||xw|1pm|o
+Tyndrum Inn|h||||FK20 8RY||128|1gc|o
+Tyndrum Lodges|h||||||118|1h5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||114|1fx|mo
+Auch Lodge|ch||||||1ec|1d7|mo
+Chalet (nom non renseigné)|ch||||||116|1g2|mo
+Coralan Cottage|ch||||||1ed|1d3|mo
+Kinglass Cottage|ch||||||1eb|1d0|mo

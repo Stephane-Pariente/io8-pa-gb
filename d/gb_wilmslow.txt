@@ -1,0 +1,13 @@
+@gb_wilmslow|53.2|-2.4|gb|Wilmslow
+Croft Corner Guest House|mh||||||w3|15y|o
+Deanwater|h||||||11b|1nf|o
+Finney Green Cottage|mh|||Manchester Road 134|||12t|1dj|o
+Heatherlea Guest House|mh|||Lacey Green 106|SK9 4BN||12b|1cd|o
+Kingsley Lodge|h|||Hough Lane 10|SK9 2LQ||xi|1fi|o
+Manchester Airport Stanley Hotel|h|||Stanley Road|SK9 3LD||17x|1eq|o
+Pinewood Hotel|h|||Wilmslow Road 180|SK9 3LF||16r|1f3|o
+Premier Inn Manchester (Handforth)|h||||||14d|1f6|o
+Premier Inn Manchester (Wilmslow)|h|||Racecourse Road|SK9 5LR||100|151|o
+Stanneylands Hotel|h|||Stanneylands Road|SK9 4EY||13p|1bx|o
+The Handforth Lodge|mh|||Wilmslow Road 188|SK9 3JX||170|1et|o
+The Wilmslow Lodge|h|||Alderley Road 69-71|SK9 1PA||yc|1a2|o

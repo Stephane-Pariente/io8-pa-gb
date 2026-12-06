@@ -1,0 +1,226 @@
+@gb_york|53.7|-1.5|gb|York
+Malmaison|h||150|Rougier Street 2|YO90 1UU||1zx|36c|o
+DoubleTree by Hilton York|h|4|143|St. Maurice's Road|YO31 7JA||211|39c|o
+Hampton by Hilton York Piccadilly|h||143|Piccadilly 46-50|YO1 9NX||1z8|39c|o
+Holiday Inn|h||142|Tadcaster Road|YO24 1QF||1uh|31f|o
+Hilton York|h|4|131|Tower Street 1|YO1 9WD||1z8|38i|o
+Hampton York|h|3|121|Toft Green|YO1 6JT||1zk|35w|o
+Moxy York|h||118|Black Horse Lane|YO1 7NE||206|39y|o
+Elmbank York, Tapestry Collection by Hilton|h||62|The Mount|YO24 1GE||1xr|33i|o
+Crown Hotel|h|3|37|Horsefair|YO51 9LB||322|sy|o
+Ascot House|mh|4|13|East Parade 80|YO31 7YH||21p|3da|o
+Curzon Lodge Hotel|h|4|10|Tadcaster Road 23|YO24 1QG||1ux|31l|o
+Grange Farm Barns|h||8|Langrickgate Lane|YO42 4TB||1bs|4m2|o
+Burswood Guest House|mh|4|6|Tadcaster Road 68|YO24 1LR||1ua|30r|o
+Hocus Pocus Hotel|h||5|Patrick Pool 2|YO1 8BB||207|38f|o
+23 St Marys Guest House|mh|||St Marys|YO30 7DD||216|35r|o
+Abbey Guest House|mh|||Earlsborough Terrace 13-14|YO30 7BQ||20n|35a|o
+Airden House|mh|||St Marys|YO30 7DD||21e|364|o
+Alcuin Lodge|mh|||Sycamore Place|YO30 7DW||219|355|o
+Alder Carr House B&B|mh|||York Road|YO42 4HD||1so|51w|o
+Arnot House|mh|||Grosvenor Terrace|YO30 7AG||228|36h|o
+Ashbourne House|mh|||Fulford Road 139|YO10 4HG||1v7|3ad|o
+Ashley Guest House|mh|||Scott Street 76|YO23 1NS||1x9|36u|o
+Astley House|mh|||Clifton|YO30 6BL||235|33p|o
+Astor York|ah|||Holgate Road|YO24 4BB||1yn|32m|o
+Avondale|mh|||Bishopthorpe Road|YO23 1NX||1xj|377|o
+B+b|mh|||St Peter's Grove|YO30 6AQ||22h|35t|o
+Bankfield Bed and Breakfast|mh|||Towthorpe Road 33|YO32 3LZ||2g7|3dq|o
+Barbican House|mh|||Barbican Road 20|YO10 5AA||1yj|3az|o
+Beckett|mh|||Bootham Crescent|YO30 7AH||22g|36j|o
+Black Swan Hotel|h|||Market Place|YO62 5BJ||47v|3ds|o
+Blossoms|mh|||Clifton 28|YO30 6AE||226|357|o
+Bootham Guest House|mh|||Bootham Crescent|YO30 7AH||22f|36j|o
+Bowen House|mh|||Gladstone Street 4|YO31 8RF||22d|3au|o
+Bowman's|mh|||Grosvenor Terrace|YO30 7AG||22e|36n|o
+Bransdale Mill Basecamp|mh||||YO62 7JL||56z|3i3|o
+Bronte Guest House|mh|||Grosvenor Terrace|YO30 7AG||229|36i|o
+Bull Lodge|mh|||Bull Lane 37|YO10 3EN||1yv|3dh|o
+Burnley House|mh||||YO62 6UA||4mh|4hy|o
+Chelmsford Place|mh|||Fulford Road 85|YO10 4BD||1xe|3a8|o
+Church Farm|mh||||YO61 4AH||3xg|27j|o
+City Guest House|mh|||Monkgate 68|YO31 7PF||21f|3a2|o
+Clearly Apartments|mh|||Bootham Crescent|YO30 7AH||22g|36k|o
+Clementine's Guest House|h|||St Peter's Grove 4-5|YO30 6AQ||229|35e|o
+Clifton Bridge Guest House|mh|||Water End|YO30 6LL||22n|330|o
+Crescent Guest House|mh|||Bootham 77|YO30 7DQ||21u|35r|o
+Crook Lodge|mh|||St Marys|YO30 7DD||215|35m|o
+Cross House Lodge|h||||||43n|3rx|o
+Crossways|mh|||Wigginton Road|YO31 8HJ||23g|389|o
+Cundall Lodge Farm B&B|mh||||YO61 2RN||3hu|13k|o
+Dairy Guest House|mh|4||Scarcroft Road 3|YO23 1ND||1xp|373|o
+Dairymans Cottage Bed and Breakfast|mh|||Kelfield Road 14|YO19 6PG||115|3dk|o
+Dean Court Hotel|h|||Duncombe Place|YO1 7EF||20s|37k|o
+Diamonds Inn|h|||Monkgate 39|YO31 7PB||21d|39q|o
+Easterside Farm|mh||||||4md|2om|o
+Elmbank Lodge|h|||The Mount|YO24 1GE||1xt|33l|o
+Emerald Residence|mh|||Main Street|YO10 4HJ||1ud|3ah|o
+Farndale Cottages|mh||||YO62 7LF||55u|430|o
+Farthings|mh|||Nunthorpe Avenue|YO23 1PF||1xp|360|o
+Feversham Lodge|mh|||Feversham Crescent|YO31 8HQ||23i|37y|o
+Fifth Milestone Cottage B&B|mh|||Hull Road|YO19 5LR||1ym|444|o
+Foss Bank|mh|||Huntington Road 16|YO31 8RB||220|3ah|o
+Friar's Rest|mh|||Fulford Road|YO10 4BD||1xe|3a7|o
+Galtres Lodge Hotel|h|||Low Petergate|YO1 7HZ||20l|388|o
+Georgian House|mh|||Bootham 35|YO30 7BT||219|36u|o
+Gillygate Guest House|mh|||Gillygate 43|YO31 7EA||21c|37h|o
+Grange Farm|mh||||YO60 7BN||334|4es|o
+Grange Farmhouse|mh|||Orchard View|YO30 1YQ||2be|2tw|o
+Grange Lodge|mh|||Bootham Crescent|YO30 7AH||22e|36i|o
+Grays Court|h|||Chapter House Street|YO1 7JH||215|38g|o
+Greenside|mh|||Clifton|YO30 6BQ||22x|344|o
+Gregory's Guest House|mh|||Bishopthorpe Road|YO23 1LF||1wh|374|o
+Grove House Bed and Breakfast|mh|||Main Street|YO26 6EL||267|2oc|o
+Hare & Hounds|mo||||||120|5mk|o
+Hazelwood|mh|||Portland Street 24-25|YO31 7EH||21m|37e|o
+Hedley House Hotel|h|||Bootham Terrace|YO30 7DH||21k|35s|o
+Heworth Court Hotel|h|||Heworth Green 76-78|YO31 7TQ||226|3cp|o
+Heworth Guest House|mh|||East Parade 126|YO31 7YG||21v|3e0|o
+High Paradise Farm|mh||||YO7 2HT||4kf|23i|o
+Holiday Inn Express|h|||Malton Road|YO32 9TE||27s|3mo|o
+Holiday Inn York City Center|h|||Piccadilly 53|YO1 9PL||1yt|39n|o
+Holly Cottage|mh||||YO32 9TD||251|3g3|o
+Holly Lodge|mh|||Fulford Road 204|YO10 4DD||1wl|3aa|o
+Holmlea Guesthouse|mh|||Southlands Road 6|YO23 1NP||1x8|36s|o
+Holmwood House|mh|||Holgate Road|YO24 4BB||1yl|32t|o
+Hotel Indigo|h|||Walmgate 88-96|YO1 9TL||1za|3ae|o
+Hotel du Vin|h|||The Mount|YO24 1AX||1yc|34o|o
+Ibis Styles York Centre|h|||The Mount 77|YO24 1BN||1ye|34s|o
+Jorvik Villas|mh|||Heslington Road 68|YO10 5AU||1y4|3bs|o
+Judges Court Hotel|h|||Coney Street|YO1 9ND||200|37o|o
+Jórvik House|mh|||Marygate|YO30 7BH||20w|35z|o
+Kilburn Chicken Cottage|mh|||Trencar Lane|YO61 4AG||3wq|27h|o
+Laskill Country House|mh|||Knolls Lane|YO62 5NB||4pb|2t7|o
+Lastingham Grange|h|3||High Street|YO62 6TH||4ol|4sc|o
+Lil's on the Waterfront|mh|||King's Staith 5|YO1 9SN||1ze|37v|o
+Linden Lodge|mh|||Nunthorpe Avenue|YO23 1PF||1xq|35w|o
+Manor Farm|mh||||||4n4|48j|o
+Marriott|h|||Tadcaster Road|YO24 1QQ||1v2|31z|o
+Melton|mh|||Holgate Road 135|YO24 4DF||1yk|323|o
+Mercure York Fairfield Manor Hotel|h|||Shipton Road|YO30 1XW||29p|2ua|o
+Middlethorpe Hall|h|||Bishopthorpe Road|YO23 2GB||1s2|35x|o
+Middletons Hotel|h|||Skeldergate 55-57|YO1 6DS||1yv|37j|o
+Midway House|mh|||Fulford Road 145|YO10 4HG||1v4|3ad|o
+Minster Hotel|h|||Bootham|YO30 7BZ||21f|36c|o
+Minster Walk Guest House|mh|||Marygate|YO30 7BH||214|36e|o
+Monkgate Guest House|mh|||Monkgate 65|YO31 7PA||21k|3a3|o
+Moorgarth Guest House|mh|||Fulford Road 158|YO10 4DA||1x3|3a8|o
+Moorland House|mh|||Moorland Road 1A|YO10 4HF||1vb|3ah|o
+Mowbray House|mh|||Haxby Road 34|YO31 8JX||22o|38s|o
+Naburn Station|ah||||YO19 4RW||1ls|36m|o
+New Holgate|h|||Holgate Road 106|YO24 4BB||1yk|32v|o
+New Inn Motel|mo|||Main Street|YO61 1HQ||2yj|2sx|o
+Newburgh House B&B|mh|||Oulston Road|YO61 4AS||3pw|2iz|o
+Newton House|mh|||Neville Street 22|YO31 8NP||22u|391|o
+No 1|h|||Clifton 1|YO30 6AA||21t|35l|o
+No 21|mh|||St Marys 21|YO30 7DD||217|35s|o
+Norman and Marjorie’s Guest House|mh||||||1ps|5m6|o
+Novotel|h|||Fewster Way|YO10 4FD||1y5|399|o
+Nunnington Cottages|mh|||Church Street|YO62 5UR||3w3|40c|o
+Oaklands|mh|||Strensall Road|YO32 9SW||2fq|3h6|o
+Orchard Rose Cottage|mh||||||2os|4fc|o
+Palm Court|mh|||Huntington Road 17|YO31 8RB||221|3ah|o
+Parisi|h|||St Denys Road 51|YO1 9QD||1z9|39s|o
+Park View|mh|||Grosvenor Terrace|YO30 7AG||22f|36n|o
+Park View|mh|||Haxby Road 22|YO31 8JX||22m|38p|o
+Park View Hotel|mh|||Main Street 20|YO19 6PX||10b|3fg|o
+Premier Inn|h|||White Rose Close|YO26 6RL||25x|2tz|o
+Premier Inn|h|||Layerthorpe|YO31 7YW||20n|3ak|o
+Premier Inn|h|||Blossom Street 28-40|YO24 1AJ||1yu|357|o
+Premier Inn|h|||Clifton Park Avenue|YO30 5PA||24w|30b|o
+Premier Inn York South West|h|||Tadcaster Road|YO23 3PP||1l5|2ew|o
+Primrose Lodge B&B|mh|||Hull Road|YO19 5LR||1yh|441|o
+Queen Anne's Guest House|mh|||Queen Anne's Road 24|YO30 7AA||21j|35f|o
+Radisson York|h|||North Street|YO1 6JF||1zr|377|o
+Roomzzz|h||||||1xv|38m|o
+Royal Dragon Hotel|h|||Barbican Road|YO10 5AA||1yn|3b4|o
+Rumah Home|mh||||YO61 4AD||3rd|2h1|o
+Safestay|ah|||Micklegate 88-90|YO1 6JX||1ze|364|o
+Saxon House|mh|||Fulford Road 71-73|YO10 4BD||1xh|3a4|o
+Shiptonthorpe Arms B&B|mh|||York Road|YO43 3PG||1dj|64g|o
+Sleightholmedale Cottages|mh|||Sleightholme Dale Road|YO62 7JG||4m3|3yb|o
+South Newlands Farm|mh|||Selby Road|YO19 6QR||xg|3jb|o
+Southlands Guest House|mh|||Nunmill Street 69|YO23 1NT||1x9|36z|o
+St Georges|mh|||St George's Place|YO24 1DR||1x5|32o|o
+St Mary's Guest House|mh|||Longfield Terrace 16-17|YO30 7DJ||20y|356|o
+St Paul's Lodge|mh|||Holgate Road|YO24 4BB||1ym|32p|o
+St Raphael Guest House|mh|||Queen Anne's Road|YO30 7AF||21o|35k|o
+Staycity Aparthotel York|h|||Paragon Street|YO10 4NT||1yf|3ah|o
+Stilworth House|h||||||47q|3dh|o
+The Bar Convent|mh|||Blossom Street 17|YO24 1AQ||1yx|35k|o
+The Bishop & The Bison|mh|||Clifton 127|YO30 6BL||236|33n|o
+The Brentwood|mh|||Bootham Crescent 54|YO30 7AH||22e|36i|o
+The Churchill|h|||Bootham|YO30 7DQ||21t|360|o
+The Cornmill|h|||Kirkby Mills|||4cx|4gz|o
+The Feathers|h|||Market Place|YO62 5BH||47p|3e1|o
+The Fort|ah|||Little Stonegate 1|YO1 8AX||20e|37q|o
+The George Hotel|h|3||Market Place|YO61 3AD||395|2do|o
+The Grand Hotel & Spa|h|4||Station Rise|YO1 6GD||1zt|369|o
+The Heathers|mh|||Shipton Road|YO30 5RQ||24h|31h|o
+The Hollies|mh|||Fulford Road 141|YO10 4HG||1v6|3ad|o
+The Limes|mh|||Fulford Road 135|YO10 4HE||1vb|3ad|o
+The Londesborough Arms Hotel|h|||High Street 44|YO43 3AH||19q|6fj|o
+The Milner|h|||Station Road|YO24 1AY||1zw|35b|o
+The Old Rectory|h|||Sandhill Lane|YO41 4BX||1oe|4g5|o
+The Old Vicarage|h|||Market Place|YO61 3AL||397|2d5|o
+The Parsonage Hotel|h|||York Road|YO19 6EY||1dt|3i6|o
+The Pheasant Hotel|h|||Mill Street|YO62 5JG||435|3s8|o
+The Purple Door|mh|||Clifton 125|YO30 6BL||236|33o|o
+The Queen's Hotel|h|||Queen Staith Road|YO1 6DH||1zb|37h|o
+The Sycamore Guest House|mh|||Sycamore Place|YO30 7DW||219|354|o
+The Worsley Arms Hotel|h|||High Street|YO62 4LA||3mw|40u|o
+Thornton Lodge Farm B&B|mh||||YO61 3QA||3go|2ia|o
+Tower House|mh|||Feversham Crescent|YO31 8HQ||23k|380|o
+Travelodge - York Hull Road Hotel|h|||Hull Road|YO10 3LF||1yc|3it|o
+Travelodge - York Monks Cross|h|||Monks Cross Drive|YO32 9GZ||28q|3hv|o
+Travelodge York Central|h|||Piccadilly 90|YO1 9NX||1yr|39f|o
+Travelodge York Central Layerthorpe|h|||Layerthorpe|YO31 7RE||215|3ax|o
+Travelodge York Central Micklegate|h|||Micklegate|YO1 6JG||1zi|371|o
+Valley View Farm Cottages|mh||||YO62 5LG||4cz|2ms|o
+Vikings Accommodation|mh|||Bootham Crescent|YO30 7AH||22h|36l|o
+Watergate Inn|h|||Walmgate 24|YO1 9TJ||1zh|39i|o
+Welburn Lodge B&B|mh|||Castle Howard Station Road|YO60 7EW||31j|4rq|o
+Wheatlands Lodge Hotel|h|||Scarcroft Road|YO24 1DB||1y3|34k|o
+YHA York|ah|||Water End|YO30 6LP||22m|32d|o
+York Alternative Bed and Breakfast|mh|||Scarcroft Road 82|YO24 1DD||1y7|34o|o
+York Guest House|mh|||Heworth Green 62|YO31 7TQ||222|3cd|o
+York Pavilion Hotel|h|||Main Street 45|YO10 4PJ||1to|3av|o
+York Rose B&B|mh||||YO41 5LA||1xc|4cm|o
+Yorkway Motel|mo|||The Balk|YO42 2NX||1ms|5m9|o
+34|ap|||Coney Street 34|||1zx|37m|mo
+Appartement touristique (nom non renseigné)|ap|||Fawcett Street|YO10 4BZ||1yd|3a2|mo
+Chalet (nom non renseigné)|ch||||||1ue|5qf|mo
+Chalet (nom non renseigné)|ch||||||1tw|2yb|mo
+Chalet (nom non renseigné)|ch||||YO24 2QU||1tw|2z0|mo
+Chalet (nom non renseigné)|ch||||||4qx|5cn|mo
+Chalet (nom non renseigné)|ch|||Common Road|||4hr|4j9|mo
+Diamonds Villa|ap|||Vyner Street|YO31 8HS||23i|399|mo
+Easingwold Caravan Park|ch||||YO61 3NF||3bx|25t|mo
+Florida Keys|ch|||Hull Road|YO41 5PF||1te|4yg|mo
+Forest Holidays Cropton|ch||||YO18 8ES||4r8|54j|mo
+High Farm Holiday Cottages|ch|||High Street|YO18 8HL||4l3|546|mo
+Holly Tree Lodges|ch||||||201|3nz|mo
+Hollybrook Lodges|ch||||||35q|2fm|mo
+Home Farm|ch||||||1cp|33z|mo
+Hopgrove Farm Cottages|ch|||Malton Road|YO32 9TH||28e|3mi|mo
+Jamies Cragg|ch|||Castle Howard Station Road|YO60 7EW||31d|4sf|mo
+Lake View Park|ch||||||1sl|55s|mo
+Laskill House Cottages|ch|||Knolls Lane|YO62 5NB||4p6|2sy|mo
+Lilac Studio|ch|||Main Street|YO19 6AF||1i0|434|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1z3|3s6|mo
+Mill Garth Park|ch|||Mill Lane|YO23 2TR||1ik|31k|mo
+New Walk Orchard Static Caravan site|ch|||St Oswalds Road|YO10 4PF||1uq|38b|mo
+Oakwood Village|ch|||Bull Balk|YO41 4DD||1tu|4nx|mo
+Paradise Leisure|ch|||Ballhall Lane|YO42 4TD||1fs|4lu|mo
+Refectory Cottage|ch||||||4ao|2xx|mo
+Shambles Holiday Apartments|ap|||Shambles 27A|YO1 7LX||1zy|38p|mo
+South Moor Park|ch|||The Balk|YO42 2NX||1mx|5mn|mo
+St Johns Mews|ap|||Penley's Grove Street|YO31 7AH||21t|399|mo
+Studford Luxury Lodges|ch||||YO62 4BH||3xy|314|mo
+The Lawrance|ap||||||1zi|369|mo
+The Little Hide|ch|||Wigginton Road|YO32 2RH||2c9|36o|mo
+The Sycamores Caravan Park|ch|||Feoffee Common Lane|YO42 1PG||1t1|540|mo
+The Waggons|ch||||||1k7|6vp|mo
+Weir Caravan Park|ch|||Buttercrambe Road|YO41 1AN||29a|4it|mo
+West Acre|ch||||||vj|30p|mo
+Wold View Holiday Park|ch|||Bridlington Road|YO41 1HJ||2au|4u1|mo

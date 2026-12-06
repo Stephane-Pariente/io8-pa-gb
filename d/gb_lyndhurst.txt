@@ -1,0 +1,23 @@
+@gb_lyndhurst|50.7|-1.7|gb|Lyndhurst
+Acorns of Lyndhurst B&B|mh||||||1b9|y6|o
+Angels Farmhouse Bed & Breakfast|mh||||||1av|xg|o
+Beaulieu Hotel|h|||Beaulieu Road|SO42 7YQ||16y|1im|o
+Burwood Lodge Bed & Breakfast|mh||||||1cd|y9|o
+Englefield Bed & Breakfast|mh||||||1az|x2|o
+Forest Cottage Bed & Breakfast|mh||||||1bx|zf|o
+Forest Lodge Hotel|h||||||1cz|xr|o
+Heather House|mh||||||1c6|10j|o
+Leygreen Farmhouse B&B|mh||||||10i|1to|o
+Little Hayes Guest House|mh||||||1cp|y7|o
+Lyndhurst House|mh||||||1cl|y6|o
+Ormonde House Hotel|mh||||||1cf|10x|o
+Reepham House Bed & Breakfast|mh|||Romsey Road 12|||1c7|yd|o
+Rosedale Bed and Breakfast|mh|4|||||1bi|yj|o
+Rufus House|mh||||||1c7|10m|o
+Temple Lodge|mh||||||1c9|10q|o
+The Crown Manor House Hotel|h|||High Street|SO43 7NF||1c1|xz|o
+The Meadows Bed and Breakfast|mh||||||1at|yr|o
+The Penny Farthing Hotel|h||||||1cg|yg|o
+Whitemoor House|mh||||||1ck|11d|o
+Chalet (nom non renseigné)|ch||||||sy|1rm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c5|yl|mo

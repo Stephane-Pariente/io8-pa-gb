@@ -1,0 +1,36 @@
+@gb_ashbourne|52.7|-2.0|gb|Ashbourne
+Alstonefield Hostel|ah|3||Gypsy Lane|DE6 2FZ||32v|1jw|o
+Boars Head Hotel|h|||Station Road|DE6 5GX||1cb|1ui|o
+Callow Hall|h|||Mapleton Road|DE6 2AA||2h3|1xw|o
+Dove Top Farm|mh|||Cold Eaton|DE6 1QR||352|1p0|o
+Garden Farm|mh||||DE6 2BD||2rp|1ib|o
+HF Holidays Peveril of the Peak Hotel|h|||Wintercroft Lane|DE6 2AW||2pt|1t6|o
+HPB Blore Hall|h||||||2mv|1kv|o
+Hillcrest House|mh||||||2pw|1r1|o
+Ilam Hall Youth Hostel|ah||||||2q2|1i2|o
+Millfields Bed and Breakfast|mh||||||2n1|214|o
+New Inns Hotel|h|||Buxton Road|DE6 1NJ||2zy|1sq|o
+Oldfield House B&B|mh||||||27x|1q5|o
+Overfield Farm|mh||||||2um|1zt|o
+Parkfields Stable|mh||||||2ip|2f8|o
+Stanshope Hall|mh||||||2z2|1ge|o
+The Izaak Walton Hotel|h|||Dovedale|DE6 2AY||2qg|1n3|o
+The Old Shippon|mh|3|||||33j|1gn|o
+Thistle Bank Guest House|mh|||Derby Road|DE6 1BE||2f3|237|o
+Thorpe Cottage Country Guest House|mh|||Wintercroft Lane|DE6 2AW||2pc|1sp|o
+Travelodge Ashbourne|h|||Carnation Way|DE6 1AY||2dn|1y3|o
+Yew Tree Farm|mh||||||329|1hc|o
+Yew Tree Inn & Lodge|h|||Hollington Lane|DE6 3AE||239|2qh|o
+Brown end farm|ch||||||2ot|11l|mo
+CHICKS Daleside Retreat|ch||||DE6 1LF||2oz|272|mo
+Chalet (nom non renseigné)|ch||||||2wr|1g9|mo
+Chalet (nom non renseigné)|ch||||||2s0|1ek|mo
+Chalet (nom non renseigné)|ch||||||1j6|2jn|mo
+Dovedale Manor|ap|||Buxton Road|DE6 1NH||2sf|1yn|mo
+Hôtel (nom non renseigné)|h|||Buxton Road|DE6 1NJ||2zx|1sv|mo
+Lower Damgate Farm Holiday Cottages|ch|||Ilam Moor Lane|DE6 2AD||2wy|1gw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||321|1ic|mo
+River Lodge|ch||||||2sr|1gt|mo
+The Coach House|ap|||Buxton Road|DE6 1NH||2sd|1yo|mo
+The Tin In The Willows|ch||||||20h|2ke|mo
+Valley View Barn|ch|||Mill Lane|DE6 1RG||2ug|2bq|mo

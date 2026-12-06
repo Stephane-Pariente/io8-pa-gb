@@ -1,0 +1,14 @@
+@gb_westdrayton|51.3|-0.6|gb|West Drayton
+Hyatt Place London Heathrow Airport|h|4|341|Bath Road|UB7 0DG||1ej|10m|o
+Leonardo Hotel London Heathrow Airport|h|4|230|Bath Road|UB7 0DP||1ee|13j|o
+Heathrow Lodge|h||||UB7 0EF||1e1|u1|o
+Holiday Inn London - Heathrow Bath Road, an IHG Hotel|h|||Bath Road 276|UB7 0DQ||1ef|12j|o
+King Paget Hotel|h|||Station Road 171|||1kz|10f|o
+Oakwood Bed and Breakfast Heathrow|h|||Station Road 119a-123|UB7 7ND||1lg|102|o
+Premier Inn Heathrow Terminal 5|h|||Bath Road 420|UB7 0EA||1ej|wu|o
+Riverside Hotel|h||||||1no|wy|o
+Sheraton Heathrow Hotel|h|||Bath Road|UB7 0HJ||1f0|x1|o
+Sky Nights Hotel|h||||||1lc|108|o
+Sofitel London Heathrow|h|||Wentworth Drive|TW6 2GD||1c6|u3|o
+Staybridge Suites London - Heathrow Bath Road, an IHG Hotel|h|||Bath Road 276A|UB7 0DQ||1ef|12f|o
+Thistle London Heathrow Terminal 5 Hotel|h|3||Bath Road 5|UB7 0EQ||1e6|wa|o

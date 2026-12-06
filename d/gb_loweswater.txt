@@ -1,0 +1,6 @@
+@gb_loweswater|54.4|-3.5|gb|Loweswater
+Grange Country House|h||||CA13 0SU||1h7|106|o
+Lowpark Cottage|mh||||||1bq|1cm|o
+Swallow Barn|ah||||CA13 0SU||1h2|10l|o
+The Place|mh||||||1g2|zy|o
+Chalet (nom non renseigné)|ch||||CA13 0SU||1ha|104|mo

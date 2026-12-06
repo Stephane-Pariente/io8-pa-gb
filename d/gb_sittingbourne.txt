@@ -1,0 +1,10 @@
+@gb_sittingbourne|51.2|0.5|gb|Sittingbourne
+The Beaumont|mh||9|London Road 74|ME10 1NS||13m|1pi|o
+The Golden Hope|h||3|Park Road 1|ME10 1DR||130|1sj|o
+Green Farmhouse|mh|||The Green|ME9 7DS||1c9|1ad|o
+Hempstead House Hotel|h|||London Road|ME9 9PP||10z|243|o
+Premier Inn|h||||||15x|1lc|o
+The Coniston|h|||London Road 70|ME10 1NT||13o|1po|o
+Tonge Barn Hotel|h||||||12n|24m|o
+Travelodge Sittingbourne|h|||St. Michael's Road|ME10 3JY||13a|1t8|o
+Hôtel (nom non renseigné)|h||||||10z|23y|mo

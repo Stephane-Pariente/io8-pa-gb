@@ -1,0 +1,14 @@
+@gb_chatteris|52.3|-0.1|gb|Chatteris
+The Bramley House Hotel|h|||High Street 15|PE16 6BE||177|15m|o
+The Cross Keys Inn|h|||Market Hill 12-16|PE16 6BA||16x|15m|o
+The George Hotel|h|||High Street 2|PE16 6BE||171|15m|o
+Badger Set|ch||||||1j2|10o|mo
+Beaver Den|ch||||||1j2|10r|mo
+Duck|ch||||||1je|107|mo
+Fox Den|ch||||||1j0|10o|mo
+Heron|ch||||||1jf|109|mo
+Kingfisher|ch||||||1jg|109|mo
+Moorhen|ch||||||1jh|10a|mo
+Otter Holt|ch||||||1j0|10r|mo
+Rabbit Burrow|ch||||||1iy|10n|mo
+Squirrel Drey|ch||||||1iw|10l|mo

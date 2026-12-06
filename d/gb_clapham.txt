@@ -1,0 +1,6 @@
+@gb_clapham|52.0|-2.6|gb|Clapham
+Brooklands Bed and Breakfast|mh||||||gga|1er|o
+Moor View Bed & Breakfast|mh|||Whinney Mire Lane|LA2 8JA||gfo|176|o
+Narly Oak Lodge|mh|||The Baulk|MK41 6AA||1c1|gbj|o
+Woodland Manor Hotel|h|||Green Lane|MK41 6EP||18k|gay|o
+Chalet (nom non renseigné)|ch||||||1gc|fyh|mo

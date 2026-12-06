@@ -1,0 +1,6 @@
+@gb_ware|51.7|-0.2|gb|Ware
+Emerald Cottages|mh||||||1f6|1an|o
+Fanhams Hall|h|||Fanhams Hall Road|SG12 7PZ||y0|1gh|o
+Hanbury Manor|h|||Cambridge Road|SG12 0SD||zu|18a|o
+Premier Inn|h||||||tk|1cb|o
+The Nag's Head|mh||||||1ds|1we|o

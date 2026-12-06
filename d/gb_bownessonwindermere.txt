@@ -1,0 +1,50 @@
+@gb_bownessonwindermere|54.2|-3.1|gb|Bowness-on-Windermere
+The Old England|h|4|106|Church Street 23|LA23 3DF||19l|1dg|o
+Hazeldene Guest House|mh||5|Lake Road|LA23 2JJ||1ai|1f4|o
+Puddle Duck Lodge|mh||3|Biskey Howe Road|LA23 2JP||1ae|1fe|o
+Aphrodites|mh|||Longtail Hill|LA23 3JD||16g|1e0|o
+Bay House|mh|||Fallbarrow Road|LA23 3DJ||19r|1dk|o
+Birkdale House|mh|||Helm Road|LA23 2NN||192|1h1|o
+Blenheim Lodge|mh|||Brantfell Road|LA23 3AE||190|1fc|o
+Boutique Church Suites|mh|||Church Street|LA23 3DG||19o|1dt|o
+Bowness Bay Suites|mh|||Belsfield Terrace 4|LA23 3EQ||19d|1dz|o
+Brooklands|mh|||Ferry View|LA23 3JB||16c|1ei|o
+Burn How Garden Hotel|h|||Back Belsfield Road|LA23 3HH||18p|1du|o
+Cranleigh Boutique Hotel|h|||Kendal Road|LA23 3EW||18z|1dy|o
+Dome House|mh|||Brantfell Road|LA23 3AE||18w|1fd|o
+Elim Bank Guest House|mh|||Lake Road|LA23 2JJ||1al|1ff|o
+Fair Rigg|mh|||Ferry View|LA23 3JB||16d|1ej|o
+Fairfield House|mh|||Brantfell Road|LA23 3AE||196|1eo|o
+Field House|mh|||Belsfield Terrace|LA23 3EQ||19b|1dz|o
+Holly Cottage|mh|||Rayrigg Road|LA23 3BZ||1a0|1e1|o
+Holmlea|mh|||Kendal Road|LA23 3EW||18u|1e0|o
+Lake View|mh|||Belsfield Terrace 2|LA23 3EQ||19e|1dy|o
+Lakes Hotel and Spa|h|||Kendal Road|LA23 3EP||18g|1dw|o
+Langdale View Guest House|mh|||Craig Walk 114|LA23 3AX||1a2|1f5|o
+Latimer House|mh|||Lake Road|LA23 2JJ||1ah|1f9|o
+Laurel Cottage|mh|||St Martins Square|LA23 3EF||19g|1e2|o
+Lindeth Howe Country House Hotel|h|||Lindeth Drive|LA23 3JF||15s|1d3|o
+Lingwood Lodge|mh|||Birkett Hill|LA23 3EZ||18a|1e1|o
+Lonsdale House|h|||Lake Road|LA23 2JJ||1ai|1f5|o
+May Cottage|mh|||Kendal Road|LA23 3EW||18w|1e0|o
+Melbourne|mh|||Biskey Howe Road 2/3|LA23 2JP||1ad|1f7|o
+Nagoya|mh|||Brackenfield|LA23 3HL||18x|1e6|o
+New Hall Bank|mh|||Fallbarrow Road|LA23 3DJ||19u|1dk|o
+Oakbank House|mh|||Helm Road|LA23 3BU||19v|1en|o
+Rose Villa|mh|||Kendal Road|LA23 3EW||18x|1dz|o
+Stags Head Hotel|h|||Church Street|LA23 3DG||19m|1dk|o
+Storrs Gate House|mh|||Longtail Hill|LA23 3JD||16m|1d1|o
+Storrs Hall Hotel|h||||LA23 3LG||12n|19n|o
+The Belsfield|h|||Kendal Road|LA23 3EL||18z|1dn|o
+The Ro|h|||Helm Road|LA23 3BA||19w|1fb|o
+The Ryebeck|h|||Kendal Road|LA23 3JP||15j|1ds|o
+The White Lodge|mh|||Lake Road|LA23 2JJ||1ak|1f7|o
+Virginia Cottage|mh|||Kendal Road|LA23 3EJ||19b|1e2|o
+Burnside Park|ap|||Kendal Road|LA23 3EW||18m|1e4|mo
+Courtyard Cottage|ch||||||1ac|1et|mo
+Fallbarrow Hall|ch|||Fallbarrow Road|LA23 3DJ||1ae|1cv|mo
+Mereside|ap|||Ferry Nab|LA23 3JH||16y|1bc|mo
+Stonecliffe|ap|||Lake Road|LA23 3AP||1ag|1f2|mo
+The Old Court House|ch|||Lake Road|LA23 3AP||1ac|1eu|mo
+The Rockefeller|ap|||Lake Road|LA23 3BJ||1a3|1es|mo
+The White House|ch|||Robinson Place|LA23 3DQ||19r|1do|mo

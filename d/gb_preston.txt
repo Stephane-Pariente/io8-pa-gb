@@ -1,0 +1,40 @@
+@gb_preston|53.6|-3.1|gb|Preston
+Garstang Country Hotel and Golf Course|h||33|Garstang Road|PR3 1YE||27s|2jh|o
+Ashwood Hotel|mh|||Fishergate Hill 11-13|PR1 8JB||17b|303|o
+Bartle Hall|h|||Lea Lane|PR4 0HA||1hm|2gh|o
+Barton Grange Hotel|h|||Garstang Road 746-768|PR3 5AA||1s1|2sw|o
+Chesham Hill Farm|mh||||PR4 0UA||1vq|261|o
+Delta Hotels by Marriott Preston|h|||Garstang Road 418|PR3 5JB||1l3|2y1|o
+Eagle and Child|h|||High Street 3|PR3 1EA||2bk|2ih|o
+Guy's Canalside Lodges|h||||PR3 0RS||1xn|2pu|o
+Holiday Inn|h|||Ring Way|PR1 3AU||194|33y|o
+Holiday Inn Express Preston - South|h|||Walton Summit Road|PR5 8AA||wz|3fp|o
+Lea Gate Hotel|h|||Blackpool Road|PR4 0XB||190|2dg|o
+Legacy International Hotel|h||||PR1 8RQ||18h|30r|o
+No.10 Preston|h|||Theatre Street 10|PR1 8BQ||17n|31x|o
+Olde Duncombe House|mh|||Garstang Road|PR3 0RE||1xu|2q7|o
+Premier Inn - Preston East|h||||||1gs|3eo|o
+Premier Inn Preston Central|h|||Fox Street|PR1 2AB||184|31w|o
+Premier Inn Preston North|h|||Garstang Road|PR3 0RN||1xr|2qm|o
+Premier Inn Preston South|h|||Craven Drive|PR5 6BZ||xj|3b1|o
+Purple Roomz|h|||Lostock Lane|PR5 6BA||xs|3b6|o
+Royal Oak Hotel|h||||||2bc|2if|o
+Spa Hotel|h||||||1co|1kd|o
+Springfield House Hotel|h||||PR3 6HL||2kf|1di|o
+The Kings Arms Hotel|h||||PR3 1EA||2bl|2ih|o
+The Samlesbury Hotel|h|||Preston New Road|PR5 0UL||1af|3u3|o
+The Thatched Hamlet|h||||PR3 0RS||1xo|2pq|o
+The Villa|h||||PR4 2PE||1ch|1d3|o
+The Villa Express|h||||||1l4|1ma|o
+Travelodge Preston Central|h|||New Hall Lane|PR1 5NQ||18s|37b|o
+Travelodge Preston North|h|||Garstang Road|PR3 5JE||1jp|2yy|o
+Whitburn House Hotel|h|||Garstang Road 111|PR2 3EB||1co|30t|o
+Winckley Square Residences|mh|||Camden Place 5|PR1 3JL||175|32q|o
+Winmarleigh Hall Accommodation|mh||||||2h4|28o|o
+Ymca|ah||||||196|3al|o
+Barnacre Cottages|ch||||||2fd|2rc|mo
+Chalet (nom non renseigné)|ch||||||13r|1hc|mo
+Chalet (nom non renseigné)|ch||||||136|1ha|mo
+In Laws|ap|||Clifton Place 4|PR4 1RQ||15w|1s2|mo
+Nateby Fields Leisure Park|ch||||||2d9|2dx|mo
+Our House|ap|||Kingsbarn Close 7|||1h2|39n|mo

@@ -1,0 +1,41 @@
+@gb_shetland|59.4|-1.8|gb|Shetland
+The Shetland Hotel|h||64|Holmsgarth Road|ZE1 0PW||5vq|4y0|o
+Almara B&B|mh||||||8fk|2po|o
+Arisdale B&B|mh||||||5sr|501|o
+Baltasound Hotel & Restarant|h||||ZE2 9DS||aik|7f0|o
+Barclay Arms|h||||||4mc|470|o
+Betty Mouat's Camping Böd|ah||||||3oz|3tf|o
+Burrastow House|h||||ZE2 9PD||6a3|1js|o
+Busta House|h||||ZE2 9QN||7l9|39t|o
+Eddlewood|mh|||Clairmont Place 8|ZE1 0BR||5sv|51w|o
+Fort Charlotte Guesthouse|mh|||Charlotte Street 1|ZE1 0JL||5tp|526|o
+Gardiesfauld Hostel|ah||||ZE2 9DW||9y1|6sq|o
+Glen Orchy House|h|||Knab Road 20|ZE1 0AX||5s9|531|o
+Grand Hotel|h|||Commercial Street 149|ZE1 0EX||5tf|529|o
+Greystones Guesthouse|mh||||ZE2 9QJ||7mo|3h8|o
+Hayhoull|mh||||ZE2 9JA||4fx|3p0|o
+Herrislea House Hotel|h||||ZE2 9SB||61a|4ev|o
+Islesburgh House Hostel|ah|||King Harald Street|ZE1 0EQ||5tc|50p|o
+Kveldsro House Hotel|h|||Greenfield Place 20|ZE1 0AQ||5sv|53r|o
+Lunna House|mh||||ZE2 9QF||7qy|59d|o
+Maryfield House Hotel|h||||ZE2 9EL||5uj|58r|o
+Meadowvale Lodge|h||||ZE3 9JS||3s9|3v3|o
+Quam B&B|mh||||ZE2 9BH||94w|4ts|o
+Queens Hotel|h|||Commercial Street 24|ZE1 0AB||5t7|53a|o
+Setterbrae B&B|mh||||||41x|3jo|o
+Spiggie Hotel|h||||ZE2 9JE||45x|3o0|o
+St Magnus Bay Hotel|h||||ZE2 9RW||8b4|2ep|o
+Sumburgh Hotel|h||||ZE3 9JN||3me|3yg|o
+The Brae Hotel Shetland|h||||ZE2 9QJ||7ng|3he|o
+The Cornerstone Bed & Breakfast|mh|||Main Street|ZE1 0TR||5os|41q|o
+The Lerwick Hotel|h|||South Road 15|ZE1 0RB||5sf|4zq|o
+The Sail Loft|ah||||||7c1|44d|o
+Vadsdal B&B|mh||||||7jc|34e|o
+Valleyfield Guest House|mh||||ZE2 9QJ||7jl|3jl|o
+Wind Lodge Bod|ah||||||9az|5di|o
+Maison d'hôtes (nom non renseigné)|mh||2||ZE2 9JU||wa|17n|mo
+Clingera Studio Rooms - Unst Self Catering|ap||||ZE2 9DT||afl|79u|mo
+Hôtel (nom non renseigné)|h||||ZE2 9DS||aik|7f1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4f4|3pa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4fn|3o7|mo
+Midgarth House|ap||||||5sn|5ej|mo

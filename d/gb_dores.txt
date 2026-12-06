@@ -1,0 +1,5 @@
+@gb_dores|57.2|-4.5|gb|Dores
+Balachladaich Guest House|mh||||IV2 6XP||19l|14j|o
+Loch Ness Clansman Hotel|h||||||19r|tr|o
+Loch Ness Lodge|h||||||18v|sw|o
+The Birches|mh||||IV2 6TS||1e7|1as|o

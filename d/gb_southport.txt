@@ -1,0 +1,31 @@
+@gb_southport|53.4|-3.2|gb|Southport
+AAron Guest House|mh|||Bath Street|||1xj|1ib|o
+Albert And Victoria Hotel|h|||The Promenade 38|PR8 1QU||1xb|1hg|o
+Andora|mh|||Bath Street|||1xl|1i3|o
+Anelli Hotel & Amici Bar|h|||Avondale Road 1-3|PR9 0EP||1y8|1ix|o
+Balmoral Lodge Hotel|h|||Queen Street 41|||1y5|1lf|o
+Bliss Hotel|h|||The Promenade|PR9 0DZ||1xx|1hm|o
+Bold Hotel|h|||Lord Street 583|PR9 0BE||1xs|1j8|o
+Braemar Hotel|h|||Bath Street|||1xg|1i5|o
+Clifton Villa|mh|||Bath Street|||1xg|1i6|o
+Copplehouse B&B|mh|||Bath Street|||1xj|1ia|o
+Dukes Folly|h|||Duke Street 11|PR8 1LS||1vp|1g9|o
+Fairfield Hotel|h|||The Promenade|||1zx|1k9|o
+Formby Hall Golf Resort And Spa|h|||Southport Old Road|L37 0AB||1dh|17o|o
+Metro Hotel|h|||Portland Street 3|PR8 1LL||1w3|1h9|o
+Premier Inn|h|||Marine Parade|PR8 1RY||1xu|1fo|o
+Prince of Wales|h|||Lord Street|PR8 1JS||1w7|1h2|o
+Royal Clifton Hotel And Spa|h|||The Promenade|PR8 1RB||1wr|1gq|o
+Sandown|mh|||Bath Street|||1xk|1i3|o
+Scarisbrick Hotel|h|||Lord Street|||1wr|1hh|o
+Sea View|mh|||Bath Street|||1xl|1ie|o
+Talbot Hotel|h|||Talbot Street 23-25|PR8 1LR||1vs|1ho|o
+The New Wellfield|mh|||Bath Street|||1xl|1i4|o
+The Stamford|mh|||Bath Street|||1xj|1i1|o
+The ambassador Townhouse|mh|||Bath Street|||1xj|1i0|o
+Travelodge|h|||Garrick Parade|PR8 1RN||1w2|1g5|o
+Vincent|h|||Lord Street|||1wi|1hi|o
+Waterford Hotel|mh|||Leicester Street 37|PR9 0EX||1yq|1j3|o
+Brooklun Caravan Park|ch||||||22q|255|mo
+Pontins Southport (Closed)|ap||||||1l3|12w|mo
+Riverside Caravan Park|ch||||||21m|2aq|mo

@@ -1,0 +1,8 @@
+@gb_brightonhove|50.7|-0.3|gb|Brighton & Hove
+DoubleTree by Hilton Brighton Metropole|h|4|321|Kings Road|BN1 2FU||xu|161|o
+Amherst House|h||||||x8|1b3|o
+Brighton Boutique Guesthouse|mh|||Lower Rock Gardens 27|BN2 1PG||x6|1b6|o
+Chatsworth Hotel|h|||Salisbury Road 9|BN3 3AB||zj|11r|o
+Imperial Hotel|h|||First Avenue 2,4,6,8,10|BN3 2FE||yo|119|o
+Maldron Hotel|h||||||xx|167|o
+Morley Lodge|ap|||Wellington Road|BN2 3BF||10y|1c0|mo

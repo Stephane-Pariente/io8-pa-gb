@@ -1,0 +1,1034 @@
+@gb_blackpool|53.6|-3.2|gb|Blackpool
+Hampton by Hilton Blackpool|h|3|130|New South Promenade 595-601|FY4 1NG||1fe|13n|o
+The Melville|h||57|Adelaide Street 70-72|FY1 4LA||1o1|15f|o
+Blackpool Seaside Hotel|h||14|Lord Street 9|FY1 2AZ||1pj|15i|o
+Somewhere Different|mh||14|Lonsdale Road 27|||1l1|15e|o
+Lyndale Holiday Flats|h||8|Palatine Road 40|FY1 4BY||1n3|16e|o
+Leofric Legends|h||6|Woodfield Road 5|FY1 6AX||1kg|14h|o
+100 Pipers Hotel|mh||||||1kk|14p|o
+33 Blackpool|mh|||Palatine Road 33|FY1 4BX||1n2|16j|o
+AA Central Hotel|h|||Read's Avenue 66|FY1 4DE||1nc|16u|o
+Abbey Lodge|mh|||Palatine Road 31|FY1 4BX||1n1|16i|o
+Abbotsford Hotel|mh|||Woodfield Road 18|FY1 6AX||1kk|14n|o
+Adelaide House Hotel|h|||Adelaide Street 66-68|FY1 4LA||1o1|15d|o
+Adelaide Lodge|mh|||Adelaide Street 98-100|FY1 4LA||1o6|15r|o
+Aindale|mh|||Palatine Road 24|FY1 4BT||1n1|166|o
+Airedale House|mh||||FY1 6EE||1l1|15g|o
+Albert Hotel|h|||Albert Road 117|FY1 4PW||1o0|164|o
+Albion|mh|||Vance Road 14-16|FY1 4QD||1nh|152|o
+Alderley Hotel|h|||New South Promenade 581|FY4 1NG||1fr|13k|o
+Alexander Hotel|mh|||Osborne Road 29|FY4 1HJ||1hx|14m|o
+Alexandra Hotel|mh||||||1pn|15a|o
+Alfies Hotel|mh||||FY4 1HE||1i7|158|o
+Allandale Hotel|h||||FY1 6BH||1jo|149|o
+Allandene Hotel|mh|||Park Road 131|FY1 4ET||1mz|17m|o
+Almeria|mh|||Hornby Road 61|FY1 4QJ||1ng|15z|o
+Alondra Hotel|mh|||Hornby Road 15|FY1 4QG||1nc|15b|o
+Alumhurst Hotel|h|||Charnley Road 13-15|FY1 4PE||1nn|15r|o
+Alviston Hotel|h|||Charnley Road 46-48|FY1 4PF||1nt|160|o
+Alwoodly Hotel|mh|||Hornby Road 16|FY1 4QG||1ne|159|o
+Angelee|mh||||FY1 5AJ||1mf|157|o
+Angels Guest House|mh|||Read's Avenue 29|FY1 4DD||1n8|15y|o
+Annakin House Hotel|mh|||Palatine Road 47|FY1 4BX||1n3|16p|o
+ApartHotel 421|h|||Promenade 421|FY1 6BQ||1jd|149|o
+Apollo|mh||||||1ps|156|o
+Apollo|mh|||Vance Road 7|FY1 4QD||1nf|156|o
+Appleton House|mh||||FY1 5BG||1m9|14j|o
+Appleton Lodge|mh|||Palatine Road 52|FY1 4BY||1n5|16l|o
+Arcadian Hotel|h|||Promenade 271|FY1 6AH||1l3|14a|o
+Arden Hotel|mh|||Coronation Street 99|FY1 4QE||1ng|15i|o
+Ardsley Hotel|mh|||Woodfield Road 20|FY1 6AX||1kk|14o|o
+Arendale Hotel|mh|||Gynn Avenue 23|FY1 2LD||1se|14f|o
+Argon House|mh|||York Street 20|FY1 5AQ||1mk|14u|o
+Argyll Hotel|mh||||||1k6|14l|o
+Arlingtons|mh|||Leopold Grove 26|FY1 4LD||1o3|160|o
+Arncliffe Hotel|h|||Adelaide Street 90-92|FY1 4LA||1o4|15n|o
+Art B&B|mh|||Promenade 180|FY1 1RJ||1pg|14d|o
+Arties|mh|||St Chad's Road 9|FY1 6BP||1ka|14i|o
+Ascot Guest House|mh|||Hornby Road 87|FY1 4QP||1nj|16d|o
+Ash Lea Hotel|mh|||Read's Avenue 49|FY1 4DD||1nb|168|o
+Ash Lea Hotel|mh||||FY1 2DG||1q9|14q|o
+Ashgill Hotel|mh|||Vance Road 23|FY1 4QD||1ni|15f|o
+Ashley Victoria Hotel|h||||FY1 6BU||1jv|14t|o
+Aspire Hotel|mh|||Albert Road 51|FY1 4TA||1nr|159|o
+Astoria|mh|||Hull Road 43|FY1 4QB||1nl|159|o
+Athene Hotel|h|||York Street 36|FY1 5AQ||1mk|151|o
+Atlantis Hotel|h|||Hull Road 14-16|FY1 4QB||1nl|14w|o
+Avoca Guest House|mh|||Read's Avenue 89|FY1 4DG||1ng|16w|o
+Aysgarth House|mh|||York Street 30|FY1 5AQ||1mk|14y|o
+Backpackers Blackpool|h|||Adelaide Street 62|FY1 4LA||1o1|15a|o
+Bailey's Hotel|mh|||Vance Road 15|FY1 4QD||1ng|15a|o
+Balamaory House|mh||||||1m7|14t|o
+Balkan Hotel|h|||Hull Road 22-30|FY1 4QB||1nm|151|o
+Balmoral|mh|||Palatine Road 62|FY1 4BY||1n6|16q|o
+Balmoral Hotel|h|||Promenade 215-217|FY1 5DL||1lr|14a|o
+Balmoral House|mh||||||1i6|152|o
+Bamford House|mh|||York Street 28|FY1 5AQ||1mk|14x|o
+Banks Lodge|mh||||FY1 2BE||1pw|15d|o
+Banks Street Guest House|mh|||Banks Street 18|FY1 1RN||1pr|14m|o
+Barrons Hotel|mh|||Hornby Road 58-60|FY1 4QJ||1nj|15w|o
+Barton Hotel|h|||Burlington Road West 6|FY4 1NL||1fy|13q|o
+Barton House|mh|||Barton Avenue 26|FY1 6AP||1kx|14p|o
+Beauchief Hotel|h|||King Edward Avenue 48|FY2 9TA||1te|15d|o
+Beaumoth House|mh||||||1mi|155|o
+Bed & Beach Hotel|mh||||FY1 6AX||1ki|14y|o
+Bedford Hotel|h|||Promenade 296-300|FY1 2EY||1qt|14b|o
+Bedknobs & Broomsticks|mh|||St Chad's Road 8|FY1 6BP||1kd|14i|o
+Bedmond Hotel|mh||||FY1 6BS||1k7|14p|o
+Beeches Hotel|mh|||Hull Road 20|FY1 4QB||1nl|14y|o
+Beechwood|mh||||FY1 6AW||1l3|14i|o
+Bel-Reve|mh|||Hornby Road 28|FY1 4QG||1nf|15e|o
+Bella Vista|mh|||Havelock Street 9|FY1 4BN||1n7|15k|o
+Belmont Hotel|h|||Promenade 299|FY1 6AL||1kr|14a|o
+Belroy Hotel|mh|||Hull Road 45|FY1 4QB||1nm|15a|o
+Belvedere Hotel|mh|||Dickson Road 77|FY1 2BX||1q8|14l|o
+Belvere Hotel|mh|||St Chad's Road 53|FY1 6BP||1kc|150|o
+Beulah Hotel|h||||||1xw|154|o
+Beverley|mh|||St Chad's Road 26|FY1 6BP||1kd|14q|o
+Beverley Dean|mh|||Dean Street 25|FY4 1AU||1ij|14j|o
+Beverley Hotel|mh||||FY1 6EE||1l3|15f|o
+Beverley House Hotel|mh|||Read's Avenue 30|FY1 4BP||1n6|161|o
+Big C Hotel|h|||Queen's Promenade 82|FY2 9RQ||1un|14j|o
+Bikhari Hotel|mh|||Dean Street 18-20|FY4 1AU||1il|14g|o
+Bing Lea Hotel|mh|||Banks Street 24|FY1 1RN||1pr|14p|o
+Birch House Hotel|mh|||Coronation Street 81|FY1 4PD||1nm|15d|o
+Birch Villa|mh|||St Chad's Road 32|FY1 6BP||1kd|14s|o
+Blackmore's B&B|mh|||St Bede's Avenue 7|FY4 1AQ||1jb|14s|o
+Blackpool Belle|mh||||||1mh|156|o
+Blackpool FC Stadium Hotel|h|4||Bloomfield Road|FY1 6JJ||1kp|16e|o
+Blackpool Lodge|mh|||St Chad's Road 34|FY1 6BP||1kd|14t|o
+Blenheim Mount|h|||Promenade 207|FY1 5DL||1lv|14a|o
+Blue Moon Hotel|mh||||FY1 5BG||1mb|14m|o
+Boltonia Hotel|h|||Albert Road 124-126|FY1 4PN||1o5|168|o
+Boomerang|h|||Adelaide Street 74|FY1 4LA||1o2|15g|o
+Boulevard Hotel|h||||||1gg|13k|o
+Bradburys of Blackpool|mh|||Havelock Street 7|FY1 4BN||1n7|15j|o
+Bradleys Hotel|h|||Albert Road 80|FY1 4PR||1ny|15m|o
+Braemar Hotel|h|||Queen's Promenade 260|FY2 9HB||1xu|154|o
+Bramleigh Hotel|h|||Gynn Avenue 13-15|FY1 2LD||1sc|14g|o
+Branston Lodge|mh||||FY4 1HE||1i9|153|o
+Brema Hotel|mh|||Coronation Street 110|FY1 4QQ||1na|15r|o
+Brene Hotel|mh||||FY1 2BD||1ps|15b|o
+Briardene Guest House|mh||||FY4 1HQ||1hy|14v|o
+Bridges|mh|||General Street 10|FY1 1RW||1pk|14p|o
+Bridle Lodge|mh||||||1i8|15i|o
+Briny View|mh|||Woodfield Road 2|FY1 6AX||1kj|14g|o
+Britannia Grand Metropole Hotel|h|||Promenade|FY1 1RQ||1pb|144|o
+Britannia Norbreck Castle Hotel|h|||Queen's Promenade|FY2 9AA||1zs|164|o
+Bronte House|mh||||FY1 6BU||1jw|152|o
+Brooklands Hotel|h|||King Edward Avenue 28-30|FY2 9TA||1te|154|o
+Broomcroft|mh|||Palatine Road 10|FY1 4BT||1mz|160|o
+Burwood Hotel|mh|||St Chad's Road 46|FY1 6BP||1ke|14y|o
+Butlers|mh|||Read's Avenue 41|FY1 4DD||1n9|162|o
+Butterfly Hotel|h|||Charnley Road 32|FY1 4PF||1nr|15v|o
+By The Seaside|mh|||St Chad's Road 22|FY1 6BP||1kd|14o|o
+Cadeby Lodge Hotel|mh|||Hornby Road 89|FY1 4QP||1nj|16e|o
+Caledonia House|mh|||Hornby Road 83|FY1 4QP||1nj|16b|o
+California|mh|||Hornby Road 90|FY1 4QS||1nm|16c|o
+Calypso Hotel|h|||Albert Road 39-41|FY1 4TA||1np|154|o
+Camelot House|mh||||FY1 6BS||1k7|14q|o
+Camelot Seaview Hotel|h||||FY4 1AZ||1if|141|o
+Cameo|mh|||Hornby Road 30|FY1 4QG||1ng|15f|o
+Canasta Hotel|h|||Promenade 288|FY1 2EY||1qq|14b|o
+Canberra|mh|||Palatine Road 29|FY1 4BX||1n1|16i|o
+Canberra Hotel|mh|||Withnell Road 46|FY4 1HE||1i7|14u|o
+Cardoh Lodge|mh|||Hull Road 21|FY1 4QB||1nj|14z|o
+Carleton House|mh||||||1mi|14k|o
+Carlton Hotel|h|||Promenade 282-286|FY1 2EZ||1qn|14c|o
+Carousel Hotel|h|||New South Promenade 633-671|FY4 1RN||1eh|13p|o
+Carrington House|mh||||||1k5|14t|o
+Chadberry House Hotel|mh|||St Chad's Road 11|FY1 6BP||1ka|14j|o
+Chaplins Hotel|mh|||Albert Road 15|FY1 4TA||1nn|14t|o
+Chaps Hotel|mh|||Cocker Street 9-11|FY1 1SF||1q0|14k|o
+Charnley Gold|h|||Charnley Road 38|FY1 4PF||1ns|15x|o
+Chelston|mh|||Palatine Road 80|FY1 4BY||1n9|170|o
+Cherry Blossom Hotel|h|||Warley Road 2|FY1 2JU||1s5|147|o
+Cherry Tree House|mh|||Palatine Road 34|FY1 4BY||1n2|16c|o
+Chesterfield House Hotel|h|||Coronation Street 108|FY1 4QQ||1nb|15r|o
+Chesterton Hotel|mh|||Vance Road 20|FY1 4QD||1ni|154|o
+Chimes|mh|||Gynn Avenue 22|FY1 2LD||1sd|14c|o
+Christines Hotel|mh||||FY1 2AZ||1ph|15j|o
+Claremont Hotel|h|||Promenade 264-272|FY1 1SA||1qf|14b|o
+Clarron House|mh|||Leopold Grove 22|FY1 4LD||1o5|15y|o
+Clentworth Hotel|mh||||||1m6|14u|o
+Clevedon Hotel|mh|||Charnley Road 29|FY1 4PE||1nu|16c|o
+Cliffs Hotel|h|||Queens Promenade|FY2 9SG||1th|14h|o
+Clifton Court Hotel|h|||Clifton Drive 12|FY4 1NX||1fw|13u|o
+Clifton Hotel|h|||Charnley Road 56|FY1 4PF||1nu|164|o
+Clifton House|mh||||FY1 5BN||1m8|14x|o
+Coca Beach Hotel|mh||||FY1 6EE||1l3|15f|o
+Collingwood Hotel|h|||Holmfield Road 8-10|FY2 9SL||1t3|14x|o
+Come-ye-In|mh|||Hornby Road 85|FY1 4QP||1nj|16c|o
+Commodore|h|||Queen's Promenade 246|FY2 9HA||1xm|150|o
+Concorde Hotel|mh|||Hornby Road 18|FY1 4QG||1ne|15a|o
+Coniston House Hotel|mh||||||1l2|15j|o
+Corner View|mh||||FY1 6AS||1l1|14q|o
+Corona Hotel|h|||Clifton Drive 18-20|FY4 1NX||1fs|13u|o
+Cosy Nook|mh|||St Chad's Road 52|FY1 6BP||1ke|150|o
+Craig-y-Don Hotel|h|||Promenade 209-213|FY1 5DL||1lt|14a|o
+Cranstone Hotel|mh||||FY1 6BU||1jw|157|o
+Crescent|mh|||Hornby Road 70|FY1 4QJ||1nk|161|o
+Crompton Hotel|mh||||FY1 6AX||1kk|14j|o
+Crown Hotel|mh|||Osborne Road 18|FY4 1HJ||1hy|14e|o
+Crystal House|mh||||||1k4|14i|o
+Crystals On The Prom|h|||Promenade 263|FY1 6AH||1l6|14a|o
+DaVille|mh|||Palatine Road 90|FY1 4BY||1na|175|o
+Danescourt Lodge|mh|||Station Road 14|FY4 1BE||1id|14c|o
+Dawnlee|mh||||||1k5|14u|o
+De-loveley|mh||||FY1 2DG||1qb|14p|o
+Del Savannah|mh|||Palatine Road 14|FY1 4BT||1n0|162|o
+Delamere Hotel|mh|||Charnley Road 31|FY1 4PE||1nu|16d|o
+Delemere Hotel|mh||||FY1 6AP||1kx|14l|o
+Delemere Hotel|mh|||Hornby Road 25|FY1 4QG||1nd|15h|o
+Delton Hotel|h|||Clifton Drive 6|FY4 1NE||1g3|13s|o
+Deneley Hotel|h|||King Edward Avenue 15|FY2 9TA||1tb|155|o
+Deneside|mh||||FY1 5HQ||1ms|15m|o
+Deneside Hotel|mh|||Albert Road 27|FY1 4TA||1no|14y|o
+Deneville Hotel|mh|||Woodfield Road 41-43|FY1 6AX||1ki|14x|o
+Denholme Guest House|mh|||St Chad's Road 47|FY1 6BP||1kb|14y|o
+Dering Lodge|mh|||St Chad's Road 12|FY1 6BP||1kd|14k|o
+Derwent Blackpool|mh|||Palatine Road 42|FY1 4BY||1n3|16g|o
+Devon Guest House|mh|||Woodfield Road 39|FY1 6AX||1ki|14w|o
+Devonshire Lodge|mh||||||1qf|14q|o
+Dolphin Hotel|mh|||Central Drive 218|FY1 5HY||1m0|16x|o
+Doric Hotel|h|||Queens Promenade 48-52|FY2 9RP||1u4|14j|o
+Doric House Hotel|mh||||FY1 5AJ||1mo|151|o
+Douglas House|mh||||FY1 5BG||1m9|14k|o
+Draytonian Hotel|mh|||Palatine Road 54|FY1 4BY||1n5|16m|o
+Driftwood|mh|||Cocker Street 22|FY1 2BY||1q1|14x|o
+Dudley Hotel|mh||||FY1 6BU||1ju|14i|o
+Dukes Hotel|mh|||Palatine Road 11|FY1 4BT||1mx|163|o
+Dunroamin Hotel|mh|||Palatine Road 27|FY1 4BX||1n1|16h|o
+Dutchman Hotel|h|||Promenade 267-269|FY1 6AH||1l4|14a|o
+Eden House|mh|||Palatine Road 91|FY1 4BX||1n7|176|o
+Edenfield|mh|||Cocker Street 17|FY1 2BY||1q3|14t|o
+Elbon Hotel|mh|||St Chad's Road 17|FY1 6BP||1ka|14l|o
+Elgin Hotel|h|||Queens Promenade 36-42|FY2 9RW||1tx|14j|o
+Ellan Vannin|mh|||Gynn Avenue 6|FY1 2LD||1s8|14c|o
+Ellesmere|mh|||Hornby Road 20|FY1 4QG||1nf|15a|o
+Elm House|mh|||Derby Road 22|FY1 2JF||1ri|14k|o
+Elmfield Hotel|h|||Clifton Drive 25|FY4 1NT||1g1|141|o
+Elmora Hotel|mh|||Albert Road 49|FY1 4TA||1nr|158|o
+Emmerdale|mh|||Shaw Road 51|FY1 6HA||1jl|15a|o
+Ennerdale Hotel|mh||||||1l0|15a|o
+Ewdene Hotel|mh|||Read's Avenue 18|FY1 4BP||1n4|15x|o
+Fairhaven Hotel|mh|||Palatine Road 46|FY1 4BY||1n4|16i|o
+Fairmont Hotel|h|||King Edward Avenue 40|FY2 9TA||1te|159|o
+Fairview Hotel|h|||Albert Road 113|FY1 4PW||1o0|162|o
+Fairview Hotel|mh|||Woodfield Road 30|FY1 6AX||1kl|14u|o
+Falklands Hotel|mh||||FY1 2DJ||1qe|14m|o
+Feathers Hotel|mh|||Albert Road 109|FY1 4PW||1nz|161|o
+Fern Villa|mh||||FY1 5HF||1mv|15f|o
+Fern Villa Hotel|h|||Albert Road 73|FY1 4PW||1nv|15p|o
+Ferndale Licenced Hotel|mh|||Vance Road 12|FY1 4QD||1nh|151|o
+Fernlea Hotel|mh||||||1pp|15d|o
+Ferny House|h||||||1ku|14a|o
+Fir Trees Guest House|mh|||St Chad's Road 49|FY1 6BP||1kc|14y|o
+Forshaws Hotel|h|||Talbot Square 2-4|FY1 1NG||1op|145|o
+Fortuna House|mh|||Rawcliffe Street 32|FY4 1BZ||1iz|15a|o
+Fossil Tree Hotel|h|||Queen's Promenade 100|FY2 9NS||1uz|14k|o
+Four Rooms|mh|||Read's Avenue 60|FY1 4DE||1nb|16p|o
+Four Seasons|mh|||St Chad's Road 42|FY1 6BP||1ke|14w|o
+Foxhall Village Hotel|mh||||FY1 5AQ||1mi|14t|o
+Frankies Hotel|mh|||Hornby Road 10|FY1 4QG||1ne|156|o
+Franklin Hotel|mh|||Hornby Road 32|FY1 4QG||1ng|15g|o
+Franklyn House|mh|||Charnley Road 33|FY1 4PE||1nu|16e|o
+Freemasons Hotel|mh|||Havelock Street 16|FY1 4BN||1n9|15k|o
+Friends B&B|mh|||Read's Avenue 32|FY1 4BP||1n6|162|o
+Funky Towers|h|||Promenade 297|FY1 6AL||1kr|14b|o
+Fylde International|h|||Palatine Road 93-95|FY1 4BX||1n8|179|o
+GR8 Escape Hotel|mh||||FY1 6EE||1l2|153|o
+Gabrielles|mh||||FY1 2DG||1q9|14w|o
+Gainsborough Hotel|h||||FY1 6AL||1l9|14b|o
+Garvey's Promenade Hotel|h||||FY1 6AJ||1l0|14a|o
+Garville Hotel|mh|||Beaufort Avenue 3|FY2 9HQ||1xh|156|o
+Gelenbarrie|mh||||||1mi|155|o
+Gemini|mh|||York Street 26|FY1 5AQ||1mk|14w|o
+Glen Dene|mh||||||1l8|14z|o
+Glenallen|mh|||Hornby Road 22|FY1 4QG||1nf|15b|o
+Glenburn|mh|||Shaw Road 16|FY1 6HB||1jl|14p|o
+Glendowie Hotel|mh||||FY1 6EE||1l1|15d|o
+Gleneagles Hotel|h|||Albert Road 75|FY1 4PW||1nw|15q|o
+Gleneagles Hotel|mh|||Bairstow Street 9|FY1 5BN||1m5|14e|o
+Glenheath|mh||||FY1 2DA||1q6|14y|o
+Glenholme|mh||||||1ko|14q|o
+Glenroyd Guest House|mh|||Alfred Street 22|FY1 4LL||1o6|162|o
+Glenview Hotel|mh|||Vance Road 18|FY1 4QD||1ni|154|o
+Golden Beach Hotel|h|||New South Promenade 567|FY4 1NF||1g1|13k|o
+Golden Sands|mh|||Gynn Avenue 20|FY1 2LD||1sd|14c|o
+Golden Sands|mh|||St Chad's Road 19|FY1 6BP||1ka|14m|o
+Golden Thistle Hotel|mh||||||1q4|14o|o
+Gracelands|mh||||FY1 5HQ||1mv|15g|o
+Grampian House|mh||||FY1 2JA||1qj|14l|o
+Grand Hotel|h|||Promenade|FY1 2JQ||1rs|14e|o
+Grand Villa|mh|||Shaw Road 49|FY1 6HA||1jl|158|o
+Grange House|mh|||Hull Road 23|FY1 4QB||1nj|150|o
+Grantham House Hotel|mh|||St Chad's Road 16|FY1 6BP||1kd|14l|o
+Granville Hotel|mh|||Station Road 12|FY4 1BE||1id|14b|o
+Grosvenor View|h|||King Edward Avenue 7|FY2 9TD||1tc|14q|o
+Guyz Hotel|mh||||||1pp|157|o
+Habberley House|mh|||Cocker Street 19|FY1 2BY||1q3|14u|o
+Half Moon Bay Hotel|mh|||Withnell Road 20|FY4 1HF||1i5|14f|o
+Happy Return Hotel|h|||Hull Road 17-19|FY1 4QB||1ni|14y|o
+Harlands Hotel|h|||Queen's Promenade 298|FY2 9AD||1yq|15g|o
+Harley Guest House|mh|||Vance Road 30|FY1 4QD||1nj|159|o
+Harleys|mh|||Read's Avenue 12|FY1 4BP||1n4|15v|o
+Havelock House|mh|||Havelock Street 13|FY1 4BN||1n8|15m|o
+Hawthorne House|mh||||||1m7|14k|o
+Hazel Grove Guest House|mh|||Coronation Street 102|FY1 4QQ||1nc|15q|o
+Hazelwood Guest House|mh|||Palatine Road 63|FY1 4BX||1n5|16v|o
+Hazledene Hotel|mh|||Gynn Avenue 10|FY1 2LD||1sa|14c|o
+Headlands|h|||New South Promenade 611-613|FY4 1NJ||1f7|13k|o
+Heathley Hotel|mh|||Hull Road 29|FY1 4QB||1nk|153|o
+Henson Hotel|h|||Clifton Drive 23|FY4 1NT||1g2|142|o
+Hesketh Hotel|h|||Hesketh Avenue 51-53|FY2 9JX||1x6|15k|o
+Heywood House|mh||||FY4 1BZ||1iz|159|o
+Highbury|mh|||Shaw Road 12|FY1 6HB||1jl|14n|o
+Highbury Hotel|mh|||St Chad's Road 18|FY1 6BP||1kd|14m|o
+Highfield Hotel|h|||Empress Drive 6|FY2 9SE||1tn|14m|o
+Hilbre Hotel|mh|||Dean Street 23|FY4 1AU||1ii|14i|o
+Holdbrook|mh||||FY1 5AQ||1m8|15n|o
+Holiday Hotel|mh|||Banks Street 13|FY1 1RN||1po|14m|o
+Holiday Inn|h||||||1pf|15r|o
+Hollingsworth House|mh||||||1pj|14z|o
+Holly House|mh||||FY1 2HU||1qk|14v|o
+Holm-Lea|mh|||Palatine Road 74|FY1 4BY||1n8|16w|o
+Holme Lea|mh|||Read's Avenue 28|FY1 4BP||1n5|161|o
+Holme Lea|mh||||||1qf|14q|o
+Holmelea|mh||||||1k7|14v|o
+Holmeleight Hotel|mh||||FY4 1HF||1i2|14c|o
+Holmsdale Hotel|mh||||FY1 2JA||1qj|14n|o
+Holmside House|mh|||Barton Avenue 24|FY1 6AP||1kx|14o|o
+Hope Spiritual Centre|mh|||Gynn Avenue 14|FY1 2LD||1sb|14c|o
+Hornby House|mh|||Hornby Road 24|FY1 4QG||1nf|15c|o
+Hotel 242|h|||Queen's Promenade 242|FY2 9HA||1xl|14z|o
+Hotel 33|mh|||Dickson Road 33|FY1 2AT||1pn|153|o
+Hotel Althol|h||||FY1 6BH||1jq|149|o
+Hotel Babylon|mh|||Banks Street 8|FY1 1RN||1pp|14g|o
+Hotel Belevedere|h|||Promenade|FY1 2LB||1si|146|o
+Hotel Blue Ocean|h|||Promenade 203|FY1 5DL||1lx|149|o
+Hotel Eleven|mh|||Banks Street 11|FY1 1RN||1pn|14m|o
+Hotel Jeanne|mh||||||1ic|14z|o
+Hotel La-Rue|mh||||FY1 1QL||1pj|14y|o
+Hotel Nytin|mh||||||1l4|15g|o
+Hotel Renart|mh||||||1jt|149|o
+Hotel Roker|h|||New South Promenade 563|FY4 1NF||1g3|13j|o
+Hotel Rouge|mh|||Banks Street 19|FY1 1RN||1po|14p|o
+Hotel Royale|mh||||FY1 2BD||1pr|15c|o
+Hotel Segantii|h|||Empress Drive 14|FY2 9SE||1tn|14t|o
+Hotel Sheraton|h|||Queens Promenade 54-62|FY2 9RP||1u8|14k|o
+Hotel Skye|h|||New South Promenade 571-3|FY4 1NG||1fv|13j|o
+Hotel Vienna|mh||||FY1 2AR||1pu|14y|o
+Hound Dog Hotel|mh||||FY1 5BN||1m6|14p|o
+Howard Hotel|h|||Promenade 292|FY1 2EY||1qr|14b|o
+I Cloud 9 Hotel|h|||Promenade 465-467|FY4 1AR||1ix|146|o
+Iona Hotel|mh|||Vance Road 10|FY1 4QD||1nh|150|o
+Ivanoe Hotel|mh|||Vance Road 13|FY1 4QD||1ng|159|o
+JB's Guest House|mh|||Palatine Road 48|FY1 4BY||1n4|16j|o
+Jacks House|mh||||||1l8|14y|o
+Jays Mayfair Hotel|mh|||Dickson Road 79|FY1 2BX||1q8|14l|o
+Jesmond Dene Hotel|mh|||St Chad's Road 20|FY1 6BP||1kd|14n|o
+Jesmond Hotel|h|||Charnley Road 8|FY1 4PF||1np|15n|o
+Jollies Hotel|mh|||Hornby Road 86|FY1 4QS||1nm|169|o
+Just Roomz|h|||New South Promenade 557-9|FY4 1NF||1g5|13j|o
+Keighley House|mh||||FY4 1HE||1ia|15d|o
+Kendal Private Hotel|mh||||FY4 1HE||1i9|15a|o
+King Edward Hotel|h|||King Edward Avenue 44|FY2 9TA||1te|15b|o
+Kings Boutique Hotel|h|||New South Promenade 553|FY4 1NF||1g7|13k|o
+Kings Court Hotel|h|||King Edward Avenue 34|FY2 9TA||1te|157|o
+Kingscliffe Hotel|mh|||Hornby Road 78|FY1 4QJ||1nl|165|o
+Kingsway Hotel|h|||Charnley Road 68|FY1 4PF||1nw|168|o
+Kingsway Hotel|mh||||FY1 6AW||1l1|14k|o
+Kirkstall Hotel|mh|||Hull Road 25|FY1 4QB||1nj|151|o
+Kirkstead Hotel|mh||||FY1 5BN||1m7|14t|o
+Kirkview|mh|||Palatine Road 26|FY1 4BT||1n1|166|o
+La Tour|h|||Albert Road 92-94|FY1 4PR||1nz|15s|o
+Langtry's|h|||King Edward Avenue 36|FY2 9TA||1te|157|o
+Langwood Hotel|h|||Queen's Promenade 250|FY2 9HA||1xo|151|o
+Langworthy Hotel|mh||||FY1 6EE||1l0|155|o
+Last Minute Family Hotel|mh||||||1l0|157|o
+Last Post B&B|mh|||Trafalgar Road 14|FY1 6AW||1l3|14m|o
+Laurence House|mh|||General Street 33|FY1 1SG||1pq|14f|o
+Le Papillion Hotel|mh|||Palatine Road 68|FY1 4BY||1n7|16t|o
+Leathem Park Hotel|mh||||FY1 5DH||1lu|14g|o
+Leawood Hotel|mh|||Hornby Road 72|FY1 4QJ||1nk|163|o
+Leecliff Guest House|mh|||Palatine Road 37|FY1 4BX||1n2|16l|o
+Legends|mh|||Lord Street 45|FY1 2BD||1pu|158|o
+Les Paul Hotel|mh|||St Chad's Road 40|FY1 6BP||1ke|14v|o
+Leverdale Hotel|h|||Queen's Promenade 244|FY2 9HA||1xm|150|o
+Libertys Hotel|h|||Cocker Square 1|FY1 1RX||1q0|14g|o
+Lichfield Hotel|h|||Promenade 243|FY1 6AH||1lb|14b|o
+Light House|mh||||||1l8|14y|o
+Lindisfarne|mh||||||1jz|156|o
+Llanryan Guest House|mh|||Read's Avenue 37|FY1 4DD||1n8|161|o
+Lucena Hotel|mh|||Barton Avenue 9-11|FY1 6AP||1ku|14i|o
+Lumada|h|||Albert Road 100|FY1 4PR||1o0|15u|o
+Lynalan|mh|||Palatine Road 78|FY1 4BY||1n8|16z|o
+Lynbar Hotel|mh|||Vance Road 32|FY1 4QD||1nj|15a|o
+Lyndene|mh||||FY1 6BS||1k5|14v|o
+Lyndene|mh|||Cocker Street 18|FY1 2BY||1q1|14w|o
+Lyndene Hotel|h|||Coronation Street 106|FY1 4QQ||1nb|15r|o
+Lyndene Hotel|mh||||FY1 5BN||1m6|14o|o
+Lyndene Hotel|h|||Promenade 303-315|FY1 6AN||1kl|14c|o
+Lyndhurst Hotel|mh||||FY4 1EU||1ic|14y|o
+Lyngard|mh|||Shaw Road 34|FY1 6HB||1jm|14v|o
+Lyngarde Hotel|mh|||Hull Road 27|FY1 4QB||1nk|152|o
+Lynmoore Guest House|mh|||Moore Street 31|FY4 1DA||1ir|152|o
+Lynton Hotel|mh|||Hornby Road 88|FY1 4QS||1nm|16b|o
+Lynwood|mh||||FY4 1HQ||1i1|14w|o
+Madeira Hotel|mh|||Hornby Road 71|FY1 4QJ||1nh|164|o
+Manchester House|mh||||FY4 1HE||1i7|15b|o
+Manhatten|mh|||Dean Street 15|FY4 1AU||1ii|14c|o
+Manor Grove|mh|||Leopold Grove 24|FY1 4LD||1o5|15z|o
+Manor House Hotel|mh|||St Chad's Road 6|FY1 6BP||1kc|14h|o
+Mar-Ray Guest House|mh|||Springfield Road 56|FY1 2BA||1pp|15j|o
+Mardi Gras|mh||||FY1 2BD||1pt|15a|o
+Mardonia Hotel|mh||||FY1 6BS||1k6|14h|o
+Margaret's|mh|||Banks Street 7|FY1 1RN||1pn|14i|o
+Marine Villa Hotel|mh|||Withnell Road 4|FY4 1HF||1i4|147|o
+Marlow Lodge Hotel|mh||||FY4 1EU||1ii|15f|o
+Marsden Hotel|mh||||FY4 1HF||1i2|14d|o
+Marston House|mh|||Park Road 22|FY1 4HT||1oc|173|o
+Martells Hotel|mh||||FY1 6BU||1jw|155|o
+Martin's|mh|||King Edward Avenue 26|FY2 9TA||1te|153|o
+Maryport Marras|mh||||FY1 5AQ||1mk|14t|o
+Maydene|mh|||Dean Street 10|FY4 1AU||1ik|14b|o
+Mayfair Hotel|mh|||Palatine Road 82|FY1 4BY||1n9|171|o
+Mayfair Hotel|mh|||Vance Road 19|FY1 4QD||1nh|15d|o
+Mayfield|h|||Holmfield Road 27|FY2 9TB||1t9|152|o
+McHalls|mh||||||1pi|15j|o
+Meland|mh|||Palatine Road 22|FY1 4BT||1n1|165|o
+Melbourne House Hotel|mh||||||1l2|158|o
+Melrose Hotel|mh|||Hornby Road 82|FY1 4QS||1nl|168|o
+Merlin Hotel|h|||Charnley Road 2|FY1 4PF||1no|15k|o
+Middleton Hotel|h|||Holmfield Road 55|FY2 9RU||1tp|153|o
+Miners Hotel|h|||Queen's Promenade 30|FY2 9RN||1tq|14g|o
+Minosa Motel|mo||||||1l3|15b|o
+Monteray Hotel|mh|||Read's Avenue 31|FY1 4DD||1n8|15z|o
+Moorbank House|mh|||Moore Street 26-28|FY4 1DA||1iu|155|o
+Moores Hotel|mh||||FY1 2BE||1px|157|o
+Moorfield|mh|||Hornby Road 98|FY1 4QS||1nn|16f|o
+Mornington Hotel|mh|||Station Road 16|FY4 1BE||1id|14d|o
+Morrisy House|mh|||Dean Street 17|FY4 1AU||1ii|14e|o
+Mr Sandman's|mh|||Mount Street 3|FY1 2DQ||1qb|14o|o
+Myrtle House Hotel|mh|||Albert Road 25|FY1 4TA||1no|14x|o
+Neatherton House|mh||||||1mk|154|o
+Nelcon Hotel|mh|||Palatine Road 38|FY1 4BY||1n3|16d|o
+Nevada Hotel|mh||||FY1 2BD||1po|15d|o
+New Bond Hotel|mh||||FY1 2DG||1q8|14r|o
+New Derina Hotel|mh|||Hornby Road 23|FY1 4QG||1nc|15f|o
+New Discovery Hotel|mh|||Wellington Road 27|FY1 6AR||1ko|14x|o
+New Edmund Hotel|mh||||||1kl|14x|o
+New Guilderoy Hotel|h|||Holmfield Road 59|FY2 9RU||1tq|153|o
+New Haven|mh||||FY1 6AS||1ku|14u|o
+New Milton|mh||||FY1 5BN||1m7|14r|o
+New Oceans Hotel|h|||Promenade 333-335|FY1 6BL||1k7|14b|o
+New Odyssey Hotel|h|||Burlington Road West 4|FY4 1NL||1fx|13n|o
+New Osterley|h|||Adelaide Street 80-84|FY1 4LA||1o3|15j|o
+New President Hotel|h|||Promenade 320-324|FY1 2JG||1rc|148|o
+New Promenade Hotel|h|||Promenade 229|FY1 5DL||1lm|14b|o
+New Royal Windsor|h|||Promenade 245-249|FY1 6AH||1la|14a|o
+New York Hotel|mh||||||1mi|14z|o
+Newburn Hotel|mh||||FY4 1HE||1i7|14v|o
+Newbury|mh||||FY1 2AT||1pp|152|o
+Newlands Hotel|mh||||FY1 5BN||1m8|14y|o
+Newton House|mh||||||1mk|14z|o
+Niro's Hotel|h|||Albert Road 5|FY1 4TA||1nm|14p|o
+No 25|mh||||FY1 6BU||1jw|14z|o
+No 34|mh|||Vance Road 34|FY1 4QD||1nk|15b|o
+North Ocean Hotel|h|||Promenade|FY1 2LB||1sa|146|o
+North Shore Hotel|h|||Promenade 224|FY1 1RZ||1q1|149|o
+Northcrest|h|||King Edward Avenue 22|FY2 9TD||1te|14v|o
+Northern Lights|mh|||Springfield Road 26|FY1 1QL||1pi|14x|o
+Northern Pearl|mh|||Gynn Avenue 7|FY1 2LD||1s9|14g|o
+Norwood Hotel|h|||Read's Avenue 50-52|FY1 4DE||1na|16k|o
+Number 42|h|||King Edward Avenue 42|FY2 9TA||1te|15a|o
+Number One South Beach|h|||Harrowside West 4|FY4 1NW||1f7|13r|o
+Number One St Luke's|mh|||St Luke's Road 1|FY4 2EL||1g4|16d|o
+OYO Gresham Hotel|h|||Adelaide Street 106-114|FY1 4LE||1o9|15y|o
+Oakleigh Hotel|h||||FY1 6AR||1kq|14q|o
+Oakleigh House|mh||||FY4 1HE||1i8|15j|o
+Oasis|mh||||||1q3|14p|o
+Oban House Hotel|h|||Holmfield Road 63|FY2 9RU||1tr|153|o
+Oban House Hotel|h|||Osborne Road 28|FY4 1HJ||1hz|14k|o
+Ocean Bay Hotel|h|||New South Promenade 583|FY4 1NG||1fr|13l|o
+Oliver's|mh|||Holmfield Road 24|FY2 9TE||1tf|14y|o
+Oregon Guest House|mh||||FY1 6EE||1l3|15c|o
+Osborne House Hotel|mh|||Read's Avenue 8-10|FY1 4BP||1n3|15t|o
+Palm Court Hotel|h|||Promenade 294|FY1 2EY||1qr|14b|o
+Palm Springs|mh|||Hornby Road 94|FY1 4QS||1nm|16d|o
+Parisenne Hotel|h|||Promenade 240-244|FY1 1RZ||1q6|148|o
+Park House Hotel|h|||Promenade|FY1 2HA||1qy|14d|o
+Park Royal|mh|||Station Road 39|FY4 1EU||1ic|14w|o
+Park Villa Hotel|mh|||Palatine Road 70|FY1 4BY||1n7|16u|o
+Parkfield Hotel|mh||||||1ia|15f|o
+Peerless|mh||||FY1 2AT||1po|153|o
+Pelham Lodge|mh|||General Street 7-9|FY1 1RW||1ph|14m|o
+Pendene Hotel|mh||||FY1 6EE||1l2|156|o
+Pennine Hotel|mh||||FY1 5QD||1n6|15e|o
+Phildene|h|||St Chad's Road 5-7|FY1 6BP||1ka|14g|o
+Phoenix Guest House|mh|||Cocker Street 12|FY1 1SF||1py|14m|o
+Pier View|mh|||Banks Street 16|FY1 1RN||1pq|14l|o
+Pine Lodge Hotel|mh|||Havelock Street 3|FY1 4BN||1n7|15h|o
+Ponder-Rosa|mh|||Palatine Road 28|FY1 4BT||1n1|167|o
+Port of Call|mh||||FY1 5AJ||1mn|152|o
+Premier Inn|h|||Devonshire Road|FY2 0AR||1yu|18n|o
+Premier Inn|h|||Blackpool Airport|FY4 2QS||1di|17f|o
+Premier Inn|h||||||1ov|14k|o
+Premier Inn Blackpool (Beach)|h|||Yeadon Way|FY1 6BF||1i8|16k|o
+Premier Inn Blackpool East|h|||Hallam Way|FY4 5NZ||1gm|1o4|o
+Pride Lodge|mh|||High Street 12|FY1 2BL||1pl|15n|o
+Queen Victoria Hotel|mh||||FY4 1EU||1ih|156|o
+Queen's Hotel|h|||Promenade 469-477|FY4 1AY||1it|145|o
+Queens Plaza Hotel|h|||Queen's Promenade 256-258|FY2 9HB||1xt|154|o
+Raffles Hotel|h|||Hornby Road 73-75|FY1 4QJ||1ni|165|o
+Rayner's|mh|||Woodfield Road 4|FY1 6AX||1kj|14h|o
+Red Rose|mh||||||1ig|152|o
+Regency Hotel|h|||Charnley Road 50|FY1 4PF||1nt|161|o
+Regent|mh|||Springfield Road 18|FY1 1QL||1ph|14u|o
+Rencliffe|mh|||Hornby Road 66|FY1 4QJ||1nk|160|o
+Rendezvous|mh|||Lord Street 15|FY1 2AZ||1pl|15g|o
+Rest & Welcome|mh|||Springfield Road 24|FY1 1QL||1pi|14x|o
+Rhoslyn Hotel|mh||||FY1 6AR||1kq|14l|o
+Ringbane House|mh|||St Chad's Road 14|FY1 6BP||1kd|14k|o
+Rio-Rita Hotel|mh||||FY4 1HE||1i5|14y|o
+Roachvale|mh||||FY4 1HE||1ia|15g|o
+Robert Burns|mh|||Wellington Road 25|FY1 6AR||1ko|14v|o
+Rock-Dene Hotel|mh|||St Chad's Road 50|FY1 6BP||1ke|14z|o
+Rockcliffe Hotel|h|||Promenade 248|FY1 1RZ||1q9|149|o
+Rocklea|mh|||Read's Avenue 58|FY1 4DE||1nb|16o|o
+Rockley Hotel|mh|||Hull Road 37|FY1 4QB||1nl|156|o
+Romley House|mh||||||1m7|14q|o
+Rose Bank Villa|h|||Leopold Grove 18|FY1 4LD||1o6|15y|o
+Rose Hotel & Spa|h|||Promenade|FY1 2LB||1sj|149|o
+Rosedene Hotel|mh|||Gynn Avenue 12|FY1 2LD||1sa|14c|o
+Rosedene Hotel|mh|||Coronation Street 100|FY1 4QQ||1nc|15q|o
+Rosemede|mh|||Read's Avenue 51|FY1 4DD||1nb|169|o
+Roslyn Hotel|mh||||||1l2|159|o
+Rossall House|mh||||FY1 6BU||1jy|14z|o
+Royal Alexandra Hotel|h|||Albert Road 74|FY1 4PR||1nx|15k|o
+Royal Carlton Hotel|h|||Promenade 343-347|FY1 6BJ||1k3|14b|o
+Royal Oakwell Hotel|mh|||Barton Avenue 17-19|FY1 6AP||1ku|14m|o
+Royal Ruskin Hotel|h|||Albert Road 55-65|FY1 4PW||1nt|15i|o
+Royal Seabank Hotel|h|||Promenade 219-223|FY1 5DL||1lo|14b|o
+Royale Hotel|mh|||Regent Road 18|FY1 4LY||1od|16s|o
+Rubens|mh||||FY1 2BD||1ps|15a|o
+Ruthlyn|mh||||||1kh|14o|o
+Rutland Hotel|h|||Promenade 330|FY1 2JG||1rg|147|o
+Rutlands|mh|||Hornby Road 13|FY1 4QG||1nb|15b|o
+Ryburn|mh||||||1kl|150|o
+Rydell|mh|||Shaw Road 35|FY1 6HA||1jk|152|o
+Ryley Court|mh||||||1po|158|o
+Sailyn|mh|||Palatine Road 41|FY1 4BX||1n2|16m|o
+Salendine House|mh|||St Chad's Road 44|FY1 6BP||1ke|14x|o
+San Diego Guest House|mh|||Osborne Road 10|FY4 1HJ||1hx|149|o
+Sandgate Hotel|mh||||||1kn|14n|o
+Sandhurst Hotel|mh|||Station Road 8|FY4 1BE||1ic|14a|o
+Sandy Beach Hotel|h|||Albert Road 96-98|FY1 4PR||1o0|15t|o
+Sandylands|mh||||FY1 2BE||1pv|159|o
+Sarah & Ronnies Guest House|mh|||Shaw Road 20|FY1 6HB||1jl|14q|o
+Savoy Hotel|h|||Queens Promenade|FY2 9SJ||1t1|14i|o
+Scala Hotel|h|||Clifton Drive 22|FY4 1NX||1fr|13u|o
+Scarlets|mh||||FY1 2DG||1qb|14u|o
+Scotts|mh|||Read's Avenue 38|FY1 4BP||1n6|165|o
+Sea Princess Hotel|h|||Promenade 349-351|FY1 6BJ||1k2|14a|o
+Sea View Hotel|mh|||St Chad's Road 4|FY1 6BP||1kc|14g|o
+Seaclose Hotel|mh|||Banks Street 21|FY1 1RN||1pp|14q|o
+Seacrest Hotel|mh||||FY4 1BZ||1ix|158|o
+Seaforth Guest House|mh|||Napier Avenue 3|FY4 1PA||1g2|14b|o
+Seaforth Hotel|mh||||||1l2|157|o
+Seafront 419|h|||Promenade 419|FY1 6BQ||1je|149|o
+Seagull Hotel|mh||||FY1 6BS||1k4|14l|o
+Seasons 24 Guest House|mh||||FY1 6EE||1l3|15a|o
+Seaview|mh||||||1kw|14u|o
+Seaview|mh|||Cocker Street 10|FY1 1SF||1py|14m|o
+Seaview Hotel|mh|||Dean Street 6|FY4 1AU||1ik|149|o
+Sefton Hotel|h|||Northumberland Avenue 16|FY2 9SB||1tv|14w|o
+Shanklin Hotel|mh|||Vance Road 17|FY1 4QD||1nh|15b|o
+Sharn-bek Hotel|mh||||FY1 6BU||1jy|14s|o
+Shazron Hotel|mh|||Havelock Street 4|FY1 4BN||1n8|15d|o
+Sheron Hotel|mh|||Gynn Avenue 21|FY1 2LD||1sd|14f|o
+Sherwood Hotel|mh|||Read's Avenue 64|FY1 4DE||1nc|16s|o
+Shiray Hotel|mh|||Hornby Road 97|FY1 4QP||1nk|16j|o
+Shirley Dene Hotel|mh|||Osborne Road 20|FY4 1HJ||1hy|14f|o
+Shirley Heights|mh|||Coronation Street 114|FY1 4QQ||1n9|15s|o
+Shore Stay Guest House|mh|||Lytham Road 30|FY1 6DY||1la|14o|o
+Silver Berch|mh|||Hull Road 39|FY1 4QB||1nl|157|o
+Silver Strand Hotel|mh|||Station Road 18|FY4 1BE||1id|14e|o
+Silversands Hotel|h|||Burlington Road West 3|FY4 1NL||1g3|13q|o
+Sinatra's Hotel|h|||Clifton Drive 8|FY4 1NX||1fz|13u|o
+Singleton House Hotel|mh||||||1mk|14s|o
+Sirocco Blues|mh|||Dickson Road 75|FY1 2BX||1q7|14l|o
+Somerset House|mh||||||1l1|15h|o
+Somerville|mh|||Springfield Road 16|FY1 1QL||1ph|14t|o
+Somerville Hotel|mh||||FY4 1EU||1ii|15d|o
+Sonora Park|mh|||Albert Road 17|FY1 4TA||1nn|14u|o
+Sorrento House|mh|||Coronation Street 83|FY1 4PD||1nm|15d|o
+South Beach Hotel|h|||Promenade 365-367|FY1 6BJ||1jx|14a|o
+South Shore Hotel|h|||Osborne Road 24|FY4 1HJ||1hz|14i|o
+South Villas|mh||||FY1 6AR||1kq|14o|o
+South-lea Hotel|h|||Willshaw Road 4|FY2 9SH||1sz|14n|o
+St Albans|h|||Promenade 355|FY1 6BJ||1k0|14a|o
+St Andrews|mh|||Park Road 101|FY1 4ET||1n7|17e|o
+St Elmos Hotel|mh|||Station Road 20|FY4 1BE||1ie|14g|o
+St James Hotel|h|||Promenade 246|FY1 1RZ||1q8|149|o
+St Kilda|mh||||FY1 6BU||1jw|156|o
+Stafford House|mh|||Woodfield Road 8|FY1 6AX||1kk|14i|o
+Stage Door Hotel|mh|||Dale Street 12-14|FY1 5BP||1mh|14i|o
+Staymor|mh|||York Street 24|FY1 5AQ||1mk|14v|o
+Staymore Hotel|h|||New South Promenade 555|FY4 1NF||1g6|13k|o
+Stockton Grange|mh||||FY1 6BU||1jy|14x|o
+Stonehouse Hotel|h|||Vance Road 26-28|FY1 4QD||1nj|157|o
+Strand Hotel|h|||Promenade 326-328|FY1 2JG||1rf|147|o
+Strathdene|mh||||||1ki|150|o
+Strathmere House|mh||||||1i6|155|o
+Strathmore Hotel|mh|||Hornby Road 96|FY1 4QS||1nm|16e|o
+Streety|mh|||Springfield Road 59|FY1 2BA||1pm|15g|o
+Strides|mh|||Hornby Road 27|FY1 4QG||1nd|15i|o
+Summerville Guest House|mh|||Albert Road 132|FY1 4PN||1o6|16b|o
+Sunny Cliff|h|||Queen's Promenade 98|FY2 9NS||1uy|14k|o
+Sunny Days Hotel|h|||Promenade 391,393,395|FY1 6BH||1jn|149|o
+Sunny Ives!|mh|||Woodfield Road 32|FY1 6AX||1kl|14v|o
+Sunnyhurst|mh||||||1mi|151|o
+Sunnyhurst Hotel|mh|||Read's Avenue 20|FY1 4BP||1n4|15y|o
+Sunnymede Private Hotel|h|||King Edward Avenue 50|FY2 9TA||1te|15e|o
+Sunnyside|mh||||FY1 6BU||1jz|154|o
+Sunrise Avenue|mh|||Withnell Road 18|FY4 1HF||1i4|14d|o
+Sunset Guest House|mh|||Banks Street 5|FY1 1RN||1pm|14h|o
+Sunshine Blackpool|mh||||FY4 1HQ||1i4|15i|o
+Sutton Park Hotel|mh|||Woodfield Road 1-3|FY1 6AX||1kh|14g|o
+Sweet Afton|mh|||Albert Road 111|FY1 4PW||1o0|162|o
+Sweetdreams Hotel|mh||||FY1 6EE||1l4|15h|o
+Talbot House|mh|||Vance Road 5|FY1 4QD||1nf|154|o
+Tam O'Shanter|mh||||FY1 5AJ||1mn|152|o
+Tamarind Cove|mh|||Hornby Road 56|FY1 4QJ||1nj|15v|o
+The 72|h|||Queen's Promenade 24-26|FY2 9RN||1tn|14g|o
+The Aberford|mh||||FY1 5BG||1mb|14l|o
+The Address|mh|||Read's Avenue 91-93|FY1 4DG||1ng|16y|o
+The Adelphi|mh||||||1i4|15j|o
+The Albany|h|||Clifton Drive 2-4|FY4 1ND||1g5|13q|o
+The Albany|h|||Albert Road 89|FY1 4PW||1ny|15w|o
+The Allendale|h|||Albert Road 104|FY1 4PR||1o1|15w|o
+The Alpha|h|||King Edward Avenue 9|FY2 9TD||1tb|14s|o
+The Aparthotel Blackpool|mh|||Osborne Road 8|FY4 1HJ||1hx|147|o
+The Arabella|h|||Albert Road 102|FY1 4PR||1o1|15v|o
+The Argyll|mh|||Hornby Road 53|FY1 4QJ||1ng|15w|o
+The Arlen Hotel|mh|||Hornby Road 132|FY1 4QS||1nr|16z|o
+The Art Break Hotel|h|||Woodfield Road 14-16|FY1 6AX||1kk|14m|o
+The Arthington|mh|||St Chad's Road 24|FY1 6BP||1kd|14p|o
+The Ascot|mh||||FY1 6BU||1ju|14l|o
+The Astor Hotel|mh||||FY1 2DG||1qb|14u|o
+The Atlantic Hotel|mh|||Osborne Road 27|FY4 1HJ||1hx|14l|o
+The Avenue|mh|||Read's Avenue 56|FY1 4DG||1nb|16n|o
+The Avon Hotel|h|||Albert Road 112|FY1 4PN||1o3|161|o
+The Beach Hotel|h|||Promenade 453-459|FY4 1AR||1j0|146|o
+The Beachcomber|mh|||Read's Avenue 78|FY1 4DE||1ne|171|o
+The Beachmount|mh|||Banks Street 23|FY1 1RN||1pp|14r|o
+The Beachside|mh|||Dean Street 19|FY4 1AU||1ii|14f|o
+The Beaucliffe|h|||Holmfield Road 22|FY2 9TB||1tb|14x|o
+The Beechfield|h|||Hornby Road 106-110|FY1 4QS||1no|16k|o
+The Belvedere|h|||Albert Road 91-93|FY1 4PW||1ny|15x|o
+The Benson Hotel|h|||Derby Road 4|FY1 2JF||1ri|14d|o
+The Berwick|h|||King Edward Avenue 23|FY2 9TA||1tb|15b|o
+The Berwyn Hotel|h|||Finchley Road 1-2|FY1 2LP||1sj|14x|o
+The Beverley|h|||Charnley Road 4|FY1 4PF||1no|15l|o
+The Bianca|mh|||Palatine Road 25|FY1 4BX||1n1|16g|o
+The Big Blue Hotel|h|||Clifton Drive|FY4 1ND||1g9|13w|o
+The Blackpool Central Hotel|h|||Charnley Road 34|FY1 4PF||1nr|15v|o
+The Bluebell Hotel|mh|||St Chad's Road 13|FY1 6BP||1ka|14k|o
+The Bond Hotel|h|||Bond Street 120|FY4 1HG||1i3|14r|o
+The Boyce Hotel|h|||Vance Road 22-24|FY1 4QD||1ni|156|o
+The Bradbury|mh|||Banks Street 25|FY1 1RN||1pp|14s|o
+The Braemar Hotel|mh||||FY1 6EE||1l3|15e|o
+The Braeside|h|||Willshaw Road 6|FY2 9SH||1sz|14n|o
+The Bramlea|h|||Charnley Road 36|FY1 4PF||1ns|15w|o
+The Brecks|mh|||Banks Street 20|FY1 1RN||1pr|14n|o
+The Brincliffe Hotel|h|||Queen's Promenade 168-170|FY2 9JN||1wh|14t|o
+The Bringewood|mh|||King Edward Avenue 13|FY2 9TD||1tb|14u|o
+The Bromley|h|||Promenade 306|FY1 2EY||1qv|14a|o
+The Brooklyn Hotel|h|||Wilton Parade 7|FY1 2HE||1rc|14k|o
+The Camelot Hotel|mh|||Hornby Road 80|FY1 4QS||1nl|167|o
+The Cardoun|mh|||St Chad's Road 15|FY1 6BP||1ka|14k|o
+The Carlee|mh|||Park Road 115-117|FY1 4ET||1n2|17j|o
+The Carlton|h|||Albert Road 64|FY1 4PR||1nw|15f|o
+The Carlton Guest House|mh|||Wellington Road 33|FY1 6AR||1ko|150|o
+The Carn Brae Hotel|h|||New South Promenade 657-9|FY4 1RN||1ek|13n|o
+The Caroldene|mh|||Woodfield Road 12|FY1 6AX||1kk|14k|o
+The Casablanca|mh|||Hornby Road 84|FY1 4QS||1nl|169|o
+The Castleton Hotel|mh||||FY1 6AW||1l1|14n|o
+The Cavendish|mh||||FY1 2JA||1qh|14u|o
+The Central Hotel|mh|||Albert Road 33|FY1 4TA||1np|151|o
+The Cherry Dene|mh|||Shaw Road 36|FY1 6HB||1jm|14w|o
+The Chesterfield|mh|||Wellington Road 5|FY1 6AR||1kn|14j|o
+The Chimes On The Sea|h|||Promenade 265|FY1 6AH||1l5|14a|o
+The Chorlton|mh|||Hull Road 38|FY1 4QB||1no|156|o
+The Clarendon Showtel|h||||FY1 6EF||1ku|15f|o
+The Coast|h|||Promenade|FY1 2LB||1sb|146|o
+The Colwyn Hotel|h|||New South Promenade 569|FY4 1NG||1fw|13k|o
+The Colyndene|mh|||Read's Avenue 53|FY1 4DD||1nb|16a|o
+The Cove Hotel|mh|||Banks Street 9|FY1 1RN||1pn|14j|o
+The Craimar|mh|||Hull Road 32|FY1 4QB||1nn|153|o
+The Cresta|mh||||FY4 1HE||1i8|15f|o
+The Croft|mh||||FY1 5BN||1m7|14u|o
+The Crooked Retreat|mh||||FY1 5AQ||1mi|14y|o
+The Crosby Hotel|h|||Clifton Drive 59|||1fh|142|o
+The Croydon|h|||Empress Drive 12|FY2 9SE||1tn|14r|o
+The Cumberland|mh||||FY4 1EU||1id|152|o
+The Cumbrian|mh|||Hornby Road 81|FY1 4QP||1ni|16a|o
+The Danescourt|mh|||Station Road 10|FY4 1BE||1id|14a|o
+The Darfield Hotel|h|||Charnley Road 54|FY1 4PF||1nu|163|o
+The Denmar|mh||||FY4 1HE||1i8|15g|o
+The Derby Hotel|h|||Derby Road 2|FY1 2JF||1ri|14c|o
+The Dolphin|mh|||Woodfield Road 44|FY1 6AX||1kl|152|o
+The Dorchester|h|||Queen's Promenade 28|FY2 9RN||1tp|14g|o
+The Dragonfly|mh||||FY1 2DA||1q7|14y|o
+The Dunera|mh|||Read's Avenue 22|FY1 4BP||1n5|15z|o
+The Eastgate Hotel|h|||Charnley Road 6|FY1 4PF||1no|15m|o
+The Edelweiss|mh|||St Chad's Road 36|FY1 6BP||1ke|14u|o
+The Elk|mh|||Bairstow Street 18|FY1 5BN||1m7|14o|o
+The Everglades|mh||||||1kx|14k|o
+The Fairhaven|h|3||Woodfield Road 27-29|FY1 6AX||1ki|14r|o
+The Fairhaven Hotel|h|||Charnley Road 7-9|FY1 4PE||1nm|15o|o
+The Fairway|h|||Hull Road 34-36|FY1 4QB||1nn|155|o
+The Falcon|mh||||FY1 6BU||1jx|158|o
+The Fame|h|||Promenade 363|FY1 6BJ||1jy|14a|o
+The Farnborough|mh||||FY1 5BN||1m5|14l|o
+The Fern Royd|h|||Holmfield Road 35|FY2 9TE||1te|152|o
+The Gables|mh|||St Chad's Road 57|FY1 6BP||1kc|152|o
+The Gallery|h|||Albert Road 108|FY1 4PR||1o2|15x|o
+The Garden Suites|h|||Adelaide Street 64|FY1 4LA||1o0|15c|o
+The Garfield Hotel|mh||||FY1 1QL||1pi|14w|o
+The Garnett|mh||||FY1 2BD||1pq|157|o
+The Georgian Hotel|h|||Albert Road 82-86|FY1 4PR||1ny|15o|o
+The Glen Guest House|mh||||FY1 6AP||1kv|14q|o
+The Glen Haven|mh|||Shaw Road 14|FY1 6HB||1jl|14o|o
+The Glen Stuart|mh|||Palatine Road 71|FY1 4BX||1n5|16y|o
+The Glenmore Porthole|mh|||Woodfield Road 19|FY1 6AX||1kh|14n|o
+The Glenroy|mh||||FY1 6AW||1l3|14k|o
+The Glenwalden|h|||Promenade 382|FY1 2LB||1s7|146|o
+The Glyndale|mh|||Trafalgar Road 11|FY1 6AW||1l1|14j|o
+The Golden Nile|mh|||Hornby Road 55-57|FY1 4QJ||1ng|15x|o
+The Graydon Hotel|mh||||FY1 2AR||1pt|152|o
+The Grays Hotel|mh|||Read's Avenue 62|FY1 4DE||1nc|16r|o
+The Greenmount Hotel|mh||||FY1 5BN||1m6|14r|o
+The Grenadier Hotel|mh|||Springfield Road 20|FY1 1QL||1pi|14v|o
+The Greystones|mh|||Charnley Road 10|FY1 4PF||1np|15o|o
+The Gurkha - Buffet Restaurant, Hotel & Bar|h|||Waterloo Road 148-154|FY4 2AF||1jf|170|o
+The Halifax Hotel|mh|||Albert Road 35|FY1 4TA||1np|152|o
+The Hartshead|h|||King Edward Avenue 17|FY2 9TA||1tb|157|o
+The Hatton Hotel|mh|||Banks Street 10|FY1 1RN||1pp|14h|o
+The Haven|mh||||FY1 6BU||1jv|14n|o
+The Hawkes Hotel|mh|||Station Road 4|FY4 1BE||1ic|148|o
+The Hayward|mh||||FY1 2AT||1pp|151|o
+The Helmshore|h|||Charnley Road 24-28|FY1 4PF||1nr|15t|o
+The Hollies|h|||Albert Road 88-90|FY1 4PR||1nz|15q|o
+The Hollingdales Hotel|h||||FY1 5DH||1lp|14g|o
+The Holmlea|mh||||FY1 6BU||1jv|14w|o
+The Hornby Villa|mh|||Hornby Road 130|FY1 4QS||1nr|16y|o
+The Hotel Blackpool|mh||||||1pr|156|o
+The Hurstmere|mh||||FY1 6BU||1ju|14k|o
+The Imperial Hotel|h|4||Promenade|FY1 2HB||1r6|14f|o
+The Inglewood Hotel|h|||Holmfield Road 18|FY2 9TB||1ta|14y|o
+The Inn|mh|||Cocker Street 20|FY1 2BY||1q1|14x|o
+The Irvine Hotel|mh||||||1i4|15h|o
+The Jesmond|mh|||Banks Street 15|FY1 1RN||1po|14o|o
+The Kenbry|mh||||FY4 1HQ||1i0|154|o
+The Kendrick|mh|||Read's Avenue 76|FY1 4DE||1nd|170|o
+The Kenley|mh|||St Chad's Road 29|FY1 6BP||1kb|14q|o
+The Kensignton Hotel|h|||Promenade 281-297|FY1 6AJ||1kx|14a|o
+The Kimberley|mh|||Gynn Avenue 25|FY1 2LD||1sf|14f|o
+The Kings Cross Hotel|h|||Charnley Road 44|FY1 4PF||1nt|15z|o
+The Kingsbury Hotel|h|||New South Promenade 579|FY4 1NG||1fs|13k|o
+The L Factor|mh|||Carlyle Avenue 14|FY4 1PF||1fy|14h|o
+The Lady Di|mh|||St Chad's Road 38|FY1 6BP||1ke|14v|o
+The Lanayr Hotel|h|||Read's Avenue 73-75|FY1 4DG||1ne|16n|o
+The Lanes Hotel|mh|||Coronation Street 104|FY1 4QQ||1nb|15q|o
+The Lark Inn|mh||||FY1 2AR||1pt|154|o
+The Laurels|mh|||Read's Avenue 14|FY1 4BP||1n4|15w|o
+The Lawton Hotel|h|||Charnley Road 58-66|FY1 4PF||1nv|166|o
+The Lenbrook|mh|||Lord Street 69|FY1 2BJ||1q2|152|o
+The Lexham Hotel|mh|||Banks Street 12-14|FY1 1RN||1pq|14k|o
+The Libra|mh|||Palatine Road 30|FY1 4BT||1n1|168|o
+The Lindene Hotel|mh||||FY4 1HF||1i1|149|o
+The Lindum|mh|||Hull Road 33|FY1 4QB||1nk|155|o
+The Lismain Hotel|h|||Charnley Road 3|FY1 4PE||1nm|15m|o
+The Lodge|mh||||FY1 5AJ||1mo|151|o
+The Lonsdale|mh|||Cocker Street 25|FY1 2BZ||1q4|150|o
+The Lornick|mh|||Trafalgar Road 7|FY1 6AW||1l1|14i|o
+The Lyndawn|mh|||St Chad's Road 33|FY1 6BP||1kb|14s|o
+The Lynton Hotel|mh||||||1kh|14l|o
+The Lynwood|mh||||FY1 6AW||1l3|14h|o
+The Mackintosh|mh|||Gynn Avenue 5|FY1 2LD||1s8|14g|o
+The Mandalay|mh|||Woodfield Road 26|FY1 6AX||1kk|14r|o
+The Manhattan|mh|||Cocker Street 27|FY1 2BZ||1q5|151|o
+The Manuela Rose|mh|||Hornby Road 6-8|FY1 4QG||1nd|155|o
+The Manx|h|||Queen's Promenade 248|FY2 9HA||1xn|150|o
+The Maples Hotel|h|||Queen's Promenade 8|FY2 9SQ||1t7|14f|o
+The Marinne Hotel|mh|||Read's Avenue 4|FY1 4BP||1n3|15s|o
+The Marith|mh||||||1ko|14u|o
+The Marnoch Hotel|mh||||||1q9|14x|o
+The Maydor|mh||||FY1 5BN||1m7|14p|o
+The Mercury|mh|||Barton Avenue 2-4|FY1 6AP||1kx|14g|o
+The Merginn|mh|||Gynn Avenue 9|FY1 2LD||1sa|14g|o
+The Mickledene|mh||||||1l8|14t|o
+The Miramar|mh|||Charnley Road 21|FY1 4PE||1ns|168|o
+The Montclaire|mh|||Albert Road 95|FY1 4PW||1ny|15y|o
+The Montgomery|mh|||Hornby Road 14|FY1 4QG||1ne|158|o
+The Moray House Hotel|mh|||Withnell Road 28|FY4 1HF||1i5|14i|o
+The Mount|mh||||||1i5|14w|o
+The Mount Mellory Hotel|h|||Hull Road 3|FY1 4QB||1ni|14t|o
+The Nevele Hotel|mh|||Gynn Avenue 11|FY1 2LD||1sa|14g|o
+The New Avalon|h|||Coronation Street 112|FY1 4QQ||1na|15s|o
+The New Brackens|mh||||FY4 1HE||1i6|154|o
+The New Brooklyn|h||||FY1 6BH||1jr|14a|o
+The New Clevedon|mh||||FY1 5AW||1mq|152|o
+The New Derby|mh||||FY1 5AW||1mq|150|o
+The New Esplanade Hotel|h|||New South Promenade 551|FY4 1NF||1g8|13k|o
+The New Hampshire Hotel|mh|||Read's Avenue 71|FY1 4DG||1ne|16l|o
+The New Kent|h|||Knowle Avenue 12|FY2 9RR||1u3|14u|o
+The New Mayfair|h|||New South Promenade 677|FY4 1RN||1ee|13r|o
+The New Osborne Hotel|h|||Osborne Road 12-14|FY4 1HJ||1hy|14b|o
+The New Oxford Hotel|h|||Albert Road 66-68|FY1 4PR||1nw|15g|o
+The New Sandown|mh|||Hornby Road 54|FY1 4QJ||1ni|15u|o
+The New Sandringham Court Hotel|h|||Read's Avenue 65-69|FY1 4DG||1nd|16k|o
+The New Sunset Hotel|h|||Albert Road 77-81|FY1 4PW||1nw|15r|o
+The New Valron|mh|||Trafalgar Road 13-15|FY1 6AW||1l1|14l|o
+The Newholme Hotel|h|||Wilton Parade 3|FY1 2HE||1rc|14d|o
+The Newholme Hotel|mh|||Hornby Road 26|FY1 4QG||1nf|15d|o
+The Norwood|mh|||Hull Road 35|FY1 4QB||1nk|156|o
+The Novello|mh|||Hornby Road 11|FY1 4QG||1nb|159|o
+The Oak Lea Hotel|h|||Albert Road 83-87|FY1 4PW||1nx|15u|o
+The Oakwell Hotel|h|||Promenade 357|FY1 6BJ||1k0|14a|o
+The Oakwood|mh|||Shaw Road 18|FY1 6HB||1jl|14q|o
+The Old Coach House|mh|||Dean Street 50|FY4 1BP||1ip|156|o
+The Old Cottage|mh|||Lytham Road 9-11|FY1 6DU||1lc|14f|o
+The Orbiston|h|||Adelaide Street 76-78|FY1 4LA||1o2|15h|o
+The Orlando|mh||||||1jz|156|o
+The Osborne|mh|||St Chad's Road 31|FY1 6BP||1kb|14r|o
+The Osprey|mh|||Charnley Road 27|FY1 4PE||1nu|16c|o
+The Oxfordshire|mh|||Wellington Road 9-11|FY1 6AR||1ko|14m|o
+The Palms|h|||Empress Drive 16|FY2 9SE||1tn|14u|o
+The Pearl Hotel|h|||Charnley Road 52|FY1 4PF||1nu|162|o
+The Pembroke|h|||King Edward Avenue 11|FY2 9TD||1tc|14t|o
+The Pembroke|mh|||Banks Street 17|FY1 1RN||1po|14o|o
+The Penryn|h|||King Edward Avenue 38|FY2 9TA||1te|158|o
+The Phillips|mh||||||1ig|154|o
+The Piermont|mh||||||1i2|153|o
+The Pilatus|h|||Willshaw Road 10|FY2 9SH||1sz|14q|o
+The Pool|mh|||Gynn Avenue 8|FY1 2LD||1s9|14c|o
+The Prince Albert Hotel|mh||||FY1 2DE||1q6|14t|o
+The Quorn|mh|||St Chad's Road 35|FY1 6BP||1kb|14t|o
+The Redstone|mh||||FY1 6BU||1ju|14m|o
+The Residence|h|||Hornby Road 99-101|FY1 4QP||1nk|16l|o
+The Rhyl|mh|||Read's Avenue 24|FY1 4BP||1n5|15z|o
+The Richley|mh|||Hornby Road 59|FY1 4QJ||1ng|15y|o
+The Rimini|mh|||Wellington Road 31|FY1 6AR||1ko|14z|o
+The Riveria|mh|||Hornby Road 21|FY1 4QG||1nc|15f|o
+The Riversvale|mh|||Lord Street 79-81|FY1 2DG||1qa|14v|o
+The Roselea Hotel|h|||Albert Road 67|FY1 4PW||1nu|15m|o
+The Roselea Hotel|mh|||St Chad's Road 10|FY1 6BP||1kd|14j|o
+The Rothwell|mh|||Gynn Avenue 18|FY1 2LD||1sc|14c|o
+The Rowan|h|||Empress Drive 8|FY2 9SE||1tn|14o|o
+The Royal Boston Hotel|h|||Queen's Promenade 32-34|FY2 9RN||1ts|14h|o
+The Royal Hotel|h|||Clifton Drive 57|FY4 1NT||1fi|142|o
+The Rugbys|mh|||Read's Avenue 55|FY1 4DG||1nc|16d|o
+The Sandford|h|||Promenade 353|FY1 6BJ||1k1|14a|o
+The Sandlewood|mh|||Gynn Avenue 3|FY1 2LD||1s8|14g|o
+The Sands|h|||Promenade 485|FY4 1AZ||1if|141|o
+The Seacroft|mh||||FY1 2BD||1pp|15c|o
+The Seaside Hotel|mh||||FY1 5BN||1m6|14t|o
+The Shepperton|mh|||Station Road 74|FY4 1EU||1ii|15e|o
+The Shisha Hotel|h|||Promenade 351|FY1 6BJ||1k2|14a|o
+The Shores|mh||||||1lr|14g|o
+The Smile Hotel|h|||Promenade 359|FY1 6BJ||1jz|14a|o
+The Southview hotel|mh|||Albert Road 122|FY1 4PN||1o4|165|o
+The Springfield|mh|||Charnley Road 35|FY1 4PE||1nv|16f|o
+The Stafford|mh|||Albert Road 97|FY1 4PW||1nz|15z|o
+The Starlux Hotel|h|||Promenade 206-214|FY1 1RU||1pr|14a|o
+The Strand Lodge|h|||Wilton Parade 5|FY1 2HE||1rc|14i|o
+The Stranded Hotel|mh|||St Chad's Road 54|FY1 6BP||1ke|151|o
+The Strathdon|mh|||St Chad's Road 28|FY1 6BP||1kd|14r|o
+The Stuart Hotel|h|||Clifton Drive 27-29|FY4 1NT||1fz|141|o
+The Sundown|mh||||FY1 6EE||1l4|15i|o
+The Sunset Hotel|mh|||Palatine Road 45|FY1 4BX||1n3|16o|o
+The Sussex Hotel|mh||||FY1 2JA||1qj|14r|o
+The Sutcliffe Hotel|h|||Albert Road 70-72|FY1 4PR||1nw|15i|o
+The Thorncliffe|mh||||FY1 2BX||1q2|14p|o
+The Trafalgar|h|||Albert Road 106|FY1 4PR||1o1|15x|o
+The Trentham Hotel|mh||||FY1 2AT||1pq|151|o
+The Tudor|mh||||FY1 6BS||1k7|14s|o
+The Tulip Hotel|mh|||Hornby Road 100|FY1 4QS||1nn|16g|o
+The Vernon|h||||FY1 6AR||1kq|14j|o
+The Vernon Lodge|mh||||||1ko|14t|o
+The Victoria|h|||Charnley Road 30|FY1 4PF||1nr|15u|o
+The Vidella Hotel|mh||||FY1 2BU||1q2|14k|o
+The Villa Hotel|mh||||FY4 1HF||1i1|14a|o
+The Walcot|mh|||Palatine Road 35|FY1 4BX||1n2|16k|o
+The Waterford|h|||Gynn Avenue 2|FY1 2LD||1s5|14d|o
+The Waverley|mh||||FY4 1HE||1ib|15h|o
+The Weeton|mh||||FY1 6AX||1ki|14z|o
+The Wellington Hotel|mh||||||1mj|154|o
+The Westcliffe|mh||||FY1 6BU||1jw|150|o
+The Westholme Hotel|mh|||Albert Road 23|FY1 4TA||1nn|14x|o
+The White House|mh|||Adelaide Street 102|FY1 4LA||1o7|15t|o
+The Wilcot Hotel|mh||||||1qa|14q|o
+The Wilford|mh||||FY4 1EU||1id|153|o
+The Willow Tree Hotel|mh|||Springfield Road 61|FY1 2BA||1pm|15h|o
+The Willowfield|mh|||Banks Street 51|FY1 2BE||1pv|15a|o
+The Wilton Hotel|mh|||Dickson Road 108-112|FY1 2HF||1re|14l|o
+The Windsor|h|||King Edward Avenue 21|FY2 9TA||1tb|15a|o
+The Windsor|mh||||FY4 1BP||1in|15e|o
+The Wingate|mh|||Dean Street 8|FY4 1AU||1ik|14a|o
+The Wingfield Hotel|h|||Wimbourne Place 4|FY4 1PD||1fi|146|o
+The Winning Post|mh|||St Chad's Road 51|FY1 6BP||1kc|14z|o
+The Withnell Hotel|mh||||FY4 1HF||1i2|14e|o
+The Woodfield|h|||Woodfield Road 31-33|FY1 6AX||1ki|14t|o
+The Woodley Hotel|mh|||Lansdowne Place 2-3|FY1 1SB||1q5|14d|o
+Thistle Dhu Hotel|mh||||FY1 5BN||1m6|14s|o
+Thornhill Hotel|mh||||FY1 6AR||1kq|14n|o
+Thornton House|mh|||Yorkshire Street 13|FY1 5BG||1m9|14g|o
+Three Piers|mh|||Palatine Road 44|FY1 4BY||1n4|16h|o
+Tiffany's|h|||Promenade 250-262|FY1 1SA||1qb|14a|o
+Titian's|mh||||||1m7|14n|o
+Tobermory Hotel|mh|||Wellington Road 12|FY1 6AR||1kq|14l|o
+Toledo Hotel|mh||||FY1 6EE||1l3|15d|o
+Topaz|mh|||Albert Road 19|FY1 4TA||1nn|14v|o
+Touchwood Hotel|mh|||St Chad's Road 37|FY1 6BP||1kb|14t|o
+Trades Hotel|mh||||FY1 2BJ||1py|155|o
+Trafford Hotel|h|||Charnley Road 40-42|FY1 4PF||1ns|15y|o
+Travelodge|h|||Seasiders Way|FY1 6EN||1kk|164|o
+Travelodge Blackpool South Shore|h|||Balmoral Road|FY4 1HR||1hu|14c|o
+Tregenna Hotel|h|||Albert Road 115|FY1 4PW||1o0|163|o
+Trentham Guest House|mh|||Albert Road 21|FY1 4TA||1nn|14w|o
+Trentwood Hotel|h||||FY1 2AJ||1pl|14z|o
+Tres Bon Hotel|mh|||Trafalgar Road 3|FY1 6AW||1l3|14g|o
+Trevaslodge|mh|||Vance Road 3|FY1 4QD||1nf|153|o
+Trianon|mh|||Havelock Street 5|FY1 4BN||1n7|15i|o
+Tropics Beach Hotel|mh||||FY1 2AT||1pl|155|o
+Tudor Rose Hotel|mh|||Coronation Street 87|FY1 4PD||1nl|15e|o
+Tudor Rose Original|mh||||FY4 1HF||1i1|148|o
+Tuxford|mh||||FY1 6BU||1jv|14y|o
+Valdene Hotel|mh|||Cocker Street 16|FY1 2BY||1q0|14v|o
+Valentine|mh||||FY1 2AT||1po|153|o
+Vance House|mh|||Vance Road 9|FY1 4QD||1ng|157|o
+Verdo|mh||||FY4 1HQ||1i1|151|o
+Viking Hotel|h|||Promenade 479-483|FY4 1AX||1in|144|o
+Vinnies|h|||Promenade 205|FY1 5DL||1lw|149|o
+Wakefield House Hotel|mh|||Hull Road 18|FY1 4QB||1nl|14x|o
+Walbirn Hotel|mh||||FY1 2AU||1pm|15a|o
+Waldorf Hotel|h|||New South Promenade 591-593|FY4 1NG||1fl|13m|o
+Walford Hotel|h|||Albert Road 45-47|FY1 4TA||1nq|157|o
+Walkden House|mh|||Hornby Road 17|FY1 4QG||1nc|15c|o
+Waters Edge|mh|||Dean Street 5|FY4 1AU||1ih|146|o
+Wave Crest Hotel|h||||FY1 6BU||1jx|14k|o
+Waves Hotel|h|||Willshaw Road 12|FY2 9SH||1sz|14r|o
+Wayerley House|mh|||Dean Street 12|FY4 1AU||1ik|14c|o
+Wellington Hotel|mh|||Wellington Road 1|FY1 6AR||1kn|14g|o
+Wembley Hotel|h||||FY1 6AJ||1l1|14a|o
+West Vale Villa|mh|||Read's Avenue 54|FY1 4DG||1na|16m|o
+Westbourne House|mh|||Vance Road 21|FY1 4QD||1nh|15e|o
+Westbury Hotel|mh||||FY1 6AP||1kx|14i|o
+Westcliffe|h|||King Edward Avenue 46|FY2 9TA||1te|15c|o
+Westdean|mh||||FY4 1BP||1in|15h|o
+Westfield Hotel|mh||||||1qa|14q|o
+White Heather|mh||||FY1 2DB||1q7|14y|o
+White Lodge Inn|mh||||||1i8|14x|o
+White Moon Hotel|mh|||Read's Avenue 35|FY1 4DD||1n8|160|o
+Williams Inn|mh||||FY1 6EB||1l8|14u|o
+Willin House Hotel|mh||||FY1 5HQ||1mr|15n|o
+Willingham|mh|||Wellington Road 19|FY1 6AR||1kn|14s|o
+Wilmar|mh||||FY4 1HQ||1i1|14x|o
+Wilsons|mh|||Hull Road 41|FY1 4QB||1nl|158|o
+Wilton Hotel|mh||||FY1 6BU||1jy|14r|o
+Wimbourne Hotel|mh||||FY4 1DB||1j4|152|o
+Windsor Carlton Hotel|h|||Warley Road 6|FY1 2JU||1s5|14c|o
+Windsor House|mh||||FY1 2AT||1pq|151|o
+Windsor House Hotel|mh|||Hornby Road 19|FY1 4QG||1nc|15d|o
+Windsor Park|h|||Queen's Promenade 96|FY2 9NS||1ux|14k|o
+Winslow Hotel|mh|||Hull Road 31|FY1 4QB||1nk|154|o
+Wishing Well Hotel|mh||||||1kl|14w|o
+Witton House|mh|||Read's Avenue 16|FY1 4BP||1n4|15w|o
+Woodland Hotel|mh|||Palatine Road 50|FY1 4BY||1n5|16k|o
+Woodleigh Hotel|h|||King Edward Avenue 32|FY2 9TA||1te|156|o
+World Hotel|mh|||Lansdowne Place 1|FY1 1SB||1q5|14c|o
+Wynnstay Hotel|mh|||Hornby Road 64|FY1 4QJ||1nj|15z|o
+York Street Hotel|mh||||||1mi|152|o
+Zebra Lodge|h|||Charnley Road 11|FY1 4PF||1nn|15q|o
+langroyd Hotel|mh||||FY4 1EU||1ic|150|o
+thewescoe|mh|||Dean Street 14|FY4 1AU||1ik|14d|o
+Blackbird Luxury Accommodation|ap||5|Hornby Road 74-76|FY1 4QJ||1nk|164|mo
+Blackbird Luxury Apartments|ap||5|Hornby Road 77|FY1 4QJ||1ni|166|mo
+Acorn Apartments|ap|||Chatsworth Avenue 1-7|FY2 9AN||1za|15p|mo
+Adelphi|ap|||Promenade 301|FY1 6AN||1kq|14a|mo
+Alexnadra Holiday Flats|ap||||||1i7|15a|mo
+Ascot Holiday Flats|ap|||Hull Road 4-6|FY1 4QB||1nk|14s|mo
+Astorina Apartments|ap|||Palatine Road 19|FY1 4BU||1n0|16d|mo
+Ayrton House|ap|||Dean Street 7|FY4 1AU||1ih|147|mo
+Barton Beachside Apartments|ap||||||1kx|14h|mo
+Beach View Holiday Flats|ap|||Dean Street 9|FY4 1AU||1ih|149|mo
+Beeton Villas|ap|||Leopold Grove 11-13|FY1 4LD||1o5|15u|mo
+Berkeley Holiday Apartments|ap|||Queen's Promenade 6|FY2 9SQ||1t6|14f|mo
+Berkswell Apartments|ap|||Withnell Road 10|FY4 1HF||1i4|14a|mo
+Black Pearl|ap|||Hornby Road 34|FY1 4QG||1ng|15g|mo
+Blackpool Beach Holiday Flats|ap|||Vance Road 8|FY1 4QD||1nh|14z|mo
+Brooklands|ap||||||1i2|14g|mo
+Caxton Lodge|ch|||Caxton Avenue 25|FY2 9AP||1yq|16v|mo
+Cleveland Court|ap||||||1i2|14h|mo
+Coastal Breaks|ap|||Derby Road 6|FY1 2JF||1ri|14e|mo
+Credlands|ap|||Adelaide Street 96|FY1 4LA||1o5|15q|mo
+Crystal Lodge Holiday Apartments|ap||||||1k6|14k|mo
+DJ Suites|ap|||Hornby Road 40-48|FY1 4QJ||1ni|15r|mo
+Empress Select Holiday Flats|ap|||Empress Drive 10|FY2 9SE||1tn|14q|mo
+Enfield|ap||||||1pp|158|mo
+Fairhaven Holiday Flats|ap||||||1i0|14u|mo
+Florence|ap|||Albert Road 69|FY1 4PW||1nv|15n|mo
+Glenroyd Flatlets|ap|||Alfred Street 24|FY1 4LL||1o6|162|mo
+Granada Apartments|ap|||Queen's Promenade 240|FY2 9HA||1xl|14z|mo
+Hollywood Apartments|ap||||||1kq|14g|mo
+Jade Holiday Apartments|ap|||Read's Avenue 2|FY1 4BP||1n2|15r|mo
+Jubilee Holiday Flats|ap||||||1ki|14p|mo
+Kelso House|ap|||Kelso Avenue 58|||243|17p|mo
+Lawnswood Holiday Apartments|ap|||Osborne Road 16|FY4 1HJ||1hy|14c|mo
+Lynton Apartments|ap|||Promenade 227|||1lm|14a|mo
+Maimi Holiday Flats|ap|||St Chad's Road 27|FY1 6BP||1kb|14p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kb|14v|mo
+Marlborough Court|ap|||Station Road 6|FY4 1BE||1ic|149|mo
+Newlands and Sunnyside Flats|ap|||Havelock Street 8|FY1 4BN||1n9|15f|mo
+North Beach|ap|||Promenade 184|FY1 1RJ||1ph|14d|mo
+Norwyn Court Holiday Flats|ap|||Read's Avenue 85-87|FY1 4DG||1ng|16u|mo
+Nova|ap|||Palatine Road 61|FY1 4BX||1n4|16u|mo
+Nova Holiday Apartments|ap||||||1i8|15l|mo
+Oakville Licensed Apartments|ap|||Read's Avenue 81-83|FY1 4DG||1nf|16s|mo
+On The Beach Apartments|ap|||Promenade 361|FY1 6BJ||1jy|14a|mo
+One Rutland Gate|ap|||Wilton Parade 1|FY1 2HE||1rc|14a|mo
+Palatine Court|ap|||Palatine Road 18|FY1 4BT||1n0|163|mo
+Reads Court Holiday Apartments|ap|||Read's Avenue 3-5|FY1 4BW||1n4|15n|mo
+Rose James Apartments|ap|||Coronation Street 79|FY1 4PD||1nn|15c|mo
+Sancta-Lucia|ap|||Palatine Road 72|FY1 4BY||1n8|16w|mo
+Sandalwood Holiday Flats|ap|||Osborne Road 22|FY4 1HJ||1hy|14g|mo
+Sandpiper Holiday Apartments|ap||||||1ft|13k|mo
+Sarnia Holiday Flats|ap||||||1lo|14g|mo
+Sea-cote|ap|||Queen's Promenade 172|FY2 9JN||1wi|14t|mo
+Seaside Suites|ap|||Read's Avenue 26|FY1 4BP||1n5|160|mo
+Somerset Apartments|ap||||||1kx|14n|mo
+South Beach Apartments|ap|||Osborne Road 26|FY4 1HJ||1hz|14j|mo
+St Nicholas|ap|||Coronation Street 85|FY1 4PD||1nl|15d|mo
+Stage Door Holiday Apartments|ap|||Read's Avenue 45|FY1 4DD||1n9|164|mo
+Stay at 190 Queens Promenade|ch|||Queen's Promenade 190|FY2 9JS||1wu|14t|mo
+Sunnybank Holiday Flats|ap|||Charnley Road 14-16|FY1 4PF||1nq|15q|mo
+Sunnydene Holiday Flats|ap|||Beaufort Avenue 4|FY2 9HQ||1xi|15c|mo
+Tays Holiday Flats|ap||||||1m6|14m|mo
+The Baxter|ap|||Charnley Road 37|FY1 4PE||1nv|16f|mo
+The Dalesmore Holiday Flats|ap||||||1ih|155|mo
+The Fairway Lodge|ap|||Hull Road 13|FY1 4QB||1ni|14w|mo
+The Ivy|ap|||Palatine Road 20|FY1 4BT||1n0|164|mo
+The Jubilee Holiday Flats|ap||||||1l3|14j|mo
+The New Aleda|ap|||Withnell Road 14|FY4 1HF||1i4|14b|mo
+The New Sandygate|ap|||Withnell Road 6|FY4 1HF||1i4|148|mo
+The Roman Holiday Flats|ap||||||1k7|14w|mo
+The Royal Windsor Apartments|ap||||||1l3|14l|mo
+The Shores Apartments|ap|||Osborne Road 25|FY4 1HJ||1hx|14j|mo
+Thistle Apartments|ap||||||1i6|156|mo
+Veyron Apartments|ap|||Queen Street 51|FY1 1PU||1p9|155|mo
+Windsor Holiday Flats|ap||||||1i9|159|mo
+Woodfield Lodge Appartments|ap||||||1kk|14s|mo

@@ -1,0 +1,8 @@
+@gb_luss|56.0|-4.8|gb|Luss
+Alderdale Cottage|mh||||||s1|18i|o
+Culag Lochside Guest House|mh||||G83 8PD||xs|15g|o
+Glenview B&B|mh||||||s4|18b|o
+Loch Lomond Arms Hotel|h|||Main Road|G83 8NY||ry|182|o
+Loch Lomond Haven Holiday Cottages|mh||||||sa|18f|o
+Lodge Loch Lomond|h|4|||||t1|18r|o
+Luss Cottages|ch||||||rs|17h|mo

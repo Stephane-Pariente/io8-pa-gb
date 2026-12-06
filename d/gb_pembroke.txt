@@ -1,0 +1,15 @@
+@gb_pembroke|51.5|-5.1|gb|Pembroke
+Beggars Reach Hotel, Restaurant, Bar|h||||SA73 1PD||1nq|1g8|o
+Bunkhouse at Warren Farm|ah||||||12h|us|o
+Coach House Hotel|h|||Main Street 116|SA71 4HN||1ci|1gs|o
+Dragons Rest|mh|||Bosherston|SA71 5DN||w5|17l|o
+Four Ashes & Oyster Reach Luxury Holiday Accomodation|h||||||1mj|1n6|o
+Lamphey Hall Hotel & Restaurant|h||||SA71 5NR||1aq|1rd|o
+Lovesgrove Country Guest House|mh|||Bangeston Hall|SA72 4RX||1gs|1if|o
+May Cottage|ah||||SA71 5EW||18d|1ax|o
+Pembroke|ah||||||1ch|1ga|o
+Rosedene Guesthouse|mh||||SA71 5JU||185|1xb|o
+The Old Kings Arms Hotel|h|||Main Street 13|SA71 4JS||1cw|1el|o
+Monkton Old Hall|ch||||||1cp|1de|mo
+The Golden Plover|ch||||||130|ss|mo
+Thorne Chapel|ch||||||10b|zr|mo

@@ -1,0 +1,7 @@
+@gb_tilford|51.0|-0.9|gb|Tilford
+Noor Guest House|mh||||GU10 2AQ||1h6|14z|o
+Sara-e-Mahabat|mh||||GU10 2AQ||1h7|15j|o
+Sara-e-Nusrat|mh|||Mustafa Thabit Road|GU10 2AQ||1h9|14p|o
+Tahir Guest House|mh||||GU10 2AQ||1h9|150|o
+Cleveland Cottage|ch||||||1f1|1l8|mo
+Tilford Woods|ch||||||1ca|16k|mo

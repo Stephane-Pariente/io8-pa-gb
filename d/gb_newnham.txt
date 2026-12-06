@@ -1,0 +1,3 @@
+@gb_newnham|51.6|-2.6|gb|Newnham
+Grove Farm|mh||||GL14 1EA||1fw|10k|o
+Workshop Cottage|ch||||||18p|sk|mo

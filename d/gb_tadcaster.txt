@@ -1,0 +1,4 @@
+@gb_tadcaster|53.7|-1.5|gb|Tadcaster
+Hazelwood Castle|h|||Paradise Lane|LS24 9NJ||16c|1e8|o
+Shann House|h|||Kirkgate 47|LS24 9AQ||1fb|1ty|o
+Travelodge|h||||LS24 8EQ||1kp|2cg|o

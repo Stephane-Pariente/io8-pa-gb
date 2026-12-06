@@ -1,0 +1,5 @@
+@gb_par|50.2|-4.9|gb|Par
+Vine Cottage|mh||3||||1bv|1ir|o
+Porcupine House|mh||||PL24 2RP||1bh|1id|o
+The Royal Inn|mh|||Eastcliffe Road 66|PL24 2AJ||17l|1ii|o
+Chalet (nom non renseigné)|ch||||||12l|1pa|mo

@@ -1,0 +1,7 @@
+@gb_neath|51.5|-4.0|gb|Neath
+Ambassador Hotel|h|||The Parade 24-42|SA11 1RA||19h|1hy|o
+Castle Hotel|h|||The Parade|SA11 1RB||19g|1i1|o
+Chequers|ah||||||123|1eu|o
+Glyn Clydach Hotel|h|||Longford Road|SA10 7AJ||1d5|1bn|o
+Holiday Inn|h||||SA10 6GZ||151|15o|o
+The Towers|h|||Ashleigh Terrace|SA10 6JL||zg|12n|o

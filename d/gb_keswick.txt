@@ -1,0 +1,147 @@
+@gb_keswick|54.4|-3.3|gb|Keswick
+Keswick YHA|ah||26|Station Road|CA12 5LH||1k4|19u|o
+Greystoke House|mh||5|Leonard Street 9|CA12 4EL||1jj|1ai|o
+The Smithy|mh||3||CA12 5UY||16a|16i|o
+Abacourt House Bed & Breakfast|mh|||Stanger Street 26|||1k9|18y|o
+Acorn House|mh|||Ambleside Road|CA12 4DL||1j4|1ae|o
+Acorn Self Catering|mh|||Acorn Street|CA12 4DL||1j5|1ai|o
+Albany|mh|||Lake Road 38|CA12 5DQ||1j7|18y|o
+Allerdale House|mh|||Eskin Street 1|CA12 4DH||1j3|1aq|o
+Amble House|mh|||Eskin Street 23|CA12 4DQ||1jb|1ar|o
+Anderville|mh|||Helvellyn Street 19|CA12 4EN||1jn|1aq|o
+Appletree Cottage|mh||||||1r3|102|o
+Appletrees|mh|||The Heads|CA12 5ER||1jd|18c|o
+Avondale|mh|||Southey Street 20|CA12 4EF||1jk|1a3|o
+Babbling Brook|mh|||Wordsworth Street 1|CA12 4HU||1k1|1b2|o
+Badgers Wood Bed & Breakfast|mh|||Stanger Street 30|CA12 5JU||1ka|18z|o
+Bagsend|mh|||Greta Street 3|CA12 4HS||1jw|1at|o
+Beckside|mh|||Wordsworth Street 5|CA12 4HU||1k0|1b3|o
+Berkeley House|mh|||The Heads|CA12 5ER||1jc|18n|o
+Birch How|mh|||Station Road 41|CA12 4NB||1k1|19z|o
+Blencathra Field Centre (Main House)|ah||||||1p8|1p1|o
+Bluestones|mh|||Southey Street 7|CA12 4EG||1jl|1a6|o
+Braemar|mh|||Eskin Street 21|CA12 4DQ||1jb|1ar|o
+Bramblewood House|mh|||Greta Street 2|CA12 4HS||1jy|1ao|o
+Brierholme|mh||||||1k8|194|o
+Brundholme|mh|||The Heads|CA12 5ER||1jc|18m|o
+Burleigh Mead|mh|||The Heads|CA12 5ER||1jc|18p|o
+Burnside B&B|mh|||Penrith Road|CA12 4LJ||1kp|1f4|o
+Charnwood|mh|||Eskin Street 6|CA12 4DH||1j5|1aw|o
+Chaucer Lodge|mh|||Church Street|CA12 4EE||1j8|1aa|o
+Cherry Trees|mh|||Eskin Street 16|CA12 4DQ||1ja|1aw|o
+Chiltlee|mh||||||1jq|1b5|o
+Clarence House|mh|||Eskin Street 14|CA12 4DQ||1ja|1ax|o
+Craglands Guest House|mh|||Penrith Road|CA12 4LJ||1ko|1eo|o
+Cragside|mh|||Blencathra Street 39|CA12 4HX||1jy|1bd|o
+Cragwood|mh|||Blencathra Street 44|CA12 4HT||1js|1ay|o
+Cranford House|mh|||Eskin Street 18|CA12 4DG||1jh|1ax|o
+Crow Park Hotel|h|||The Heads|CA12 5ER||1jc|18j|o
+Cumbria House|mh|||Derwentwater Place 1|CA12 4DR||1j9|1a4|o
+Dalegarth House|h||||||1k4|12m|o
+Dalkeith|mh|||Leonard Street 1|CA12 4EJ||1jn|1af|o
+Damson Lodge|mh|||Eskin Street 25|CA12 4DQ||1jc|1ar|o
+Denton House|ah|||Penrith Road|CA12 4JW||1ki|1cg|o
+Dolly Waggon|mh|||Helvellyn Street 17|CA12 4EN||1jn|1aq|o
+Easedale House|mh|||Southey Street|CA12 4HL||1jq|1a4|o
+Edwardene Hotel|h|||Southey Street 26|CA12 4EF||1jj|1a4|o
+Elm Tree Lodge|mh|||Leonard Street 16|CA12 4EL||1jh|1af|o
+Fellpack House|mh|||The Heads|CA12 5ER||1jc|18q|o
+Ferndene|mh|||Derwentwater Place 6|CA12 4DP||1j7|1a8|o
+Fitz House|mh|||Station Road 47|CA12 4NB||1k2|1a0|o
+Glencoe|mh|||Helvellyn Street 21|CA12 4EN||1jo|1ar|o
+Glendale|mh|||Eskin Street 7|CA12 4DH||1j5|1aq|o
+Goodwin House|h|||Southey Street 29|CA12 4EE||1jc|1ab|o
+Grange Country House|mh|||Manor Brow|CA12 4BA||1j4|1dq|o
+Grassmoor|mh|||Blencathra Street 10|CA12 4HP||1jo|1ah|o
+Greystones|mh|||Derwentwater Place 9|CA12 4DP||1j5|1aa|o
+Hawcliffe House|mh|||Eskin Street 30|CA12 4DG||1jk|1ax|o
+Hedgehog Hill|mh|||Blencathra Street 18|CA12 4HP||1jp|1ak|o
+Herdwick Guest House|mh|||Leonard Street 13|CA12 4EL||1ji|1ai|o
+Highfield|h|||The Heads|CA12 5ES||1jc|18g|o
+HillCrest|mh|||The Heads|CA12 5ER||1jc|18e|o
+Howe Keld|mh|||The Heads 5-7|CA12 5ES||1jc|18t|o
+Hunters Way|mh|||Eskin Street 4|CA12 4DH||1j4|1av|o
+Inn on the Square|h|||Market Square 18|CA12 5JF||1jv|19a|o
+Ivy Lodge|mh|||Penrith Road 32|CA12 4HA||1k7|1bq|o
+Keswick Country House Hotel|h|||Station Road|CA12 4NQ||1kj|1b8|o
+Keswick Park Hotel|h|||Station Road 33|CA12 4NA||1jy|19v|o
+Kings Arms Hotel|h|||Main Street 27|CA12 5BL||1jr|191|o
+Lairbeck Hotel|h||||||1lt|16y|o
+Lake View|mh||||||1k5|12s|o
+Lakeland View|mh|||High Hill 13|CA12 5NY||1ks|176|o
+Lakeside House|mh|||Lake Road 40|CA12 5DQ||1j7|18x|o
+Langdale|mh|||Leonard Street 14|CA12 4EL||1ji|1af|o
+Larry's Lodge|mh|||Eskin Street 39|CA12 4DG||1jh|1at|o
+Leathes Cottage|mh||||CA12 5UY||16b|16h|o
+Leonard Field House|mh|||Leonard Street 3|CA12 4EJ||1jm|1ah|o
+Lincoln House Bed & Breakfast|mh|||Stanger Street 23|CA12 5JX||1kc|18w|o
+Linnett Hill|mh|||Penrith Road 4|CA12 4HF||1jv|1a5|o
+Littlefield|mh|||Eskin Street 32|CA12 4DG||1jk|1ax|o
+Lonscale|ah||||||1p5|1oy|o
+Lyndhurst Guest House|mh|||Southey Street 22|CA12 4EF||1jj|1a3|o
+Manesty Holiday Cottages|h||||CA12 5UG||17b|12p|o
+Melbreak house|mh|||Church Street 29|CA12 4DX||1jf|1as|o
+Number 10|mh|||Southey Street 10|CA12 4EF||1jm|1a1|o
+Number Twenty|mh||||||1ji|1ax|o
+Oakthwaite House|mh|||Helvellyn Street 35|CA12 4EP||1jp|1az|o
+Portland House|mh|||Leonard Street 19|CA12 4EL||1jg|1aj|o
+Premier Inn|h||||||1km|17h|o
+Ravensworth House|mh|||Station Street 29|CA12 5HH||1jv|19u|o
+Rickerby Grange|h||||CA12 5RH||1k3|123|o
+Rivendell|mh|||Helvellyn Street 23|CA12 4EN||1jo|1as|o
+Riverside Guest House|mh|||Crosthwaite Road|CA12 5PG||1l3|17d|o
+Rooms 36|mh|||Lake Road 36|CA12 5DQ||1j8|18z|o
+Rowan Tree|mh|||Eskin Street 37|CA12 4DG||1jg|1at|o
+Royal Oak|h|||Main Street 2|CA12 5HZ||1jp|19g|o
+Saint Johns|ah||||||1p8|1ou|o
+Salisbury|mh|||Blencathra Street 36|CA12 4HT||1js|1av|o
+Sandon|mh|||Southey Street 13|CA12 4EG||1jl|1a6|o
+Seven Oaks|mh|||Acorn Street 7|CA12 4EA||1j8|1am|o
+Shemara|mh|||Bank Street 27|CA12 5JZ||1k7|197|o
+Siskin|mh|||Southey Street 14b|CA12 4EF||1jl|1a2|o
+Skiddaw Grove|mh||||||1ly|17m|o
+Squirrel Lodge Guest House|mh|||Eskin Street 43|CA12 4DG||1jh|1at|o
+Stonegarth|mh|||Eskin Street 2|CA12 4DH||1j4|1av|o
+Sunnyside Guest House|mh|||Southey Street 25|CA12 4EF||1jf|1aa|o
+Swiss Court Guest House|mh|||Bank Street 25|CA12 5JZ||1k7|196|o
+Tarn Hows|mh|||Eskin Street 3-5|CA12 4DH||1j4|1aq|o
+The Heights Hotel|h|||Rakefoot Lane|CA12 4TE||1hq|1g4|o
+The Mount|mh|||The Mount|CA12 5RD||1k4|12s|o
+The Paddock|mh|||Wordsworth Street|CA12 4HU||1jz|1b0|o
+The Silverdale|mh|||Blencathra Street 17-19|CA12 4HP||1jv|1ax|o
+The Skiddaw Hotel|h|||Main Street 31|CA12 5BN||1js|18z|o
+Thorneythwaite Farm|mh||||CA12 5XQ||uk|117|o
+Two Chimneys|mh|||Low Brigham 2|CA12 4JN||1kf|1ce|o
+Watendlath Guest House|mh|||Acorn Street 15|CA12 4EA||1j8|1aq|o
+West View|mh|||The Heads|CA12 5ES||1j9|18v|o
+Winchester House|mh|||Blencathra Street 58|CA12 4HT||1jt|1b4|o
+YHA Borrowdale|ah||||CA12 5XE||ws|14y|o
+Yew Tree|mh|||Eskin Street 28|CA12 4DG||1jj|1ax|o
+Keswick View|ap||3|Lake Road 24|CA12 5BX||1jg|19b|mo
+Arabella House|ap|||Bank Street 23|CA12 5JZ||1k8|195|mo
+Ashness|ap|||Main Street 66A|CA12 5DX||1k4|18l|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1p9|1oo|mo
+Bristowe Hill|ch|||Crosthwaite Road|CA12 5PG||1lr|17w|mo
+Chalet (nom non renseigné)|ch|||Lydia's Cottages 1-2|CA12 4JY||1kw|1d5|mo
+Chalet (nom non renseigné)|ch|||Vicarage Hill|CA12 5QB||1lr|172|mo
+Coleridge Cottage|ch|||Main Street 127|CA12 5NN||1kc|17z|mo
+Crag Cottage|ch|||Poplar Street|CA12 5BW||1jl|194|mo
+Dancing Gate Cottage|ch||||CA12 4PY||1r1|108|mo
+Fell House|ch|||Stanger Street 28|CA12 5JU||1ka|18z|mo
+Fells View|ap|||Main Street 66A|CA12 5DX||1k4|18m|mo
+Fox's Retreat|ch|||St. John's Court 2|CA12 5BP||1jl|19n|mo
+George Cottage|ch|||Ratcliffe Place 24|CA12 4DZ||1j9|1aj|mo
+Hazelmere|ch|||Crosthwaite Road|CA12 5PG||1l4|17k|mo
+High Hill Farm Cottage|ap|||High Hill|CA12 5NY||1ko|17a|mo
+James's Cottage|ch|||Main Street 129|CA12 5NN||1kc|17y|mo
+Keswick Bridge|ch||||||1kq|1c1|mo
+Keswick Lake Road Apartments|ap|||Lake Road 18|CA12 5BX||1jh|19b|mo
+Littlethwaite|ch||||CA12 4PG||1n3|16s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Crossthwaite Road|CA12 5PG||1l2|177|mo
+Marley's Den|ch||||CA12 5HH||1jr|19n|mo
+Mickledore House|ch|||Station Road 37|CA12 4NA||1k0|19x|mo
+Newlands House|ch|||Eskin Street 49|CA12 4DG||1jj|1at|mo
+Pitcairn House|ch|||Blencathra Street 7|CA12 4HW||1jp|1ab|mo
+Royal Oak House (Flats 1-10)|ap||||CA12 5HE||1js|19m|mo
+The Beeches|ch|||Penrith Road|CA12 4LJ||1kq|1ez|mo
+The Gables|ch|||Station Road 35|CA12 4NB||1jz|19x|mo

@@ -1,0 +1,11 @@
+@gb_marketharborough|52.3|-1.1|gb|Market Harborough
+Dingley Lodge|h|||Harborough Road 47|LE16 8PJ||1dz|1qw|o
+Hunting Lodge Hotel|h|||High Street|LE16 8XN||1k4|2n6|o
+Premier Inn Market Harborough|h||||||1mu|180|o
+Sutton Lodge Bed & Breakfast|mh|||Sutton Lane|LE16 8HL||1jk|1up|o
+The Angel Hotel|h|||High Street 37|LE16 7AF||1e2|1cz|o
+The Bewicke Arms Bed & Breakfast|mh||||||20b|20k|o
+Travelodge|h|||Abbey Street 6|LE16 9AA||1dv|1cz|o
+Willow Cottage B & B|mh|||Main Street 11|LE16 8YU||1ju|2la|o
+Chalet (nom non renseigné)|ch||||||1fu|1tf|mo
+Whiteways|ch|||Hallaton Road 35|LE16 8DR||1s2|24a|mo

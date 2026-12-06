@@ -1,0 +1,4 @@
+@gb_haylingisland|50.6|-1.2|gb|Hayling Island
+Langstone Quays Resort|h||149|Northney Road|PO11 0NQ||1se|1rl|o
+Sinah Warren Hotel|h|||Ferry Road|PO11 0BZ||1hk|1fy|o
+The Newtown House Hotel|h||||||1hp|1n1|o

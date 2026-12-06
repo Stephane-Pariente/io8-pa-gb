@@ -1,0 +1,8 @@
+@gb_northshields|54.8|-1.6|gb|North Shields
+The Grand Hotel|h||46|Grand Parade|NE30 4ER||1pq|1d0|o
+Tynemouth 61 Guest House|mh||7|Front Street 61|NE30 4BT||1oe|1d5|o
+Martineau Guest House|mh|||Front Street 57|NE30 4BX||1oe|1d8|o
+Premier Inn|h|||Coble Dene|NE29 6DL||1i6|126|o
+The Tynemouth Castle Inn|h|||Grand Parade|NE30 4JQ||1qz|1b0|o
+The View|mh||||||1no|1ec|o
+Laurel House|ap|||Percy Gardens 53|NE30 4HH||1pq|1d4|mo

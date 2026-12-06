@@ -1,0 +1,16 @@
+@gb_burtonontrent|52.6|-2.0|gb|Burton-on-Trent
+Hilton at St George's Park, Burton Upon Trent|h|4|228||DE13 9PD||1lo|1vm|o
+Travelodge Burton upon Trent Central|h|2|68|Derby Street|DE14 2JJ||1li|2rd|o
+Badgers Rest|mh|||Main Street|DE15 9UG||1a3|2lu|o
+Brookhouse Hotel and Restaurant|h||||||1wp|2q5|o
+Dovecliff Hall Hotel|h|||Dovecliff Road|DE13 0DJ||1vu|2xz|o
+Grail Court Hotel|h|||Station Street|DE14 1BN||1ks|2to|o
+Hoar Cross Hall|h|||Maker Lane|DE13 8QS||1l7|1eb|o
+Holiday Inn Express|h|||Second Avenue|DE14 2WF||1i9|2jx|o
+Keepers Cottage Lodge|mh|||Bretby Park|DE15 0QG||1he|3bq|o
+Newton Park Country House Hotel|h|||Newton Park|DE15 0SS||1qw|36p|o
+Premier Inn|h||||DE15 0PU||1i4|38z|o
+Premier Inn|h|||Wellington Road|DE14 2DQ||1ia|2lv|o
+Three Queens Hotel|h|||Bridge Street 1|DE14 1SY||1lj|2w0|o
+Travelodge|h||||DE13 8EH||17y|29c|o
+Travelodge|h||||DE13 8EH||19k|2cg|o

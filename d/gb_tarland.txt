@@ -1,0 +1,6 @@
+@gb_tarland|57.0|-3.1|gb|Tarland
+Aberdeen Arms Hotel|h|||The Square|AB34 4TX||zg|1v6|o
+Douneside House|h||||AB34 4UL||13d|1v3|o
+The Commercial Hotel|h|||The Square 19|AB34 4TX||zi|1ut|o
+Cairngorms Lodges|ch||||||y4|19i|mo
+Drumniall Cottage|ch|||Upper Ruthven|AB34 5LT||va|1iv|mo

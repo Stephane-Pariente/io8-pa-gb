@@ -1,0 +1,18 @@
+@gb_newtonabbot|50.4|-4.0|gb|Newton Abbot
+Thornworthy House Hotel|h||6||TQ13 8EY||1x3|wt|o
+Budleigh farm|mh||||||1zg|1xa|o
+Doneraile Residential Home|mh|||College Road 24|||y9|306|o
+Moorcote Guest House|mh|||Chagford Cross|TQ13 8LS||21e|1s4|o
+Sparrowhawk Backpackers|ah|||Ford Street 45|TQ13 8LN||20o|1sr|o
+St Benet's Residential Home|mh|||College Road|||y5|2zv|o
+Steward cottage|mh||||||1yl|1y1|o
+The Longhouse B & B|mh|||Ford Street 21|TQ13 8LN||20k|1sy|o
+The Moorland Hotel|h|||B3387|TQ13 9XT||1ei|1zm|o
+The Old Post House Bed & Breakfast|mh|||Court Street 18|TQ13 8LG||20f|1su|o
+The Woodforde|mh|||Cross Street 11a|TQ13 8NL||20g|1tl|o
+Western House|mh|||Howton Road 10|TQ12 6NB||12t|2sr|o
+Yarner House|h||||||1gt|22o|o
+Chalet (nom non renseigné)|ch||||||191|2tn|mo
+Hôtel (nom non renseigné)|h||||||1eu|23a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Courtenay Road|TQ12 1HP||z2|315|mo
+Yurt Camp Devon|ch|||Staplehill Road|||16o|2jb|mo

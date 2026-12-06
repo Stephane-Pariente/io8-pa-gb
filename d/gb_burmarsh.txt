@@ -1,0 +1,3 @@
+@gb_burmarsh|50.9|0.9|gb|Burmarsh
+Stable Cottage|mh|||Donkey Street|TN29 0JN||161|u1|o
+Chalet (nom non renseigné)|ch|||Donkey Street|TN29 0JN||161|u1|mo

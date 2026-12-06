@@ -1,0 +1,24 @@
+@gb_broadstairs|51.2|1.2|gb|Broadstairs
+Anchor House Hotel|h|||Chandos Road 10|||17l|1ux|o
+Belvidere Hotel|h|||Belvedere Road 43|||180|1un|o
+Botany Bay Hotel|h|||Marine Drive|CT10 3LG||1g3|1tt|o
+Broadstairs House|mh|||Ramsgate Road 24|CT10 1PP||176|1tq|o
+Cintra Hotel|h|||Victoria Parade 24|CT10 1QL||17f|1v2|o
+Cloonlara Bed and Breakfast|mh|||Ramsgate Road 5|||17h|1ui|o
+Copperfields Vegetarian Guest House|mh|||Queen's Road 11|CT10 1NU||17y|1uc|o
+East Horndon Hotel|h|||Eastern Esplanade 4|||18t|1w0|o
+Hanson Hotel|h|||Belvedere Road 41|CT10 1PF||180|1un|o
+Keston Court|mh||||||178|1tw|o
+Renee's Hostel|ah|||Ramsgate Road 7|CT10 1QQ||17g|1ui|o
+Rooms at Number One|mh|||Dundonald Road 1|CT10 1PE||17v|1ux|o
+Royal Albion Hotel|h|||Albion Street 12|CT10 1AN||181|1vc|o
+South Lodge|mh|||The Vale 19|CT10 1RB||17e|1tq|o
+The Devonhurst|mh|||Eastern Esplanade 13|CT10 1DR||194|1vw|o
+The Victoria|h|||Victoria Parade 23|CT10 1QL||17f|1v2|o
+The Yarrow Hotel|h|||Ramsgate Road|CT10 1PN||16u|1tb|o
+Travelodge|h|||Margate Road|CT10 2BF||180|1gn|o
+Viking Guest House|mh|||West Cliff Avenue|CT10 1QA||173|1uz|o
+Bradgate Park|ch||||||186|1ch|mo
+Maison d'hôtes (nom non renseigné)|mh|||West Cliff Road 68|||16z|1v2|mo
+Preston Park|ch||||||15h|1c8|mo
+The Retreat Holiday Home|ch|||Upton Road 2|CT10 2AS||195|1r9|mo

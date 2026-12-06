@@ -1,0 +1,6 @@
+@gb_pulborough|50.7|-0.7|gb|Pulborough
+Abingworth Hall|h|||Storrington Road|RH20 3EF||1tx|22b|o
+Chequers|h|||Old Rectory Lane|RH20 1AD||1zx|1gz|o
+Harkaway|mh|||Houghton Lane 8|RH20 1PD||1lr|12j|o
+Southdowns Bunkhouse|ah||||||1i1|155|o
+The Roundabout Hotel|h|||Monkmead Lane|RH20 2PF||1u5|1vc|o

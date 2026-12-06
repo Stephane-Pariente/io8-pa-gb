@@ -1,0 +1,6 @@
+@gb_stone|51.7|-2.3|gb|Stone
+Crown Hotel|h|3|||ST15 8AS||99x|16e|o
+Days Inn|h||||ST15 0XE||91v|12c|o
+Hartwell House|h||||||t7|b7o|o
+Stone House Hotel|h|||Stafford Road|ST15 0BQ||961|184|o
+Travelodge|h||||ST15 0EU||95j|yw|o

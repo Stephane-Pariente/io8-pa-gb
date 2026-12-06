@@ -1,0 +1,8 @@
+@gb_aberlady|55.8|-3.0|gb|Aberlady
+Garleton Lodge|mh||||EH41 3SL||1bn|1ex|o
+Maitlandfield House Hotel|h|||Sidegate 24|EH41 4BZ||16h|1qf|o
+Railway Hotel|h||||||177|1o3|o
+The Golf Tavern|h||||EH41 4AU||174|1rv|o
+The Leddie|h|||West Main Street|EH32 0RE||1m0|12i|o
+The Plough Tavern Hotel|h||||||175|1p4|o
+Bell's Bothy Bunkhouse|ch||||||13k|29u|mo

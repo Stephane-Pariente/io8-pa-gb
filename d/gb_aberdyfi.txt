@@ -1,0 +1,8 @@
+@gb_aberdyfi|52.4|-4.2|gb|Aberdyfi
+Awel Y Mor B&B|h|||Bodfor Terrace 4|LL35 0EA||140|168|o
+The Trefeddian Hotel|h||||LL35 0SB||14v|10w|o
+Traeth Dyfi|mh|||Terrace Road 10|LL35 0HP||147|18n|o
+Ynyshir|h||||SY20 8TA||148|1yu|o
+Capel Maethlon|ch||||||1ag|1c7|mo
+Chalet (nom non renseigné)|ch||||LL35 0PF||15u|16k|mo
+Erw Gwenllian|ch||||||16t|179|mo

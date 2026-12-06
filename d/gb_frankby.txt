@@ -1,0 +1,4 @@
+@gb_frankby|53.2|-3.3|gb|Frankby
+Hillbark Hotel|h|||Royden Park|||19e|190|o
+Peel Hey|h||||||1c6|19y|o
+Premier Inn|h||||||1eq|1h7|o

@@ -1,0 +1,33 @@
+@gb_narberth|51.6|-5.0|gb|Narberth
+Canaston Oaks|mh|||Canaston Bridge|SA67 8DE||1is|1k8|o
+Slebech Park|h||||||1gs|141|o
+The Sycamores|mh||||||1tf|1ip|o
+Badger Cottage|ch||||||1fk|1hr|mo
+Bluebell Cottage|ch||||||1fp|1hr|mo
+Buttercup Cottage|ch||||||1fm|1ht|mo
+Campton Cottage|ch||||||1fp|1hq|mo
+Celandine Cottage|ch||||||1fp|1hr|mo
+Celyn Cottage|ch||||||1fp|1hs|mo
+Daffodil Cottage|ch||||||1fl|1hu|mo
+Daisy Cottage|ch||||||1fq|1hu|mo
+Dolphin Coittage|ch||||||1fn|1hq|mo
+Dove Cottage|ch||||||1fp|1hu|mo
+Fioled Cottage|ch||||||1fq|1ht|mo
+Fox Cottage|ch||||||1fk|1hs|mo
+Foxglove Cottage|ch||||||1fm|1ht|mo
+Iris Cottage|ch||||||1fq|1hw|mo
+Jenny Wren Cottage|ch||||||1fr|1i4|mo
+Oak Cottage|ch||||||1fr|1hr|mo
+Orchard Cottage|ch||||||1fn|1hs|mo
+Otter Cottage|ch||||||1fk|1hs|mo
+Owl Cottage|ch||||||1fs|1hy|mo
+Poppy Cottage|ch||||||1fq|1hv|mo
+Primrose Cottage|ch||||||1fl|1ht|mo
+Puffin Cottage|ch||||||1fs|1hz|mo
+Razorbill Cottage|ch||||||1fs|1i4|mo
+Robin Cottage|ch||||||1fs|1i0|mo
+Seal Cottage|ch||||||1fr|1hz|mo
+Skylark Cottage|ch||||||1fp|1ht|mo
+Squirrel Cottage|ch||||||1fn|1hr|mo
+Swan Cottage|ch||||||1fk|1hu|mo
+Willow Cottage|ch||||||1fq|1hs|mo

@@ -1,0 +1,5 @@
+@gb_northam|50.9|-4.4|gb|Northam
+Durrant House Hotel|h|||Heywood Road|EX39 3QB||116|1g8|o
+Orchard Hill Hotel.|h||||||zh|1i2|o
+Riversford Hotel|h||||||10j|1hz|o
+Yeoldon House Hotel & Soyer's Restaurant|h||||||114|1ia|o

@@ -1,0 +1,48 @@
+@gb_leicester|52.4|-1.5|gb|Leicester
+Hotel Voco|h||191|Welford Road 101|LE2 7QS||1qo|2u0|o
+Novotel|h||154|Great Central Square 2|LE1 4JS||1tw|2rx|o
+Adagio Aparthotel|h||98|Great Central Square 3|LE1 4JS||1tw|2rs|o
+St Martins Lodge|h||28||||1t1|2sv|o
+Badgers Mount Hotel|h|||Station Road 6|LE9 7SG||18j|1gm|o
+Bell Gate House|h||||||1uv|2up|o
+Belmont House Hotel|h|||De Montfort Street 20|LE1 7GR||1rh|2wi|o
+Best Western|h|||The Rise|LE2 4RG||1dv|3h4|o
+Castle Park Hotel|h||||||1ss|2te|o
+College Court Conference Centre|h||||||1m7|2yy|o
+David House|mh||||||1rp|2xj|o
+Days Inn|h|||Baines Lane|LE3 3GB||1or|29g|o
+Dive Inn|mh|||Hinckley Road 57|LE9 4LL||14l|1nl|o
+Empire Hotel|h||||||1xz|2x1|o
+Flexistay Aparthotel|h|||London Road 368|LE2 2PN||1ni|325|o
+Grafton House|mh|||Saxby Street 7-13|LE2 0ND||1rn|2xf|o
+Heritage Hotel|h|||Leicester Road 58|LE19 2DG||1cr|2bg|o
+Holiday Inn|h|||St Nicholas Circle 129|LE1 5LX||1t0|2rr|o
+Holiday Inn Express|h|3|||||1pm|2r7|o
+Home From Home|mh||||||1ro|2xh|o
+Ibis|h|||Constitution Hill 12|LE1 1PL||1sw|2wj|o
+Ibis Budget|h||||||28v|2vf|o
+Leicester Marriott|h|||Smith Way|LE19 1SW||1ja|2e5|o
+Mill on the Soar|h|||Coventry Road|LE9 6QD||12r|1xd|o
+Park Hotel|h||||||1rd|2xc|o
+Premier Inn|h||||||1qj|28y|o
+Premier Inn|h||||||1sk|2vx|o
+Premier Inn|h||||||1xp|2ju|o
+Premier Inn|h||||||1zm|2ds|o
+Premier Inn Braunstone|h||||||1n8|2dv|o
+Premier Inn Leicester Fosse Park|h||||||1n1|2l2|o
+Ramada Encore Leicester|h|||Charles Street 84-90|LE1 1GE||1t6|2v1|o
+Rothley Court Hotel|h|||Westfield Lane|LE7 7LG||2cv|2pt|o
+Stoneycroft Hotel|h|||Elmfield Avenue 5-7|LE2 1RB||1pn|301|o
+The Castle Hotel & Restaurant|h|||Main Street|LE9 2AP||1tz|23e|o
+The Grand Hotel|h|||Granby Street 73|LE1 6ES||1sr|2uu|o
+The Regency Hotel|h|||London Road 360|LE2 2PL||1nr|31w|o
+The Spindle Lodge Hotel|h||||||1r2|2w7|o
+The Villare Hotel|h|||St Nicholas Place 19|LE1 4LD||1td|2sb|o
+Travelodge|h||||||1tx|2ua|o
+Travelodge|h|||Highcross Street 80|LE1 4NN||1tk|2s3|o
+Travelodge|h|||Hinckley Road|LE3 3PG||1qd|25l|o
+Travelodge Leicester Central North|h|||Bedford Street North|LE1 3JE||1uv|2vh|o
+Winstanley House|h|||Hinckley Road|LE3 1HX||1qg|2hj|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1km|34q|mo
+Shepherd's Rest|ch||||||1cu|3u1|mo
+Swithland Camp|ch||||||2d5|28r|mo

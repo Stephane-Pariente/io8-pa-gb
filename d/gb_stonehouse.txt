@@ -1,0 +1,7 @@
+@gb_stonehouse|51.6|-2.5|gb|Stonehouse
+The Lazy Goose|mh||7|Bath Road|GL10 3AA||14i|1bt|o
+Grande Italia Rooms|h|||Westward Road 260|||13c|1wr|o
+Stonehouse Court Hotel|h|||Bristol Road|GL10 3RA||142|1lq|o
+Travelodge|h||||||17a|1fq|o
+Little Court|ch||||||14a|1lj|mo
+The Gatehouse|ch|||Standish|GL10 3BZ||17a|1rf|mo

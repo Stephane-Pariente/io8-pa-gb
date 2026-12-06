@@ -1,0 +1,11 @@
+@gb_glastonbury|51.0|-2.9|gb|Glastonbury
+Arboriam|mh||||||16b|1fl|o
+Dragonfly Bed & Breakfast|mh|||Manor House Road|BA6 9DF||15w|1em|o
+Flying Dragon|mh||||||16c|1gc|o
+Middlewick Holiday Cottages|mh||||BA6 8JW||16m|1n1|o
+Premier Inn|h||||||12z|1a2|o
+Raven Haven|mh|||High Street 48A|BA6 9DX||152|1fd|o
+The Crown|h|||Market Place 4|BA6 9HD||14z|1ek|o
+The George & Pilgrims Inn|h|||High Street 1|BA6 9DP||150|1en|o
+The Glastonbury Townhouse|mh|||Street Road|BA6 9EG||13z|1e0|o
+Travelodge Glastonbury|h|||Wirral Park Road|BA6 9XE||13p|1bk|o

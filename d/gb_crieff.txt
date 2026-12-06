@@ -1,0 +1,24 @@
+@gb_crieff|56.2|-4.3|gb|Crieff
+Achray House|h||||PH6 2NF||1hn|1e6|o
+Comrie Croft Farmhouse|ah||||PH7 4JZ||1f8|2s0|o
+Comrie Croft Steading|ah||||||1fa|2rz|o
+Comrie Hotel|h|||Drummond Street|PH6 2DY||1cv|2fo|o
+Crieff Hydro|h|3||Ferntower Road|PH7 3LQ||1dy|3ke|o
+Fendoch Guest House|mh||||||1rg|447|o
+Galvelbeg House B&B|mh|||Perth Road|PH7 3EQ||1cl|3lw|o
+Gavelbeg Guest House|mh||||||1ck|3lw|o
+Glenearn House|h|||Perth Road|PH7 3EQ||1cv|3ls|o
+Knock Castle Hotel and Spa|h||||||1e5|3hz|o
+Leven House Hotel|h|||Comrie Road|PH7 4BA||1cj|3ir|o
+Meadow Inn|h||||||1bx|3ib|o
+Murraypark Hotel|h|||Connaught Terrace|PH7 3DJ||1de|3li|o
+Murraypark Hotel|h|||Connaught Terrace|PH7 3DJ||||o
+Royal Hotel|h|||Melville Square|PH6 2DN||1ch|2en|o
+St Fillans Lochside Resort & Spa|h||||||1h5|1fd|o
+The Four Seasons Hotel|h||||PH6 2NF||1hx|1dg|o
+The Victoria House B&B|h|||King Street 81|PH7 3HB||1bl|3ir|o
+Tower Hotel|h|||East High Street 81|PH7 3JA||1c3|3ld|o
+Chalet (nom non renseigné)|ch||||||1fl|3jz|mo
+Loch Monzievaird Chalets|ch||||||1fr|377|mo
+Mill Cottage|ch||||||1ak|2rf|mo
+Riverside Cabins|ap||||PH6 2JZ||1f9|1t0|mo

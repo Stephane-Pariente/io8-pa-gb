@@ -1,0 +1,14 @@
+@gb_monmouth|51.6|-3.0|gb|Monmouth
+Creates Bed & Breakfast|mh||8|Church Street 7|NP25 3BX||1n2|278|o
+Pen-Y-Lan Farm|mh||||||1v6|1hn|o
+Premier Inn|h|||Portal Road|NP25 5UG||1l1|26i|o
+Raglan Lodge|h||||||1c8|1f9|o
+The Beaufort|h|||High Street|NP15 2DY||19u|150|o
+The Riverside Hotel|h|||Cinderhill Street|NP25 5EY||1lq|25s|o
+Whitehill Farm|h|||Wonastow Road|NP25 4DW||1jl|1te|o
+Capel Pentwyn|ap|||Pentwyn Lane|NP25 4SE||1d9|2cc|mo
+Chalet (nom non renseigné)|ch||||||1lt|1n2|mo
+King Offa Lodge|ch||||||1lw|1n1|mo
+Little Hendre Lodge|ch||||||1lx|1n3|mo
+The Garden Cottage|ch||||NP25 4AD||19f|23e|mo
+The Old School|ap|||Pentwyn Lane|NP25 4SE||1da|2cd|mo

@@ -1,0 +1,14 @@
+@gb_highpeak|53.2|-2.2|gb|High Peak
+Kinder Lodge|h||6|New Mills Road 10|SK22 2JG||1dk|1yf|o
+Bower Cottage B&B|mh|||White Fold, Off Appletree Road|SK22 4EF||1d6|1iu|o
+Horwich Farm|mh||||SK23 7EW||yh|1s1|o
+Ladygate Farm Bed and Breakfast|mh|||Briargrove Road|SK22 1AY||1g3|1m4|o
+Lily Bank Farm|mh||||||1el|1b2|o
+Millie's Bed & Breakfast|mh|||Church Street 7|SK22 2JE||1ds|1yp|o
+Spire House|mh|||Bings Road|||zg|1ol|o
+The Old Post Office|mh|||Spinnerbottom 7|SK22 1AA||1ds|1qx|o
+The Roebuck Inn|mh|||Market Place 9|SK23 0EN||yc|26x|o
+The Waltzing Weasel|mh||||||1dy|1us|o
+Coachmans Cottage|ch||||||sv|1pi|mo
+East Lodge|ch||||||13x|190|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ix|1nk|mo

@@ -1,0 +1,8 @@
+@gb_elgol|57.0|-6.3|gb|Elgol
+Coruisk House|h||4||IV49 9BL||17f|1n7|o
+Bayview B&B|mh||3||IV49 9BL||155|1j5|o
+Rosecroft|mh||||||16a|1k4|o
+Pier House|ch||||IV49 9BG||14c|1hr|mo
+Shore Cottage|ch||||IV49 9BG||14b|1hu|mo
+Spar Cottage|ch||||IV49 9BQ||133|1qx|mo
+The Stone Cottage, Skye|ch||||IV49 9BQ||12w|1qo|mo

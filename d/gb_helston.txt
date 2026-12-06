@@ -1,0 +1,25 @@
+@gb_helston|49.8|-5.4|gb|Helston
+Angel Hotel|h|||Coinagehall Street 16|TR13 8EB||2bi|yq|o
+Ash Tree Villa B&B|mh|||Meneth 2|TR12 6UW||2as|1ho|o
+Bay Hotel|h|||North Corner|TR12 6TF||1ql|2bt|o
+Chyheira B&B|mh|||Grade Ruan, Ruan Minor|TR12 7LQ||1fi|1kf|o
+Gallen Treath Guest House|h|||Pengarrock Hill|||222|2gl|o
+Housel Bay Hotel|h|||Housel Bay Road|TR12 7PG||19s|1kf|o
+Lizard Youth Hostel|ah||||||18h|1il|o
+Lyndale Cottage Guest House|mh|||Greenbank 4|TR13 8JA||2ab|105|o
+Mullion Cove Bungalows|h||||||1oa|13r|o
+Mullion Cove Hotel|h|4||Mullion Cove|TR12 7EP||1o9|13j|o
+Nansloe|h||||||290|z4|o
+No 52 B&B|mh|||52|||2bg|y5|o
+Old Temperance House|mh||||||1xl|2ew|o
+Polurrian Hotel|h|||Polurrian Road|TR12 7EN||1py|14j|o
+Premier Inn Helston|h||||TR13 8FZ||2bf|137|o
+The Mill|mh||||||2h0|1ne|o
+The Strathallan Guest House|mh|||Monument Road 6|TR13 8HF||2b7|y1|o
+Trelowarren Holidays|mh||||||23k|1n2|o
+Trethvas Farm|mh||||||1dj|1kr|o
+YHA Coverack|ah|||School Hill|TR12 6SA||||o
+Auberge de jeunesse (nom non renseigné)|ah||||||18h|1ih|mo
+Chalet (nom non renseigné)|ch|||14|||1o3|150|mo
+Chalet (nom non renseigné)|ch||||||2hz|12f|mo
+Reception|ch||||||1o0|14q|mo

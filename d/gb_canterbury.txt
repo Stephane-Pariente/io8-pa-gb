@@ -1,0 +1,66 @@
+@gb_canterbury|51.0|0.8|gb|Canterbury
+Hampton by Hilton Canterbury|h|3|129|St. Margaret's Street 7|CT1 2TP||255|25l|o
+The Black Horse B&B|mh||14|Orchard Street 11-12|CT2 8AP||26e|23d|o
+The Thomas Ingoldsby|h||13|Burgate 5-9|CT1 2HG||25b|26z|o
+Greyfrairs Lodge|mh||10|Stour Street 6|CT1 2NR||25l|258|o
+Abberley House Bed & Breakfast|mh|||Whitstable Road 115|CT2 8EF||27r|21s|o
+Abbey Canterbury|mh|||Roper Road 4|CT2 7EH||26r|23w|o
+Abbots Barton Hotel|h|3||New Dover Road 36|CT1 3DU||23n|28f|o
+Abode|h|||High Street 30-33|CT1 2RX||25n|25f|o
+Acacia Lodge & Tanglewood Bed and Breakfast|mh|||London Road 39-40|CT2 8LF||26o|22d|o
+Alexandra House|mh|||Roper Road 1|CT2 7EH||26q|23u|o
+Ashley Guest House|mh|||London Road 9|CT2 8LR||26u|22z|o
+Bat and Ball|mh|||Old Dover Road 163|CT1 3NX||22r|294|o
+Broome Park Hotel|h||||||1gv|2w3|o
+Canterbury Cathedral Lodge|h|||The Precincts|CT1 2EH||25j|26k|o
+Canterbury Hotel|h|||New Dover Road 65-67|CT1 3DX||23j|296|o
+Canterbury Hotel|h|||Wincheap 140|CT1 3RY||23s|22v|o
+Canterbury Lodge|mh|||London Road 63|CT2 8JZ||26f|220|o
+Canterbury Youth Hostel|ah|||New Dover Road 54|CT1 3DT||238|296|o
+Carena House Bed & Breakfast|mh|||Wincheap 250|CT1 3TY||23c|21x|o
+Castle House Hotel|h|||Castle Street 28|CT1 2PT||24h|24e|o
+Cathedral Gate Hotel|h|||Burgate 36|CT1 2HA||25k|265|o
+Clare-Ellen Guest House|mh|||Victoria Road 9|CT1 3SG||23l|23b|o
+Ersham Lodge|mh|||New Dover Road 12|CT1 3AP||247|281|o
+Falstaff Hotel|h|||St. Dunstan's Street 8-12|CT2 8AF||26c|24e|o
+Fitzwalter Arms|mh|||The Street|CT3 1PJ||1wb|3bg|o
+Four Seasons Bed & Breakfast|mh|||Sturry Road 77|CT1 1BU||27n|28w|o
+Harriet House B&B|mh|||Broad Oak Road 3|CT2 7PL||27v|26l|o
+Hawks Lane Lodge|mh|||Hawk's Lane 18|CT1 2NU||25d|25c|o
+Holiday Inn|h||||CT2 9HX||27y|1n3|o
+Homelea B&B|mh|||Canterbury Road|CT4 8AG||1xr|1g9|o
+House of Agnes|mh|||St. Dunstan's Street 71|CT2 8BN||26g|240|o
+Howfield Manor Hotel|h|||Howfield Lane|CT4 7HQ||21h|1sx|o
+Magnolia House|mh|||St. Dunstan's Terrace 36|CT2 8AX||26m|22q|o
+Oakside Lodge|h|||Roman Road|CT2 9AX||27p|1py|o
+Oriel Lodge|mh|||Queens Avenue 3|CT2 8AY||262|233|o
+Premier Inn|h|||New Dover Road 1|CT1 3AS||24j|27t|o
+St. Stephens Guest House|mh|||St. Stephen's Road 100|CT2 7JL||27t|26c|o
+Sun Hotel and Tea Rooms|h|||Sun Street 7|CT1 2HX||25m|25z|o
+Thanington Hotel|h||||||23r|22x|o
+The Arthouse|mh|||London Road 24|CT2 8LN||26r|22p|o
+The Coach House|mh|||Watling Street 34|CT1 2UD||24v|25j|o
+The Pilgrims Hotel|h|||The Friars 18|CT1 2AS||25x|259|o
+The White House|mh|||St. Peter's Lane 6|CT1 2BP||265|257|o
+The Willows|mh|||Howfield Lane|CT4 7HG||21b|1sh|o
+Travelodge Chaucer Central|h|||Ivy Lane 63|CT1 1TU||24x|279|o
+Victoria Hotel|h|||London Road 59|CT2 8JY||26d|20z|o
+Wincheap Guest House|mh|||Wincheap 94|CT1 3RS||23y|237|o
+Yorke Lodge|mh|||London Road 50|CT2 8LF||26k|220|o
+Beverley Farmhouse|ap||11||||29d|21o|mo
+Appartement touristique (nom non renseigné)|ap|||9a|||259|25a|mo
+Chalet (nom non renseigné)|ch|||Jesse's Hill|CT4 6JD||1mm|2jc|mo
+Chalet (nom non renseigné)|ch||||||1ds|230|mo
+Chalet (nom non renseigné)|ch||||||1o5|1zw|mo
+Chalet (nom non renseigné)|ch|||Regency Villas|CT4 6QX||1gw|2ws|mo
+Chalet (nom non renseigné)|ch|||Bladbean|CT4 6LU||1e6|2h4|mo
+Chalet (nom non renseigné)|ch|||Bladbean|CT4 6NA||1e5|2e3|mo
+Chalet (nom non renseigné)|ch|||Bladbean|CT4 6LY||1g8|2ey|mo
+Chalet (nom non renseigné)|ch|||Honey Hill 8|CT2 9JP||2eq|1ti|mo
+Hôtel (nom non renseigné)|h||||||1gw|2vv|mo
+Hôtel (nom non renseigné)|h||||||27z|1n2|mo
+Hôtel (nom non renseigné)|h|||Rhodes  Minnis|CT4 6YD||15u|27s|mo
+Hôtel (nom non renseigné)|h||||||21h|1sz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cp|233|mo
+Palamon Court|ap|||Rhodaus Town|CT1 2YA||24d|25p|mo
+The Annex at Yew Tree House|ch||||CT4 6LU||1eb|2go|mo

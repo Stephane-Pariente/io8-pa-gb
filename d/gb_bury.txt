@@ -1,0 +1,10 @@
+@gb_bury|53.4|-2.5|gb|Bury
+Bolholt Hotel|h|||Walshaw Road|BL8 1PU||1k4|1ca|o
+Castle Guest House|mh|||Wellington Street 7|BL8 2AL||1hd|1gk|o
+Commercial Hotel|h||||||2co|1ce|o
+Premier Inn|h|||Knowsley Place 5|BL9 0EJ||1gs|1k2|o
+Red Hall Hotel|h|3||Manchester Road|BL9 5NA||1tk|1j3|o
+The Old Mill|h|||Springwood Street|BL0 9DS||1xj|1d6|o
+The Village Hotel|h||||||1gz|1q6|o
+Travelodge|h|||Little 66|BL9 8RN||1dk|1qk|o
+Hôtel (nom non renseigné)|h|4|||||1v4|18l|mo

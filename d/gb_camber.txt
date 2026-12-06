@@ -1,0 +1,5 @@
+@gb_camber|50.8|0.6|gb|Camber
+The Gallivant|h|||New Lydd Road|TN31 7RB||11x|1ga|o
+Chalet (nom non renseigné)|ch|||The Suttons|TN31 7SA||10v|1j9|mo
+Chalet (nom non renseigné)|ch|||The Suttons 3a|TN31 7SA||10l|1kr|mo
+Chalet (nom non renseigné)|ch|||The Suttons 19|TN31 7SA||10q|1jz|mo

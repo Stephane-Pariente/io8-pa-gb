@@ -1,0 +1,6 @@
+@gb_burnhamoncrouch|51.5|0.6|gb|Burnham-On-Crouch
+Creeksea Place Barns|h|||Ferry Road|CM0 8PJ||10i|1i7|o
+The Clockwork Hotel|h||||||10q|1nw|o
+The Ship Inn - Hotel|h|||High Street 52|CM0 8AA||yv|1p0|o
+The White Horse|h|||North Street|CM0 7DG||19d|1s5|o
+Ye Olde White Harte Hotel|h|||The Quay|CM0 8AS||yo|1on|o

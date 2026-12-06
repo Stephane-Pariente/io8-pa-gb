@@ -1,0 +1,22 @@
+@gb_dorchester|50.5|-2.8|gb|Dorchester
+Ashley House|mh|||Doles Ash|DT2 7RE||2bx|348|o
+Baytree House|mh|||Athelstan Road 4|DT1 1NR||1mi|2vp|o
+George Albert|h||||||2h7|1vr|o
+Greenwood Grange|h||||||1rk|35i|o
+Kings Arms Hotel|h|||High East Street 30|DT1 1HF||1nw|2t5|o
+Melbury B&B|ah||||||1rn|354|o
+Premier Inn|h||||||1m8|2sn|o
+Sea Fret House|mh||||DT2 9DQ||1f9|13r|o
+The Casterbridge|h|||High East Street 49|DT1 1HU||1ny|2ts|o
+The Manor House|h||||DT2 9DF||1dq|12h|o
+The Wessex Royale Hotel|h||||||1np|2rw|o
+Westwood House|mh|||High West Street 29|DT1 1UP||1nq|2s0|o
+YHA Litton Cheney|ah||||DT2 9AT||1lp|18c|o
+Drakes|ch||||||2br|341|mo
+Fox|ch||||||2bs|342|mo
+Groom|ch||||||2bs|347|mo
+Harvesters|ch||||||2bq|340|mo
+Hunstman|ch||||||2bs|345|mo
+Hôtel (nom non renseigné)|h||||||2bm|2wp|mo
+Orchard|ch||||||2bq|341|mo
+Stables|ch||||||2bt|344|mo

@@ -1,0 +1,5 @@
+@gb_romsey|50.8|-1.6|gb|Romsey
+The Chalet Bed & Breakfast|mh||||||1g3|yg|o
+The Palmerston Rooms|mh|||Palmerston Street|||1gc|su|o
+The White Horse|h|||Market Place|SO51 8ZJ||1gl|s0|o
+Maison d'hôtes (nom non renseigné)|mh|||Palmerston Street 3-5|SO51 8GF||1gb|st|mo

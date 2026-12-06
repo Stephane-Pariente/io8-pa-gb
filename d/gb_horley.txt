@@ -1,0 +1,13 @@
+@gb_horley|51.0|-0.3|gb|Horley
+Acorn Lodge Gatwick|h|||Massetts Road 79|RH6 7EB||1b3|z3|o
+Airport Inn Gatwick|h||||||1ab|xu|o
+Cambridge|h||||||1g1|11o|o
+Days Hotel|h||||||1fs|122|o
+Gatwick Castle|mh|||Massetts Road 28|RH6 7DF||1bg|11a|o
+Holiday Inn|h||||RH6 0BA||1aq|x6|o
+Langshott Manor Hotel|h||||||1e4|167|o
+London Gatwick Inn|h|||Bonehurst Road 50|RH6 8QJ||1f5|11z|o
+The Corner House Hotel|h||||||1b7|zb|o
+The Skylane|h||||||1fr|122|o
+The White House|h|||Church Road 52|||1bp|zw|o
+Hôtel (nom non renseigné)|h||||||1ej|11q|mo

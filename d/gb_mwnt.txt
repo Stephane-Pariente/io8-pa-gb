@@ -1,0 +1,8 @@
+@gb_mwnt|52.0|-4.8|gb|Mwnt
+Rosemary Cottage|ch||3||||10g|1bc|mo
+Bay Cottage|ch||2||||10c|1ba|mo
+Seascape Cottage|ch||2||||10a|1b9|mo
+The Farm House|ch||2||SA43 1QH||10d|1b9|mo
+Y Beudy|ch||2||SA43 1QH||11n|1a0|mo
+Y Llaethdy|ch||2||SA43 1QH||11m|1a1|mo
+Thyme Cottage|ch||1||||10g|1be|mo

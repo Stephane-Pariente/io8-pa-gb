@@ -1,0 +1,6 @@
+@gb_fordingbridge|50.8|-2.0|gb|Fordingbridge
+Croft Cottage B&B|mh||||||10b|1v7|o
+Cypress B&B|mh||||||10h|1vs|o
+Fernlea Farm Airbnb|mh||||||zm|1z7|o
+Railway Hotel|mh|||Station Road 116|SP6 1DG||zs|1hz|o
+Sandy Balls Holiday Village|ch||||||10q|1uq|mo

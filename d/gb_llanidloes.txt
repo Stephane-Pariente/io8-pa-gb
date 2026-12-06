@@ -1,0 +1,9 @@
+@gb_llanidloes|52.3|-3.8|gb|Llanidloes
+Plasnewydd Bunkhouse|ah||3||||14e|26a|o
+Cottages in Paradise|mh||||||1lh|1vi|o
+Orchid Guest House|mh||||||151|204|o
+Plas-Bwlch|mh||||SY18 6RT||vf|16z|o
+Red Lion Hotel|h||||||15g|206|o
+The Old Vicarage|h||||SY18 6RN||tk|1iq|o
+Unicorn Hotel|h||||||15f|205|o
+Plas Dinam|ch||||||1h4|2un|mo

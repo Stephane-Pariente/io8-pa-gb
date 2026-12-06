@@ -1,0 +1,14 @@
+@gb_yarmouth|50.5|-1.7|gb|Yarmouth
+Bugle Coaching Inn|h||7|Market Square|PO41 0NS||1la|1jr|o
+Harveys B&B|mh|||Market Square|PO41 0NP||1l7|1js|o
+Jireh Guest House|mh|||Market Square|PO41 0NP||1l7|1jn|o
+Northmead B&B|mh||||||1lc|1q5|o
+Norton Grange|h|||Halletts Shute|PO41 0SD||1l7|1g0|o
+The George Hotel|h|||Quay Street|PO41 0PE||1lb|1jl|o
+Wood End|mh|||Bouldnor Road|PO41 0XA||1l6|1r8|o
+Cabins|ch||||||1e3|1qs|mo
+Glamping Domes|ch||||||1fa|1r0|mo
+Modulogs|ch||||||1ed|1qo|mo
+Pods|ch||||||1e9|1qr|mo
+Tapnell Manor|ch||||||1dv|1r6|mo
+The Wendy House|ch||||||1g6|1qu|mo

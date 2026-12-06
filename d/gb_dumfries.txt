@@ -1,0 +1,36 @@
+@gb_dumfries|54.7|-4.0|gb|Dumfries
+Friars Carse Country House Hotel|h|3|23||DG2 0SA||3gc|2es|o
+Caledonian Hotel|h||8|Annan Road 67|DG1 3EG||2uz|33y|o
+Abbey Arms|h|||The Square 1|DG2 8BX||25p|2wy|o
+Cairndale Hotel|h|||English Street 132-136|||2up|31p|o
+Comlongon Castle (Hotel)|h||||||2d6|4bb|o
+Dumfries Villa|mh|||Lovers Walk 33|DG1 1LR||2vf|319|o
+East Bray Cottage B&B|mh||||||2oo|1nb|o
+Glencairn Villa|mh|||Rae Street 45|DG1 1JD||2v7|30s|o
+Hamilton House|mh|||Moffat Road 12|||2vt|33g|o
+Hetland Hall Hotel|h||||||2lb|4g1|o
+Holiday Inn|h|||Bankend Road|DG1 4UQ||2pu|34x|o
+Holly Garden|mh|||Rae Street 47|||2v8|30t|o
+Howmans Farmhouse B&B|mh||||||2dp|3b5|o
+Kirkconnell House|mh||||||2ad|347|o
+Laundry Cottage|mh||||||3h2|2un|o
+Lindean House|mh|||Rae Street 50|DG1 1JE||2v7|30w|o
+Lochview Motel|mo||||||2hz|16p|o
+Mabie House|h||||||2h2|2qr|o
+Marthrown of Mabie|ah||||||2j9|2n1|o
+Paul Jones Hotel|h||||||1cd|33x|o
+Premier Inn Dumfries|h|||Annan Road|DG1 3JX||2ur|3eg|o
+Rivendell|mh|4||Edinburgh Road 105|DG1 1JX||2xw|33c|o
+Southpark House|mh|||Quarry Road|DG1 1FA||36b|36u|o
+Station Hotel|h|||Lovers Walk 49|DG1 1LT||2vb|31s|o
+The Nith Hotel|h||||||2c3|3aj|o
+Torbay Lodge|mh|||Lovers Walk 31|DG1 1LR||2ve|315|o
+Travelodge|h|||Annan Road|DG1 3SE||2u7|3g2|o
+Woodland House Hotel|h||||||31b|2od|o
+Cairnyard Holiday Lodges|ch||||||2fl|28a|mo
+Chalet (nom non renseigné)|ch||||||1jz|39c|mo
+Chalet (nom non renseigné)|ch|||Beeswing 7|DG2 8JE||2ft|28i|mo
+Chalet (nom non renseigné)|ch|||Beeswing 18|DG2 8JE||2fh|284|mo
+Chalet (nom non renseigné)|ch||||||2tg|413|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2vc|31l|mo
+Southerness Holiday Park|ch||||DG2 8AZ||1eb|340|mo

@@ -1,0 +1,24 @@
+@gb_tiverton|50.7|-3.8|gb|Tiverton
+Angel Guest House|mh|||St Peter Street 13|EX16 6NU||1kl|2ef|o
+Hartnoll Hotel|h||||EX16 7RA||1pz|2cy|o
+Hawkings Hideaway|mh||||||2bk|zo|o
+Heron House B&B|h|||Brook Street 50|EX16 9LY||28f|2fh|o
+Keepers Lodge|mh||||||2bq|zs|o
+Lodge Hill Hotel|h|||Bickleigh Road|EX16 5PA||1gf|2b9|o
+Luckett Farm|h||||||2bs|zr|o
+Manleys B&B|mh|||Turnpike 16|EX16 7BN||1o9|36z|o
+Newhouse Farm|mh||||EX16 9JE||29h|1p3|o
+Premier Inn|h|||Phoenix Lane|EX16 6NB||1jx|2fc|o
+The Bridge Guest House|mh|||Angel Hill 23|EX16 6PE||1ke|2e6|o
+The Fisherman's Cot|h|||Exeter Road|EX16 8RW||17t|281|o
+The Quarryman's Rest|mh|||Briton Street|EX16 9LN||28a|2g8|o
+The Swan|h||||||28o|2em|o
+Tiverton Hotel|h|||Blundells Road|EX16 4DB||1l1|2i5|o
+Travelodge Tiverton|h|1||Moto Tiverton Services|EX16 7HD||1o4|3fi|o
+Tumbledown Barn|mh||||||2bp|zu|o
+Weston House|h|||Luke Street 6|EX16 9NF||28q|2er|o
+Auberge de jeunesse (nom non renseigné)|ah||||||24g|2a3|mo
+Blagdon Means|ch|||Beeley Orchard|EX16 7RJ||1q8|2d5|mo
+Maison d'hôtes (nom non renseigné)|mh||||EX16 7QH||21o|2rg|mo
+Old House Cottage|ch|||Frog Street|EX16 9NT||29f|2ed|mo
+The Leaping Trout|ch||||||183|289|mo

@@ -1,0 +1,11 @@
+@gb_asburton|50.4|-4.0|gb|Asburton
+Coach House|mh||||||wi|1mg|o
+Gage Mill B & B|mh||||||tn|1sj|o
+Holne Chase|h||||||yh|1i7|o
+Lavender House Hotel|h|||Bowden Hill|TQ13 7QY||vq|1rw|o
+Old Coffee House Tea Rooms|mh||||||vv|1vf|o
+Rainbow Tai Chi School|ah||||||xh|24c|o
+The Dartmoor Lodge Hotel|h||||||ub|1t2|o
+The Meeting House|ch|||38|||wd|1ve|mo
+The School House|ch||||||wc|1vf|mo
+The Upper School House|ch||||||wd|1vg|mo

@@ -1,0 +1,7 @@
+@gb_sleaford|52.8|-0.6|gb|Sleaford
+Carre Arms|h|||Mareham Lane 1|NG34 7JP||1i4|1hn|o
+Mareham House B & B|mh||||||zn|1pm|o
+Marquis of Granby|mh|||North Gate 24|NG34 7DA||1jt|1gt|o
+Tally Ho|mh||||||13w|1d4|o
+The Mallards|h|||Eastgate 6|NG34 7DJ||1ji|1hi|o
+Travelodge|h||||NG34 8NP||1ng|1c9|o

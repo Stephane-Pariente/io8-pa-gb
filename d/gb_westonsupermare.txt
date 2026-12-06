@@ -1,0 +1,46 @@
+@gb_westonsupermare|51.1|-3.2|gb|Weston-Super-Mare
+Weston Bay Hotel|h||11|Clevedon Road 2-4|BS23 1DG||1ut|1oy|o
+Timbertop Suites|h||8|Victoria Park 8|BS23 2HZ||1yh|1oe|o
+Milton Lodge Guest House|mh||6|Milton Road 15|BS23 2SH||1xg|1st|o
+Amber Lodge|mh|||Longton Grove Road 9|BS23 1LS||1xp|1pv|o
+Anchor Head Hotel|h|||Claremont Crescent 16|BS23 2ED||1yp|1lf|o
+Beachlands Hotel|h|||Uphill Road North 17|BS23 4NG||1sh|1ou|o
+Bella Vista|h|||Upper Church Road 19|BS23 2DX||1yf|1na|o
+Cabot Court Hotel|h|||Knightstone Road 13|BS23 2AH||1xk|1oh|o
+Church House|mh|||Kewstoke Road 27|BS22 9YD||21q|1vh|o
+Cutoff|h||||||1kf|254|o
+Grove Lodge|mh|||Bristol Road Lower 1|BS23 2PL||1xu|1pf|o
+Highlea Hotel|h||||||1yf|1n8|o
+Kensington Court|h||||||1y1|1ng|o
+Lauriston Hotel|h|||Knightstone Road 6-12|BS23 2AN||1xr|1of|o
+Mentone Hotel|h||||||1xw|1o3|o
+Midland Hotel|h|||Knightstone Road 40-42|BS23 2BD||1y2|1nd|o
+Monaco Hotel|h|||Knightstone Road 38|BS23 2BD||1y1|1nf|o
+Moorlands B&B|mh|||Main Road 30|BS24 9QH||1q9|22a|o
+Owls Crest House|h|||Kewstoke Road|BS22 9YE||21u|1vz|o
+Premier Inn|h|||Dolphin Square|BS23 1TT||1w5|1p3|o
+Premier Inn|h||||||1vs|1xs|o
+Premier Inn Weston-super-Mare (Lympsham)|h||||||1j2|1y7|o
+Queenswood Hotel|h|||Victoria Park 17|BS23 2HZ||1ye|1ob|o
+Richmond Hotel|h|||Park Place 14|BS23 2BA||1y8|1nt|o
+Royal Grosvenor Aparthotel|h||||||1xk|1on|o
+Royal Hotel|h|||South Parade|BS23 1JP||1xi|1ot|o
+Sandringham Hotel|h|||Victoria Square 1|BS23 1AN||1x1|1os|o
+Savoy Hotel|h||||||1yj|1mg|o
+Seafarers|mh|||Victoria Park 12|BS23 2HZ||1yj|1oa|o
+Seaward|h||||||1y2|1na|o
+Smiths|h|||Knightstone Road 24|BS23 2AW||1xu|1o5|o
+South Sands Hotel|h|||Beach Road 1-2|BS22 9UZ||21m|1tc|o
+The Grand Atlantic Hotel|h|||Beach Road|BS23 1BA||1vr|1p5|o
+The Old Colonial|h|||Knightstone Road 30|BS23 2AW||1xx|1o1|o
+The Royal Pier Hotel|h||||BS23 2EP||1yp|1lm|o
+The York Hotel|h|||Saint Margaret's Terrace 1-3|BS23 1AH||1x2|1or|o
+Travelodge|h||||BS24 8EE||1vh|220|o
+Uphill Manor|h|||Uphill Road South|BS23 4SD||1qt|1pi|o
+Wellbeck|h||||||1y1|1nh|o
+Ymca|ah||||||1xp|1pf|o
+Appartement touristique (nom non renseigné)|ap||||||1y4|1n6|mo
+Brean Cove Appartment|ap||||||1pn|1gi|mo
+Carefree Holiday Park|ch|||Beach Road 12|BS22 9UZ||220|1tt|mo
+Quex Caravan Park|ch|||Beach Road|BS22 9UZ||224|1tt|mo
+Swallow Point Holiday Park|ch|||Beach Road|BS22 9UG||26m|1ug|mo

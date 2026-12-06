@@ -1,0 +1,10 @@
+@gb_lichfield|52.5|-2.0|gb|Lichfield
+Cathedral Lodge Hotel|h||||||1g2|19q|o
+George Hotel|h|||Bird Street 12-14|WS13 6PR||1es|1b9|o
+Holiday Inn Express|h|||Birmingham Road|WS14 0QP||166|19t|o
+Mainview Alrewas|mh||||||1sl|20c|o
+Netherstowe House|h||||WS13 6AY||1ig|1eu|o
+Premier Inn|h||||WS13 8RD||1ng|1ub|o
+Premier Inn|h|||Swan Road|WS13 6QZ||1ee|1au|o
+Swinfen Hall Hotel|h||||||160|1iv|o
+The Maples|mh|||Balmoral Close 38|WS14 9SP||1db|1g9|o

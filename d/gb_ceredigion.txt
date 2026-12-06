@@ -1,0 +1,4 @@
+@gb_ceredigion|52.0|-4.7|gb|Ceredigion
+Hotel Penrallt|h||||SA43 2BS||ye|14f|o
+Chalet (nom non renseigné)|ch||||||y6|1ad|mo
+Glaneirw Coach House|ch|||Tanygroes|SA43 2HP||uv|1f2|mo

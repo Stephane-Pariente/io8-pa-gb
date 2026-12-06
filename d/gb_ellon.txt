@@ -1,0 +1,9 @@
+@gb_ellon|57.1|-2.4|gb|Ellon
+Bede House Bed & Breakfast|h||||||22e|1ft|o
+Buchan Hotel|h||||||21b|2ij|o
+MacLeod House|mh||||||1cn|2sd|o
+MacLeod Lodge|mh||||||1cx|2sq|o
+New Inn Hotel|h|3||Market Street 14|AB41 9JD||21j|2j1|o
+Newburgh Inn|h|||Main Street|AB41 6BP||1ng|31t|o
+The Station Hotel|h|||Commercial Road|AB41 9BD||22e|2f3|o
+Ythanview Hotel|h||||||2ik|18d|o

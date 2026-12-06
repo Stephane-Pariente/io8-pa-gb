@@ -1,0 +1,8 @@
+@gb_beadnell|55.4|-1.8|gb|Beadnell
+Chalet (nom non renseigné)|ch|||Harbour Road 24|||17p|1b3|mo
+Chalet (nom non renseigné)|ch|||The Haven 14|||17k|19o|mo
+Coble Cottage|ch|||Harbour Road 10a|||17u|1aq|mo
+Rylands|ch|||The Haven 1,2|||17z|1a7|mo
+The Beach House|ch|||Harbour Road|||188|1aa|mo
+Topcliffe|ch|||Harbour Road 8|||17v|1an|mo
+Waters Edge|ch|||Harbour Road|||187|1ac|mo

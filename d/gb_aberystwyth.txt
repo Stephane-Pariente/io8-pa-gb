@@ -1,0 +1,36 @@
+@gb_aberystwyth|52.2|-4.2|gb|Aberystwyth
+Aberystwyth Castle Rooms|mh||||||1nb|v7|o
+Blaeneinion|mh||||||2h7|2e3|o
+Boars Head Hotel|h||||||1p5|wa|o
+Bodalwyn|mh||||||1p2|wg|o
+Four Seasons Hotel|h|||Stryd Portland / Portland Street 50-54|SY23 2DX||1o9|wn|o
+Glyn-Garth|mh|||South Road|SY23 1JS||1n0|uv|o
+Gwesty’r Conrah|h|3|||SY23 4DF||1aj|ur|o
+Harley's|h|||Y Porth Bach / Eastgate 21|SY23 2AR||1ns|vr|o
+Maes-Y-Môr|mh|||Bath Street 25|SY23 2NN||1oa|wa|o
+Maesnant Centre|ah|||Ponterwyd|SY23 3AG||24z|31m|o
+Marine Hotel|h|||Marine Terrace|SY23 2DA||1or|w6|o
+Marstons|h|||Boulevard St Brieuc|SY23 3TL||1m1|z5|o
+Park Lodge|h||||SY23 3TL||1kx|11n|o
+Plas Nanteos Mansion|h||||||1gb|1bi|o
+Premier Inn|h|||Marine Terrace 35-37|SY23 2BX||1og|w9|o
+Richmond Hotel|h|3||Marine Terrace 44-45|SY23 2BX||1om|w8|o
+Seabrin|mh|||Y Ro Fawr / South Marine Terrace 14|SY23 1JX||1mq|ux|o
+Shoreline Guest House|mh|||Y Ro Fawr / South Marine Terrace 6|SY23 1JX||1mu|uu|o
+Sunnymead|mh|||Bridge Street 34|SY23 1QB||1n4|vu|o
+Sweet Lamb|ah||||||1s4|3ss|o
+The Castle Hotel|h|||South Road|SY23 1JW||1n0|v3|o
+The Glengower Hotel|h|||Rhodfa Fuddug / Victoria Terrace 3|SY23 2DH||1p9|w4|o
+Yr Hafod Guest House|mh||||SY23 1JX||1mx|us|o
+Bryn Meurig|ch||||||1u4|1sf|mo
+Caban Cae Cnwc Cabin|ch||||||19q|1ty|mo
+Chalet (nom non renseigné)|ch||||||1tq|xt|mo
+Chalet (nom non renseigné)|ch||||||1u3|y4|mo
+Chalet (nom non renseigné)|ch||||||1tp|yg|mo
+Dôl Swynol Glamping|ch||||||1a7|1uc|mo
+Gwyn Hafan Serviced Apartments|ap|||Y Ro Fawr / South Marine Terrace 13|SY23 1JX||1mq|uw|mo
+Paith|ch||||||1dp|1ov|mo
+Paith Holiday Cottages|ch||||||1du|1pc|mo
+Plas Hafan Seaview Apartment|ap|||Y Ro Fawr / South Marine Terrace 9|SY23 1JX||1ms|uu|mo
+Tonwhouse No. 1|ap|||North Road|||1oi|xa|mo
+Yr Hen Beudy|ch||||||1cj|1ps|mo

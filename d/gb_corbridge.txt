@@ -1,0 +1,6 @@
+@gb_corbridge|54.8|-2.2|gb|Corbridge
+Fellcroft Bed And Breakfast|mh|||Station Road|NE45 5AY||1ak|1ej|o
+Peartree House|mh||||||1di|1de|o
+The Angel Inn|h|||Main Street|NE45 5LA||1c9|1eo|o
+Aydon Castle Cottage|ch||||||1hc|1jl|mo
+West Wing|ch||||NE45 5PG||1id|1ch|mo

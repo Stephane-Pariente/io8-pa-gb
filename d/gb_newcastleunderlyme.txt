@@ -1,0 +1,14 @@
+@gb_newcastleunderlyme|52.8|-2.5|gb|Newcastle-under-Lyme
+Lymedale Suites|h||64|Liverpool Road|ST5 9DX||1ru|20q|o
+The Old School Keele Bed & Breakfast|h||2|Church Bank|ST5 5AT||1kn|1na|o
+Borough Arms Hotel|h|3||King Street 26|ST5 1HX||1nc|25m|o
+Brampton Him House|h|||Hanover Street 17a|||1n5|257|o
+Clayhanger Guest House|h|||King Street 40-42|ST5 1HX||1ng|25z|o
+Courtyard by Marriott|h|4||University Avenue|ST5 5NU||1lc|1to|o
+Crewe Arms Hotel|h|||Wharf Terrace|CW3 9LP||1lp|1e3|o
+Holiday Inn Stoke-on-Trent|h|||Clayton Road|ST5 4DL||1dn|24g|o
+Old Hall|mh|||Poolside|CW3 9DX||1j5|18q|o
+Premier Inn|h|||Talke Road|ST5 7EH||1xp|1yd|o
+Travelodge|h|3||Lower Street|ST5 2RS||1my|22k|o
+Wheatsheaf Inn|h||||||1fs|11a|o
+Chalet (nom non renseigné)|ch||||||14v|1x9|mo

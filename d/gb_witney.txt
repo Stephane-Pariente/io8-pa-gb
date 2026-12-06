@@ -1,0 +1,14 @@
+@gb_witney|51.6|-1.7|gb|Witney
+Four Pillars Hotel|h|||Ducklington Lane|OX28 4EX||1cb|1md|o
+Hill Grove Farm|mh||||||1iq|1en|o
+Premier Inn|h|||Ducklington Lane|OX28 4JF||1dv|1ld|o
+The Fleece|h|||Church Green 11|OX28 4AZ||1er|1nw|o
+The Minster Mill|h||||||1jc|18e|o
+The Old Court Hotel|h||||OX28 1DA||1gy|1os|o
+The Witney Hotel|h|||Church Green 7|OX28 4AZ||1et|1nv|o
+Travelodge|h||||||1ce|1lw|o
+corncroft guest house|mh|||Corn Street 71|OX28 6AS||1f3|1ma|o
+Hôtel (nom non renseigné)|h||||||1cf|1ly|mo
+Maison d'hôtes (nom non renseigné)|mh|||Burwell Drive 224|OX28 5LT||1e6|1kt|mo
+Motel (nom non renseigné)|mo||||||1gu|1k1|mo
+Windrush Apartment|ch|||Burford Road 107a|OX28 6ED||1gt|1io|mo

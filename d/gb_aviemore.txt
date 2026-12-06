@@ -1,0 +1,52 @@
+@gb_aviemore|57.0|-4.0|gb|Aviemore
+Coylumbridge Aviemore Hotel|h|4|175|Coylumbridge|PH22 1QN||1cl|1i3|o
+Eriskay B&B|mh||3|Craig Na Gower Avenue|PH22 1RW||1ii|1b6|o
+Aviemore Bunkhouse|ah||||||1f0|1b3|o
+Aviemore Youth Hostel|ah|||Grampian Road 25|PH22 1PR||1f6|1ag|o
+Cairngorm Guest House|mh|||Grampian Road 139|PH22 1RP||1ic|1bd|o
+Cairngorm Hotel|h|||Grampian Road|PH22 1PE||1gc|1b7|o
+Cairngorm Lodge Youth Hostel|ah|3|||PH22 1QY||1ao|2cx|o
+Carn Mhor Bed and Breakfast|mh|||The Shieling|PH22 1QD||1ko|1ba|o
+MacDonald Aviemore Hotel|h||||||1gn|1au|o
+MacDonald Highlands Hotel|h||||||1go|19o|o
+Macdonald Spey Valley Resort|h||||||1j3|1f0|o
+Macdonald Spey Valley Resort|h||||||1j8|1gb|o
+Premier Inn Aviemore|h|||Grampian Road|PH22 1PX||1eo|1ak|o
+Ravenscraig Guest House|h|||Grampian Road 141|PH22 1RP||1if|1be|o
+Scandinavian Village|h||||||1hb|19u|o
+Strathspey Hotel|h||||||1g1|1au|o
+Strathspey House|mh||||||1ij|1bl|o
+Sweeney 2|mh||||||1i0|1bc|o
+The Old Minister's House|mh||||PH22 1QH||1d6|1ec|o
+The Rowan Tree Country Hotel|h||||PH22 1QB||194|11q|o
+Arisaig House|ch|||Lodge Lane 1|PH22 1UJ||1kw|1a0|mo
+Aviemore Glamping|ch|||Craig na Gower Avenue|PH22 1RW||1ig|1b7|mo
+Aviemore Holiday Park|ch|||Dalfaber Road|PH22 1PX||1e2|1b0|mo
+Beaver Creek Lodge|ch||||||1k7|19e|mo
+Bracken House|ch|||Carn Elrig View 20|PH22 1UL||1jx|19i|mo
+Burnside House|ch|||Carn Elrig View 25|PH22 1UL||1k7|19q|mo
+Carn Mhor Lodge|ch|||Patterson Place 17|PH22 1UL||1kq|190|mo
+Chalet (nom non renseigné)|ch||||||1ey|1ag|mo
+Chalet (nom non renseigné)|ch||||||1ei|241|mo
+Chalet (nom non renseigné)|ch||||||1el|236|mo
+Chalet (nom non renseigné)|ch||||||1fw|1a8|mo
+Chalet (nom non renseigné)|ch||||||1mi|1ce|mo
+Chalet (nom non renseigné)|ch||||||1fi|1a7|mo
+Craigellachie Retreat|ch|||Carn Elrig View 30|PH22 1UL||1kd|19v|mo
+Dorran 1 Holiday Cottage|ch||||||1lb|1ml|mo
+Dorran 2 Holiday Cottage|ch||||||1lc|1mn|mo
+Hôtel (nom non renseigné)|h||||||1kx|1dc|mo
+Hôtel (nom non renseigné)|h||||||196|11o|mo
+Kincardine Cottage|ch||||||1mk|1u9|mo
+Loch Cottage|ch||||||1ky|1mk|mo
+Lochnagar Lodge|ch|||Old Meall Road 4|PH22 1UN||1kv|1a8|mo
+Lurchers Cabin|ch|||Dalfaber Road Plot A6|PH22 1PX||1em|1ay|mo
+Milton Cottage|ch||||||1m0|1uw|mo
+North Star Lodge|ch|||Old Meall Road 1|PH22 1UN||1ks|1a6|mo
+Pinebank Chalets|ch||||||1ep|1aw|mo
+Pityoulish Cottage|ch||||||1le|1n5|mo
+Pityoulish Lodge|ch||||||1ll|1ne|mo
+Snowmass Lodge|ch|||Lodge Lane 7|PH22 1UJ||1km|1a0|mo
+The Grieves Holiday Cottage|ch||||||1lc|1nd|mo
+The Lookout|ch|||Lodge Lane 3|PH22 1UJ||1ks|1a2|mo
+The Shelter Stone|ch||||||1hx|1bd|mo

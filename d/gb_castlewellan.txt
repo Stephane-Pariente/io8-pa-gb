@@ -1,0 +1,4 @@
+@gb_castlewellan|54.1|-6.1|gb|Castlewellan
+Hillyard House|h|||Castle Avenue 1-5|BT31 9DX||17z|17w|o
+Laurie|mh||||||16e|17r|o
+Appartement touristique (nom non renseigné)|ap|||Clonvaraghan Road 128|||1pb|10s|mo

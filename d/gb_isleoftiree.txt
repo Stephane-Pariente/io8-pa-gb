@@ -1,0 +1,6 @@
+@gb_isleoftiree|56.3|-7.1|gb|Isle of Tiree
+Scarinish Hotel|h||8|Scaranish|PA77 6UH||1jz|29l|o
+Millhouse Hostel|ah||4|Cornaigmore 3|PA77 6XA||1p3|1f7|o
+Taigh-òsta Riof|h||||||1jn|1nv|o
+Ceabhar|ch||||||1e9|zt|mo
+Skerry View|ch||||||1db|1dj|mo

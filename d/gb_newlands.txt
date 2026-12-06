@@ -1,0 +1,8 @@
+@gb_newlands|54.4|-3.4|gb|Newlands
+Birkrigg Farm|mh||||||1az|1ks|o
+Gill Brow B&B|mh||||CA12 5TS||19v|1j3|o
+Keskadale Farm|mh|||Newlands Pass|CA12 5TS||196|1d6|o
+Swinside Lodge Hotel|h|||Grange Road|CA12 5UE||1ev|1so|o
+YHA Hawse End Cottage|ah||||CA12 5UE||1dq|1u9|o
+Bawd Hall|ch||||||1a1|1gv|mo
+Newlands Fell House|ch||||||1as|1kg|mo

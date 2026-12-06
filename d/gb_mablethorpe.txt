@@ -1,0 +1,21 @@
+@gb_mablethorpe|53.2|0.1|gb|Mablethorpe
+Beach Lodge Hotel|h|||Queens Park Close|LN12 2AS||11z|1aw|o
+Colours Guest House|mh|||Queens Park Close|LN12 2AS||124|1ao|o
+Cross Guest House|mh|||Alford Road|LN12 1PX||11i|120|o
+Four Seasons Guest House|mh|||Victoria Road 78-80|LN12 2AJ||12h|19n|o
+Leicester Guest House|mh|||Victoria Road 61|LN12 2AF||12t|19i|o
+Manor Farm Stay|mh|||Huttoft Road 2|LN12 2HX||tf|1cc|o
+Myrtle Lodge Guest House|mh|||Victoria Road 60|LN12 2AJ||12p|19h|o
+Ocean Court Guesthouse|mh|||Seaholme Road|LN12 2PA||10x|1bl|o
+Park View Guest House|mh|||Gibraltar Road 48|LN12 2AT||12o|1aa|o
+Ramblers Hotel|mh|||Sutton Road|LN12 2PY||xw|1co|o
+Sea Shells|mh|||Grove Road 4|LN12 2LP||wd|1e0|o
+The Aura Lee Guest House|mh|||The Boulevard 22|LN12 2AD||12k|1a4|o
+The Coxswains Cabin|mh|||Admiralty Road 27|LN12 2AA||134|19q|o
+The Fairhaven Club & Hotel|h|||Victoria Road 91|LN12 2AL||12b|19z|o
+Victoria Guest House|mh|||Victoria Road 70-72|LN12 2AJ||12k|19m|o
+White Heather Guesthouse|mh|||Victoria Road 114|LN12 2AJ||121|1a0|o
+Chalet (nom non renseigné)|ch||||||z1|1cc|mo
+Chalet (nom non renseigné)|ch||||||yv|1bo|mo
+Happy Holidays|ap||||||12t|19e|mo
+Holivan Caravan Park|ch||||||16r|156|mo

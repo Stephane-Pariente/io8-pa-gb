@@ -1,0 +1,7 @@
+@gb_royaltunbridgewells|51.0|0.1|gb|Royal Tunbridge Wells
+The Spa Hotel|h|4||Langton Road|TN4 8XJ||10c|14n|o
+The Tunbridge Wells Hotel|h|||The Pantiles 58|||yz|17q|o
+Travelodge|h|||Mount Ephraim 84|TN4 8BU||10g|16j|o
+Hôtel (nom non renseigné)|h||||||10h|16k|mo
+Hôtel (nom non renseigné)|h||||||10l|14k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11w|15e|mo

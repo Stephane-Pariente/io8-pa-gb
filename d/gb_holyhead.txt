@@ -1,0 +1,26 @@
+@gb_holyhead|53.1|-4.8|gb|Holyhead
+Blackthorne Farm B&B|mh||||LL65 2LT||1h9|11p|o
+Coastal Cottage|mh|||South Stack Road|LL65 1YH||1l2|wm|o
+Coastal House|mh|||South Stack Road|LL65 1YH||1l0|wk|o
+Crossroads Guest House|mh|||Walthew Avenue 81|LL65 1AG||1n8|18i|o
+George Hotel|h|||Market Street|LL65 1UF||1mk|1ah|o
+Premier Inn|h|||Parc Cybi|LL65 2YQ||1iz|1d3|o
+The Beach Hut|h|||Hibernia Terrace 4|||1ne|1bc|o
+The Beach Motel|h|||Lôn Sant Ffraid|LL65 2YT||1df|1g6|o
+The Dublin Packet|mh|||Victoria Road|LL65 2HW||1ll|1ah|o
+The Orient|mh|||Porth-Y-Felin Road|LL65 1PL||1n0|18n|o
+Travelodge Holyhead|h|||Kingsland Road|LL65 2LB||1l4|1ak|o
+Trearddur Bay Hotel|h|||Lôn Isallt|LL65 2UN||1e9|1d9|o
+Valley Hotel|h|||London Road|LL65 3DU||1et|1ui|o
+Witchingham B&B|mh|||Walthew Avenue 22|LL65 1AF||1nt|190|o
+Chalet (nom non renseigné)|ch|||Rhoscolyn|LL65 2NJ||14l|1m8|mo
+Chalet (nom non renseigné)|ch||||LL65 2QF||1eu|1br|mo
+Cil Y Gwynt|ch|||Rhoscolyn|LL65 2NJ||15d|1le|mo
+Delaware|ap|||Lon Isallt|LL65 2UN||1e3|1d7|mo
+Glan Towyn Holiday Rental|ch|||Rhoscolyn|LL65 2NJ||14k|1m6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ns|19r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marine Square|LL65 1DG||1ng|1be|mo
+Pen y Graig Holiday Rental|ch|||Rhoscolyn Bay|LL65 2NX||137|1lm|mo
+Porthdafarch South Caravan Park|ch||||||1g7|14c|mo
+Silver Bay Holiday Village|ch||||||14t|1qo|mo
+The Gables|ch||||LL65 2TY||1es|1f7|mo

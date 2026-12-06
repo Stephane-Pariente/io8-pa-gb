@@ -1,0 +1,79 @@
+@gb_derby|52.7|-1.7|gb|Derby
+Hilton East Midlands Airport|h|4|152||DE74 2YZ||14n|33s|o
+Holiday Inn Express|h||90|Herald Way|DE74 2TU||yq|2zh|o
+A38 Woodlands|mh|||Burton Road 300|DE23 6AD||1mz|1mu|o
+Acorns Guest House|mh|||The Castle Way 12|DE65 6BT||16l|116|o
+Amber Guest House|mh|||Burton Road 130-132A|DE1 1TN||1nv|1or|o
+Aston Court Hotel|h|||Midland Road|DE1 2SL||1nz|1te|o
+B&B Hotel Derby|h|||Locomotive Way|DE24 8PU||1nk|1uw|o
+Blue Jay|h|||Linville Close|DE21 7HX||1k4|24d|o
+Bonehill Farm Bed & Breakfast|mh|||Etwall Road|DE3 0DN||1kk|11h|o
+Braemar Guest House|mh|||London Road 1061|DE24 8PZ||1k0|20x|o
+Castletown House B&B|mh|||High Street 4|DE74 2PP||139|2rl|o
+Cathedral Quarter Hotel|h|||Saint Mary's Gate 16|DE1 3JR||1qe|1p4|o
+Coach House|mh|||Derby Road 69|DE73 8FE||yx|22y|o
+Crowne Plaza|h|||Packington Hill 33|DE74 2DF||121|37b|o
+Days Inn Donington|h||||DE72 2WW||1ap|2j9|o
+Derby Guest House|mh|||Vincent Street 7-9|DE23 8BT||1k9|1nh|o
+Derby Mickleover Hotel|h|||Etwall Road|DE3 0XX||1k0|15i|o
+Derby Midland Hotel|h|||Midland Road|DE1 2SQ||1nu|1tk|o
+Derby Station Hotel|h|||Midland Road 21|DE1 2SL||1ny|1t6|o
+Donington Cottage|mh|||High Street 37-43|DE74 2PP||12f|2r1|o
+Donington Manor Hotel|h|||High Street|DE74 2PP||135|2ru|o
+Donington Park Farmhouse Hotel|h|||Melbourne Road|DE74 2RN||z1|2f0|o
+Georgian House Hotel|h|||Ashbourne Road 32-36|DE22 3AD||1qr|1lk|o
+Grace Guest House|mh|||London Road 1063|DE24 8PZ||1k0|20y|o
+Hillbrook Guest House|mh|||Burton Road 299|DE23 6AG||1ml|1md|o
+Hilltop Farm B&B|mh|||Nottingham Road|DE72 3PD||1mw|2rh|o
+Holden House Bed and Breakfast|mh|||Canal Bank 1|DE72 2GL||1ap|2qu|o
+Holiday Inn|h||||DE1 2AY||1pn|1r3|o
+Holiday Inn Express|h|||Wheelwright Way|DE24 8SQ||1nq|1va|o
+Horsley Lodge Hotel|h|4||Smalley Mill Road|DE21 5BL||28q|25e|o
+Ibis Budget|h|||Etwall Road|DE65 6DX||19n|129|o
+Kedleston Country House|h|||Kedleston Road|DE22 5JD||20o|1f5|o
+Kedleston View B&B|mh|||Kedleston Road 570|DE22 2NH||1yf|1hj|o
+Kegworth Hotel & Conference Centre|h|||Packington Hill|DE74 2DF||12g|37g|o
+Kegworth House|h|||High Street 42|DE74 2DA||11s|37w|o
+King's Highway Hotel|h|||Kingsway|DE22 3NH||1ox|1hn|o
+Leonardo Hotel Derby|h|||King Street|DE1 3DB||1r0|1pq|o
+Leonardo Hotel East Midlands Airport|h|||Beverley Road|DE74 2SH||yu|2wk|o
+Littleover Lodge Hotel|h|||Rykneld Road 222|DE23 4AN||1gb|191|o
+Mackworth House Farm|mh|||Lower Road 67|DE22 4NF||1to|1aa|o
+Melbourne View Hotel|h|||Station Road|DE73 8BR||zs|2b6|o
+Morton Guest House|mh|||Bondgate 78|DE74 2NR||13v|2sl|o
+Parkside Lodge|mh|||Belgrave Street 10|DE23 6SS||1na|1pv|o
+Premier Inn|h||||DE1 2BB||1pq|1r9|o
+Premier Inn|h|||Osmaston Park Road|DE23 8AG||1iq|1pm|o
+Premier Inn|h|||Herald Way|DE74 2TQ||yp|2z8|o
+Premier Inn|h|||Manor Park Way|DE22 3HN||1n7|1fk|o
+Premier Inn|h|||Stanier Way|DE21 6BF||1ny|22m|o
+Premier Inn|h|||Full Street|DE1 3AF||1qb|1qd|o
+Radisson Blu|h|||Herald Way|DE74 2TZ||ys|30r|o
+Risley Guest House|mh|||Derby Road 113|DE72 3SS||1o6|2x0|o
+Risley Hall Hotel|h|||Derby Road|DE72 3SS||1nv|2ya|o
+Sir Frances Burdett House|mh||||DE73 8DE||10q|20b|o
+Smithy Farm B&B|mh|||Twyford Road|DE73 7HJ||176|1ei|o
+Studio 3|mh|||Green Lane 133|DE1 1RZ||1ok|1pp|o
+Sunrise Guest House|mh|||London Road 1149|DE24 8QF||1jh|21p|o
+The Ascot Hotel|h|||Osmaston Road 724|DE24 8GT||1i3|1vu|o
+The Coach House|mh|||Duffield Road 185A|DE22 1JB||1um|1nt|o
+The Continental|h|||Burton Road 288-290|DE23 6AD||1n3|1n5|o
+The Farmhouse Mackworth Hotel|h|||Ashbourne Road 60|DE22 4LY||1t5|1ar|o
+The Lawns Hotel|h|||High Street 23|DE73 6TB||1az|210|o
+The Maryland|mh|||London Road 1083|DE24 8PZ||1jx|214|o
+The Mill House|h|||Haslams Lane|DE22 1DZ||1vq|1qh|o
+The Priest House Hotel|h|||Park Lane|DE74 2RR||13t|2gh|o
+The Stuart|h|||London Road 119|DE1 2QR||1o3|1sd|o
+Travelodge|h|||Nottingham Road|DE21 6DA||1r1|1tt|o
+Travelodge|h|||Nottingham Road|DE21 6LZ||1q9|20z|o
+Travelodge Derby Pride Park|h|||Prospect Place|DE24 8HG||1od|1yn|o
+Travelodge Donington Park|h||||DE74 2TN||xu|30x|o
+Tyger Inn|h|||Ashbourne Road 95|DE22 4LZ||1ta|19r|o
+Victoria Park Hotel|h|||Burton Road 312|DE23 6AD||1mu|1mk|o
+Dalby House|ap|||Radbourne Street|DE22 3BU||1qt|1ie|mo
+Maison d'hôtes (nom non renseigné)|mh|||High Street 79|DE74 2PQ||11t|2qh|mo
+Premier Apartments|ap|||Bramble Street 7|DE1 1HU||1pp|1ol|mo
+Saint Helen's Court|ap|||Saint Helen's Street 9|DE1 3GY||1qz|1of|mo
+Stenson Hill Farm|ch||||DE73 7FZ||1cv|1ec|mo
+The Stay Company|ap||||||1ql|1mn|mo
+Weston Wood Lodges|ch|||Bridge Lane|DE72 2BU||13y|26n|mo

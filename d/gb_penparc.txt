@@ -1,0 +1,12 @@
+@gb_penparc|52.0|-4.8|gb|Penparc
+The Wheel|ch||4||SA43 1SG||sy|1gy|mo
+Barley Cottage|ch||3||SA43 1SA||ty|1fa|mo
+Bramble Cottage|ch||3||SA43 1SA||ty|1fc|mo
+Lleine Price|ch||3||SA43 1SA||uq|1d9|mo
+The Granary|ch||3||SA43 1SG||sy|1h1|mo
+Dairy Cottage|ch||2||SA43 1SA||ty|1f8|mo
+The Shippen|ch||2||SA43 1SG||sz|1h1|mo
+Tŷ Coed|ch||2||SA43 1SG||sx|1h4|mo
+Pen-y-Bryn|ch||1||SA43 1SG||sw|1h1|mo
+The Stable|ch||1||SA43 1SG||t0|1h3|mo
+The Byre|ch||||SA43 1SG||t0|1h1|mo

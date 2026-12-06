@@ -1,0 +1,5 @@
+@gb_kingsteignton|50.4|-3.7|gb|Kingsteignton
+Passage House Hotel|h|||Hackney Lane|TQ12 3QH||131|wv|o
+Premier Inn|h||||||133|rz|o
+Hôtel (nom non renseigné)|h||||||130|wq|mo
+The Thatched Cottage|ch||||||14y|te|mo

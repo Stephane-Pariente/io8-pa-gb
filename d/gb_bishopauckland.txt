@@ -1,0 +1,36 @@
+@gb_bishopauckland|54.5|-2.4|gb|Bishop Auckland
+Belle Vue Country B&B|mh||5||DL13 2EZ||1z5|2to|o
+Grove House|mh||5|Redford Lane|DL13 3NL||19p|3v9|o
+Newlands Hall B&B|mh||3||DL13 2SH||1sg|3m7|o
+Barrington Bunkhouse|ah||||DL13 2BG||25x|2c1|o
+Brown Horse|h||||DL13 4HJ||1zg|4bj|o
+Burnside Brae Guest House|mh|||Rose Terrace 23|DL13 2PE||1x6|2yi|o
+Hole House Bunkhouse|ah||||||1y0|2hc|o
+Horsley Hall|h||||DL13 2LJ||1uf|2nl|o
+Lands Farm|mh||||DL13 1SN||1th|211|o
+Lanehead Old School|mh||||DL13 1AL||232|16y|o
+Low Cornriggs|mh||||DL13 1AF||22e|18l|o
+Premier Inn|h|||West Auckland Road|DL14 9AP||12e|5i0|o
+Stanhope Old Hall B&B|mh|||2|DL13 2PF||1xa|2y7|o
+The Manor House Hotel & Country Club|h|||Front Street|DL14 9HW||10r|57t|o
+The Park Head Hotel|h|||Park View Terrace 13|DL14 8QB||1ab|5t4|o
+Westgate Manor|h||||DL13 1JT||1ub|1yw|o
+Chalet (nom non renseigné)|ch|||Hood Street 2|DL13 1QB||1tr|1ot|mo
+Chalet (nom non renseigné)|ch||||||164|4v3|mo
+Chalet (nom non renseigné)|ch||||DL13 3NH||1ar|4e0|mo
+Chalet (nom non renseigné)|ch||||||1fo|4rb|mo
+Edge Knoll Farm Self Catering Cottages|ch||||DL13 3PF||1e7|4nx|mo
+Fairfield House|ch||||DL13 2UR||1wv|32a|mo
+High Farm Holiday Park|ch||||||14p|4w0|mo
+High Pasture Cottage|ch||||||1ff|4rc|mo
+Leadmill House Workshop|ch||||||xi|43g|mo
+Little Owl Lodge|ch||||||zp|44c|mo
+The Chalet|ch||||||18d|5ag|mo
+The Edge Apartment|ch||||||119|3z6|mo
+The Gables Pod Camping|ch||||DL14 7SR||188|5ah|mo
+The Pink House|ch|||Engineman's Terrace 1|||1em|51r|mo
+The Stables|ch||||||1el|4cn|mo
+West Bridge End Holiday Cottages|ch||||DL13 2SN||1qp|3bz|mo
+Witton Castle Country Park|ch||||DL14 0DE||19w|4yb|mo
+Woodcroft Farm Cabins|ch||||DL13 2TQ||1rw|36u|mo
+Yeka Byre|ch||||DL13 2TQ||1rv|36f|mo

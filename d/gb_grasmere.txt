@@ -1,0 +1,40 @@
+@gb_grasmere|54.3|-3.2|gb|Grasmere
+The Lancrigg Hotel|h||13|Easedale Road|LA22 9QN||1ah|19z|o
+Banerigg Guest House|mh|||Keswick Road|LA22 9PW||156|1fd|o
+Beck Allans Guest House|mh|||College Street|LA22 9SZ||185|1d2|o
+Beck Allans Self Catering Apartments|mh|||College Street|LA22 9SZ||186|1d1|o
+Bridge End|mh||||||19n|1de|o
+Bridge House Hotel|h|||Stock Lane|LA22 9SN||17k|1d1|o
+Chestnut Villa|mh|||Keswick Road|LA22 9RE||1a9|1df|o
+Daffodil Hotel & Spa|h|||Keswick Road|LA22 9PR||16k|1eq|o
+Dale Lodge Hotel|h|||Red Bank Road|LA22 9SW||17w|1ch|o
+Dunmail House|mh|||Keswick Road|LA22 9RE||1ac|1di|o
+Fairy Glen|mh|||Swan Lane|LA22 9RH||19r|1dj|o
+Forest Side Hotel|h|||Keswick Road|LA22 9RN||19i|1f6|o
+Glenthorne|mh|||Easedale Road|LA22 9QH||18x|1c3|o
+Grand at Grasmere|h|||Red Bank Road|LA22 9PU||17k|1c0|o
+Grasmere Hotel|h|2||Broadgate|LA22 9TA||18m|1da|o
+Heidi's Grasmere Lodge|mh|||Red Lion Square|LA22 9SP||182|1co|o
+How Foot Lodge|mh|||Easedale Road|LA22 9SQ||16m|1f5|o
+Lake View Country House|mh|||Lake View Drive|LA22 9TD||17d|1dc|o
+Moss Grove Hotel|h||||LA22 9SW||184|1cw|o
+Oak Lodge|mh|||Easedale Road|||19q|1a5|o
+Raise Cottage|mh||||LA22 9RS||1gw|19n|o
+Raise View|mh||||LA22 9RQ||19o|1de|o
+Rothay Garden|h|||Broadgate|LA22 9RJ||19b|1dd|o
+Stone Arthur Cottage|mh||||||1bm|1d7|o
+Stonegarth|mh|||Lake View Drive|LA22 9TD||17h|1dd|o
+Swan Hotel|h|||Keswick Road|LA22 9RF||19z|1dz|o
+The Inn at Grasmere|h|||Red Lion Square|LA22 9SS||185|1ck|o
+The Little Inn at Grasmere|h|||Red Lion Square|LA22 9SP||188|1cp|o
+The Yan at Broadrayne|h||||LA22 9RU||1cl|1ca|o
+Thorney How|ah||||LA22 9QW||1ac|1al|o
+Tilly's Cottage|mh||||||1ar|1dl|o
+Town Head Farm|mh||||LA22 9RS||1dx|1b0|o
+Victorian House Hotel|h|2||Broadgate|LA22 9TA||18l|1d6|o
+Wray Cottage|mh||||||17f|1an|o
+YHA Hostel Grasmere|ah|||Easedale Road|LA22 9QG||192|1cp|o
+Chalet (nom non renseigné)|ch|||Swan Lane|LA22 9RH||19g|1dg|mo
+Howthwaite|ch||||LA22 9SG||16t|1f9|mo
+Hôtel (nom non renseigné)|h||||LA22 9PU||17k|1c1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17u|1cu|mo

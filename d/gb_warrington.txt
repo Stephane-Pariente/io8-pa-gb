@@ -1,0 +1,25 @@
+@gb_warrington|53.1|-2.8|gb|Warrington
+Daresbury Park Hotel|h|||Daresbury Park|WA4 4BB||1ry|17g|o
+Fir Grove Hotel|h|||Knutsford Old Road|WA4 2LD||25c|1vv|o
+Happy Guests Lodge|mo||||||1hj|1lk|o
+Holiday Inn Warrington|h|||Woolston Grange Avenue|WA1 4PX||2b3|27h|o
+Holly Lodge|h||||||29c|1jo|o
+Park Royal Hotel|h|||Stretton Road|WA4 4NS||1uk|1rv|o
+Parr's Bank Hotel|h|||Winwick Street 7|WA1 1XR||28v|1li|o
+Patten Arms Hotel|h|||Parker Street|WA1 1LS||27j|1j0|o
+Pentahotel Warrington|h|||Aston Avenue|WA3 6ZN||2ho|25n|o
+Premier Inn|h|||Woburn Road|WA2 8RN||2h0|1jr|o
+Premier Inn|h||||||2uf|1mo|o
+Premier Inn|h|||Manchester Road|WA1 4GB||2ao|27i|o
+Premier Inn Warrington Central North|h|||Floyd Drive|WA2 8DB||2d1|1ln|o
+Premier Inn, Warrington North East|h|||Golborne Road|WA2 8LF||2jn|1kk|o
+The Gulliver's Hotel|h||||||2ci|1ec|o
+The Waterside Hotel|h|||Park Boulevard 1430|WA1 1PR||271|1kz|o
+Travelodge|h|||Charon Way|WA5 7YA||2fs|18k|o
+Travelodge|h|||Newton Road 322|WA3 1HD||2tw|1s1|o
+Travelodge|h|||Legh Street|WA1 1UZ||28w|1jy|o
+Village Hotel Warrington|h|||Centre Park Square 120|WA1 1QA||26m|1kx|o
+Villaggio|h|||Folly Lane 5-9|WA5 0LZ||2az|1i2|o
+Appartement touristique (nom non renseigné)|ap||||||2em|1vg|mo
+Hôtel (nom non renseigné)|h||||||2cj|1eb|mo
+Meadow House|ap|||Windmill Lane|WA4 4AZ||1q0|172|mo

@@ -1,0 +1,4 @@
+@gb_inversnaid|56.1|-4.8|gb|Inversnaid
+Inversnaid Lodge|mh||9||FK8 3TU||13z|x2|o
+Inversnaid Bunkhouse|h||||FK8 3TU||14n|zp|o
+Inversnaid Hotel|h|3||By Aberfoyle|FK8 3TU||13r|w4|o

@@ -1,0 +1,105 @@
+@gb_bath|51.2|-2.6|gb|Bath
+Apex City of Bath Hotel|h||177|James Street West|BA1 2DA||1eh|1t9|o
+DoubleTree by Hilton Bath|h|4|173|Walcot Street|BA1 5BJ||1f6|1ux|o
+Premier Inn Bath City Centre|h||112|James Street West 4|BA1 2BX||1e6|1tf|o
+The Yard in Bath|h||14|Monmouth Place|BA1 2AT||1et|1ss|o
+Gray's|mh||12|Upper Oldfield Park 9|BA2 3JX||1co|1rv|o
+Devonshire House|mh||5|Wellsway 143|BA2 4RZ||1at|1t2|o
+Abbey Rectory|mh||||BA2 6RP||1h1|213|o
+Abbey Rise|mh|||Wells Road 97|BA2 3AN||1d5|1t7|o
+Albany Guest House|mh||||BA1 2NB||1f2|1s5|o
+Anabelles|mh|||Manvers Street 6|BA1 1JQ||1dr|1vf|o
+Appletree Guest House|mh|||Pulteney Gardens 7|BA2 4HG||1dy|1xb|o
+Avon Guest House|mh|||Pulteney Gardens 1|BA2 4HG||1dz|1x6|o
+Bailbrook House Hotel|h|||London Road West|BA1 7JD||1jv|21w|o
+Bailbrook Lodge Hotel|h|4||London Road West 31-37|BA1 7HZ||1jf|21e|o
+Bath Backpackers|ah|||Pierrepont Street 13|BA1 1LA||1e3|1vf|o
+Bath Mill Lodge Retreat|h||||BA2 9JF||1ei|1gj|o
+Bath Townhouse|mh|||St James Parade 19|BA1 1UL||1dq|1ug|o
+Bath YMCA|ah|||Broad Street Place|BA1 5LH||1ff|1um|o
+Bathen House|mh|||Newbridge Hill|BA1 3QA||1ga|1ku|o
+Bloomfield House|mh||||BA2 2AS||1aq|1s7|o
+Brindleys|mh|||Pulteney Gardens 14|BA2 4HG||1dy|1xg|o
+Broad Street Townhouse|mh|||Broad Street 32-33|BA1 5LP||1f7|1um|o
+Brocks|mh|||Brock Street 32|BA1 2LN||1fr|1t9|o
+Brooks Guest House|mh|||Upper Bristol Road 1|BA1 2NA||1f5|1rk|o
+Cedar Lodge|mh|||London Road 13|BA1 6BJ||1ii|1zg|o
+Chestnuts House|mh||||BA2 6LY||1g2|1wb|o
+Cornerways|mh|||Upper Bristol Road 47|BA1 2NB||1ey|1sp|o
+Corston Fields Farm|mh|||Corston Fields|BA2 9EZ||1eh|10u|o
+Crescent Guest House|mh|||Crescent Gardens 21|BA1 2NA||1f2|1s1|o
+Dene Villa Guest House|mh|||Newbridge Hill 5|BA1 3PW||1fe|1mx|o
+Dolphin House|mh||||BA1 7EN||1lg|25p|o
+Dorian House|mh|||Upper Oldfield Park 1|BA2 3JX||1cq|1s5|o
+Dukes Hotel|h|||Great Pulteney Street 53-54|BA2 4DN||1fa|1wl|o
+Elgin Villa|mh|||Marlborough Lane 6|BA1 2NQ||1f9|1rl|o
+Foxhill Lodge Guest House|mh|||Fox Hill|BA2 5AT||19x|1vv|o
+Green Hedges|mh|||Grosvenor Bridge Road 5|BA1 6BB||1i9|1zg|o
+Greenways|mh||||BA2 6QF||1g4|1x8|o
+Grosvenor B & B|mh||||BA1 6BB||1i9|1zb|o
+Hampton by Hilton Bath City|h|||Avon Street|BA1 1UP||1e4|1tq|o
+Haringtons Hotel|h||||BA1 1HE||1eu|1u2|o
+Henrietta House|mh|||Henrietta Street 33|BA2 6LR||1f7|1vn|o
+Henry Guest House|mh|||Henry Street 6|BA1 1JT||1dz|1vb|o
+Highways|mh|||Wells Road 143|BA2 3AL||1cq|1se|o
+Hill House Guest Accomodation|mh|||25|BA1 5ED||1gg|1u1|o
+Holiday Inn Express|h||||BA2 3QU||1e5|1qs|o
+Hotel Indigo|h|||South Parade 2-8|BA2 4AA||1e3|1vm|o
+Jane Austen's Courtyard Apartment|ah||||||1fn|1wx|o
+Lamp Post Villa|mh|||Upper Bristol Road|BA1 2NA||1f5|1rn|o
+Leighton Townhouse|mh|||Wells Road 139|BA2 3AL||1cu|1sh|o
+Marlborough House|mh|||Marlborough Lane 1|BA1 2NQ||1f6|1rj|o
+My Hotel Ryugu|mh|||Penn Hill Road 139|BA1 3RU||1h6|1j2|o
+No. 15 Great Pulteney|h|||Great Pulteney Street 13-15|BA2 4BS||1f9|1w5|o
+Oldfields House|mh||||BA2 3AL||1cv|1s9|o
+Percy Place B&B|mh|||London Road 4|BA1 6AR||1ho|1xw|o
+Pulteney House|h||||BA2 4HA||1em|1x8|o
+Queen Charlottes Orangery|mh|||Sydney Place 93a|BA2 6NR||1fa|1xh|o
+Queensberry Hotel|h|||Russell Street 4-7|BA1 2QF||1fz|1ts|o
+Rainbow Wood Farm|mh||||BA2 7AR||1bu|24m|o
+Ramscombe Cottage|mh||||BA1 8EP||1oz|23r|o
+Royal Hotel|h|||Manvers Street|BA1 1JP||1dh|1vk|o
+Royal Park Guest House|mh||||BA1 2NA||1f3|1rx|o
+Saco|h|||Saint James's Parade 37|BA1 1UH||1du|1uh|o
+Spa Villa|mh||||BA2 6EW||1e2|1yw|o
+The Abbey Hotel|h|||North Parade 1-5|BA1 1LF||1e6|1vb|o
+The Ayrlington|h||||BA2 4EZ||1eq|1wx|o
+The Bath House|mh|||Upper Bristol Road 40|BA1 2NB||1f0|1sj|o
+The Bath Priory|h||||BA1 2XT||1gq|1oh|o
+The Bath Spa Hotel|h||||BA2 6JF||1fm|1yo|o
+The Belmont Guest House|mh|||Lansdown Road 7|BA1 5DZ||1fu|1ud|o
+The Bird Hotel|h|||Pulteney Road 18-19|BA2 4EZ||1ez|1ww|o
+The Cedars|mh||||BA1 7SL||1jr|29h|o
+The Edgar Town House|h|||Great Pulteney Street 64|BA2 4DN||1f7|1wb|o
+The Francis Hotel|h||||BA1 2HH||1et|1ts|o
+The Gainsborough Bath Spa|h|||Beau Street|BA1 1QY||1e1|1ud|o
+The Kennard Hotel|mh|||Henrietta Street 11|BA2 6LL||1f8|1vj|o
+The Lansdown Grove Hotel|h|||Lansdown Road|BA1 5EH||1gz|1tm|o
+The Old Mill Hotel|h|||Toll Bridge Road|BA1 7DE||1k2|249|o
+The Old Rectory Bed & Breakfast|mh|||Charlotte Street 15|BA1 2ND||1ew|1sy|o
+The Parade Hotel|h|||North Parade|BA2 4AL||1e6|1vl|o
+The Roseate Villa|h||||BA2 6LX||1fp|1vm|o
+The Royal Crescent Hotel|h||||BA1 2LS||1g5|1sh|o
+The Windsor|mh|||Great Pulteney Street 69|BA2 4DL||1f4|1w3|o
+Travelodge Bath Central|h|||George Street 1|BA1 2EB||1fd|1ue|o
+Travelodge Bath City Centre|h|||Westgate Buildings 6-10|BA1 1EB||1e6|1tz|o
+Travelodge Bath Waterside|h||||BA2 4JP||1dc|1wf|o
+Trim Street House|mh|||Trim Street 14|BA1 1HB||1eq|1u7|o
+Two Crescent Gardens|mh|||Upper Bristol Road|BA1 2NA||1f5|1rm|o
+Villa Claudia|mh||||BA2 6QE||1gi|1xa|o
+Waltons Guest House|mh||||BA1 2NA||1f3|1ry|o
+Wentworth House|h||||BA2 2AP||1bc|1sj|o
+Weston Lawn|mh|||Lucklands Road|BA1 4AY||1i6|1n7|o
+White Guest House|mh|||Pulteney Gardens 23|BA2 4HG||1dw|1x9|o
+YHA Bath|ah|||Bathwick Hill|BA2 6LA||1dw|203|o
+Z hotel|h|||Saw Close 7|BA1 1EY||1eh|1u4|o
+eight|h|||North Parade Passage 3|BA1 1NX||1e8|1v4|o
+Maison d'hôtes (nom non renseigné)|mh||3|The Batch 9|BA1 7DR||1l7|25g|mo
+The Apartment, Bath|ap||2|Sussex Place 7a|BA2 4LA||1d2|1wg|mo
+Bath Breaks Apartments|ap||||||1ep|1se|mo
+Gravitas House|ap||||BA1 2RS||1g7|1tg|mo
+Ground floor appartment Wells Road|ap||||||1d4|1sv|mo
+Maison d'hôtes (nom non renseigné)|mh||||BA2 4HJ||1ds|1x7|mo
+Maison d'hôtes (nom non renseigné)|mh||||BA2 9EB||13w|1an|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sydney Place 95|BA2 6NE||1fd|1xd|mo
+No. 17|ap|||Pulteney Road 17|BA2 4EZ||1f2|1ww|mo

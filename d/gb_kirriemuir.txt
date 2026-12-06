@@ -1,0 +1,27 @@
+@gb_kirriemuir|56.5|-3.3|gb|Kirriemuir
+Airlie Arms Hotel|h||10|St Malcolm's Wynd 4|DD8 4HB||1ca|29u|o
+Cortachy House|mh||||DD8 4LX||1qb|2dy|o
+Glen Clova Hotel|h||||DD8 4QS||2no|1id|o
+Glen Doll Lodge|h||||DD8 4RD||2vi|vz|o
+House of Mark|h||||||36v|2yw|o
+Prosen Hostel|ah||||DD8 4SA||25r|1j1|o
+Rottal Bothy|mh||||DD8 4QT||2fl|22v|o
+Rottal Farm Cottage|mh||||DD8 4QT||2fh|224|o
+Rottal Farmhouse|mh||||DD8 4QT||2fc|22e|o
+The Thrums|h|||Bank Street 25|DD8 4BE||1c6|2an|o
+Whitehillocks Cottage|mh||||DD8 4QU||293|225|o
+Whitehillocks Farm House|mh||||DD8 4QU||28y|223|o
+Appartement touristique (nom non renseigné)|ap||||||1c3|2ab|mo
+Brandy Burn House|ch||||DD8 4QS||2nk|1ht|mo
+Chalet (nom non renseigné)|ch||||DD8 4QS||2l9|1oy|mo
+Chalet (nom non renseigné)|ch||||DD8 4QP||20b|25e|mo
+Downie Park House|ch||||||1nr|2kc|mo
+Old Mill Lodge|ch||||||2no|1i6|mo
+The Bothy|ch|||Forfar Road|||1bb|2ar|mo
+The Bothy|ch||||DD8 4QU||26f|248|mo
+The Clova Lodges|ch||||||2no|1ja|mo
+The Dairy|ch||||||1bb|2an|mo
+The Glen Lodges|ch||||||2nr|1iu|mo
+The Hideaway Lodges|ch||||||2nv|1iw|mo
+The Nook & Cranny|ch|||Glengate 1-3|||1c6|29v|mo
+Wellbank Cottage|ch||||||1ql|2jq|mo

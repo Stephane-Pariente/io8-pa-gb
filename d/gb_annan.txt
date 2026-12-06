@@ -1,0 +1,9 @@
+@gb_annan|54.8|-3.5|gb|Annan
+Corner House Hotel|h|||Lady Street 1|DG12 5DA||1g3|1u5|o
+Queensberry Arms|h|||High Street 47|DG12 6AD||1fy|1tt|o
+Shore Gate House|mh||||||16t|282|o
+The Powfoot Golf Hotel|h||||||1d2|19y|o
+Wallsend Guest House & Glamping Pods|mh||||||167|27q|o
+River View Cottages|ap||3|Port Street 4|DG12 6BF||1fx|1t7|mo
+Chalet (nom non renseigné)|ch||||||1ck|18m|mo
+Pawfoot|ch||||||1en|18a|mo

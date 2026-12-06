@@ -1,0 +1,16 @@
+@gb_yeovil|50.8|-2.9|gb|Yeovil
+Halfway House|h|||Ilchester Road|BA22 8RE||1bz|1rv|o
+Jessops Bed and Breakfast|mh||||BA21 3PX||1a6|1rm|o
+Lanes Hotel|h||||||xa|1n0|o
+Little Barwick House|h||||||y3|244|o
+Manor Hotel|h|||Hendford 28|BA20 1TG||130|21e|o
+Montacute Country Tearooms B & B|mh||||||15e|1fa|o
+Northover Manor|h||||||1ks|1ox|o
+Premier Inn Yeovil Airfield|h||||||13e|1rg|o
+Premier Inn Yeovil Town Centre|h|||Old Station Road 10|BA20 1FA||136|248|o
+The Globe & Crown|h||||||131|229|o
+The Keep|h|||South Street 8|BA20 1QE||132|22a|o
+The Preston|h|||Preston Road 64|||14i|1xm|o
+The Warehouse|h||||||134|22e|o
+Travelodge|h||||||1py|1us|o
+Hôtel (nom non renseigné)|h||||||z5|1sw|mo

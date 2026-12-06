@@ -1,0 +1,9 @@
+@gb_buckfastleigh|50.3|-4.0|gb|Buckfastleigh
+Furzleigh Mill Hotel|h||||TQ11 0JP||1gl|1rx|o
+Kilbury Manor Bed & Breakfast|mh|||Colston Road|||1dl|1tt|o
+South Dartmoor Bunkhouse (Groups only)|ah|||Crest Hill 11|TQ11 0AN||1e7|1o7|o
+Station House|mh||||||zb|1a5|o
+The Pack Horse Inn|mh||||||z2|1a3|o
+Apple Loft Cottage|ap|||Colston Road|TQ11 0LN||1dl|1ts|mo
+Chalet (nom non renseigné)|ch||||||177|212|mo
+Hôtel (nom non renseigné)|h||||||1bo|1ty|mo

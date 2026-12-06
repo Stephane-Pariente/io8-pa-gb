@@ -1,0 +1,25 @@
+@gb_conwy|53.0|-4.0|gb|Conwy
+Hilton Garden Inn Snowdonia|h|4|106|Conway Road|LL32 8QE||1h2|185|o
+Y Capel|mh||11|Church Street|LL32 8LD||25y|1bb|o
+Beechwood Court|h|||Mountain Road|LL32 8PY||26v|18c|o
+Bron Y Gader|ah||||||1m0|xf|o
+Bryn Corach|h||||||25c|194|o
+Bryn Derwen Guest House|mh|||Llanrwst Road|LL32 8LT||24v|1ar|o
+Bryn Guesthouse|mh|||Sychnant Pass Road|LL32 8NS||25t|1aa|o
+Caer Rhun Hall|h||||LL32 8HX||1oi|194|o
+Castle Bank Hotel|h|||Mount Pleasant|LL32 8NY||261|1a7|o
+Castle Hotel|h|||High Street|LL32 8DB||264|1bi|o
+Coed-mawr Hall|mh||||LL32 8YN||1sw|11e|o
+Groes Inn|h|||Llanrwst Road|LL32 8TN||1x7|19v|o
+Gwern Borter Manor|h||||LL32 8YL||1ur|14z|o
+Gwynfryn Bed & Breakfast|mh|||York Place 4|LL32 8AB||262|1az|o
+Llewelyn B & B|mh|||Mount Pleasant|LL32 8NY||25z|1a9|o
+Number 18|mh|||Rose Hill Street 18|LL32 8LD||25t|1bh|o
+Park Hall Hotel|h|||Bangor Road|LL32 8DP||276|17y|o
+Rowen Bunkhouse/|ah||||||1s6|xl|o
+Sychnant Pass Hotel|h||||||24q|111|o
+The Lodge Hotel|h|||Llanrwst Road|LL32 8YX||1le|16f|o
+Tir Y Coed Country House Hotel|h||||LL32 8TP||1sa|144|o
+Ty Gwyn Hotel|mh||||LL32 8YU||1s1|12r|o
+Whinward House|mh|||Whinacres 33|LL32 8ET||27t|180|o
+YHA Conwy|ah|||Sychnant Pass Road|LL32 8AJ||25e|18s|o

@@ -1,0 +1,44 @@
+@gb_stokeontrent|52.8|-2.5|gb|Stoke-on-Trent
+DoubleTree by Hilton Stoke on Trent|h|4|147|Festival Way|ST1 5BE||1qy|2cg|o
+Hilton Garden Inn Stoke on Trent|h|4|140|Potteries Way|ST1 4QA||1pk|2h8|o
+North Stafford Hotel|h|3|88|Station Road|ST4 2AE||1lw|2gx|o
+Alton Towers Hotel|h||||||1fa|4tt|o
+Bank House|mh||||||1d7|4om|o
+Best Western Stoke-on-Trent City Centre Hotel|h|||Trinity Street 66|ST1 5NB||1qr|2gy|o
+Cbeebies Land Hotel|h||||||1f5|4tv|o
+Chained Oak|mh||||||1g1|4md|o
+Dimmingsdale Youth Hostel|ah||||||1gn|4g9|o
+Dove Meadow|mh||||||1bh|4zu|o
+Enchanted Village|h||||||1f5|4ur|o
+Fieds Farm B&B|mh||||||1es|4ab|o
+Holiday Inn Express|h||||||1go|2j9|o
+Manor House Hotel|h|||Audley Road|ST7 2QQ||283|1k4|o
+Moorville Hall Hotel|h||||||1n3|3a9|o
+Park View Guest House|mh||||||1f0|3z9|o
+Premier Inn|h|||Stone Road|ST4 8AX||19b|2cl|o
+Premier Inn Stoke-on-Trent (Hanley)|h|||Etruria Road|ST1 5NH||1qf|2fa|o
+Splash Landings Hotel|h||||||1ff|4t8|o
+The Beehive Guest House|mh||||||1k4|4gn|o
+The Bridge House Hotel and Restaurant|h||||||1dw|4o2|o
+The Crescent|h|||Battisson Crescent|ST3 4DS||1ek|2tf|o
+The Crown Hotel|h|||King Street 545|ST3 1HD||1gs|2t6|o
+The Gatehouse|mh||||||1j8|4g6|o
+The George Hotel|h|||Swan Square 11|ST6 2AE||1w3|2ck|o
+The Laurels Bed and Breakfast|mh|||Star Bank|ST10 3BN||1js|4hv|o
+The Malt House|mh||||||1d2|4nw|o
+The Manor|h||||||1fn|3x1|o
+The Mousehole|mh||||||1po|4i7|o
+The Plough|mo||||||1hv|2fm|o
+The Railway Inn|h||||||1ph|44k|o
+The Stables|mh||||||1lb|4td|o
+The Upper House Hotel|h|||The Green|ST12 9AE||12t|2n5|o
+The Weather Vane|h||||||1bn|36r|o
+Tollgate Hotel|h|||Ripon Road|ST3 3BS||1be|2o6|o
+Travelodge|h|||Longton Road|ST4 8BU||19t|2gm|o
+Travelodge|h||||||22q|19a|o
+Travelodge Newcastle-under-Lyme Central|h|||Newcastle Road|ST7 1UP||21d|1wa|o
+Caldon Cottage|ch|||Post Lane|ST9 9DU||23j|313|mo
+Foxtwood Cottages|ch|||Foxt Road|ST10 2HJ||1qz|455|mo
+Hôtel (nom non renseigné)|h||||||28g|1b0|mo
+Maison d'hôtes (nom non renseigné)|mh|||514|||1b3|2el|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hs|4o7|mo

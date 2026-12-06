@@ -1,0 +1,5 @@
+@gb_farsawrey|54.2|-3.1|gb|Far Sawrey
+Brimstock Cottage|ch||||LA22 0LQ||15o|14a|mo
+Hawkrigg Farm|ch||||LA22 0LL||14t|14v|mo
+High Strawberry Gardens|ch||||LA22 0LR||1ay|17i|mo
+Low Strawberry Gardens|ch||||LA22 0LR||1ax|17i|mo

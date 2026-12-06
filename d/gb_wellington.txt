@@ -1,0 +1,6 @@
+@gb_wellington|50.8|-3.5|gb|Wellington
+Greenham Hall|mh||||TA21 0JJ||1c2|1eq|o
+The Blackbird Inn|mh|||Heatherton Park Road|TA21 9HX||1fs|2ej|o
+The Cleeve Spa & Hotel|h|||Mantle Street|TA21 8SN||1c9|20v|o
+Travelodge Wellington Somerset|h|||Westpark|TA21 9AD||1ej|29t|o
+Jurston Barn|ch||6|Jurston Lane|TA21 9PQ||1cy|27r|mo

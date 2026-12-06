@@ -1,0 +1,65 @@
+@gb_whitby|54.2|-1.1|gb|Whitby
+Arundel House Hotel|h|||Bagdale|YO21 1QJ||26t|3ou|o
+Bagdale Hall Hotel & Restaurant|h|||Bagdale 1|YO21 1QL||275|3pz|o
+Beggars Bridge B&B|mh||||YO21 2QL||1uh|2db|o
+Birtley House B&B|mh|||Station Road|YO22 4RL||1t1|4d3|o
+Blencathra Guest House|mh|||Crescent Avenue 13|YO21 3ED||27y|3pd|o
+Bramblewick B&B|mh|||Havelock Place 3|YO21 3ER||285|3pv|o
+Broom House|h|||Broom House Lane|YO21 1XD||1tu|2im|o
+Chiltern|mh|||Normanby Terrace 13|YO21 3ES||284|3ph|o
+Church House Farm|mh||||YO21 2NH||1wj|1cy|o
+Dillons of Whitby|mh|||Chubb Hill Road 14|YO21 1JU||26w|3os|o
+Dunsley Hall|h|||Dunsley Lane|YO21 3TL||283|39c|o
+Galatea|mh||||YO22 4JY||256|43p|o
+George Hotel|h|||Baxtergate 38|YO21 1BN||278|3qb|o
+Glendale House|mh|||The Common|YO22 5AN||1ji|2xf|o
+Glenora|mh||||YO21 3EA||27p|3oq|o
+Hornblower Lodge|mh||||YO22 4JY||25m|431|o
+Inn On The Moor|h|||Mill Green Way|YO22 5LZ||1ju|2yn|o
+Intake Farm|mh||||||1qm|3he|o
+Jet Black Jewel|h||||||27r|3q1|o
+Larpool Hall|h|||Larpool Drive|YO22 4ND||23f|3qy|o
+Mallyan Spout Hotel|h|||The Common|YO22 5AN||1ib|2vj|o
+Marstons Inns|mo||||||23o|3u1|o
+Nook Barn|mh||||YO21 2NJ||1qe|17r|o
+Number 5 B&B|mh|||Havelock Place 5|YO21 3ER||287|3pv|o
+Pannett House|mh|||Normanby Terrace 14|YO21 3ES||284|3pg|o
+Riftswood B&B|mh|||Ladysmith Avenue 5|YO21 3HX||28i|3nf|o
+Rowantree Farm|mh||||YO21 2LE||1y1|1f7|o
+Royal Hotel|h||||YO21 3HA||28l|3q9|o
+Ruswarp Hall|h|||High Street 4 - 6|YO21 1NH||23g|3mr|o
+Stepping Stones Cottage|mh||||||1zl|248|o
+Storrbeck Guest House|mh|||Crescent Avenue 9|YO21 3ED||280|3pd|o
+Sunnyvale House|mh|||Normanby Terrace 12|YO21 3ES||284|3pi|o
+The Angel Hotel|h|||New Quay Road 1|YO21 1DH||27g|3r1|o
+The Board Inn|h|||Lealholm Lane|YO21 2AJ||1zp|249|o
+The Cottage|mh|||Brook Lane|YO21 2LD||209|1fd|o
+The Florence|mh|||Broomfield Terrace 4|YO21 1QP||272|3pf|o
+The Grove|mh|||Bagdale 36|YO21 1QL||26t|3p2|o
+The Horseshoe Hotel|h||||YO21 1XE||1tg|2ko|o
+The Lake House|h||||YO21 3ST||28s|3dd|o
+The Postgate Inn|h||||YO21 1UX||1u1|2mc|o
+The Resolution|h|||Skinner Street 1|YO21 3AH||27l|3q7|o
+The Stables at Cross Buts|h|||Guisborough Road|YO21 1TL||25l|3h1|o
+The White Owl Apartments|mh||||||1t4|4d0|o
+Thorpe Hall|mh|||Middlewood Lane|YO22 4TT||1s8|49s|o
+Ugthorpe Lodge|h||||YO21 2BE||28b|2dk|o
+Victoria Hotel|h|||Station Road|YO22 4RL||1t0|4d6|o
+Wayfarer|mh||||||1t3|4d1|o
+West Royd B&B|mh||||||1t3|4d2|o
+YHA Boggle Hole|ah|||Mill Bank, Fylingthorpe|YO22 4UQ||1pw|4e0|o
+YHA Whitby|ah||||||27u|3si|o
+York House Hotel|h||||||1yb|42v|o
+Airy Hill Holiday Park|ch|||Airy Hill|YO21 1PZ||258|3qg|mo
+Applegarth Holiday Cottage|ch||||YO22 5QW||1tb|2we|mo
+Captain Cook's Haven|ch||||YO22 4JE||23x|3pl|mo
+Chalet (nom non renseigné)|ch||||||20q|2sw|mo
+Croft Farm Holiday Cottages|ch||||YO21 1NY||23k|3mk|mo
+Eskmoor Cottage|ch|||High Street 3A|YO21 1NH||23h|3mk|mo
+Gulls Cry Holiday Cottage|ch|||Oswy Square 1/2, Oswy Square, Whitby|YO21 3DG||27s|3qi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21l|1y2|mo
+Old School House|ch||||||1s4|48x|mo
+Rose Cottage|ch||||||1s1|49h|mo
+Sheepdip Cottage|ch||||||1ql|2jr|mo
+The Pamper Lodge|ch||||YO21 1RY||204|3ak|mo
+Trailways|ch||||YO22 4LB||203|40s|mo

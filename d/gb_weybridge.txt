@@ -1,0 +1,7 @@
+@gb_weybridge|51.2|-0.6|gb|Weybridge
+Brooklands Hotel|h|||Brooklands Drive|KT13 0SL||16j|zz|o
+Hand and Spear Hotel|h|||Old Heath Road|KT13 8TX||195|134|o
+Oatlands Chaser Hotel|h|||Oatlands Chase 25|KT13 9RW||1cm|1bs|o
+Oatlands Park|h|4||Oatlands Drive 146|KT13 9HB||1cp|17s|o
+The Ship Hotel|h|||High Street 70|KT13 8BQ||1cd|13y|o
+Maison d'hôtes (nom non renseigné)|mh|||Cavendish Road|||16t|15n|mo

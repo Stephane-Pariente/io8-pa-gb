@@ -1,0 +1,8 @@
+@gb_kilmarnock|55.4|-4.7|gb|Kilmarnock
+Dean Park Guest House|mh||6|Wellington Street 27|KA3 1DW||1no|1l0|o
+Dalmusternock Farmhouse Bed and Breakfast|mh||||KA3 6AG||1vt|1w3|o
+Langside Bed and Breakfast|mh|||Main Road 39a|KA3 6AL||1za|1yk|o
+Loudoun Mains Country Club|h||||||1p8|2sb|o
+Park Hotel|h|||Rugby Road|KA1 2DP||1kn|1gn|o
+Premier Inn|h||||||1kb|1au|o
+Travelodge|h||||KA1 5LQ||1is|1re|o

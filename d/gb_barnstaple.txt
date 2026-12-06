@@ -1,0 +1,26 @@
+@gb_barnstaple|50.9|-4.2|gb|Barnstaple
+Weirholme Annex|mh||1|Burlington Grove|EX32 9BW||1b7|17k|o
+Barnstaple Hotel|h|||Braunton Road|EX31 1LE||1fg|ym|o
+Broomhill Art Hotel|h||||||1n4|15d|o
+Crossways B&B|mh||||||1f0|113|o
+Fox And Goose|mh||||EX31 4PE||27p|293|o
+Heddons Gate Hotel.|h||||||2gn|24p|o
+Higher Bodley Farm|mh||||||29s|29k|o
+Hunter's Inn|h||||EX31 4PY||2g0|23s|o
+Imperial Hotel|h||||||1d8|13m|o
+Moorlands Hotel|mh||||EX31 4RA||2c0|2f6|o
+Premier Inn|h||||EX32 8RY||1c7|1ab|o
+Tawstock Castle|h||||||180|11u|o
+The Old Rectory Hotel|h||||||2h8|292|o
+The Royal and Fortescue Hotel|h|3||Boutport Street 61|EX31 1HG||1do|13e|o
+Travelodge|h||||||19d|w5|o
+West Ilkerton Farm|mh||||||2ch|2ni|o
+Westland Farm|mh||||||223|24k|o
+Appartement touristique (nom non renseigné)|ap||||||1ja|wf|mo
+Chalet (nom non renseigné)|ch||||||228|1u1|mo
+Hôtel (nom non renseigné)|h||||||1n5|15d|mo
+Hôtel (nom non renseigné)|h||||||22b|1u1|mo
+Mannacott Farm|ap||||EX31 4QS||2fv|26k|mo
+Martinhoe Cleave Cottages|ch||||||2gh|24f|mo
+The Shippon at Higher Dean Farm|ch|||Dean Lane|EX31 4PJ||28j|1tu|mo
+Woolley Lodge|ch||||||1tu|1hw|mo

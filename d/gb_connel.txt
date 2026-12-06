@@ -1,0 +1,5 @@
+@gb_connel|56.3|-5.5|gb|Connel
+Falls of Lora Hotel|h||30||PA37 1PB||16l|wt|o
+Grove House|mh|||Connel Village Loop Road|PA37 1PA||16o|wl|o
+Cnocaruan|ch||||||174|us|mo
+Loch View|ch||||||16w|vk|mo

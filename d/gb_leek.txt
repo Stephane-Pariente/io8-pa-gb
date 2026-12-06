@@ -1,0 +1,22 @@
+@gb_leek|52.9|-2.2|gb|Leek
+Broadmeadows Farm|mh||||ST13 7ST||1jn|2ir|o
+Fenns Barn|mh||||||1lb|2gk|o
+Foggs Barn|mh||||ST13 7ST||1la|2gm|o
+Greyhound Inn|mh|||Leek Road|SK17 0JN||1qv|2ir|o
+Lowes Farm Holiday Cottages B&B|mh||||||1cv|2hr|o
+Moorland View Farm|mh||||||18k|29n|o
+Peak Weavers Hotel|h|||King Street 21|ST13 5NW||1ki|1ce|o
+Premier Inn|h|||Ashbourne Road|ST13 5DG||1l2|1dz|o
+Roaches Bunkhouse|ah|||Roach Road|ST13 8TY||1vz|1o0|o
+Roaches Holiday Cottages|mh|||Roach Road|ST13 8TY||1x0|1ly|o
+Rudyard Hotel|h|||Lake Road|ST13 8RN||1pa|yv|o
+The Cottage|ah||||||28n|1gu|o
+The Farmhouse|ah||||||28s|1gq|o
+The Green Man Motel|h|||Compton 38|ST13 5NH||1kg|1cm|o
+The Mill at Gradbach|h||||||292|1gk|o
+Waterslacks Camping Barn|mh||||||1k2|2jn|o
+White Hart|mh||||||1lg|1cm|o
+Wills Bunk Barn|mh||||ST13 7ST||1ku|2hj|o
+Ballfields Barn|ch||||||1dg|1mv|mo
+Shawside Farm|ch||||ST13 8UQ||22n|1lu|mo
+The Farmhouse at Gradbach Mill|ch||||||28x|1gg|mo

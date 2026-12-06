@@ -1,0 +1,9 @@
+@gb_ibsley|50.7|-1.9|gb|Ibsley
+Dairy Cottage|mh|||Mockbeggar Lane|BH24 3PR||1er|v8|o
+Gorley Tea Rooms Bed & Breakfast|mh||||||1l7|ze|o
+Lowlands|mh||||||1ey|wt|o
+Thatched Eaves|mh|||Salisbury Road|BH24 3PP||1fa|v1|o
+Maison d'hôtes (nom non renseigné)|mh||||||1k0|xb|mo
+The Bothy|ch||||||1f9|1a4|mo
+The Byre|ch||||||1f5|19u|mo
+The Drey|ch||||||1f8|1a4|mo

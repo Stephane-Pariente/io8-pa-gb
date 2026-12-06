@@ -1,0 +1,6 @@
+@gb_southwold|52.2|1.5|gb|Southwold
+The Crown|h||14|High Street 90|IP18 6DP||z6|1do|o
+Sutherland House|h|||High Street 56|IP18 6DN||ze|1d9|o
+The Bay Hotel|h|||Station Road|IP18 6AY||10b|1cq|o
+The Swan|h|4||Market Place|IP18 6EG||z3|1dx|o
+Chalet (nom non renseigné)|ch||||||13i|1fz|mo

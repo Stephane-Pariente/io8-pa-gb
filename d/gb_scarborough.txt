@@ -1,0 +1,84 @@
+@gb_scarborough|54.0|-0.7|gb|Scarborough
+Wrea Head Hall Hotel|h||24|Barmoor Lane|YO13 0PB||2co|1uz|o
+Kenways Guest House|mh||7|Victoria Park Avenue 9|YO12 7TR||28g|29j|o
+The Cordelia|mh||7|Esplanade Road 51|YO11 2AT||23h|2aw|o
+Ivy by the Sea|h||6|Sandside 50|YO11 1PG||26y|2eq|o
+Admiral|mh|||West Square 13|YO11 1TW||25v|29f|o
+Ambassador Spa Hotel|h|||Esplanade 36-38|YO11 2AY||23l|2c1|o
+Ascot|mh|||West Square 11|YO11 1TW||25v|29g|o
+Ashburton Hotel|h|||Valley Road 43|YO11 2LX||24f|293|o
+Barrington Guest House|mh|||Palace Hill 3|YO11 1NL||26u|2cw|o
+Bay House|h|||Esplanade Road 9|YO11 2AS||23t|2bq|o
+Bike and Boot|h||||||25q|2bj|o
+Black Lion|mh|||North Street 12|YO11 1DF||26j|2b3|o
+Blands Cliff Lodge|mh|||Bland's Cliff|YO11 1NR||26n|2c9|o
+Boston|h|||Blenheim Terrace, Queen's Parade 1-2|YO12 7HF||27x|2b3|o
+Carlton House|h|||Carlton Terrace 1-3|||24b|2ba|o
+Clarence Gardens Hotel|h|||Blenheim Terrace, Queen's Parade 4-5|YO12 7HF||27w|2b5|o
+Cliffside|mh|||North Marine Road 79-81|YO12 7HT||281|2ap|o
+Collingham Hotel|mh|||North Marine Road 74|YO12 7PE||27w|2ao|o
+Crown Spa Hotel|h|||Esplanade|YO11 2AG||24w|2bf|o
+Cumberland Hotel|h|||Belmont Road|YO11 2AB||250|2b4|o
+Delmont Hotel|h|||Blenheim Terrace, Queen's Parade 18-19|YO12 7HE||27q|2bm|o
+Earlsmere Hotel|mh|||Belvedere Road 5|YO11 2UU||230|2bv|o
+Glaisdale|mh|||West Street 49|YO11 2QR||231|2by|o
+Glenroyd|mh|||West Square 4|YO11 1TW||25u|29m|o
+Granby Hotel|h|||Queen Street|YO11 1HL||27c|2bi|o
+Grand Hotel|h|||Saint Nicholas Cliff|YO11 2ET||25x|2bw|o
+Grand Villa Heights|h|||Ravenscar|YO13 0ET||33p|1m5|o
+Green Gables|h|||West Bank|YO12 4DX||240|266|o
+Hackness Grange Hotel|h|||Broxa Lane|YO13 0JX||2ao|1di|o
+Highlander Hotel|h|||Esplanade 15-15|YO11 2AF||24q|2bf|o
+Hotel Inspirations|h||||YO12 7HU||28g|2a2|o
+Ivy Dene|mh|||West Square 3|YO11 1TW||25u|29n|o
+Lonsdale Villa|mh|||Lonsdale Road|YO11 2QY||236|2bs|o
+Mansion House|h|||Esplanade 45|YO11 2AY||23f|2c4|o
+Mountain View|mh|||West Street 32|YO11 2QP||23c|2bq|o
+Norbreck Hotel|h|||Castle Road 134|YO11 1HY||27p|2cr|o
+Olivers|mh|||West Street 34|YO11 2QP||23c|2br|o
+Ox Pasture Hall|h||||||285|1t1|o
+Palace Hill Hotel|h|||Palace Hill|YO11 1NL||26u|2cu|o
+Park View Guesthouse|mh|||Peasholm Drive 105|YO12 7NB||28e|290|o
+Peasholm Park Vegan B&B|h|||Victoria Park 21-23|YO12 7TS||28h|29d|o
+Premier Inn|h|||Falconers Road|YO11 2EN||260|2b5|o
+Premier Inn|h||||||2a5|275|o
+Queenscliffe|mh|||North Marine Road 69|YO12 7HT||27z|2ar|o
+Ramshill Hotel|h|||Ramshill Road 66|YO11 2QG||23t|2al|o
+Red Lea hotel|h|||Prince of Wales Terrace|YO11 2AJ||247|2bo|o
+Rivelyn Hotel|h|||Crown Crescent 1|YO11 2BJ||24k|2av|o
+Riviera Town House|h|||St Nicholas Cliff|YO11 2ES||25z|2bi|o
+Rockside Hotel|h|||Blenheim Terrace, Queen's Parade 15|YO12 7HF||27s|2bf|o
+Royal Hotel|h|||St. Nicholas Street|YO11 2HE||267|2bo|o
+Ryndle Court Hotel|h|||Northstead Manor Drive 45-47|YO12 6AF||28n|26y|o
+Scarborough Youth Hostel|ah|||Burniston Road|YO13 0DA||2bz|24k|o
+Serenity Guest House|mh|||Saint Nicholas Cliff 15|YO11 2ES||25y|2bj|o
+Seventeen|mh|||West Street 17|YO11 2QN||23q|2b7|o
+Shorehouse|mh|||West Street 52|YO11 2QP||237|2bw|o
+The Cavendish|mh|||Esplanade Road 53|YO11 2AT||23h|2av|o
+The Clifton|h|||Queen's Parade|YO12 7HX||28o|29z|o
+The Croft|mh|||North Marine Road 87|YO12 7HT||283|2am|o
+The Derwent|mh|||Esplanade Gardens 15|YO11 2AW||23s|2bc|o
+The Esplanade Hotel|h|||Belmont Road|YO11 2AB||255|2bi|o
+The Falcon Inn|h||||YO13 0DY||2uk|1hv|o
+The Ganton Greyhound|h|||Main Road|YO12 4NX||1fs|1mx|o
+The Grosvenor|h|||Grosvenor Road 51|YO11 2LZ||24l|29o|o
+The Helaina|h|||Blenheim Terrace, Queen's Parade 14|YO12 7HF||27t|2be|o
+The Maynard|mh|||Esplanade Gardens 16|YO11 2AW||23s|2ba|o
+The New Southlands hotel|h|||West Street|YO11 2QW||23t|2b1|o
+The Poulter Hotel|mh|||West Square 20|YO11 1TW||25s|29d|o
+The Redcliff hotel|h|||Prince of Wales Terrace 18|YO11 2AL||240|2b5|o
+The Stuart House Hotel|h|||Queen's Parade|YO12 7JB||27n|2ca|o
+The Victoria Hotel|h|||Westborough 79|YO11 1TP||25q|29h|o
+The Waves|mh|||Esplanade Road 39|YO11 2AT||23l|2b6|o
+Travelodge|h|||St Nicholas Cliff|YO11 2EU||25v|2bk|o
+Weston Hotel|h|||Esplanade 33-34|YO11 2AR||23w|2bt|o
+32 Sandside|ch|||Sandside 32|YO11 1PG||26w|2e9|mo
+Atlantis|ap|||North Marine Road 73|YO12 7HT||280|2aq|mo
+Blenheim Holiday Flatlets|ap|||Blenheim Terrace, Queen's Parade 7|YO12 7HF||27v|2b7|mo
+Cherry Trees|ap|||North Marine Road 72|YO12 7PE||27w|2ao|mo
+Harbourside Apartments|ap|||Sandside|YO11 1PE||26y|2du|mo
+Herring Girl House|ch|||Sandside 33|YO11 1PG||26w|2ea|mo
+Hôtel (nom non renseigné)|h||||||2ao|1dh|mo
+Lawnswood|ap|||Aberdeen Walk 30-32|YO11 1XW||26j|2ac|mo
+Mariner's House|ap|||Merchant's Row 1-2|YO11 1NQ||26n|2cm|mo
+The Haven|ch|||Esplanade Gardens 9|YO11 2AW||23u|2bi|mo

@@ -1,0 +1,22 @@
+@gb_broadway|51.9|-2.1|gb|Broadway
+Bell B & B|mh||||||16z|1y7|o
+Broadway Hotel|h|||The Green 11|WR12 7AB||11n|1tu|o
+Brook House B&B|mh||||||12w|1rz|o
+Buckland Manor Hotel|h||||WR12 7LY||xx|1oe|o
+Burhill Farm B & B|mh||||||y3|1pq|o
+Collin House|mh|||Collin Lane|WR12 7PB||15x|1qc|o
+Cowley House B & B|mh|||Church Street 7|WR12 7AE||11k|1tg|o
+Dormy House|h||||WR12 7LF||137|23p|o
+Dove Cottage|mh|||Colletts Fields|||125|1wu|o
+George Apartments|h||||||11z|1ui|o
+Hadley House|mh|||Leamington Road 6A|WR12 7DZ||126|1vn|o
+Manor Farm B&B|mh||||||1ae|26f|o
+Mount Pleasant Farm B&B|mh|||Hinton Road|WR12 7HZ||16f|1c2|o
+Old Station House Bed & Breakfast|mh|||Station Road|WR12 7DF||13u|1ro|o
+Olive Branch Guest House|mh|||High Street 78|WR12 7AJ||11x|1w1|o
+Sheepscombe House B & B|mh||||||rw|1sh|o
+Smallbrook Cottage B&B|mh||||||14h|1v3|o
+The Fish Hotel|h||||||14s|1zq|o
+The Lodge at Broadway|h||||||11x|1uk|o
+The Lygon Arms|h|||High Street 28|WR12 7DU||11x|1uf|o
+Chalet (nom non renseigné)|ch|||Back Lane|||122|1u8|mo

@@ -1,0 +1,8 @@
+@gb_uptonwarren|52.1|-2.3|gb|Upton Warren
+Bluemont Hotel|h|||Worcester Road|B61 7ET||1l1|1jp|o
+Chateau Impney Hotel|h||||||1ca|1ak|o
+Holiday Inn Express Droitwich Spa|h||||WR9 7PA||1gn|1e1|o
+Raven Hotel|h||||||1ag|15w|o
+St Andrew's Town Hotel|h||||WR9 8AL||19b|14j|o
+The Durrance|mh||||B61 9EL||1ub|1at|o
+Travelodge|mo||||||1f4|1c8|o

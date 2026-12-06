@@ -1,0 +1,4 @@
+@gb_garsdalehead|54.2|-2.5|gb|Garsdale Head
+The Garsdale Retreat|mh||||LA10 5PW||xz|1ao|o
+The Old Joinery|mh|||A684|LA10 5PJ||te|117|o
+Baugh Fell View|ch||||||y2|1bd|mo

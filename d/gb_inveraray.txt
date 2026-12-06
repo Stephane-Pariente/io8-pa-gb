@@ -1,0 +1,12 @@
+@gb_inveraray|55.9|-5.5|gb|Inveraray
+Publishers Cottage|mh||2||||13q|2g9|o
+Inveraray Hostel|ah|||Dalmally Road|PA32 8XD||2k6|39p|o
+Loch Fyne Hotel & Spa|h|||Shore Street|PA32 8XT||2i6|393|o
+Lochgair Hotel|h||||||191|18r|o
+Rudha-Na-Craige, B&B|mh|||The Avenue|PA32 8YX||2hr|38u|o
+The George Hotel|h|||Main Street East|PA32 8TT||2js|3ao|o
+The Inveraray Inn|h|||Front Street|PA32 8XB||2k4|3ae|o
+Ballimore Bothy|ch||||||u0|1dc|mo
+Barr Cottage|ch|||Minard|PA32 8YB||1lz|1sk|mo
+Chalet (nom non renseigné)|ch||||||1l5|29q|mo
+Newton Hall|ch|||Main Street South|PA32 8UH||2iv|39m|mo

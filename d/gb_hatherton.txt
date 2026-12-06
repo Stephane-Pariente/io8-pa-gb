@@ -1,0 +1,3 @@
+@gb_hatherton|52.5|-2.2|gb|Hatherton
+Premier Inn|h||||||1e2|15x|o
+The Roman Way|h|||Watling Street|WS11 1SH||1dw|14p|o

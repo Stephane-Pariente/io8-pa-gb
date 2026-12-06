@@ -1,0 +1,4 @@
+@gb_borth|52.3|-4.2|gb|Borth
+Glanmor Hotel|h||||SY24 5JP||1hu|158|o
+Llety Ceiro|mh||||||16x|1d4|o
+YHA Borth|ah|2|||SY24 5JS||1il|158|o

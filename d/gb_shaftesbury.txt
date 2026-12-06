@@ -1,0 +1,7 @@
+@gb_shaftesbury|50.9|-2.4|gb|Shaftesbury
+The Grosvenor Arms|h||16|The Commons|SP7 8JA||th|1k2|o
+La Fleur de Lys|h|||Bleke Street|SP7 8AW||u0|1k8|o
+Royal Chase Hotel|h|||Salisbury Road|SP7 8DB||sl|1nu|o
+The Chalet B&B|mh|||Christys Lane|SP7 8DL||ua|1lv|o
+The Old Chapel Bed and Breakfast|mh||||SP7 8LE||tk|1i5|o
+The Old Farriers B&B|mh|||Abbey Close Rear of 'Squires'|SP7 8JE||td|1km|o

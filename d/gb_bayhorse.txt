@@ -1,0 +1,11 @@
+@gb_bayhorse|53.8|-2.9|gb|Bay Horse
+Lancaster Barn B&B|mh||||LA2 0HW||1am|xh|o
+Lowfield|mh|||Bay Horse Road|LA2 0HR||1ar|ye|o
+Stanley Lodge Farmhouse|mh|||Cockerham Road|LA2 0HE||18s|uu|o
+Travelodge|h||||||18t|128|o
+Boat House|ch||||||14y|12x|mo
+Chalet (nom non renseigné)|ch||||||15g|12n|mo
+Chalet (nom non renseigné)|ch||||||14k|133|mo
+Finn's Cabin|ch||||||14w|133|mo
+Lakewood Cottages|ap||||||1co|uj|mo
+The Hamilton|ap||||||12a|ys|mo

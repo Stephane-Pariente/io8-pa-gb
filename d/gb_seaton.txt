@@ -1,0 +1,11 @@
+@gb_seaton|50.5|-3.3|gb|Seaton
+Bay View Guest House|mh||||||1is|1lx|o
+Berry House|mh|||Berry Lane|||1ju|1kv|o
+Eyre Court Hotel|h||||||1kv|1rh|o
+Pebbles|mh|||Sea Hill 2|EX12 2QU||1kp|1rg|o
+Premier Inn|h||||||1kv|1th|o
+The Dolphin|h||||||1j0|1lm|o
+The Mariners Hotel|h||||||1km|1sx|o
+YHA Beer|ah|||Bovey Combe|EX12 3LL||1jz|1ja|o
+Chalet (nom non renseigné)|ch||||||1g2|1cv|mo
+Chalet (nom non renseigné)|ch||||||1g1|1dn|mo

@@ -1,0 +1,8 @@
+@gb_buttermere|54.4|-3.5|gb|Buttermere
+Bridge Hotel|h||||CA13 9UZ||139|1py|o
+Buttermere Youth Hostel|h||||CA13 9XA||130|1rh|o
+Dalegarth Guest House|mh||||CA13 9XA||10s|1v7|o
+Ennerdale|ah||||CA23 3AX||vx|1cc|o
+Hassness|mh||||CA13 9XA||10f|1v5|o
+The Buttermere Court Hotel|h||||CA13 9XA||134|1po|o
+Wood House Buttermere|mh||||CA13 9XA||14e|1nk|o

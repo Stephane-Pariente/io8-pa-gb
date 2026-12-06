@@ -1,0 +1,9 @@
+@gb_borehamwood|51.5|-0.5|gb|Borehamwood
+DoubleTree by Hilton London Elstree|h|4|135|Barnet By-Pass|WD6 5PU||17l|1xd|o
+Edgwarebury Hotel and Restaurant|h||||||12n|1mc|o
+Elstree Inn|mh|||Shenley Road|||17o|1rb|o
+Ibis|h|||Elstree Way|WD6 1JY||18f|1t0|o
+Premier Inn|h||||WD6 1US||184|1w2|o
+Travelodge|h|||Elstree Way|WD6 1SD||186|1wk|o
+Travelodge Borehamwood Studio Way|h|||Studio Way|WD6 5JY||197|1u3|o
+Village|h|||Centennial Avenue|WD6 3SB||12n|1h2|o

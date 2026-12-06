@@ -1,0 +1,3 @@
+@gb_turriff|57.4|-2.6|gb|Turriff
+The Crown Inn|h||7|Crown Street|AB53 4DN||12d|146|o
+Royal Oak Hotel|h|||Deveron Street 16|AB53 4BU||12l|10q|o

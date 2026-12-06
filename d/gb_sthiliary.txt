@@ -1,0 +1,6 @@
+@gb_sthiliary|50.0|-5.6|gb|St. Hiliary
+Ednovian Farm|mh||||||wn|18c|o
+Ennys Guest House|mh||||||141|1em|o
+Pine Cottages|ap|||New Road|TR20 9EA||10i|1er|mo
+Pine Cottages|ap|||New Road|TR20 9EA||zk|1ew|mo
+River Valley Country Park|ap||||||13o|1g1|mo

@@ -1,0 +1,10 @@
+@gb_nanternis|52.0|-4.5|gb|Nanternis
+Llainfran House|mh||4||SA45 9RR||1f3|ul|o
+Penyrallt Cottage|ch||4||SA45 9RT||1g8|um|mo
+Llangrannog|ch||3||SA45 9RR||1fd|to|mo
+Old Farmhouse Cottage|ch||3||SA45 9RP||1f5|x5|mo
+Stable Cottage|ch||3||SA45 9RR||1f6|uk|mo
+Mwnt|ch||2||SA45 9RR||1fd|th|mo
+Stable Cottage|ch||2||SA45 9RP||1f5|x7|mo
+Tydu View|ch||2||SA45 9RR||1f6|ui|mo
+Cei Newydd|ch||1||SA45 9RR||1fe|tj|mo

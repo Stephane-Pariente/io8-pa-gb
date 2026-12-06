@@ -1,0 +1,7 @@
+@gb_burley|50.7|-1.9|gb|Burley
+Burley Manor Hotel|h||||||106|1j9|o
+Cider Cottages|mh||||||ye|1id|o
+Highcroft Bed and Breakfast|mh||||||yj|1j3|o
+Littlemead Bed & Breakfast|mh||||||yi|1ik|o
+Moorhill House Hotel|h||||||xq|1iq|o
+YHA New Forest Burley Youth Hostel|ah|||Cott Lane|BH24 4BB||yk|1n2|o

@@ -1,0 +1,8 @@
+@gb_lochcarron|57.2|-5.7|gb|Lochcarron
+Pathend Bed and Breakfast|h|4|3|Main Street|IV54 8YB||1k3|1nf|o
+Aultsigh Bed & Breakfast|mh|||Croft Road|IV54 8YA||1jn|1kl|o
+Lochcarron Hotel|h||||IV54 8YS||1kk|1ov|o
+Old Manse|mh|||Church Street|IV54 8YP||1hv|1hu|o
+Rockvilla Hotel|h||||||1k7|1nv|o
+Sanachan Bunkhouse|ah||||||1je|rx|o
+Maison d'hôtes (nom non renseigné)|mh||||||1k2|1nb|mo

@@ -1,0 +1,7 @@
+@gb_lochailort|56.7|-5.9|gb|Lochailort
+Lochailort Inn|h||||PH38 4LZ||1do|1t7|o
+Chalet (nom non renseigné)|ch||||||250|27c|mo
+Chalet (nom non renseigné)|ch||||||25x|27n|mo
+Laggan|ch||||||173|17v|mo
+Lower Polnish|ch||||||1dw|1m1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fy|21j|mo

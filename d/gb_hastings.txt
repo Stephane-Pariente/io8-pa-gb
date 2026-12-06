@@ -1,0 +1,20 @@
+@gb_hastings|50.7|0.4|gb|Hastings
+Summerfields House|mh||5|Bohemia Road|TN34 1EX||180|1ab|o
+Alexander's|mh|||Carlisle Parade 2|TN34 1JG||16x|1d4|o
+Astral Lodge|h|||Carlisle Parade 4|TN34 1JG||16y|1d6|o
+Chatsworth Hotel|h||||||16y|1da|o
+Guestling Hall|ah||||||1gl|1qw|o
+Landon|mh|||High Street 23|||180|1hk|o
+Le Chateau Japonais|mh|||Linton Road 2|TN34 1TN||184|1bv|o
+Marina|mh||||||175|1fr|o
+Medieval Lodge|mh|||All Saints Street 51|TN34 3BN||17r|1hw|o
+Minstrel's Rest|h|4||Greville Road 21|TN35 5AL||1c4|1l3|o
+Premier Inn|h|||John Macadam Way 1|TN37 7DB||1fw|15t|o
+Premier Inn|h|||Cornwallis Street 11-13|TN34 1ST||182|1e7|o
+Senlac|mh|||Cambridge Gardens 47|||17d|1cz|o
+The Old Rectory|mh||||||18d|1ij|o
+Town House Rooms|h|||South Terrace 10|TN34 1SA||17y|1ea|o
+Travelodge|h|||Bohemia Road|TN34 1ET||17w|1ai|o
+White Cottage B&B|mh||||||1e0|1zq|o
+White Rock Hotel|h|||White Rock 1-10|TN34 1JU||16q|1c2|o
+Hôtel (nom non renseigné)|h|4||Fairlight 97|||1cg|1ny|mo

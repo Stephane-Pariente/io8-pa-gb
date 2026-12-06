@@ -1,0 +1,20 @@
+@gb_colwynbay|53.1|-3.9|gb|Colwyn Bay
+Bryn Woodlands House|mh||9|Woodland Road East 14|LL29 7DT||1hy|1bt|o
+Ashmount|h|||College Avenue 18|LL28 4NT||1na|17n|o
+Bryn Coed Guest House|mh|||Rhiw Road 27|LL29 7TW||1hf|1c4|o
+Bryn Holcombe|mh|||Grosvenor Road 9|LL29 7YF||1j2|18v|o
+Clwyd Alyn|mh|||Prince's Drive 39|LL29 8PF||1iz|1as|o
+Colbourn Hotel|h|||Sea Bank Road 8|LL28 4BT||1jj|1aj|o
+Ellingham House|mh|||Woodland Park West|LL29 7DR||1hs|1b2|o
+Hotel West Point|h|||Conway Road 102|LL29 7LE||1j4|19s|o
+Lyndale Hotel & Tamarind Thai Restaurant|h|||Abergele Road 410|LL29 9AB||1gc|1lx|o
+Marine Hotel|h|||Abergele Road 236|LL29 9YH||1gr|1hz|o
+Mount Stewart Hotel|h|||Cayley Promenade 45|LL28 4EP||1l5|18j|o
+Plas Rhos House|mh|||Cayley Promenade 53|LL28 4EP||1la|18h|o
+Premier Inn|h|||Conwy Road|LL28 5LB||1dw|uv|o
+The Bell Hotel|mh|||Upper Promenade 2|LL28 4BS||1jf|1an|o
+The Northwood|h|||Rhos Road 47|LL28 4RS||1lu|17j|o
+The Whitehall|mh|||Cayley Promenade 51|LL28 4EP||1l9|18i|o
+Travelodge|h|||Victoria Avenue 1-7|LL29 8DU||1hz|1df|o
+Appartement touristique (nom non renseigné)|ap||||LL28 5UL||sm|109|mo
+Wild Bluebell Ridge|ap||||LL28 5UL||so|107|mo

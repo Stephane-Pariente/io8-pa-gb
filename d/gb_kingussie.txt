@@ -1,0 +1,20 @@
+@gb_kingussie|56.9|-4.2|gb|Kingussie
+Avondale House|mh||||||1dq|149|o
+Columba House Hotel|h|||Manse Road|PH21 1JF||1e7|17h|o
+Duke of Gordon Hotel|h|||Newtonmore Road|PH21 1HE||1dz|14m|o
+Greystones B&B|mh|||Acres Road|PH21 1LA||1f6|15m|o
+Osprey Hotel|h||||||1dv|14m|o
+Star Hotel|h|||High Street 32|PH21 1HR||1e3|15h|o
+Suie Hotel|h||||||1r6|21n|o
+The Cross at Kingussie|h|||Tweed Mill Brae|PH21 1LB||1et|14g|o
+The Crossing|mh||||||1dk|150|o
+Alvie House|ch|||Nr Kincraig|PH21 1NE||1vq|26l|mo
+Arden House|ch|||Newtonmore Road|PH21 1HE||1dw|14b|mo
+Cairngorm Christian Centre|ch||||||1rd|225|mo
+Chalet (nom non renseigné)|ch|||West Terrace|PH21 1HA||1dq|134|mo
+Forces Manor|ap||||||1r5|22e|mo
+Glenspey|ch|||Newtonmore Road|PH21 1HE||1dv|147|mo
+Glentromie Highland Lodge|ch||||||14c|1eh|mo
+Old Distillery Lodge|ch|||Old Distillery Road|PH21 1EZ||1ef|14b|mo
+Ruthven House Holiday Cottages|ch||||||1b3|175|mo
+The Seelies|ap||||||1e2|157|mo

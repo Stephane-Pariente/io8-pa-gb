@@ -1,0 +1,10 @@
+@gb_chesterlestreet|54.7|-1.8|gb|Chester-le-Street
+Bowes Incline Hotel|h|||Northside|DH3 1RF||1li|1si|o
+Jekyll & Hideout|mh||||DH3 4PE||162|1zx|o
+Lumley Castle|h|||Ropery Lane|DH3 4NX||16o|1wk|o
+The Lambton Worm Hotel|h|||North Road 52|DH3 4AJ||1bi|1qa|o
+The Moorings|h||||DH2 3JU||17i|1c0|o
+Travelodge|h|||Washington Services Northbound|DH3 2SJ||1gi|1um|o
+Travelodge|h|||Washington Services Southbound|DH3 2SJ||1gv|1vd|o
+Travelodge Chester-le-Street|h|||Front Street|DH2 3RJ||11m|1mt|o
+Plawsworth Hall|ch|||Wheatleywell Lane|DH2 3LD||z3|1mg|mo

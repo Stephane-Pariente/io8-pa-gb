@@ -1,0 +1,116 @@
+@gb_torquay|50.3|-4.0|gb|Torquay
+Hampton by Hilton Torquay|h||131|The Terrace|TQ1 1DP||18w|3oj|o
+Premier Inn Torquay Harbour|h||120|The Terrace|TQ1 1DD||18y|3ok|o
+Yardley Manor Hotel|h|4|17|Museum Road|TQ1 1DW||194|3pk|o
+Heathcliff House|mh||9|Newton Road 16|TQ2 5BZ||1bp|3j6|o
+The Parks|mh||8|Rathmore Road|TQ2 6NZ||19x|3ik|o
+The Somerville|h||8|Babbacombe Road 515|TQ1 1HJ||19d|3q5|o
+Abberley Guest House|mh||7|Windsor Road 100|TQ1 1SU||1ch|3p5|o
+The Cranmore|mh||6|Avenue Road 89|TQ2 5LH||1bq|3ii|o
+Abbey Court Hotel|h||||TQ2 5JR||1a5|3jl|o
+Abbey Lawn Hotel|h||||TQ2 5UQ||1ad|3kl|o
+Allerdale Hotel|h||||||1a9|3l2|o
+Arran Lodge|mh|||Avenue Road 95|TQ2 5LH||1bt|3ih|o
+Ascot House Hotel|h|||Tor Church Road 7|TQ2 5UR||1ap|3ks|o
+Ashley Court Hotel|h||||||1ag|3lp|o
+Ashwood Grange|mh|||Newton Road 18|TQ2 5BZ||1br|3j3|o
+Babbacombe Royal Hotel & Carvery|h||||TQ1 3LQ||1dv|3qv|o
+Bancourt Hotel|h||||||1b7|3io|o
+Barton|h|||Babbacombe Road 543|TQ1 1HQ||190|3pi|o
+Bentley Lodge|mh|||Tor Park Road|TQ2 5BQ||1bn|3il|o
+Blue Conifer|mh||||||1ea|3pq|o
+Brunel Manor|h||||||1jp|3ni|o
+Burleigh Guest House|mh||||TQ2 5DB||1c3|3iq|o
+Bute Court Hotel|h|||Belgrave Road|TQ2 5HQ||19y|3ke|o
+Carlton Hotel|h||||TQ2 5JJ||1ab|3jt|o
+County Hotel|h||||||1ag|3jz|o
+Crofton House Hotel|h||||TQ2 5TZ||1ae|3ku|o
+Crown Lodge|mh|||Avenue Road 83|TQ2 5LH||1bn|3ik|o
+Derwent Hotel|h||||||1aa|3k4|o
+Devon Court Hotel|h||||TQ2 5UE||1a8|3lf|o
+Devonshire Hotel|h||||TQ1 2DY||17t|3q6|o
+Easton Court|mh|||Easton Cross|||2yt|1fi|o
+Exmouth View Hotel|h||||||1dx|3qc|o
+Flamingo Lodge|mh|||Avenue Road 97|TQ2 5LH||1bt|3ih|o
+Garway Lodge|mh|||Avenue Road 79|TQ2 5LL||1bh|3il|o
+Gleneagles Hotel|h||||TQ1 2ER||||o
+Globe Inn|h|||High Street 9|TQ13 8AJ||2vg|18k|o
+Green Corner Villa|h|||Rathmore Road|TQ2 6NZ||19x|3ij|o
+Grosvenor Hotel|h||||TQ2 5HG||19r|3kn|o
+Harbour Heights|h|||Babbacombe Road 531|TQ1 1HQ||193|3pp|o
+Haven House|mh|||Scarborough Road 11|TQ2 5UJ||1ag|3ke|o
+Haytor Hotel|h|||Meadfoot Road|TQ1 2JP||18h|3pl|o
+Headland Hotel and Spa|h|||Daddyhole Road|TQ1 2EF||17j|3r9|o
+Headland View|mh||||TQ1 3LN||1dt|3r1|o
+Heritage Hotel|h||||TQ2 5TY||19l|3li|o
+Hotel Cimon|h||||||1ab|3ln|o
+Hotel Concorde|h||||||1bw|3it|o
+Hotel De La Mer|h||||||1e3|3pw|o
+Hotel Peppers|h|||Babbacombe Road 551|TQ1 1HQ||18y|3pb|o
+Howden Court Hotel|h|||Croft Road 23|TQ2 5UD||1a6|3l5|o
+Hudson|h|||Babbacombe Road 545|TQ1 1HQ||190|3pg|o
+Imperial Hotel|h||||TQ1 2DG||17m|3oy|o
+Inglewood Hotel|h|||Belgrave Road|TQ2 5HR||19v|3ki|o
+Kingsholm|h|||Babbacombe Road 539|TQ1 1HQ||191|3pk|o
+Kingston House|mh|||Avenue Road 75|TQ2 5LL||1bg|3il|o
+Kistor Hotel|h||||TQ2 5HF||19n|3kx|o
+Lee Hotel|h||||TQ2 6RG||16s|3hr|o
+Lincombe Hall Hotel|h|||Lower Woodfield Road|TQ1 2JX||18j|3q9|o
+Lindum Hotel|h||||||1ae|3lt|o
+Livermead Cliff Hotel|h|3||Torbay Road|TQ2 6RQ||16x|3i8|o
+Livermead House Hotel|h||||TQ2 6QJ||17r|3in|o
+Majestic Templestowe|h||||TQ2 5UU||1ak|3kz|o
+Marmalade|mh|||Avenue Road 69|TQ2 5LL||1bd|3il|o
+Marquis Hotel|h||||||19z|3ke|o
+Mill End Hotel|h||||TQ13 8JN||301|1cz|o
+Nethway Hotel|h||||TQ2 5JR||1a8|3jm|o
+Newton House|mh||||||1c6|3ig|o
+Oddicombe Hall|h||||||1e4|3q9|o
+Orestone Manor Hotel|h||||||1jy|3p4|o
+PGL Barton Hall|h|||Kingskerswell Road|TQ2 8JY||1hk|3gd|o
+Palm Grove Hotel|h||||||180|3qq|o
+Palms Hotel|h|||Babbacombe Road 537|TQ1 1HQ||192|3pm|o
+Pines Guest House|mh||||||1by|3j0|o
+Premier Inn|h|||Belgrave Road|TQ2 5HE||19g|3l1|o
+Ravenswood Hotel|h|||Babbacombe Road 535|TQ1 1HQ||192|3pn|o
+Redhouse Hotel|h|||Rousdown Road|TQ2 6PB||19g|3ia|o
+Richmond Hotel|h||||||1a1|3lc|o
+Riviera Hotel|h||||TQ2 5HJ||1a6|3kg|o
+Robin Hill Guest House|h|||Braddons Hill Road East 74|TQ1 1HF||19f|3q0|o
+Sandpiper Lodge|mh||||||1b1|3ii|o
+Seabreeze|mh||||TQ1 3LN||1dt|3r1|o
+Seascape Hotel|h||||TQ2 5UT||1al|3kq|o
+Sherwood Hotel|h||||TQ2 5HP||19u|3ks|o
+Silverlands|mh||||||1c4|3in|o
+Stover Lodge|mh||||||1c5|3ii|o
+The Babbacombe Hotel|h||||TQ1 3LH||1dy|3qn|o
+The Beverley|h||||||1ae|3k1|o
+The Briarfields|mh|||Avenue Road 84-86|TQ2 5LF||1au|3ik|o
+The Capri|mh||||TQ2 6RG||16n|3hs|o
+The Downs|mh||||TQ1 3LN||1dt|3r2|o
+The Grand Hotel|h||||TQ2 6NT||18f|3j7|o
+The Headland Hotel|h||||TQ2 6SW||16k|3ia|o
+The Metropole Hotel|h||||TQ2 5HN||1ab|3ka|o
+The Millbrook|h|||Old Mill Road|||1am|3il|o
+The Morningside Hotel|h||||||1e1|3qg|o
+The Norcliffe Hotel|h||||||1e7|3px|o
+The Three Crowns Hotel|h|||High Street|TQ13 8AJ||2vh|18e|o
+Toorak Hotel|h||||TQ2 5JS||1a0|3jp|o
+Tor Park Hotel|h||||||1bl|3j7|o
+Torcroft Hotel|h||||||1a5|3lj|o
+Torquay Backpackers|ah||||||1ak|3le|o
+Travelodge Torquay|h||||||1by|3io|o
+Trecarn Hotel|h||||||1dp|3pt|o
+Trelawney Hotel|h||||||1ae|3k0|o
+Tusker Lodge|h|||Babbacombe Road 533|TQ1 1HQ||193|3po|o
+Victoria Hotel|h||||TQ2 5HL||1a4|3k7|o
+Villa Marina|mh|||Tor Park Road|TQ2 5BQ||1bl|3il|o
+Villa Oasis|mh||||||1c1|3iw|o
+Waters Edge Hotel|h||||TQ2 6QH||17z|3ix|o
+Westwood B&B|mh||||||1ah|3lm|o
+Babbacombe Bay House|ap||||TQ1 3LN||1du|3qz|mo
+Bowden Cleeve|ch||||||1lh|3pz|mo
+Hôtel (nom non renseigné)|h||||TQ2 5UE||1a7|3lh|mo
+Hôtel (nom non renseigné)|h||||||17n|3il|mo
+Hôtel (nom non renseigné)|h||||||1dq|3sk|mo
+Meadfoot Grange|ap|||Meadfoot Road|TQ1 2LR||187|3pu|mo

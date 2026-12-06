@@ -1,0 +1,9 @@
+@gb_carnoustie|56.3|-2.9|gb|Carnoustie
+Carnoustie Golf Hotel|h||96|The Links|DD7 7JE||1iu|1f1|o
+Station Hotel|h||12|Station Road 23|DD7 6AR||1jt|1hr|o
+Morven House|mh||7|West Path 28|DD7 7SN||1kj|1do|o
+Seaview Guest House|mh||6|Ireland Street 29|DD7 6AS||1jz|1ij|o
+19th Hole Hotel and Restaurant|h|||Ferrier Street 8|DD7 7HT||1jl|1fo|o
+Aboukir Hotel|h|||Ireland Street 38|DD7 6AT||1k6|1iq|o
+The Kinloch|h|2||High Street 27 - 29|DD7 6AN||1jx|1h5|o
+The Old Manor Carnoustie|mh||||||1mz|1kh|o

@@ -1,0 +1,7 @@
+@gb_bromley|51.2|-0.1|gb|Bromley
+Bickley Manor Hotel and Restaurant|h|||Thornet Wood Road|BR1 2LW||1io|187|o
+Bromley Court Hotel|h|||Coniston Road|BR1 4JD||1o9|se|o
+Premier Inn London Bromley hotel|h|||St Mark's Square 14|BR2 9UY||1jf|w3|o
+Sundridge Park hotel and conference Ctr|h||||||1oa|124|o
+Travelodge|h|||Elmfield Road 18|BR1 1LR||1ka|wi|o
+Travelodge London Bromley|h|||London Road 37|BR1 1DG||1mf|uj|o

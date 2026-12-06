@@ -1,0 +1,5 @@
+@gb_dollar|56.0|-3.8|gb|Dollar
+Arndean Cottages|mh|||Vicar's Bridge Road|||17o|18l|o
+Kennels Cottage Guest House|mh||||FK14 7PA||15i|16f|o
+Ochil Cottage|mh|||Vicar's Bridge Road Ochil Cottage 1|FK14 7NT||17p|18g|o
+Chalet (nom non renseigné)|ch||||||16v|z2|mo

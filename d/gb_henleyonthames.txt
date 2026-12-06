@@ -1,0 +1,8 @@
+@gb_henleyonthames|51.4|-1.1|gb|Henley-on-Thames
+The Catherine Wheel|h||30|Hart Street 7-15|RG9 2AR||12b|1if|o
+Falaise House|mh||||||124|1ht|o
+Hotel du Vin & Bistro|h|||New Street|RG9 2BP||12m|1j2|o
+Milsoms Hotel|h||||||129|1hz|o
+Stag and Huntsman|h||||RG9 6RP||1by|1s7|o
+The Red Lion Hotel|h|||Riverside, Hart Street|RG9 2AR||12a|1j8|o
+Ymca|ah||||||zb|1k9|o

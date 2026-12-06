@@ -1,0 +1,11 @@
+@gb_ravenstonedale|54.3|-2.6|gb|Ravenstonedale
+Clover Cottage|mh||||||ug|21a|o
+Elysian Fields|mh||||||vl|221|o
+High Greenside B&B|mh|||Greenside Lane|CA17 4LU||106|15d|o
+Oak Lea|mh||||CA17 4NG||zn|1bb|o
+Stouphill Gate|mh|||Townhead Lane|CA17 4NN||xp|1go|o
+The Black Swan Hotel|h||||CA17 4NG||10c|1bu|o
+The Fat Lamb|h||||CA17 4LL||wb|1in|o
+The Kings Head|h||||CA17 4NH||115|1au|o
+West View|mh||||CA17 4NG||zm|1ba|o
+Linden Cottage|ch||||CA17 4NH||117|1ax|mo

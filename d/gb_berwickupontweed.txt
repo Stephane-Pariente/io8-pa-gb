@@ -1,0 +1,23 @@
+@gb_berwickupontweed|55.5|-2.5|gb|Berwick-upon-Tweed
+The Rose and Thistle Hotel|h||9|Walkergate 40|TD15 1DJ||23c|3tt|o
+The Captains Quarters|mh||5|Sally Port 1|TD15 1EZ||22j|3tk|o
+Bed & Breakfast|mh||||||28s|2vx|o
+Britannia|mh|||Prior Lane 8|TD15 2RX||1bb|5dy|o
+Chirnside Hall Hotel|h||||||2c9|2eu|o
+Harrow Bank|mh|||Main Street 41|TD15 2AD||21j|3s4|o
+Hideaway Hostel|ah|||Church Street|TD15 1EE||22y|3u7|o
+Kings Arms Hotel|h|||Hide Hill 43|TD15 1EJ||22k|3u7|o
+Maggie's Bed & Breakfast|mh||||||21l|3s4|o
+Marygate House|mh|||Marygate|TD15 2SD||1bi|5dq|o
+Mirandas|mh|||Church Street 43|TD15 1EE||236|3u9|o
+No 11B Boutique Rooms|mh|||Castlegate 11B|TD15 1JS||23f|3sr|o
+Premier Inn|h|||Sandgate 12|TD15 1EP||22b|3tt|o
+The Roxburgh B&B|mh||||||1z3|3xe|o
+Travelodge|h||||||26s|3qg|o
+White Swan|h|||Market Square 31-34|TD11 3AL||258|176|o
+YHA Berwick|ah|||Dewar's Lane|TD15 1HJ||22g|3tm|o
+Armit's|ch|||Whitemire Farm Cottages 1|TD11 3PY||277|21q|mo
+Armit's|ch||||||28h|1x2|mo
+Cottage|ap||||||2a5|2ea|mo
+Lazydays|ch||||TD15 1XQ||1xm|2nj|mo
+The Loovre|ch|||Bankhill|||236|3t0|mo

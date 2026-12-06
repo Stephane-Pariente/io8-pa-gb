@@ -1,0 +1,4 @@
+@gb_seaham|54.7|-1.5|gb|Seaham
+Londonderry's Bar and Accommodation|mh|||South Crescent 4|SR7 7HD||125|1au|o
+Seaham Hall Hotel|h|||Lord Byron's Walk|SR7 7AG||155|16n|o
+The Village Inn|mh||||SR7 9RP||wl|ry|o

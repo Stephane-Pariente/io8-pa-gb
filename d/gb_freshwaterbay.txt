@@ -1,0 +1,4 @@
+@gb_freshwaterbay|50.5|-1.7|gb|Freshwater Bay
+Farringford House|h||||||1ce|1cw|o
+HF Holidays Freshwater Bay|h|||Gate Lane|PO40 9RB||1b3|1fp|o
+The Bay|mh|||Guyers Road|PO40 9QA||1co|1es|o

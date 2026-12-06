@@ -1,0 +1,23 @@
+@gb_newcastle|54.1|-6.1|gb|Newcastle
+Marine & Lawn Slieve Donard|h|5|180|Downs Road|BT33 0AH||w8|1nv|o
+The Donard Hotel|h||19|Main Street 23-29|BT33 0AD||vr|1mq|o
+Arley Guest House|mh||||||1ae|20t|o
+Avoca Restaurant and Hotel|h|||Central Promenade 93-97|BT33 0HH||tq|1li|o
+Beach House|mh|||Downs Road 22|||vf|1mx|o
+Burrendale Hotel, Country Club and Spa|h||||||zm|1km|o
+Castlecorrigs House Bed and Breakfast|mh|||Castlewellan Road 41|||z6|1ku|o
+Conlyn House|mh|||Downs Road 11|||v2|1mr|o
+Dacara|mh|||South Promenade 47|||rt|1m8|o
+Golf Links House|mh||||||y1|1o0|o
+Holmestead Cottage|mh|||Clanmaghery Road 74|||16k|2lg|o
+Hotel Enniskeen|h|||Bryansford Road 98|||xc|1gp|o
+Hutt Backpackers Hostel|ah||||||vn|1n5|o
+Little Haven Guest House|mh|||Central Promenade 123|||td|1lf|o
+Mountain View Lodge|mh||||||ze|1kn|o
+Mourne Magic House|mh|||Dundrinne Road 100|BT31 9EX||132|1hz|o
+Mourne Mountain Art Apartments|mh||||||to|1li|o
+Ballyginny Cottage|ch|||Ba 74|||134|1ky|mo
+Bonny's Caravan Park|ch||||||uf|1h2|mo
+Maison d'hôtes (nom non renseigné)|mh|||122|||vn|1do|mo
+Maison d'hôtes (nom non renseigné)|mh|||Castlewellan Road|||za|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh|||2|||za|18q|mo

@@ -1,0 +1,29 @@
+@gb_ashford|50.9|0.7|gb|Ashford
+Ashford International Hotel|h||179|Simone Weil Avenue|TN24 8UX||1zp|19v|o
+Hampton by Hilton Ashford International|h|3|140|Victoria Road 2|TN23 7HJ||1vl|1bw|o
+Ashford Central Guest House|mh|||Wellesley Road 8|TN24 8EL||1xq|1cz|o
+Beulah Cottage Bed and Breakfast|mh|||Frith Road|TN25 7HJ||1ia|1mm|o
+Bulltown Farmhouse Bed and Breakfast|mh|||Bulltown Lane|TN25 5NB||1xm|26k|o
+Cornerstone|mh|||High Street 25A|TN24 8TH||1x4|1ce|o
+Downsview Guesthouse|mh|||Willesborough Road|TN24 9QP||20t|1iq|o
+Eastwell Manor Hotel|h|||Faversham Road|TN25 4HR||28z|1fc|o
+Hayesbank B&B|mh|||Canterbury Road 18|TN24 8JX||1y4|1ca|o
+Holiday Inn Ashford - North|h|3||Maidstone Road|TN26 1AR||27x|va|o
+Holiday Inn Ashford Central|h|||Canterbury Road|TN24 8QQ||1zg|1e8|o
+Premier Inn Ashford Central|h||||||1r9|1j6|o
+Premier Inn Ashford Eureka Leisure Park|h||||||213|1b9|o
+Premier Inn Ashford North|h||||||279|wo|o
+Ryemore Guest House|mh|||Maidstone Road 7|TN24 8UA||1yd|19h|o
+The Conningbrook Hotel|h|||Canterbury Road 315|TN24 9QR||21h|1if|o
+Travelodge|h|||Elwick Road|TN23 1AX||1wg|1b8|o
+Travelodge, Ashford|h|||Rutherford Road|TN25 4BN||20i|1bh|o
+Belgic Court|ap|||The Limes 1-8|TN23 3NY||1rd|189|mo
+Chalet (nom non renseigné)|ch||||||21n|26p|mo
+Hôtel (nom non renseigné)|h||||||1r6|1j6|mo
+Hôtel (nom non renseigné)|h||||||21f|1ik|mo
+Hôtel (nom non renseigné)|h||||||28t|1f9|mo
+Hôtel (nom non renseigné)|h||||||27b|wq|mo
+Hôtel (nom non renseigné)|h||||||27w|vd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Birling Road 31|TN24 8BD||1w9|1ej|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zv|2q3|mo
+Maison d'hôtes (nom non renseigné)|mh||||TN25 6BJ||1yw|2mb|mo

@@ -1,0 +1,67 @@
+@gb_richmond|51.3|-2.4|gb|Richmond
+Richmond Hill Hotel|h|4|144|Richmond Hill 144-150|TW10 6RW||166|g84|o
+The Petersham Hotel|h||61|Nightingale Lane|TW10 6UZ||15x|g7h|o
+Maids Guest Rooms|h||4|Kew Road 288-290|TW9 3DU||1e8|gal|o
+66 Frenchgate Guesthouse|mh|||Frenchgate 66|DL10 7AG||nyx|558|o
+Arkleside Country Guest House|mh||||||nu9|3jk|o
+Arndale B&B|mh|||Pottergate|||nyw|54i|o
+Black Lion Hotel|h|||Finkle Street 12|DL10 4QB||ny5|53n|o
+Bolton Arms Inn|mh||||||nql|4ey|o
+Bunk Barn|ah|||Richmond Road 24|||nv5|5nd|o
+Butt House|mh||||DL11 6LJ||ny7|1st|o
+Cambridge House|h||||||nvd|3i5|o
+Camping Barn|ah||||||o02|4o6|o
+Castle House B&B|mh|||Castle Hill|||nxq|53s|o
+Coach & Horses|h|||Kew Green 8|TW9 3BH||1ew|gb5|o
+Dalegarth House|mh|||Guning Lane|DL11 6LD||nrd|2i9|o
+Dales Bike Hostel|ah||||||nsx|3me|o
+Easby Hall|h||||DL10 7EU||nwn|5ar|o
+Garden Cottages|mh|||Reeth Road 45|DL10 4EX||nyn|4zv|o
+Hackney House|mh||||||ntr|3jq|o
+Hartforth Hall Hotel|h||||||obv|53k|o
+Hazel Brow|mh||||||nr3|2vp|o
+Ivy Cottage|mh||||||nu5|3jb|o
+Kearton B&B|mh||||||nre|1si|o
+Keld Lodge|h||||||ny7|1sh|o
+Kew Gardens Hotel|h|||Sandycombe Road 292|TW9 3NG||1cx|gay|o
+Low Row Bunk Barn|ah||||||nrf|345|o
+Millgate House|mh||||||nxv|54e|o
+Mount Pleasant Farm|mh||||DL11 7JP||oag|4th|o
+Nox|h|||Petersham Road 3-5|TW10 6UH||17t|g5w|o
+Old Brewery Guesthouse|mh||||||nxf|52u|o
+Premier Inn|h|||Lower Mortlake Road 136-138|TW9 2JZ||1a9|g9t|o
+Premier Inn|h|||Richmond Road|DL9 3BA||nql|582|o
+Pry House|mh||||||nzj|1gs|o
+Quinns Hotel|h|||Sheen Road 48|TW9 1AW||18x|g7r|o
+Richmond Harbour Hotel|h|||Richmond Hill 152-158|TW10 6RP||161|g89|o
+Richmond Inn Hotel|h|||Sheen Road 50-56|TW9 1UG||18y|g7w|o
+Scotch Corner Hotel|h|||Scotch Corner|DL10 6NR||o8s|5m8|o
+Shandon House|h|||Church Road 36-38|TW9 1UA||191|g7t|o
+Swale Farm|mh||||DL11 6QQ||nqp|20e|o
+The Barn|mh||||||nys|54y|o
+The Barn Home Farm|mh||||||nt0|3ml|o
+The Bishop Blaize|h|||Market Place 40|DL10 4QL||nxv|53v|o
+The Black Bull|h||||||nu0|3it|o
+The Buck Hotel|h||||||nu9|3ix|o
+The Burgoyne Hotel|h||||||nu9|3j5|o
+The Fleece|h||||||ny9|53s|o
+The Gables|mh||||||nor|2rz|o
+The Kings Arms|h||||||nu3|3iv|o
+The Kings Head|h|||Market Place 10|DL10 4HS||ny3|543|o
+The Orange Tree|h|||Kew Road 45|TW9 2NQ||19n|g6w|o
+The Punch Bowl|h||||||nrz|2x5|o
+The Talbot Hotel|h|||Market Place 33|DL10 4QG||nxu|53r|o
+The Turf Hotel|h|||Victoria Road|DL10 4DW||ny9|53z|o
+Travelodge|h||||DL10 5EQ||o4m|5nf|o
+Travelodge Richmond|h|||Paradise Road 9|TW9 1RX||18f|g6m|o
+Vintage Inn|h||||DL10 6NP||o8u|5lk|o
+Westend Guesthouse|mh|||Reeth Road 45|DL10 4EX||nym|4zw|o
+Chalet (nom non renseigné)|ch||8||DL11 7EU||og1|4qo|mo
+Buttercup Cottage|ch||||||nre|1sb|mo
+Flowery Dell Luxury Pine Holiday Lodges|ch||||||nvp|50v|mo
+Greystones|ch||||||nre|1sd|mo
+Keld Manse|ch||||||nyo|1sw|mo
+Marrick Moor House Cottage|ch||||||ntz|3wm|mo
+Pottergate|ch|||Pottergate|DL10 4AB||nyv|54o|mo
+Rosedale House|ch|||Pottergate 2|DL10 4AB||nyu|54l|mo
+The Wheelhouse|ch|||Marygate|DL10 6LE||oha|5to|mo

@@ -1,0 +1,13 @@
+@gb_harrow|51.4|-0.5|gb|Harrow
+Cornerways Hotel|h|||Gayton Road 51|||1e8|1c3|o
+Crescent Hotel|h||||||1es|194|o
+Eurotraveller Premier Hotel @ Harrow|h|||Northolt Road 56-60|HA2 0DW||1aw|167|o
+Grim's Dyke Hotel|h|||Old Redding|HA3 6SH||1pz|152|o
+Harrow Hotel|h|||Pinner Road 12-22|HA1 4HZ||1ec|17o|o
+Old Etonian Hotel|mo|3||36|||1bu|18y|o
+Premier Inn|h|||Kenton Road|HA3 8AT||1eu|1ep|o
+Rhondda Bed and Breakfast|mh|||Harrow View 16|||1fe|17x|o
+St Nicholas Hotel|h|||Kenton Road 124|||1ej|1el|o
+The Gayton Hotel|h|||Gayton Road 49|HA1 2LT||1e7|1c2|o
+Travelodge|h|||Greenhill Way 1|HA1 1LE||1f3|1af|o
+Harrow One|ap|||St John's Road|HA1 2RG||1ej|1ao|mo

@@ -1,0 +1,5 @@
+@gb_stainesuponthames|51.3|-0.7|gb|Staines-upon-Thames
+Fuller's|h||15|The Hythe|TW18 3JB||10t|1f2|o
+Anne Boleyn Hotel|h|||The Hythe 29|TW18 3JA||10p|1f0|o
+Premier Inn|h|||High Street 90 - 106|TW18 4PD||11i|1gv|o
+Travelodge|h|||Hale Street|TW18 4UW||11q|1fj|o

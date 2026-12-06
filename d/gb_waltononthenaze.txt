@@ -1,0 +1,6 @@
+@gb_waltononthenaze|51.7|1.1|gb|Walton-on-the-Naze
+Backwater House|mh|||59|CO14 8HD||179|1dm|o
+Bucket & Spade Guest House|mh|||Naze Park Road 47|CO14 8JT||18d|1ep|o
+Bufo Villae|mh|||31|CO14 8HJ||17q|1ej|o
+Elizabeth Guest House|mh|||New Pier Street 8|CO14 8EB||151|1bj|o
+Tudor Rose Guest House|mh|||69|CO14 8HD||17g|1dl|o

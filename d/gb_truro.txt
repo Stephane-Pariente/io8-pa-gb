@@ -1,0 +1,36 @@
+@gb_truro|50.0|-5.4|gb|Truro
+Hotel VARA|h||30|Falmouth Road 49|TR1 2HL||1zb|2nr|o
+The Bay Tree Guest House|mh||3|Ferris Town 28|TR1 3JH||218|2n3|o
+Alverton Manor Hotel|h|||Tregolls Road|TR1 1ZQ||21z|2qw|o
+Bennalick Farm|mh||||||2w1|3iu|o
+Benson's|mh|||Consols Road|||1ss|1qp|o
+Cliftons Guest House|mh|||Tregolls Road 46|TR1 1LA||21y|2rj|o
+Coosewartha Holiday Rental|mh|||Mount Hawke|TR4 8BB||25n|1i5|o
+Elerkey Guest House Art Gallery & Gifts|mh|4|||||1ou|3op|o
+Goonearl Cottage|mh||||||219|1hl|o
+Hotel Tresanton|h|||Lower Castle Road 27|TR2 5DR||17t|2xj|o
+Idle Rocks|h|||Tredenham Road|TR2 5AN||187|2zg|o
+Mannings Hotel|h|||Lemon Street|TR1 2QB||210|2ov|o
+Premier Inn|h||||||1qv|2g0|o
+Premier Inn|h||||||2wy|3io|o
+Ship & Castle Hotel|h|||The Quay|TR2 5DR||181|2yy|o
+The Cedars B&B|mh|||Church Street 22|TR16 5JY||1u5|1o3|o
+The New Inn|h|||Century Lane|TR2 5QA||1or|3oj|o
+The Old Vicarage|mh||||TR1 1SZ||1z1|2ym|o
+The Victory Inn|h|||Towan Cross|TR4 8BN||28r|1dj|o
+Townhouse Rooms|mh|||Falmouth Road 20|TR1 2HX||1zv|2nn|o
+Coppers|ch||3||||18n|2zs|mo
+Chalet (nom non renseigné)|ch||||||19y|369|mo
+Chalet (nom non renseigné)|ch||||||1a6|36s|mo
+Chalet (nom non renseigné)|ch||||||1gk|2wy|mo
+Chalet (nom non renseigné)|ch||||||1ru|29x|mo
+Chycara|ch||||||1rk|29l|mo
+Cornish Barn Holidays|ch||||||1q0|26s|mo
+Lemon Street Apartments|ap||||||20w|2os|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2fc|2yx|mo
+The Dairy|ap||||||1p3|272|mo
+The Moorings|ch|||32|||17p|2xd|mo
+Trelissick Engine House|ch||||||1ob|2to|mo
+Trelissick Water Tower|ch||||||1ob|2tq|mo
+Treworgans Farm Holidays|ch|||Ladock Road|TR2 4QD||2dc|3fy|mo
+Wheal Daniel Cottage|ch|||North Hill|TR4 8NR||208|1u5|mo

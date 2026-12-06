@@ -1,0 +1,7 @@
+@gb_trefriw|53.0|-4.0|gb|Trefriw
+Crafnant House - Bed & Breakfast|mh||5||LL27 0JH||16a|1cv|o
+Plas Celyn|mh|||Main Street|LL27 0RQ||15i|1ct|o
+Princes Arms Country Hotel|h||||LL27 0JP||17n|1cg|o
+Ty Cornel B&B|mh||||LL27 0JJ||166|1cq|o
+Ty Newydd Guest House|mh||||LL27 0JH||163|1cq|o
+Yr Hafod|mh|||Main Street|LL27 0RQ||15c|1cu|o

@@ -1,0 +1,98 @@
+@gb_ambleside|54.2|-3.2|gb|Ambleside
+Riverside B&B|mh||6|Under Loughrigg Road|LA22 9LJ||1r5|1r8|o
+2 Cambridge Villas|mh|||Church Street|LA22 9DL||1ry|1tl|o
+3 Cambridge Villas|mh|||Church Street|LA22 9DL||1ry|1tm|o
+Ambleside Backpackers|ah|||Old Lake Road|LA22 0DJ||1r8|1uc|o
+Ambleside House Guest House|mh|||Church Street|LA22 0BU||1s3|1ts|o
+Ambleside Manor|mh|||Rothay Road|LA22 0EJ||1rj|1sr|o
+Ambleside Park Hotel|h|||Borrans Road|LA22 0EW||1pq|1te|o
+Ambleside Salutation Hotel|h|||Lake Road|LA22 9BX||1si|1u7|o
+Ambleside Townhouse|h|||Lake Road|LA22 0DB||1ro|1ty|o
+Amboseli Lodge|mh|||Rothay Road|LA22 0EE||1ru|1tf|o
+Borrans Park|h||||||1qj|1sz|o
+Brantfell|mh|||Rothay Road|LA22 0EE||1rt|1td|o
+Brantholme Guest House|mh|||Millans Park|LA22 9AG||1sp|1t1|o
+Brathay Lodge|mh|||Rothay Road|LA22 0EE||1rr|1ta|o
+Broadview Guest House|mh|||Lake Road|LA22 0DN||1qj|1ua|o
+Claremont House|mh|||Compston Road|LA22 9DJ||1s5|1tc|o
+Close House In The Lakes|mh|||Wansfell Road|||1rh|1tu|o
+Compston House|mh|||Compston Road|LA22 9DJ||1ry|1tg|o
+Crow How Country Guest House|mh|||Rydal Road|LA22 9PN||1ud|1ql|o
+Diamond Lodge|mh|||Lake Road|LA22 0DN||1qz|1ua|o
+Elder Grove|mh|||Lake Road|LA22 0DB||1ri|1ty|o
+Elterwater Park Country Guest House|mh||||LA22 9NP||1p5|1c0|o
+Fellside Rooms|h|||Lake Road|LA22 0DB||1rp|1ty|o
+Ferndale Lodge|mh|||Lake Road|LA22 0DB||1rq|1ty|o
+Haven Cottage|mh|||Rydal Road|LA22 9AY||1t8|1ss|o
+High Dale House|mh|||Lake Road|LA22 0AD||1s1|1u4|o
+High Wray Farm|mh||||LA22 0JE||1h4|1s9|o
+Hillsdale|mh|||Church Street|LA22 0BT||1rz|1ti|o
+Holker House|mh|||Compston Road|LA22 9DJ||1s6|1td|o
+Holme Lea|mh|||Compston Street|||1s0|1tj|o
+Lacet House|mh|||Kelsick Road|LA22 0BZ||1rw|1th|o
+Lake House|mh|||Lake Road|LA22 0HD||1pb|1ui|o
+Lattendales|mh|||Compston Road|LA22 9DJ||1s6|1td|o
+Linda's B&B Bunkhouse|mh|||Compston Road|LA22 9DJ||1s4|1te|o
+Lyndale Guest House|mh|||Lake Road|LA22 0DN||1qj|1ua|o
+Meadowbank|mh|||Rydal Road|LA22 9BA||1te|1s9|o
+Melrose|mh|||Church Street|LA22 0BT||1s0|1tj|o
+Nanny Brow B&B|mh|||Clappersgate|LA22 9NF||1q1|1n1|o
+Norwood House|mh|||Church Street|LA22 0BT||1rz|1th|o
+Quaysiders Club|mh|||Borrans Road|LA22 0HJ||1pn|1tr|o
+Rooms At The Apple Pie|mh|||Rydal Road|LA22 9AN||1sq|1tn|o
+Rothay Garth|mh|||Rothay Road|LA22 0EE||1rm|1t6|o
+Rothay House|mh|||Rothay Road|LA22 0EE||1rk|1t4|o
+Rothay Manor Hotel|h|||Borrans Road|LA22 0EH||1qx|1sb|o
+Rysdale|mh|||Rothay Road|LA22 0EE||1rt|1te|o
+Sawrey Ground Guesthouse|mh|||Hawkshead Hill|LA22 0PP||1et|1co|o
+The Ambleside Loft|mh|||Lake Road 100|LA22 0DB||1rv|1ty|o
+The Anchorage|mh|||Rydal Road|LA22 9AY||1t4|1t6|o
+The Dower House|mh||||LA22 0JA||1jt|1sy|o
+The Gables|mh|||Church Walk|LA22 9DJ||1s1|1t9|o
+The Lakes B&B|mh|||Church Street|LA22 0BT||1s1|1tk|o
+The Old Vicarage B&B|mh|||Vicarage Road|LA22 9DH||1sd|1t4|o
+The Temperance Inn|h|||Lake Road 33|LA22 0BH||1s2|1u0|o
+The White Lion|h|||Market Place|LA22 9DB||1sa|1u2|o
+Thorneyfield Guest House|mh|||Compston Road|LA22 9DJ||1s5|1tc|o
+Tweenways Self Catering|mh|||Wansfell Road|||1rg|1tr|o
+Wanslea|mh|||Lake Road|LA22 0DN||1qi|1ua|o
+Wateredge Inn|h|||Borrans Road|LA22 0EP||1pj|1tq|o
+Waterhead Hotel|h|||Lake Road|LA22 0ER||1pc|1u7|o
+Waterwheel Guesthouse|mh|||Bridge Street 3|LA22 9DU||1sm|1ty|o
+White Moss House|h||||LA22 9SE||1xk|1in|o
+Windermere Rooms|h||||LA22 0ES||1pk|1tv|o
+Wordsworths Guest House|mh|||Lake Road|LA22 0DB||1rj|1ty|o
+YHA Ambleside|ah|||Lake Road|LA22 0EU||1ou|1u7|o
+YHA Langdale|ah||||LA22 9HJ||1u9|1dk|o
+1 Wordsworth's Stamp House|ap|||Church Street|LA22 0BU||1s4|1ty|mo
+Blackbeck Tarn|ch||||LA22 9HG||1qq|1fg|mo
+Bore Tree Tarn|ch||||LA22 9HG||1qe|1fa|mo
+Bridge House Cottage|ch|||Mandall Villas 1|LA22 9AR||1su|1ts|mo
+Chalet (nom non renseigné)|ch|||Kirkstone Pass|LA22 9LQ||21g|24c|mo
+Coniston|ch||||LA22 9HG||1qd|1fm|mo
+Easedale Lodge|ch|4||Compston Road|LA22 9DJ||1s0|1tc|mo
+Elterwater Park|ch||||LA22 9NP||1p5|1cb|mo
+Fell Lodge;West Lodge|ch|||Compston Road|LA22 9DJ||1rz|1td|mo
+Flat Tarn|ch||||LA22 9HG||1qv|1fh|mo
+Galava Gate|ch|||Borrans Road|LA22 0EN||1q6|1sn|mo
+Grove Farm|ch||||||1un|20k|mo
+Hard Tarn|ch||||LA22 9HG||1qq|1f6|mo
+Idle Mill|ap|||Rydal Road|LA22 9AN||1sv|1to|mo
+Kemp Tarn|ch||||LA22 9HG||1qr|1fc|mo
+Kirkstone Foot|ap|||Kirkstone Road|LA22 9EH||1ss|1um|mo
+Loweswater|ch||||||1qc|1fu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wansfell Road|||1rd|1t1|mo
+Middlerigg|ch|||Merewood Lodge, Ecclerigg|LA23 1QB||1k7|20o|mo
+New Stickle Cottage|ch||||LA22 9JU||1x4|up|mo
+Old Stamp House Flat|ap|||Church Street|LA22 0BU||1s4|1tz|mo
+Old Wool Loft|ch|||Church Street|LA22 0BU||1s5|1tw|mo
+Pullwood Bay|ch||||LA22 0HZ||1m2|1nw|mo
+Robinsons Tarn|ch||||LA22 9HG||1qe|1g0|mo
+Roseberry Cottage|ch|||Church Street|LA22 0BU||1s2|1tr|mo
+Self Catering Holiday Cottages|ch||||||1m0|1nb|mo
+Stickle Cottage|ch||||LA22 9JU||1x5|ur|mo
+Stickle Tarn|ch||||LA22 9HG||1qv|1fb|mo
+Tarn Moss|ch||||LA22 9HG||1qe|1g5|mo
+Tethera|ch|||Mandall Villas 3|LA22 9AR||1su|1ts|mo
+Watendlath Tarn|ch||||LA22 9HG||1qo|1fj|mo
+Yew Tree Cottage|ap||||||1st|1ur|mo

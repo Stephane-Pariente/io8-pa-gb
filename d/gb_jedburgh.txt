@@ -1,0 +1,8 @@
+@gb_jedburgh|55.3|-2.7|gb|Jedburgh
+Meadhon House|mh||5|Castle Gate 48|TD8 6BB||1cy|13q|o
+Allerton House|mh|||Oxnam Road|TD8 6QQ||1cs|15o|o
+Ferniehurst Mill|mh||||||14p|16a|o
+Glenfriars House|h||||TD8 6BN||1ea|14a|o
+Royal Hotel|h|||Canongate 21-23|TD8 6AN||1db|14h|o
+Spread Eagle Hotel|h|||High Street 20|TD8 6AG||1dk|14d|o
+Larkhall Burn|ch||||||1db|13b|mo

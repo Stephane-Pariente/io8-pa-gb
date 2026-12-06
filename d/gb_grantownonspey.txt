@@ -1,0 +1,24 @@
+@gb_grantownonspey|57.2|-3.8|gb|Grantown-on-Spey
+The Craiglynne Hotel|h||82|Woodlands Terrace|PH26 3JX||z3|1f9|o
+Garden Park Guest House|mh||6|Woodside Avenue 2|PH26 3JN||zz|1hv|o
+Ben Mhor Hotel|h|||57|PH26 3EG||100|1gs|o
+Craggan Outdoors' Ardenbeg Bunkhouse|ah||||||102|1g4|o
+Cromdale Outdoor Centre|ah||||PH26 3LN||12g|20o|o
+Dunallen House|mh||||||zx|1hi|o
+Eden House|mh||||||12k|20z|o
+Garth Hotel|h|||Castle Road 21-23|PH26 3HN||110|1hy|o
+Grant Arms Hotel|h|||The Square 25|PH26 3HF||10l|1hs|o
+Haugh Hotel|h||||||12d|20t|o
+Haus Alba B&B|mh|||The Square 38|PH26 3HF||10a|1hc|o
+Kinross House|mh||||||z8|1gx|o
+Ravenscourt House|h||||PH26 3JG||10o|1go|o
+Rosehall Guest House|mh|||The Square 13|||10l|1he|o
+The Speyside Hotel|h||||||105|1fq|o
+Tigh na Sgiath|h|||Skye of Curr Road|||sf|z5|o
+Butterfly Cottage|ch|||Woodside Avenue|PH26 3JN||102|1hv|mo
+Craggan Mill|ch||||PH26 3NT||w7|1cc|mo
+Hôtel (nom non renseigné)|h|||The Square 25|||10k|1hv|mo
+Inverallan House|ch||||||vv|1ec|mo
+Moray Lodge|ch|||Seafield Avenue|PH26 3JF||10p|1fq|mo
+Snug in Grantown|ch|||High Street 3b|PH26 3HB||10a|1h5|mo
+The Pines House|ch|||Woodside Avenue|PH26 3JR||yx|1gh|mo

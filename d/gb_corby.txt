@@ -1,0 +1,10 @@
+@gb_corby|52.3|-0.9|gb|Corby
+Hampton by Hilton Corby/Kettering|h|4|88|Princewood Road|NN17 4AP||1lq|1hm|o
+The Saxon Crown|h||49|Elizabeth Street 100|NN17 1FN||1g0|1jp|o
+The Gretton Hideaway|mh||1|Harringworth Road 16|NN17 3DD||1vd|1ro|o
+Best Western Rockingham Forest Hotel|h|||Rockingham Road|NN17 1AE||1lw|1ft|o
+Gretton Garden Cottage|mh|||High Street 74|NN17 3DF||1u4|1qf|o
+Holiday Inn|h|||Geddington Road 55|NN18 8AA||1ep|1ut|o
+Premier Inn|h|||Little Colliers Field 1|NN18 8TJ||187|19q|o
+Spanhoe Lodge|mh|||Main Street|NN17 3AT||1z3|266|o
+The George|h|||Stamford Road 5|NN17 3JL||1ik|21l|o

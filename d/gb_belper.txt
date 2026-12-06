@@ -1,0 +1,14 @@
+@gb_belper|52.8|-1.7|gb|Belper
+Makeney Hall Hotel|h|3|46|Makeney Road|DE56 0RS||1iw|1pq|o
+Bridge House|h|||Derby Road|DE56 2EJ||1zu|1oe|o
+Dannah Farm Country House|mh|||Bomans Lane|DE56 2DR||1wy|1a5|o
+George & Dragon Hotel|h|||Bridge Street 117|DE56 1BA||1qy|1nk|o
+Grange Farm|mh|||Shaw Lane|DE56 0TJ||1lg|1pz|o
+Homesford Cottage|mh||||||29v|1el|o
+Lion Hotel|h|||Bridge Street 24|DE56 1AX||1qb|1nt|o
+Millbank House|mh||||DE56 2SH||1zi|xp|o
+Shining Cliff Hostel|ah|||Jackass Lane|DE56 2HG||225|1j6|o
+Shottle Hall Hotel|h|||White Lane|DE56 2EB||1qo|17m|o
+Strutt Arms Hotel|h|||Derby Road|DE56 0QF||1k4|1p3|o
+The Cedars|mh|||Field Lane|DE56 1DD||1qp|1ol|o
+New Buildings Farm Bunk Barn|ch||||||213|12x|mo

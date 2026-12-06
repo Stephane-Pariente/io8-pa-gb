@@ -1,0 +1,6 @@
+@gb_pembrokedock|51.5|-5.1|gb|Pembroke Dock
+Corston House|mh||||SA71 5HB||16t|sm|o
+Dolphin Hotel|h|||Pembroke Street 13|SA72 6XH||1hc|165|o
+Inn Between|mh||||||1hf|165|o
+Travelodge|h||||||1io|18s|o
+Sleep Well|ap||||||1hd|164|mo

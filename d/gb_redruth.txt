@@ -1,0 +1,21 @@
+@gb_redruth|50.1|-5.4|gb|Redruth
+Aviary Court Hotel|h|||Well Lane|TR16 4QZ||15x|z4|o
+Cliff House B&B|mh|||Cliff Tarrace|TR16 4LE||18x|uy|o
+Penventon Park Hotel|h|||West End|TR15 1TE||115|19w|o
+Portreath Arms Hotel|h|||The Square|TR16 4LA||18w|v2|o
+The Inn For All Seasons|h||||TR16 4AP||14l|1c6|o
+42|ch||||||17e|vk|mo
+43|ch||||||17e|vl|mo
+44|ch||||||17e|vn|mo
+49|ch||||||17i|vr|mo
+50|ch||||||17h|vq|mo
+51|ch||||||17h|vm|mo
+52|ch||||||17g|vk|mo
+53|ch||||||17g|vi|mo
+54|ch||||||17i|vh|mo
+55|ch||||||17i|vi|mo
+56|ch||||||17j|vk|mo
+57|ch||||||17j|vl|mo
+58|ch||||||17k|vm|mo
+59|ch||||||17k|vn|mo
+60|ch||||||17l|vp|mo

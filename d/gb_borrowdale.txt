@@ -1,0 +1,13 @@
+@gb_borrowdale|54.4|-3.3|gb|Borrowdale
+Derwentwater Independent Hostel|ah||11||CA12 5UR||1b9|1ag|o
+Ashness Farm|mh||||CA12 5UN||19g|1bu|o
+Chapel Field|mh||||CA12 5XG||wm|168|o
+Gillercombe|mh||||||wo|162|o
+Greenbank Country Guest house|mh||||CA12 5UY||164|17i|o
+High Lodore Farm|mh||||CA12 5UY||170|17p|o
+Lodore Falls Hotel|h||||CA12 5UX||18e|18o|o
+Lodore House|mh||||CA12 5UX||18a|18i|o
+Mary Mount Hotel|h||||CA12 5UU||193|19c|o
+Riverside Holiday Cottage|mh||||CA12 5UY||15m|15i|o
+The Borrowdale hotel|h||||CA12 5UY||16o|17c|o
+The Leathes Head|h||||CA12 5UY||15o|16a|o

@@ -1,0 +1,8 @@
+@gb_fleet|51.1|-1.0|gb|Fleet
+Dawyk Beech Guest House|mh|||Gally Hill Road 9|GU52 6LH||18b|17r|o
+Days Inn|h||||GU51 1AA||1i3|142|o
+Holiday Inn Express|h|||Fleet Road 329-331|GU51 3BU||1dm|177|o
+Lismoyne Hotel|h|||Church Road 45|GU51 4NE||1f6|16t|o
+Premier Inn|h|||Waterfront Business Park 7|GU51 3QF||1gh|1ae|o
+The Elvetham|h||||||1jy|xg|o
+Covert Cottage|ch||||||1ei|15q|mo

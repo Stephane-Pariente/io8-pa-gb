@@ -1,0 +1,8 @@
+@gb_crediton|50.6|-3.9|gb|Crediton
+Ashridge Farm|mh||||EX17 4EN||1vn|1rl|o
+Creedy Manor|mh||||||1kf|1yl|o
+Cross Park|mh||||||1mc|16w|o
+Hollacombe Farm B&B|mh||||||1j0|1hl|o
+Ship Hotel|h|||High Street 132|EX17 3LQ||1gz|1v5|o
+Taw Vale B&B|mh|||Station Road 2 Taw Vale Terrace|EX17 3BU||1f9|1y5|o
+The Willows|mh||||||1m9|17g|o

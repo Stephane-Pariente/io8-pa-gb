@@ -1,0 +1,12 @@
+@gb_exmouth|50.5|-3.6|gb|Exmouth
+Ashton Court Hotel|h||45|Louisa Terrace 5-6|EX8 2AQ||w2|1gm|o
+Ash|h|||Mamhead View 1|EX8 1DS||wg|1dj|o
+Cavendish Hotel|h|||Morton Crescent 11-12|EX8 1BE||we|1eg|o
+Devoncourt Resort|h||||||vt|1jt|o
+Dolphin Hotel|h|||Morton Road 2-6|EX8 1AZ||wu|1ee|o
+Exmouth Beach Hotel|h|||Morton Crescent 2-5|EX8 1BE||wd|1eo|o
+Imperial Hotel Exmouth|h|||Esplanade|EX8 2SW||wd|1fe|o
+Lympstone Manor|h||||||130|1ep|o
+Manor Hotel|h|||The Beacon|EX8 2AG||wn|1fq|o
+Premier Inn|h|||Esplanade|EX8 2AZ||w8|1fq|o
+Royal Beacon Hotel|h|3||The Beacon|EX8 2AF||w8|1g6|o

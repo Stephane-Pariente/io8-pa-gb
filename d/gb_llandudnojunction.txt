@@ -1,0 +1,3 @@
+@gb_llandudnojunction|53.1|-4.0|gb|Llandudno Junction
+Heart of Wales Holidays|mh|||Trem yr Afon 4|LL31 9AG||1eu|1jt|o
+The Quay Hotel and Spa|h|||Deganwy Quay|LL31 9DJ||1h6|1bf|o

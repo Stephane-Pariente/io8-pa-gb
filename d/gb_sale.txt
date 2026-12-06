@@ -1,0 +1,11 @@
+@gb_sale|53.3|-2.5|gb|Sale
+Amblehurst Hotel|h||||||yi|1bv|o
+Brooklands Lodge|h|4||Marsland Road 208|M33 3NE||wr|1dn|o
+Cornerstones Hotel|h||||||x2|1ae|o
+Eskdale Lodge Hotel|h||||||xz|18w|o
+Lennox Lee Hotel|h||||||yk|1ft|o
+Premier Inn|h||||||10c|143|o
+The Belmore|h||||||v7|1e2|o
+Thistlewood Hotel|h||||||14g|1ch|o
+Travelodge|h|||Cross Street|M33 7JR||111|1en|o
+Victoria Park Guest House|mh||||||14y|1fp|o

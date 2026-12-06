@@ -1,0 +1,6 @@
+@gb_greenock|55.8|-4.9|gb|Greenock
+Ardgowan Bed & Breakfast|mh||||||16c|110|o
+Holiday Inn Express|h|||Main Street 2|PA15 1AG||142|180|o
+Premier Inn|h||||PA15 2AD||14c|19w|o
+The Harbour Hotel|h||||||14z|15f|o
+Tontine Hotel|h|||6|PA16 8NG||16f|10o|o

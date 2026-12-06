@@ -1,0 +1,4 @@
+@gb_kirkwallorkney|58.8|-3.1|gb|Kirkwall, Orkney
+Albert Hotel|h|||Mounthoolie Lane|KW15 1JZ||1f2|12y|o
+Orcades Hostel|ah||||||1ee|z6|o
+Orkney Hotel|h|||Victoria Street 41|KW15 1DN||1e1|12g|o

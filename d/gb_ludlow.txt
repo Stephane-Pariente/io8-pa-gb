@@ -1,0 +1,14 @@
+@gb_ludlow|52.2|-2.9|gb|Ludlow
+Bromley Court|mh|||Lower Broad Street|SY8 1PQ||19r|1eq|o
+Brook Farm|mh||||||sn|206|o
+Charlton Arms|h|||Ludford Bridge|||19f|1ei|o
+Cliffe at Dinham|h|||Halton Lane|SY8 2JE||1aq|1bg|o
+Elm Lodge|mh|||Fishmore Road|||1el|1dk|o
+Fishmore Hall|h|||Fishmore Road|||1ev|1fh|o
+Hen and Chickens|mh|||Old Street 103|||1a4|1fd|o
+Studio Lodge|mh|||Sheet Road|||19u|1jo|o
+The Feathers Hotel|h|||Bull Ring 24-25|SY8 1AA||1av|1ep|o
+The Mount Guest House|mh|||Gravel Hill|||1bx|1fq|o
+The Townhouse|mh|||Valentine's Walk|||1ak|1ed|o
+Travelodge Ludlow|h|||Foldgate Lane|||19c|1kv|o
+Whitfield House|mh||||||1ci|1cd|o

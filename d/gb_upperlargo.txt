@@ -1,0 +1,7 @@
+@gb_upperlargo|56.1|-3.1|gb|Upper Largo
+Bayview B&B|mh|4|||||wo|1j4|o
+Kirkside Cottage|mh|||Church Place 18|KY8 6EH||xj|1ax|o
+Kirkview Cottage|mh|||Church Place 4|KY8 6EH||xh|1b6|o
+Monturpie Guest House|mh||||||yh|1f7|o
+The Barnyard|mh||||||xe|1bg|o
+Upper Largo Hotel & Restaurant|h|||Main Street 4|KY8 6EJ||x9|1b9|o

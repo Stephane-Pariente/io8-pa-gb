@@ -1,0 +1,3 @@
+@gb_southwaite|54.6|-3.0|gb|Southwaite
+Travelodge|h|||Southwaite Services Southbound|CA4 0NS||1ja|10e|o
+Chalet (nom non renseigné)|ch||||||16y|1c9|mo

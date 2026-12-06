@@ -1,0 +1,61 @@
+@gb_bideford|50.8|-4.7|gb|Bideford
+Royal Hotel|h|3|32|Barnstaple Street|EX39 4AE||1o2|3um|o
+Culloden House (Bed & Breakfast)|mh||8|Fosketh Hill|EX39 1UL||1ub|3jy|o
+Corner House Guest House|mh||5|The Strand 14|EX39 2ND||1p8|3so|o
+Great Philham House B&B|mh||3||||1cl|1nx|o
+The Old Smithy Inn|h||2||||10y|1ef|o
+2 Harton Manor|mh||||||1hm|1od|o
+B&B Copps Castle|mh||||||1m3|1qu|o
+Donkey Shoe Cottage B&B|mh|||High Street 21|EX39 5TB||1j2|2bk|o
+Elmscott Youth Hostel|ah||||||1aj|1dv|o
+Fosfelle Country House Hotel|h||||||1fv|1qj|o
+Hartland Camping Barn|ah||||||1hu|1y2|o
+Hartland Quay Hotel|h||||||1i4|1a7|o
+Kingsacre|mh||||||2e1|42l|o
+Mettaford Holiday Cottages|mh||||||1ht|1y6|o
+New Inn Hotel|h|||High Street|EX39 5TQ||1ix|2bf|o
+No.89 Vegetarian Bed & Breakfast|mh||||||1o8|3ql|o
+Premier Inn|h||||||1m9|3k7|o
+Slerra Hill B&B|h|||Slerra Hill, Higher Clovelly EX39 5ST Bideford|||1hy|291|o
+Tantons Hotel|h||||||1o3|3th|o
+The Commodore Hotel|h|||Marine Parade|EX39 4JN||1ya|40c|o
+The Pines|h||||||1rt|45z|o
+The Red Lion|h|||The Quay 48|EX39 5TF||1j9|2bw|o
+West Pusehill Farm Cottages|mh||||||1sd|3ie|o
+Westward Living|mh||||||1ti|3hd|o
+100|ch||||||1up|3i3|mo
+101|ch||||||1uo|3i2|mo
+Appartement touristique (nom non renseigné)|ap|||9|||1n8|1sz|mo
+Barley Cottage|ch||||EX39 6AN||1k7|1zt|mo
+Barton Lane Leisure Barn|ch|||Lane Barton|EX39 5PZ||18w|2m4|mo
+Braddicks Holidays|ch||||||1up|3i9|mo
+Braddicks Holidays|ch||||||1uc|3ig|mo
+Chalet (nom non renseigné)|ch||||||1fn|2o5|mo
+Chalet (nom non renseigné)|ch||||||1fd|2np|mo
+Chalet (nom non renseigné)|ch||||||1fo|2n5|mo
+Chalet (nom non renseigné)|ch||||||1g1|2n2|mo
+Chalet (nom non renseigné)|ch||||||1uh|3ha|mo
+Chalet (nom non renseigné)|ch||||||1h6|31n|mo
+Chalet (nom non renseigné)|ch||||||1hz|30t|mo
+Chalet (nom non renseigné)|ch|||Exmansworthy Barns 9,10|||1na|1t2|mo
+Chalet (nom non renseigné)|ch||||||1ht|1y7|mo
+Chalet (nom non renseigné)|ch||||||10n|1as|mo
+Chalet (nom non renseigné)|ch||||||114|1ee|mo
+Edistone Barn|ch||||||1ba|1kr|mo
+Five Sunnyside|ch|||Sunnyside 5|EX39 4EG||1nh|3uh|mo
+Hartland Forest Lodges|ch||||||15m|251|mo
+Little Barton Farmhouse|ch||||||1ff|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ge|229|mo
+Maison d'hôtes (nom non renseigné)|mh|||The Square 2|EX39 6BL||1hm|1od|mo
+Meadowgate Cottage|ch||||||12f|18v|mo
+Mill Cottage|ch||||||1go|3te|mo
+Prospect Place|ch|||Richmond Road|||1xy|3w9|mo
+Shipload Cottage|ch||||EX39 6AN||1k6|1zr|mo
+Speke's Valley Holiday Cottage|ch||||EX39 6EA||1cs|1e1|mo
+Strawberry Water|ch|||Strawberry Water Guest House & Cottages|EX39 6HL||125|18t|mo
+The Copps|ch||||||1m5|1qw|mo
+The Parlour|ch||||||1ck|1nw|mo
+Vines Cottage|ch||||||1b8|1kt|mo
+Weatherall Cottage|ch||||||11y|1d2|mo
+Windbury Cottage|ch||||EX39 6AN||1k8|1zs|mo
+Yapham Cottages|ch|||Yapham Cross|EX39 6AN||1k7|1zp|mo

@@ -1,0 +1,11 @@
+@gb_gatehouseoffleet|54.7|-4.4|gb|Gatehouse of Fleet
+Cally Palace Hotel|h|||Cally Avenue|||1b5|1o9|o
+Murray Arms Hotel|h|||Ann Street|DG7 2HY||1ev|1os|o
+Courtyard Lodge|ch||||||147|xb|mo
+Cy1|ch||||||142|x5|mo
+Cy2|ch||||||143|x5|mo
+Cy3|ch||||||143|x7|mo
+Cy4|ch||||||144|x6|mo
+Cy5|ch||||||145|x9|mo
+High Auchenlarie Cottage|ch||||||163|xb|mo
+The Farmhouse|ch||||||141|x6|mo

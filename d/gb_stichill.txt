@@ -1,0 +1,5 @@
+@gb_stichill|55.5|-2.7|gb|Stichill
+Old Purves Hall|h|||Old Purves Hall|||1io|2gc|o
+The Bield|mh||||||1ba|1nz|o
+Cairns House|ch|||Main Street|TD5 7TA||12i|1vh|mo
+Smailholm Mains Cottages|ch||||||vg|14s|mo

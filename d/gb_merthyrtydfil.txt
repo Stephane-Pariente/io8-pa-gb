@@ -1,0 +1,18 @@
+@gb_merthyrtydfil|51.6|-3.6|gb|Merthyr Tydfil
+Nant Ddu Lodge Hotel|h|3|31||||1qg|15m|o
+Arfyn House|mh||||||1hb|1b4|o
+Bessemer Hotel|h|||Hermon Close|CF48 3DP||18c|1ve|o
+Castle Hotel|h|||Castle Street|CF47 8BG||14t|1pb|o
+Coed Owen Bunkhouse|ah||||||1qu|15m|o
+Glenthorne|mh||||||16w|1ps|o
+Howfield Hotel|mh|||High Street|CF47 8DE||145|1pm|o
+Imperial Hotel|h|||High Street|CF47 8UH||15h|1q1|o
+James' Place @ Dowlais|h|||High Street 84|CF48 3HB||193|1yo|o
+Llwyn Onn Guesthouse|mh|||Llwyn-on|CF48 2HT||1ht|1ag|o
+Maes-y-Coed|mh||||||15k|1pm|o
+Premier Inn|h|||Dyffryn Road|CF48 4BB||yp|1ur|o
+Queen Bee and B|mh|||Fothergill Street|CF47 0HT||15x|1sb|o
+The Bellevue Hotel|h||||||v5|1y3|o
+Travelodge Merthyr Tydfil|h|||Merthyr Tydfil Leisure Village|CF48 1UT||127|1pq|o
+Forest Holidays (Garwnant)|ch||||||1o2|15h|mo
+Winchfawr Lodge|ch||||||14c|1f9|mo

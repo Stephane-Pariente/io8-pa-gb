@@ -1,0 +1,21 @@
+@gb_bourtononthewater|51.7|-2.0|gb|Bourton-on-the-Water
+The Mousetrap Inn|mh||11|Lansdowne|GL54 2AR||1fz|1u7|o
+Foxhill B&B|mh||||||1lk|13j|o
+Lords of the Manor|h||||GL54 2JD||1ld|1qk|o
+Sycamore House|mh||||||1fw|1tz|o
+Cotswold|ch||||||1to|18l|mo
+Dyers Cottage|ch||||||1oq|13o|mo
+Exmoor|ch||||||1tp|18q|mo
+Highland|ch||||||1tr|18p|mo
+Lapwing|ch||||||1tm|18u|mo
+Old Spot|ch||||||1to|18n|mo
+Partridge|ch||||||1tn|18u|mo
+Pod 1|ch||||||1tl|193|mo
+Pod 2|ch||||||1tl|195|mo
+Pod 3|ch||||||1tl|196|mo
+Ronaldsay|ch||||||1tt|18m|mo
+Skylark|ch||||||1to|18u|mo
+Sparrow|ch||||||1tp|18u|mo
+Wagtail|ch||||||1tr|18u|mo
+White Park|ch||||||1ts|18o|mo
+Yellow Hammer|ch||||||1ts|18u|mo

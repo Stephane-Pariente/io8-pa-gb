@@ -1,0 +1,9 @@
+@gb_ravenglass|54.2|-3.6|gb|Ravenglass
+Elmira|mh||||||17e|1h7|o
+Maid of Kent|mh||||||17g|1h6|o
+Muncaster Country Guest House|mh||||||17t|1mm|o
+Pennington Hotel|h|3||Main Street|CA18 1SQ||170|1gm|o
+Rosegarth B&B|mh|||Main Street|CA18 1SQ||173|1gn|o
+The Inn at Ravenglass|h|||Main Street|CA18 1SQ||175|1gm|o
+Maison d'hôtes (nom non renseigné)|mh||||||17w|1n1|mo
+Saltcoats Caravan Park|ch||||||18f|1dz|mo

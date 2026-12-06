@@ -1,0 +1,27 @@
+@gb_ryde|50.6|-1.4|gb|Ryde
+Abingdon Lodge|h||||||z6|1sz|o
+Appley Manor Hotel|h|||Appley Road|PO33 1PH||yg|206|o
+Briddlesford Lodge Farm Bed & Breakfast|mh|||Briddlesford Road|PO33 4RY||ug|16y|o
+Dorset House Hotel|h|3||Dover Street|PO33 2BW||zx|1vf|o
+Hedges B&B|mh|||High Street 115|PO33 4LU||yn|19w|o
+Ivy Hall|mh||||||yr|1by|o
+Lakeside Hotel|h|||High Street|PO33 4LJ||y4|1bv|o
+Lisle Couirt|mh|||Woodside|PO33 4JR||11t|1eb|o
+Little Upton Farm Houses B & B|mh||||||th|1os|o
+Pencombe House B & B|mh|||Newnham Road|PO33 3TH||x1|1lz|o
+Royal Esplanade Hotel|h|||Esplanade 16|PO33 2ED||10q|1uy|o
+Ryde Castle Hotel|h|||Esplanade|PO33 1JA||10e|1vu|o
+Salvation Army Lifehouse|ah||||||z3|1tl|o
+Sea View B&B|mh|||Dover Street 8|PO33 2AQ||10b|1vh|o
+Sorento Lodge|mh|||The Strand 11|PO33 1JE||10c|1wh|o
+Stonelands|mh||||PO33 3NJ||zf|1oh|o
+Travelodge|h|||Lind Hill|PO33 2LD||100|1tl|o
+Trentham Guest House|h|||The Strand 38|PO33 1JF||105|1wu|o
+White House|mh|||George Street 93|PO33 2JE||zn|1ud|o
+Yelfs Hotel|h|||Union Street 54|PO33 2LG||10d|1u1|o
+Chalet (nom non renseigné)|ch||||||12v|1co|mo
+Chalet (nom non renseigné)|ch||||||12l|1d3|mo
+Fernhill Farm Holiday Apartments|ap||||||y6|1bf|mo
+Roebuck Country Park|ch||||||u8|1px|mo
+Roebuck Country Park|ch||||||u0|1qp|mo
+The Victorian Lodge|ap|||East Hill Road|PO33 1LS||ym|1xs|mo

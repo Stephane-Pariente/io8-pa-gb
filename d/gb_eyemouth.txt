@@ -1,0 +1,6 @@
+@gb_eyemouth|55.7|-2.2|gb|Eyemouth
+Glenerne Guest House|mh|||Albert Road|TD14 5DB||1b6|ug|o
+Home Arms Guest House|mh|||High Street|TD14 5EY||1c1|u6|o
+The Ship's Quarters Bed & Breakfast|mh||||||1bq|v6|o
+Chalet (nom non renseigné)|ch|||7|TD14 5SR||143|10d|mo
+Shoreside Cottage|ch|||8|TD14 5SR||142|10d|mo

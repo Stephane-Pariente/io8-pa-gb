@@ -1,0 +1,23 @@
+@gb_winchester|50.8|-1.6|gb|Winchester
+Farley Hangar|mh||1||||1wv|17a|o
+Days Inn|h||||||2r2|1zl|o
+Days Inn|h||||||2ra|1y5|o
+Days Inn Winchester|h|||M3 Southbound|||2fk|2np|o
+Hotel du Vin & Bistro|h|||Southgate Street 14|SO23 9EF||20v|26h|o
+Lainston House Hotel|h|||Woodman Lane|SO21 2LT||26h|1s0|o
+Little Mead|mh|||Home Lane|SO21 2NN||25o|1pa|o
+Marwell Hotel|h||||||1go|2ez|o
+Norton Park Hotel|h||||SO21 3NB||2tw|23b|o
+Premier Inn|h|||Winnal Manor Road|SO23 0RS||22g|2bl|o
+The Black Hole|h|||Wharf Hill 1|SO23 9NQ||1zm|29f|o
+The Dell B&B|mh|4||Main Road 27|||1kf|26g|o
+The Old Vine|h|||Great Minster Street 8|SO23 9HA||20r|271|o
+The Wessex Hotel|h|||Paternoster Row|SO23 9LQ||20m|27y|o
+The Wheatsheaf Hotel|mo|||Popham Lane|RG25 2BB||34q|36u|o
+The Winchester Hotel|h|||Worthy Lane|SO23 7AB||230|26p|o
+Travelodge|h|||Barton Stacey Services|SO21 3NF||2xq|1px|o
+Travelodge Winchester|h||||||20p|282|o
+Weston Farm|mh|||Weston Down Road|SO21 3AG||2pe|2fq|o
+Winchester Royal Hotel|h|||St Peter Street 21 - 22|SO23 8BS||218|276|o
+voco Winchester Hotel and Spa|h||||||20e|2lu|o
+Hôtel (nom non renseigné)|h||||||20t|26f|mo

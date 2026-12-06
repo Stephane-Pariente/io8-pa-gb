@@ -1,0 +1,9 @@
+@gb_yarm|54.3|-1.5|gb|Yarm
+Ridley House Apartments|h||8|High Street 122|TS15 9AU||1mo|144|o
+Crathorne Hall Hotel|h||||TS15 0AR||1b4|1fr|o
+Field View Guest House|mh|||Green Lane|TS15 9EH||1i2|15r|o
+The Old Mill|mh|||Barwick Lane|TS15 9JR||1kx|1hi|o
+The Sporting Lodge|h||||||1qq|1t9|o
+The Vale Bed and Breakfast|mh|||Low Lane|TS15 9JT||1m2|1jz|o
+Yarm Guest House|mh|||High Street 110,112|TS15 9AU||1mm|148|o
+Chalet (nom non renseigné)|ch||||||17w|1sy|mo

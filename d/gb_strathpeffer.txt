@@ -1,0 +1,18 @@
+@gb_strathpeffer|57.4|-4.8|gb|Strathpeffer
+Holly Lodge|mh||5|Golf Course Road|||1gs|20b|o
+Strathview|mh||2|Windsor Lodge Road|IV14 9DX||1gy|20i|o
+Achilty House|mh||||||1c7|1lr|o
+Ben Wyvis Hotel|h||||||1gi|21t|o
+Coul House Hotel|h||||||1bn|1r8|o
+Craigvar|mh||||||1g7|20x|o
+Fairburn Activity Centre|ah||||IV6 7UT||12o|1nn|o
+Heatherlie Bed & Breakfast|mh||||||1gc|20d|o
+Highland Hideaway|mh||||||1b1|1pr|o
+MacKay's Hotel|h||||||1gb|210|o
+Strathpeffer Hotel|h||||IV14 9DF||1gi|20t|o
+The Highland Hotel|h||||IV14 9AN||1g3|209|o
+The Retreat Hotel|h|||Church Brae|||1gd|206|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g9|20h|mo
+River Black Water Holiday Lets|ch||||IV23 2PG||279|wg|mo
+Tonita|ch||||||27a|we|mo
+Woodlands Rest|ch||||||27a|wc|mo

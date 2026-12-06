@@ -1,0 +1,168 @@
+@gb_manchester|53.2|-2.5|gb|Manchester
+The Britannia Hotel|h||363|Portland Street|M1 3LA||25i|20z|o
+DoubleTree by Hilton Hotel Manchester - Piccadilly|h|4|285|Auburn Street 1|M1 3DG||25e|222|o
+Maldron Hotel Manchester City Centre|h|4|278|Charles Street 60|M1 7DF||242|20e|o
+DoubleTree|h|4|230|Outwood Road|M90 4WP||1a7|1rs|o
+Crowne Plaza|h||228|Shudehill 70|M4 4AF||27f|219|o
+Treehouse Hotel Manchester|h||224|Blackfriars Street|M3 2EQ||26v|1yf|o
+Hyatt Regency Manchester|h|4|212|Booth Street West 55|M15 6PQ||229|20o|o
+Native Manchester by Numa|h||193|Ducie Street|M1 2TP||25j|22p|o
+Premier Inn|h||164|Brook Street 2|M1 7BJ||23o|21c|o
+Residence Inn Manchester Piccadilly|h||155|Laystall Street 40|M1 2JP||264|23q|o
+Hilton Garden Inn Manchester Emirates Old Trafford|h|4|150|Talbot Road|M16 0PX||1zh|1na|o
+Premier Inn Manchester West Didsbury|h||113|Derwent Avenue|M21 7QS||1qq|1v8|o
+Mollie's Hotel|h||106|Atherton Street|M3 3GS||25g|1w7|o
+Townhouse Hotel Manchester|h||85|Portland Street 101|M1 6DF||253|20b|o
+Parkview Residence|h|3|51|Waterloo Road 220|M8 0TL||2bs|1yt|o
+King Street Townhouse|h|4|40|Booth Street 10|M2 4AW||25t|1zc|o
+Great John Street Hotel|h|4|30|Great John Street|M3 4FD||25c|1w9|o
+Soho House|h||22|Atherton Street|M3 3GS||25e|1w6|o
+The Rem Hotel|h||6|Sackville Street 33|M1 3LZ||24z|212|o
+AC Hotel by Marriott|h|||Mason Street 15|M4 5FT||27j|21u|o
+Abode Hotels|h|||Piccadilly 107|M1 2DB||25q|225|o
+Boss Hotel|h|||Oldham Road 56|M35 0JD||2cm|2ik|o
+Britannia Airport Hotel|h|||Palatine Road|M22 4FH||1lj|1sy|o
+Britannia Airport Inn Manchester Hotel & Spa|h||||SK9 4LR||13s|1q0|o
+Britannia Country House Hotel|h|||Palatine Road|M20 2WG||1o1|1xw|o
+C|mh|||Turner Street 27|||26t|20z|o
+Chesham House B&B|mh||||||1w7|12i|o
+City Gate Suites|h|||St. Chads Street|M8 8QA||297|20o|o
+City Stop Manchester|h|||Dantzic Street 8|M4 2AD||276|20a|o
+Citysuites Manchester|h|||Chapel Street 16|M3 7NH||27b|1y8|o
+Clayton Hotel|h|||Outwood Lane|M90 4HL||19u|1rz|o
+Clayton Hotel Manchester City Centre|h|||Portland Street 55|M1 3HP||257|20h|o
+Clydesdale House|mh|||Turner Street 27|M4 1DG||26t|20y|o
+Cove Minshull Street|h|||Minshull Street 6|M1 3ED||25h|21a|o
+Crown & Anchor|mh|||Hilton Street 41|M1 2EE||26b|22e|o
+Crowne Plaza|h|||Ringway Road|M90 3NS||19r|1sg|o
+Dakota Hotel|h||||||1bh|1r3|o
+Dakota Manchester|h|||Ducie Street 29|M1 2JL||25v|232|o
+Diamond Lodge|h|||Hyde Road|M18 7BA||20z|2fw|o
+Dickenson Hotel|h||||||1z1|2ab|o
+Didsbury House|h|||Didsbury Park 11|M20 5LJ||1mk|23m|o
+Etrop Grange Hotel|h|||Bailey Lane|M90 4EG||1bj|1qi|o
+Forty Seven Hotel|h|5||Peter Street 47|||259|1yg|o
+Gardens Hotel|h|||Piccadilly 55|M1 2AP||262|21o|o
+Gotham Hotel|h|||King Street 100|M2 4WU||25x|1zm|o
+Hampton by Hilton Manchester City, Northern Quarter|h|||Rochdale Road 41|M4 4HT||27z|222|o
+Hatters Hostel|ah|||Newton Street 50|M1 2EA||26b|229|o
+Hawthorn Hotel|h|||Stand Lane 143|M26 1JR||2qq|1e8|o
+Hello Hotel|h|||East Lancashire Road 267|M27 0AA||2cr|16q|o
+High Street Townhouse|h|||High Street 58|M4 1EF||26t|20m|o
+Hilton Manchester Deansgate|h|||Deansgate 303|M3 4LQ||24j|1xb|o
+Holiday Inn|h|||Aytoun Street 25|M1 3AE||25h|21u|o
+Holiday Inn|h|||Oldham Road 888|M40 2BS||2ax|2az|o
+Holiday Inn Express|h|||Oxford Road 2-4|M1 5QA||23y|206|o
+Holiday Inn Express|h|||Goadsby Street|M4 1EH||27b|21e|o
+Holiday Inn Express|h||||||21a|19g|o
+Holiday Inn Express Manchester Airport|h|||Runger Lane|M90 5DL||197|1l7|o
+Holiday Inn Express Manchester East|h|||Wall Way|M18 7LJ||20d|2lo|o
+Holiday Inn Manchester Airport|h|||Palma Avenue 1|M90 4ZY||1ab|1q1|o
+Hotel Indigo|h|||Todd Street 6|M3 1WU||27h|1zr|o
+Hyatt House Manchester|h|4||Booth Street West 55|M15 6PQ||22a|20s|o
+Ibis Budget Manchester Airport|h|||Palma Avenue 3|M90 4ZY||1aa|1q6|o
+Ibis Budget Manchester Centre|h|||Pollard Street 2|M4 7DB||25m|258|o
+Ibis Hotel Manchester City Centre|h|||Portland Street 96|M1 4GX||252|201|o
+Ibis Styles - Manchester Portland By Sunday|h|||Portland Street 3-5|M1 6DP||25v|21i|o
+Innside Manchester|h|||First Street|M15 4RP||240|1y5|o
+Kimpton Clocktower Hotel|h|||Oxford Street|M60 7HA||247|204|o
+La Reserve Aparthotel|h|||Ducie Street 7|M1 2JB||25n|22m|o
+Leonardo Hotel Manchester Central|h|||Great Bridgewater Street 56|M1 5LE||24c|1yc|o
+Leonardo Hotel Manchester Piccadilly|h||||||25h|254|o
+Leven Hotel|h|||Chorlton Street 40|M1 3HW||253|218|o
+Lewis Apartments|h|||Swan Street 28|M4 5JQ||27b|21x|o
+Malacuna|ah|||Hilton Street 15|M1 1JJ||26m|21r|o
+Malmaison|h|||Piccadilly 1-3|M1 1LZ||25k|224|o
+Manchester Hall|h|||Bridge Street 36|M3 3BT||263|1xg|o
+Manchester Marriott Hotel Piccadilly|h|||London Road 91|M1 2PG||24f|232|o
+Manchester South Hotel|h|||Wilmslow Road 340|M14 6AF||1ul|25k|o
+Marriott|h|||Water Street|M3 4JQ||25o|1vm|o
+Mercure Manchester Piccadilly|h|||Portland Street|M1 4PH||25q|20w|o
+Midland Hotel|h|||Peter Street 16|M60 2DS||250|1yu|o
+Milton Manchester|h||||||26z|18q|o
+Motel One|h|||Cross Street 11-15|M2 1WE||26d|1z3|o
+Motel One Manchester-Piccadilly|h|||London Road 34|M1 2PF||253|22d|o
+Motel One Manchester-St. Peter's Square|h|||Dickinson Street 1|M1 4LF||256|1zj|o
+Moxy Manchester City|h|||Atkinson Street 8|M3 3HH||25i|1xh|o
+New Union Hotel|h|||Princess Street 111|M1 6JB||24s|20p|o
+Novotel Manchester West|h|||Worsley Brow|M28 2YA||2bj|vs|o
+Oyo Hala Guest House|h|||Dickenson Road 141-143|||1yh|27o|o
+Park Crescent Hotel|h|||Park Crescent 13|M14 5RE||1yo|25b|o
+Park Inn by Radisson Manchester City Centre|h|||Cheetham Hill Road 4|M4 4EW||28k|1zx|o
+Pendulum Hotel|h|||Sackville Street|M1 3BB||244|21j|o
+Premier Inn|h|||Lower Mosley Street 7-11|M2 3DW||24v|1yx|o
+Premier Inn|h|||Portland Street 112|M1 4WB||24u|1zp|o
+Premier Inn|h||||||2ji|1ym|o
+Premier Inn|h|||Dale Street 72|M1 2HR||25p|22c|o
+Premier Inn|h||||||1aa|1qr|o
+Premier Inn Manchester (Prestwich)|h||||||2lo|1mi|o
+Premier Inn Manchester (Swinton)|h||||||2dm|1g6|o
+Premier Inn Manchester Airport (Runger Lane South)|h|||Runger Lane|||19m|1l7|o
+Premier Inn Manchester Airport FT (Runger Lane North)|h|||Runger Lane|||19e|1lk|o
+Premier Inn Manchester City Centre (Northern Quarter)|h|||Rochdale Road 9|M4 4HT||27u|21r|o
+Premier Inn Trafford Centre North|h|||Trafford Boulevard 18|M41 7JE||230|15h|o
+Premier Inn Trafford Centre West|h|||Old Park Lane|M17 8PG||22e|13w|o
+Radisson|h|||Peter Street|M2 5GP||255|1y8|o
+Radisson Blu|h||||||19v|1qd|o
+Roomzzz Aparthotel|h|||Princess Street 36|M1 4JY||254|202|o
+Roomzzz Manchester Victoria Aparthotel|h|||Hanging Ditch 37|M4 3TR||274|1zd|o
+Sachas|h|||Tib Street 12|M4 1SH||26e|20y|o
+StayCity|h|||Piccadilly Station Approach|M1 2GH||25a|22i|o
+Staycity Aparthotel|h|||Cable Street 20|M4 5EG||27f|21z|o
+Stock Exchange Hotel|h|||Norfolk Street 4|M2 1DW||26c|1zg|o
+The Alan|h|||Princess Street 18-24|M1 4LG||25a|1zq|o
+The Castlefield Hotel|h|||Liverpool Road|M3 4JR||24v|1vm|o
+The City Warehouse Aparthotel|h|||Great Ancoats Street 4|M4 5AZ||270|22b|o
+The Cow Hollow Hotel|h|||Newton Street 57|M1 1ET||26f|22b|o
+The Fallowfield Lodge|h||||||1u8|257|o
+The Hazeldean|h||||||2fb|1s8|o
+The Light Boutique ApartHotel|h|||Church Street 20|M4 1PN||26m|20t|o
+The Merchants Hotel|h|||Back Piccadilly|M1 1HP||26a|219|o
+The Mitre|h|||Cathedral Gates 1-3|M3 1SW||273|1z0|o
+The Parklands Residential Hotel|h||||||2a0|269|o
+The Works ApartHotel|h|||Withy Grove 33|M4 2BJ||272|202|o
+Throstles Nest|h|||Seymour Grove 122|M16 0FF||1z7|1qi|o
+Trafford Hall Hotel Manchester|h||||||20o|1pf|o
+Travelodge|h|||Piccadilly 31|M1 1LU||266|21a|o
+Travelodge|h|||Great Ancoats Street 22|M4 5AZ||26x|22g|o
+Travelodge|h||||||21s|2d8|o
+Travelodge|h|||Upper Brook Street 227|M13 0HB||210|24s|o
+Travelodge|h||||M20 5PG||1mj|267|o
+Travelodge - Manchester Central|h|||Great Ducie Street|M3 1PT||28l|1yf|o
+Travelodge Manchester Trafford Park Hotel|h||||||236|129|o
+Tribe|h|||Chicago Avenue 6|M90 3AH||1ad|1qw|o
+Velvet Hotel|h|4||Canal Street 2|M1 3HE||259|21i|o
+Victoria Park Hotel|h||||||1yd|256|o
+Villé Hotel|h|||Canal Street 36-42|M1 3WD||24w|20y|o
+Waterside Hotel|h|||Wilmslow Road|M20 5WZ||1kl|25q|o
+Whitworth Locke, Civic Quarter|h|||Princess Street 74|M1 6JD||24m|20l|o
+Wilde Aparthotels|h|||Dickinson Street 3|M1 4LF||255|1zk|o
+Worsley Park Marriott Hotel & Country Club|h|||Walkden Road|M28 2QT||2d3|u8|o
+YHA Manchester|ah||||||24l|1ve|o
+YOTEL Manchester Deansgate|h|||John Dalton Street 2|M3 2NW||25y|1y1|o
+a&o Hostel|h|||Dickinson Street 21|M1 4LX||24z|1zs|o
+easyHotel|h|||Dale Street 33|M1 2HE||269|227|o
+ibis Manchester Centre Princess Street|h|||Charles Street|M1 7DG||245|215|o
+the niu Loom|h|||Irish Town Way 2|M8 0AE||2bm|22z|o
+voco|h|||Portland Street 59|M1 3HP||255|20e|o
+Jack's House|ap||9|Palatine Road 121|||1qd|212|mo
+Airport Stopzzz|ap|||Thornsgreen Road 52|M22 1GD||1al|1ui|mo
+Appartement touristique (nom non renseigné)|ap|||Mauldeth Road West|||1um|1xv|mo
+Appartement touristique (nom non renseigné)|ap|||Quinney Crescent 26A|||204|1xq|mo
+Appartement touristique (nom non renseigné)|ap|||Windsor Road 72|||1w3|2bz|mo
+Brookside Court|ap|||Slade Lane 101|M19 2AH||1x2|2c4|mo
+Harcourt House|ap|||Buckhurst Road 4|M19 2DS||1vx|2d5|mo
+Harper House (1-10)|ap||||||1wb|2c8|mo
+Harper House (11-27)|ap|||Slade Lane|M19 2AF||1wc|2c0|mo
+Hôtel (nom non renseigné)|h||||||2f3|1yz|mo
+Hôtel (nom non renseigné)|h||||||250|1yt|mo
+Kingsway|ap|||Moseley Road 229|||1vg|2am|mo
+Lockeepers Cottage|ch|||Castle Street|||24b|1vw|mo
+No 1 Kingsway|ap||||||1vu|2bf|mo
+Parisian|ap|||Cheetham Hill Road 145|M8 8LY||29y|20f|mo
+Park House|ap|||Park Avenue 18|M19 2EE||1wk|2ca|mo
+Poplar Court|ap|||Moss Lane East 156|||208|1xo|mo
+Rushford Court|ap|||Rushford Avenue 10|M19 2FE||1ww|2c9|mo
+Scott House|ap|||Central Avenue|M19 2HF||1wv|2cl|mo
+Warwick House|ap|||Central Avenue|M19 2FF||1wt|2cr|mo
+Winterley House|ap|||Errwood Road 19-21|||1up|2db|mo

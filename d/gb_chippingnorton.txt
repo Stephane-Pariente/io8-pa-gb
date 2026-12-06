@@ -1,0 +1,6 @@
+@gb_chippingnorton|51.8|-1.7|gb|Chipping Norton
+Cotswolds Hotel, Spa & Golf|h||114||OX7 5QH||134|1fy|o
+Cotswold Hotel & Spa|h||||OX7 5QH||137|1fx|o
+Premier Inn|h||||OX7 5NN||148|17a|o
+The Crown & Cushion Hotel|h|||High Street 23|OX7 5AD||13k|17b|o
+Maison d'hôtes (nom non renseigné)|mh|||New Street 39|||13f|16b|mo

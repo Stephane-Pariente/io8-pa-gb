@@ -1,0 +1,4 @@
+@gb_bonarbridge|57.7|-4.5|gb|Bonar Bridge
+Monach House|mh||||IV24 3EB||1gz|173|o
+Achue Croft Cottage|ch||||||1o9|1fh|mo
+Hôtel (nom non renseigné)|h||||||1h9|16s|mo

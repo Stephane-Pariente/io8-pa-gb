@@ -1,0 +1,20 @@
+@gb_polperro|50.2|-4.7|gb|Polperro
+Chyavallon|mh||||||10n|1dg|o
+Claremont Hotel|h||||||10o|1dp|o
+Landaviddy Farm Bed and Breakfast|mh||||||10r|1bs|o
+Millys|mh||||||11r|1cx|o
+Penryn House|mh||||||110|1dc|o
+The Cottage Bed and Breakfast|mh|||The Coombes|PL13 2RQ||10v|1dc|o
+Corner Cottage|ap||||||10f|1eg|mo
+Crabbers Rest|ap||||||10h|1ee|mo
+Harbourside|ap||||||10f|1er|mo
+Haven Cottage|ap||||||10f|1eu|mo
+Little Laney|ap||||||10f|1e8|mo
+Mariners|ap||||||10f|1et|mo
+Miss Martha's Cottage|ap||||||10i|1e3|mo
+Moorings|ap||||||10e|1et|mo
+Pierinn House|ap||||||10e|1eu|mo
+Pierinn Studio|ap||||||10e|1eu|mo
+Pol Haven|ap||||||10g|1e9|mo
+The Coach House|ap||||||10e|1e5|mo
+Wesley House|ap||||||10h|1e3|mo

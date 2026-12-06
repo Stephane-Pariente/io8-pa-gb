@@ -1,0 +1,11 @@
+@gb_burnley|53.6|-2.5|gb|Burnley
+Fence Gate Lodge|h||||||1ru|1sc|o
+Height Top Farm|mh||||||1sk|1mw|o
+Holiday Inn Express Burnley|h|||Pendle Way 55|BB12 0TJ||1hv|1vo|o
+Ormerod|mh|||Ormerod Road 121-123|BB11 3QW||1hx|223|o
+Premier Inn|h|||Queen Victoria Road|BB10 3EF||1im|227|o
+Regent Guest House|mh|||Albert Street 5|BB11 3BD||1gm|21o|o
+The Alexander|h||||||1ez|22w|o
+The Guest House Worsthorne|mh|||Church Square 13|BB10 3NH||1g3|2dx|o
+The Higher Trapp|h|||Trapp Lane|BB12 7QW||1o5|18g|o
+Travelodge|h|3||Barracks Road|||1gn|1uj|o

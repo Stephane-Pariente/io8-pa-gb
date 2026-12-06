@@ -1,0 +1,16 @@
+@gb_bolton|53.4|-2.7|gb|Bolton
+Bolton Georgian House Hotel|h|||Manchester Road|BL6 5RU||1d3|12v|o
+Britannia Hotel|h|||Beaumont Road|BL3 4TA||19s|1po|o
+Glendale Guest House|mh||||||1d5|26m|o
+Holiday Inn|h|||Higher Bridge Street 1|BL1 2EW||1ep|235|o
+Last Drop Village|h||||BL7 9PZ||1pq|25i|o
+Mercury Motel|mo|||Manchester Road|BL5 3JP||165|1im|o
+Oaklands Guest House|mh|||Seymour Road 122|BL1 8PU||1j2|240|o
+Premier Inn|h|||Arena Approach 3|BL6 6LB||1dn|18z|o
+Premier Inn|h|||Chorley New Road 989|BL6 4BA||1fd|1dc|o
+Radisson|h||||||1dz|1a0|o
+Rivington Lodge|h||||BL6 5UZ||1ju|zc|o
+The Grosvenor|mh||||||1d7|26q|o
+The Highgrove Guest House|mh|||Manchester Road 63|BL2 1ES||1c0|257|o
+Tramways Hotel|h||||||1hy|22i|o
+Travelodge|h|||River Street|BL2 1BX||1cv|25m|o

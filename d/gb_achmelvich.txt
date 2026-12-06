@@ -1,0 +1,7 @@
+@gb_achmelvich|58.0|-5.5|gb|Achmelvich
+Achmelvich Beach Youth hostel|ah||4||IV27 4JB||1b2|1jb|o
+Chistle (Cathair Dhubh)|ch||||||1du|1hc|mo
+Fern (Cathair Dhubh)|ch||||||1dt|1hg|mo
+Heather (Cathair Dhubh)|ch||||||1dt|1hk|mo
+Myrtle (Cathair Dhubh)|ch||||||1du|1hb|mo
+Orchid (Cathair Dhubh)|ch||||||1dt|1he|mo

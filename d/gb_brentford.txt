@@ -1,0 +1,5 @@
+@gb_brentford|51.3|-0.5|gb|Brentford
+Hilton Syon Park|h|||Park Road|TW8 8JF||1dw|1ff|o
+Holiday Inn Brentford|h||||TW8 8GA||1et|1g5|o
+Premier Inn|h|||Brentford High Street 52|TW8 0BB||1fe|1j9|o
+Travelodge|h||||TW8 0BD||1fz|1kn|o

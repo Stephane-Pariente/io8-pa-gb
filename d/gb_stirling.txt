@@ -1,0 +1,33 @@
+@gb_stirling|55.9|-4.1|gb|Stirling
+The Highland Gate by Marston's|h||38|Drip Road|FK9 4UA||1t1|11s|o
+Munro Guest House|h||6|Princes Street 14|FK8 1HQ||1pd|18p|o
+Drover`s Lodge|mh||1||||1xl|1ci|o
+Allan Park Hotel|h|||Allan Park 20|FK8 2QG||1o0|18f|o
+Auchyle B&B|mh|||Drip Road 16|FK8 1RD||1rq|176|o
+Blairmains Farmhouse Bed And Breakfast|mh||||FK9 5QA||1wb|1nd|o
+Castle Walk Bed & Breakfast|mh|||Back Walk|FK8 2QA||1oe|18v|o
+Fletchers|h|||Upper Craigs 78|FK8 2DT||1nr|1a6|o
+Forth Guest House|h|||Forth Place 23|FK8 1UD||1po|19w|o
+Friars Wynd|h|||Friars Street 17|FK8 1HA||1ow|18z|o
+Golden Lion|h|||King Street 8-10|FK8 1BD||1oj|197|o
+Hillhead Farm Lets|mh||||||1ec|1d6|o
+Holiday Inn Express|h|||Springkerse Business Park|FK7 7XH||1oc|1hi|o
+Hotel Colessio|h|||Spittal Street 33|FK8 1DU||1ot|189|o
+King Robert Hotel|h|||Glasgow Road|FK7 0LJ||1hp|19w|o
+King StreetnApart Hotel|h||||||1ok|18z|o
+Lost Guest House|h|||Melville Terrace 4|FK8 2ND||1nk|18t|o
+Premier Inn|h||||FK7 8EX||1eg|1cj|o
+Premier Inn|h||||||1oq|1b9|o
+Southfield|mh|||Melville Terrace 2|FK8 2ND||1nq|18y|o
+Springfield Lodge Bed and Breakfast|mh||||||1ug|18n|o
+Stirling Court Hotel|h|3|||FK9 4LA||1vl|1df|o
+Stirling Highland Hotel|h|||Spittal Street 29|FK8 1DU||1ow|17z|o
+Stirling Youth Hostel|ah||||||1p0|17h|o
+Travelodge|h|||Goosecroft Road 1|FK8 1JA||1pu|193|o
+Whitehouse Guest House Stirling|mh|||Glasgow Road 13|FK7 0PA||1jb|197|o
+William Wallace Hotel|ah|||Murray Place 77|FK8 2BX||1oy|195|o
+Maison d'hôtes (nom non renseigné)|mh||||||1lt|19j|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ballengeich Road|||1qj|15f|mo
+Royal Gardens Apartments|ch|||Albert Place 42|FK8 2RJ||1ov|16g|mo
+Thistle House|ap|||Drip Road 14|FK8 1RA||1rp|17a|mo
+Timber House|ch||||||1fz|1cd|mo

@@ -1,0 +1,26 @@
+@gb_morpeth|55.1|-2.3|gb|Morpeth
+Radcliffes Lodge|ah||9|Coble Quay|NE65 0FB||1tg|5j7|o
+Bertram's Café and Courtyard|mh||5|Bridge Street 19|NE65 0XB||1x0|5b8|o
+Allerhope House Guest House|mh|||Walby Hill 2|NE65 7NT||1mc|314|o
+Burnfoot Holiday Cottages|mh||||NE65 7EY||207|295|o
+Clennell Hall Country House|h||||NE65 7BG||1zt|1ft|o
+Embleton Hall Hotel|h||||NE65 8DT||1l9|3vx|o
+Eshott Hall|h|||Stable Drive|NE65 9EN||1ca|4rg|o
+Fairfield House|mh|||Station Road 16|NE65 0XP||1xj|5a8|o
+Guyzance Hall|h||||NE65 9AG||1qz|4vx|o
+Harbour Guest House|mh|||Leazes Street 24-26|NE65 0AA||1tf|5k6|o
+Laburnum House|mh|||Bridge Street 9|NE65 0XA||1x4|5bi|o
+Newcastle House Hotel|h|||Front Street|NE65 7UT||1m7|2zz|o
+Number 28|mh|||Castle Street|NE65 0UN||1ws|5b7|o
+Old Post Office|mh|||Castle Street 32|NE65 0UL||1wq|5b7|o
+Sun Hotel|h|||Castle Terrace 6|NE65 0UP||1wd|5bj|o
+The Coquetvale Hotel|h|||Station Road|NE65 7QH||1lu|31p|o
+The Granby Inn|mh|||Front Street|NE65 8DP||1ko|3wd|o
+The Old Guest House|mh|||High Street|||1m7|2zc|o
+The White House|mh|||Bridge Street 7|NE65 0XA||1x0|5bc|o
+Warkworth House Hotel|h|||Bridge Street 16|NE65 0XB||1x3|5bc|o
+Blackfoot Lodge|ch|||Burnside 2|NE65 9QH||1be|4ij|mo
+Chalet (nom non renseigné)|ch||||||1ah|4j3|mo
+Rivershield|ch|||Brewery Lane 5|NE65 0UX||1wu|5ax|mo
+Sea Salt Cottage|ch||||||1t5|5na|mo
+Tower House|ch|||Castle Street 47|NE65 0UN||1wf|5b5|mo

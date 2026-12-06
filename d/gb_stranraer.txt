@@ -1,0 +1,21 @@
+@gb_stranraer|54.7|-5.3|gb|Stranraer
+The Portpatrick|h|3|55|Heugh Road|DG9 8TQ||13v|1dr|o
+Balyett Farmhouse B&B|mh||||DG9 8QL||1nj|2e8|o
+Chlenry Farmhouse|mh||||||1m8|2x0|o
+Craignelder Hotel|h|||Cairnryan Road|DG9 8HA||1ky|265|o
+Dunhaven Guest House|mh|||Agnew Crescent 21|DG9 7JZ||1l7|22a|o
+Harbour Lights|mh|||Agnew Crescent 7|DG9 7JY||1l5|22o|o
+Ivy House|mh|||Ivy Place 3|DG9 7QL||1kg|25h|o
+Lochview Guest House|mh|||Agnew Crescent 52|DG9 7JZ||1li|21i|o
+Loueve|mh|||Princes Street 20|||1kx|23l|o
+Marine House|h|||Agnew Crescent 23|DG9 7JZ||1l8|229|o
+Neptune's Rest|mh|||Agnew Crescent 25|DG9 7JZ||1l8|226|o
+North West Castle|h|3|||DG9 8EH||1l0|25f|o
+Quay Head View|h||||DG9 7RF||1l5|22z|o
+Ruddicot Hotel|h|||London Road|DG9 8AJ||1kk|261|o
+The Arkhouse Inn|h|||Church Street 17-19|DG9 7JG||1kp|23m|o
+The Old Manse|mh|||Lewis Street|DG9 7AQ||1jo|248|o
+The Royal Hotel|h|||Hanover Street 24|DG9 7RZ||1kj|24v|o
+The Swan Inn|h|||Sheuchan Street 17|DG9 0EA||1lr|21a|o
+Thistle Inn|h|||Dalrymple Street 47|DG9 7EY||1k1|24z|o
+Sky Cottage|ap|||Agnew Crescent 14|||1l6|22h|mo

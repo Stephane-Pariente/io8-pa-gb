@@ -1,0 +1,11 @@
+@gb_llanwrtydwells|52.0|-3.8|gb|Llanwrtyd Wells
+Abernant Lake Hotel|ah||||||t0|1c1|o
+Ardwyn House|mh|||Station Road|LD5 4RW||td|19n|o
+Belle Vue Hotel|h||||LD5 4RE||tu|198|o
+Carlton Riverside|h||||||tp|18r|o
+Kilsby House|mh|||Abergwesyn Road|LD5 4TL||x0|13z|o
+Lasswade Country House|mh|||Station Road|LD5 4RW||tc|19e|o
+Neuadd Arms Hotel|h|||The Square|LD5 4RB||tw|18z|o
+The Drovers Rest|mh||||||tu|18r|o
+Kilsby Cottage|ap|||Abergwesyn Road|LD5 4TL||x2|140|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dolecoed Road|||tw|18i|mo

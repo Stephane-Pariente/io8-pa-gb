@@ -1,0 +1,4 @@
+@gb_coalville|52.6|-1.5|gb|Coalville
+Broadlawns Guest House|mh|||London Road 98|LE67 3JD||xq|127|o
+Charnwood Arms Hotel|h|||Beveridge Lane|LE67 1TB||si|1c8|o
+Hermitage Park Hotel|h|||Whitwick Road|LE67 3FA||yz|110|o

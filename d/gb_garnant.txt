@@ -1,0 +1,9 @@
+@gb_garnant|51.6|-4.2|gb|Garnant
+Cawdor Arms|h||||||26l|1li|o
+Glynhir Mansion|h||||||1oo|1q6|o
+Pen-y-Graig Holiday Cottage and Alpacas|mh||||||1oo|2n2|o
+The Plough Inn|h||||SA19 6NP||2af|1pn|o
+Brecon View Eco Village|ch|||Dynevor Road|SA18 1BQ||1j4|2an|mo
+Deer Lodge|ch||||||25t|1f4|mo
+Llety Mieri|ch||||||21u|1bm|mo
+Penparc|ch||||||288|1f2|mo

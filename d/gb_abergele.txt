@@ -1,0 +1,9 @@
+@gb_abergele|53.1|-3.8|gb|Abergele
+Ffarm Hall|h||14||LL22 8AR||14o|17x|o
+Bee Hotel|h|||Market Street|LL22 7AA||1fd|1ny|o
+Gwesty Glyndwr|h|||Marine Road 18|LL22 7PR||1hx|1ox|o
+Kinmel Manor Hotel|h|||St George Road|LL22 9AS||1dw|1sg|o
+Plas Tirion Guest House|mh||||LL22 8EN||1gq|18a|o
+The Kinmel Arms|h||||LL22 9BP||1ax|20e|o
+Bryn Defaid|ch||||||1ch|15c|mo
+Plas Newydd Caravan Park|ch||||||1bu|18g|mo

@@ -1,0 +1,33 @@
+@gb_matlock|52.9|-1.9|gb|Matlock
+Ashdale|mh|||North Parade 92-94|DE4 3NS||1pl|2lz|o
+Barn Farm Campsite & Bunk Barns|ah||||DE4 2BL||1zh|211|o
+Cedar House B&B|mh||||||1tm|2nz|o
+Cromwell Hotel|h||||||1to|2ns|o
+Dane Cottage|mh||||||1vu|2r2|o
+Glendon Guest House|mh|||Knowleston Place 7|DE4 3BU||1tc|2oy|o
+Heathbank|mh|||Dale Road 172|DE4 3PS||1rd|2mj|o
+High Tor Hotel|h|||Dale Road 170|DE4 3PS||1ru|2mc|o
+Hodgkinson's|mh|||South Parade 150|DE4 3NR||1pa|2lg|o
+Holmefield Guest House|mh|||Dale Road North|DE4 2HY||231|2a0|o
+New Bath Hotel|h|||New Bath Road|DE4 3PX||1nv|2m3|o
+Oakhill Cromford|h||||||1lg|2mt|o
+Pig of Lead|mh|||Via Gellia|DE4 2AJ||1nd|2hm|o
+Premier Inn|h|||Morledge|DE4 3FR||1vs|2jn|o
+Red House Country Hotel|h||||||1zg|2f1|o
+Sheriff Lodge|mh|||Dimple Road 51|DE4 3JX||1vb|2m6|o
+Slayleigh Bed and Breakfast|mh||||||1yz|2g7|o
+Stone Lodge|mh|||Dale Road 180|DE4 3PS||1ra|2mi|o
+The Fountain|mh||||||1op|2fn|o
+The Fountain Cafe|mh|||Yeoman Street 1|DE4 2AA||1op|2fn|o
+The Gables|mh|||Riber Road|DE4 5JB||1qp|2pc|o
+The Old Garden Room|mh||||||1jt|2dt|o
+The Old Lockup|mh|||North End 46|DE4 4FG||1fd|2j8|o
+The Red Lion|h|||Market Place|DE4 4ET||1et|2ir|o
+Town Head Farmhouse|mh||||||1q4|2en|o
+Wellington House|mh||||||1pn|2ln|o
+Appartement touristique (nom non renseigné)|ap||||||1oj|2l8|mo
+Blakelow Farm Holiday Cottages|ch||||||1sy|25l|mo
+Croft Farm Holiday Cottages|ch||||DE4 2PJ||1rw|1cc|mo
+Shippon Cottage|ch|||Main Street 17|||1z7|1z1|mo
+Stainsborough Hall|ch||||DE4 4PU||1cn|2ah|mo
+Whitworth Lodge|ch||||||20q|2dy|mo

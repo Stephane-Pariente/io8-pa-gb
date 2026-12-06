@@ -1,0 +1,6 @@
+@gb_scremerston|55.5|-2.1|gb|Scremerston
+Beach Hut|ch||||||1eb|tz|mo
+Cow parsley|ch||||||1e9|tr|mo
+Fox Glove|ch||||||1e9|tt|mo
+Pot-A-Doodle Do Wigwam & Yurt Park|ch||||TD15 2RJ||1ud|xf|mo
+Teasel|ch||||||1ea|u0|mo

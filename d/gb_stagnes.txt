@@ -1,0 +1,5 @@
+@gb_stagnes|50.2|-5.4|gb|St Agnes
+Penkerris|mh|||Penwinnick Road|TR5 0PA||tn|1it|o
+Rosevean Cottage|mh|||Rossmundy 33|||uv|1ju|o
+The Driftwood Spars|mh|||Quay Road|TR5 0RT||wu|1iv|o
+Little Orchard Holiday Park|ch|||Rocky Lane|TR5 0NA||wo|1i0|mo

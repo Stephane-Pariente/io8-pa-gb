@@ -1,0 +1,23 @@
+@gb_frome|51.0|-2.5|gb|Frome
+B&B Bwthyn Cudd|mh||||||1wg|246|o
+Home Farm|mh||||||1j4|2ox|o
+Premier Inn|h|||Jenson Avenue|BA11 2LD||||o
+Premier Inn Frome|h|||Jenson Avenue|BA11 2LD||1vy|1m0|o
+Redwood Lodge B&B|mh||||||238|2c1|o
+Snooze Frome|mh|||Woodhayes Road 22|BA11 2DQ||1tm|1j9|o
+Taumata B&B|mh||||BA11 2RP||207|13m|o
+The Bishopstrow Hotel & Spa|h|||Warminster|BA12 9HH||1iy|2pp|o
+The George|h|||Market Place 5|BA11 1AF||1s9|1dk|o
+The Hollies Inn|mh||||||1xd|2c4|o
+The Lighthouse|mh|||Bull's Quarries Road|BA11 5BW||1lb|1ae|o
+The Water Gardens|mh|||Yarnbrook Road 131|||29w|2ed|o
+The Woolpack Inn|h||||||21l|1n9|o
+Travelodge|h||||||1oi|2bg|o
+Travelodge|h|||Trowbridge Road|BA11 6SF||22t|1nw|o
+Appartement touristique (nom non renseigné)|ap|||Holt Road 42 acres|BA11 5HL||14w|155|mo
+Chalet (nom non renseigné)|ch||||||20l|24z|mo
+Chalet (nom non renseigné)|ch|||Maple Tree Drive 10|||22v|21w|mo
+Chalet (nom non renseigné)|ch|||Maple Tree Drive 23|||230|22g|mo
+Hunters Moon|ch||||||1hy|2i3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||20r|2ee|mo
+The Barn|ch||||||27g|1nv|mo

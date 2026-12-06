@@ -1,0 +1,16 @@
+@gb_wantage|51.4|-1.6|gb|Wantage
+The Bear Hotel|h||34|Market Place 14|OX12 8AB||1ga|1c1|o
+Alfred's Lodge|mh|||Ormond Road 23|OX12 8EG||1g4|1e4|o
+Blandy's Bed and Breakfast|mh|||Bassett Road|OX12 9LJ||1cb|144|o
+Court Hill Centre|ah||||OX12 9NE||191|1ab|o
+Courtyard by Marriott Oxford South|h||||||1p3|2b1|o
+Mather House Guest House|mh|||White Road|OX12 8JG||1jp|21h|o
+Milton Hill House|h||||||1lb|26s|o
+Premier Inn Oxford South (Didcot)|h||||||1os|2bs|o
+Ridgeway House|h||||||1cs|270|o
+Southern Wood B&B|mh||||||1ke|2o1|o
+Steventon House Hotel|h||||||1na|27w|o
+Thatchcombe B&B|mh||||OX12 9LL||1ac|130|o
+The Kingswell Hotel|h||||||1h7|2gm|o
+The Royal Oak Inn PH|mh|||Portway 2|OX12 8DU||1fs|1c8|o
+The Potting Shed|ap||||||wc|1g8|mo

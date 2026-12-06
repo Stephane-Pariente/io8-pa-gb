@@ -1,0 +1,42 @@
+@gb_miltonkeynes|51.8|-1.0|gb|Milton Keynes
+Leonardo|h||279|Midsummer Boulevard 308|MK9 2HP||1u6|1to|o
+Hotel La Tour|h||261|Marlborough Gate 400|MK9 3FP||1w9|1xm|o
+Peartree Lodge Waterside|h||39|Waterside|MK6 3BX||1rc|22n|o
+South Lodge|mh||4|Cross End 33|MK17 8AQ||1qg|2lz|o
+Cuckoo Hill Farm B&B|mh|||Castlethorpe Road|MK19 7HQ||2el|19u|o
+Delta Hotels|h|||Timbold Drive|MK7 6HL||1q5|2ar|o
+Furtho Manor Farm|mh|||Northampton Road|MK19 6NR||25o|z3|o
+Greens Hotel|h|||Russell Street 13|MK17 8NU||1n1|2qe|o
+Heron Building|h|||Timbold Drive|MK7 6BZ||1s4|2aj|o
+Holiday Inn Express|h|||Tongwell Street|MK15 0YA||1x6|28f|o
+Holiday Inn Milton Keynes|h|||Saxon Gate West 500|MK9 2HQ||1ui|1ut|o
+Holiday Inn Milton Keynes East|h|||London Road|MK16 0JA||224|2b7|o
+Horwood House|h|||Mursley Road, Little Horwood|MK17 0PH||186|17n|o
+Kent's Hill Park. Training and Conference Centre|h|||Timbold Drive|MK7 6BZ||1s3|2av|o
+Lapwing Building|h|||Timbold Drive|MK7 6BZ||1rw|2aw|o
+Lincoln Lodge Fram B and B|mh||||MK19 7HJ||29i|160|o
+Manor Farm House|mh|||South Street 50|MK19 7EL||298|1ad|o
+Mercure Milton Keynes Abbey Hill hotel|h|||Monks Way|MK8 8LY||1vx|1hc|o
+Mercure Parkside House|h|4||Newport Road|MK6 3LR||1s1|258|o
+Milton Keynes Hotel|h|||Buckingham Road|MK19 6JU||1vm|vr|o
+Moxy|h|||Avebury Boulevard 331|MK9 2GA||1u1|1u5|o
+Novotel|h|||Leyburn Court|MK13 7RA||1y5|1rs|o
+Orchard House|mh|||Drayton Road 22|MK2 3EJ||1g8|250|o
+Premier Inn|h|||Avebury Boulevard 801|MK9 3JT||1vk|1xm|o
+Premier Inn - Furzton Lake|h|||Shirwell Crescent|MK4 1GA||1ok|1sl|o
+Premier Inn Milton Keynes (Willen Lake)|h||||||1ya|240|o
+Premier Inn Milton Keynes Central|h|||Secklow Gate West|MK9 3BZ||1ul|1wu|o
+Premier Inn Milton Keynes Central (Avebury Boulevard)|h|||Avebury Boulevard 197|MK9 1AU||1td|1sl|o
+Premier Inn Milton Keynes South|h|||Bletcham Way|MK7 8HP||1mp|296|o
+Spinney Lodge Farm B & B|mh|||Forest Road|MK19 7DE||2j1|1ct|o
+The Harben House|h|||Severn Drive|MK16 9EY||26o|27b|o
+The Swan Hotel|h|||Watling Street 36|MK2 2BL||1j6|26y|o
+The White House|mh|||Watling Street|MK17 9LR||1ex|2ha|o
+Travelodge|h|||Penn Road 40|MK2 2AU||1il|27y|o
+Travelodge|h|||Burchard Crescent|MK5 6HQ||1qk|1ng|o
+Travelodge Milton Keynes Central|h|||Grafton Gate East 199|MK9 1AL||1u9|1ri|o
+Travelodge Milton Keynes Old Stratford|h|||Towcester Road|MK19 6AQ||21y|10k|o
+Travelodge Milton Keynes at The Hub|h|||Midsummer Boulevard 312|MK9 2EA||1u7|1ts|o
+Woad Farm B & B|mh|||Tathall End|MK19 7NE||2fw|1gg|o
+YHA Milton Keynes|ah|||Vicarage Road|MK13 9AG||1wv|1mm|o
+easyHotel|h||||||1vb|1tp|o

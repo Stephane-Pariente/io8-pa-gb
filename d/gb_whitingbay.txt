@@ -1,0 +1,5 @@
+@gb_whitingbay|55.3|-5.3|gb|Whiting Bay
+Burlington Guest House|mh|||Shore Road|KA27 8PZ||1is|1l5|o
+Kildonan Hotel|h||||||135|1fd|o
+Kirk Kildonnan Self Catering|mh||||||14x|1ah|o
+Viewbank House, B&B|mh|||Golf Course Road|KA27 8QT||1g0|1j6|o

@@ -1,0 +1,22 @@
+@gb_basingstoke|51.1|-1.4|gb|Basingstoke
+Apollo Hotel|h|||Popley Way|RG24 9NU||1ds|2ar|o
+Arlan House|h|||Chequers Road 14|||19l|2g0|o
+Audleys Wood Hotel|h|||Alton Road|RG25 2JT||14c|2g5|o
+Beach Arms|h||||||16y|1li|o
+Cleeves|mh||||||1j7|27g|o
+Crowne Plaza Basingstoke|h|||Old Common Road|RG21 3PR||196|2j8|o
+Hampshire Centre Court Hotel|h|||Centre Drive|RG24 8FY||1f0|2ne|o
+Holiday Inn|h|||Grove Road|RG21 3EE||16o|2gw|o
+Oakley Hall|h||||RG23 7EL||14k|1je|o
+Old Basing Bed & Breakfast|mh||||||19f|2rg|o
+Premier Inn|h||||||19t|26b|o
+Premier Inn Basingstoke Town Centre|h|||Victoria Street 9,10|RG21 3BT||18t|2ei|o
+Red Lion|h|||Red Lion Lane|RG21 7LX||195|2fi|o
+Sylven Lea Bed And Breakfast|mh|||Green Lane|RG25 2QW||sw|2c9|o
+Sylvenlea Bed and Breakfast|mh|||Green Lane|RG25 2QW||sp|2cf|o
+Travelodge|h||||||15f|27g|o
+Village Hotel|h||||||1b3|2ih|o
+Wessex Guest House|mh||||||17w|2c1|o
+YMCA Basingstoke|ah||||||1a2|2hd|o
+Ymca|ah||||||1a5|2ha|o
+Hôtel (nom non renseigné)|h||||||19l|2g0|mo

@@ -1,0 +1,4 @@
+@gb_sandwich|51.1|1.2|gb|Sandwich
+Travelodge Sandwich|h||75|Spitfire Way|CT13 9FR||1g4|12f|o
+Chilton Villa B&B|mh|4|||||17b|14e|o
+The Bell Hotel|h||||||1cq|13h|o

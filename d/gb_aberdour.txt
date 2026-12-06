@@ -1,0 +1,5 @@
+@gb_aberdour|55.9|-3.5|gb|Aberdour
+Aberdour Hotel|h|||High Street 38|KY3 0SW||16n|1iu|o
+Old Whitehill|mh|3|||KY3 0SB||199|1cp|o
+Peartree House B And B|mh|||Shore Road 13A|KY3 0TR||16b|1jl|o
+The Seanie Guest House|mh|||Murray Place 3|KY3 0XD||17g|1kn|o

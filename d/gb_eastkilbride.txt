@@ -1,0 +1,4 @@
+@gb_eastkilbride|55.6|-4.3|gb|East Kilbride
+Bruce Hotel|h||||||18p|xm|o
+Cornerways|mh|||Glasgow Road 159|G74 4PA||1fr|11k|o
+Premier Inn|h|||Brunel Way|G75 0LD||17s|105|o

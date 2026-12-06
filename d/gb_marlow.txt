@@ -1,0 +1,7 @@
+@gb_marlow|51.4|-1.0|gb|Marlow
+Compleat Angler|h||||SL7 1RG||1ad|1r9|o
+Crowne Plaza|h||||SL7 1GJ||1bg|1wu|o
+Danesfield House Hotel and Spa|h|4||Henley Road|SL7 2EY||16e|1cw|o
+Glade End Guest House|mh|||Little Marlow Road 2|SL7 1HD||1ck|1rb|o
+Travelodge|h|||FieldhouseLane|SL7 1BU||1bi|1ul|o
+Hôtel (nom non renseigné)|h||||||17l|1pn|mo

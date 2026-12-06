@@ -1,0 +1,3 @@
+@gb_littletown|54.4|-3.3|gb|Littletown
+Croft Cottage|mh||||CA12 5TU||1a0|w1|o
+Littletown Farm Guest House|mh||||CA12 5TU||1a2|vv|o

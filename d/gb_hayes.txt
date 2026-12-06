@@ -1,0 +1,17 @@
+@gb_hayes|51.3|-0.6|gb|Hayes
+Radisson Blu Edwardian Heathrow Hotel & Conference Centre, London|h|5|459|Bath Road 140|UB3 5AW||1eh|181|o
+Ibis Heathrow Airport Hotel|h|3|356|Bath Road 112|UB3 5AL||1ed|1b1|o
+Courtyard by Marriott London Heathrow Airport|h||244|Nobel Drive 1|UB3 5EY||1ed|1ah|o
+Best Western London Heathrow Ariel Hotel|h|||Bath Road 118|UB3 5AJ||1ec|1a8|o
+Heathrow Inn|h||||||1mv|1ga|o
+Ibis Styles London Heathrow Airport Hotel|h|||Bath Road 272|UB3 5AY||1eg|164|o
+London Heathrow Marriott Hotel|h|||Bath Road|UB3 5AN||1eg|18y|o
+Maharaja Guest House|mh||||||1lu|1pu|o
+Premier Inn|h|||Shepiston Lane|UB3 1RW||1ii|165|o
+Premier Inn|h|||Uxbridge Road|UB4 0HF||1oo|1i1|o
+Premier Inn London Hayes, Heathrow|h|||Millington Road 1|UB3 4AZ||1k4|1c9|o
+Radisson Red London Heathrow|h|4||Bath Road|||1et|15e|o
+Sheraton Skyline|h|||Bath Road|UB3 5BP||1ef|19e|o
+Staycity Aparthotels London Heathrow|h||||||1kh|1ec|o
+The Close Airport Guesthouse|mh||||||1f9|183|o
+self storage|ah||||||1mz|1ng|o

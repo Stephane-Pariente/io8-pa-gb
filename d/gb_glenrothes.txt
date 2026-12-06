@@ -1,0 +1,8 @@
+@gb_glenrothes|56.0|-3.4|gb|Glenrothes
+Balgeddie House Hotel|h|||Balgeddie Way|KY6 3QA||1mq|1kr|o
+Gilvenbank Hotel|h|||Huntsman's Road|KY7 6RA||1nz|1tl|o
+Golden Acorn Hotel|h|||North Street|KY7 5NA||1ie|1sg|o
+Greenside Hotel|h||||||1kp|1im|o
+Holiday Inn Express|h|||Leslie Road|KY6 3EP||1kt|1m9|o
+Premier Inn|h||||||1eg|1wv|o
+Travelodge|h|||Bankhead Park|KY7 6GH||1f4|1yj|o

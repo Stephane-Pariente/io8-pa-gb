@@ -1,0 +1,20 @@
+@gb_pickering|54.1|-0.9|gb|Pickering
+Barker Stakes Farm|mh|||Lendales Lane|YO18 8EE||ys|t6|o
+Bramwood Guest House|mh|||Hallgarth 19|YO18 7AW||14f|yu|o
+Crossways Hotel|h|||Eastgate|YO18 7DW||13x|yr|o
+Dalby Youth Hostel|ah||||||1j7|1i7|o
+Forest and Vale Hotel|h|||Malton Road|YO18 7DL||141|yl|o
+Lowther House|mh||||YO18 8JL||17i|10j|o
+Premier Inn|h||||||12i|12i|o
+Rectory Farm|mh||||||1kp|1ds|o
+Stoker's Cottage|mh||||||17l|zw|o
+The Old Manse|h|||Middleton Road 19|YO18 8AL||14v|wb|o
+3 Railway Cottage|ch|||3|YO18 8JL||17z|10i|mo
+Appleleaf Cottage|ch|||Westgate 91|YO18 8AU||14x|v2|mo
+Chalet (nom non renseigné)|ch||||||yy|yd|mo
+Chalet (nom non renseigné)|ch||||||yx|sm|mo
+Chalet (nom non renseigné)|ch||||||xv|10s|mo
+Pickering Lodges|ch||||||xq|10y|mo
+The Lettered Board|ap|||Smiddy Hill 7|YO18 7AN||14a|yi|mo
+The Old King's Head|ch||||||14j|yi|mo
+Upper Carr Holiday Park|ch|||Upper Carr Lane|YO18 7JP||yb|10j|mo

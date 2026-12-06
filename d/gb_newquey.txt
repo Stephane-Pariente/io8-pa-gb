@@ -1,0 +1,5 @@
+@gb_newquey|50.3|-5.3|gb|Newquey
+Crantock Bay Hotel|h|||West Pentire Road|TR8 5SE||sv|1bc|o
+Goose Rock Hotel|h||||||ss|1ar|o
+Lewinnick Lodge|h||||TR7 1QD||v3|1e9|o
+Travelodge Newquay Seafront|h|||Cliff Road 7|TR7 2NE||vz|1px|o

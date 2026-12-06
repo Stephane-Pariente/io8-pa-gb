@@ -1,0 +1,9 @@
+@gb_stbees|54.3|-3.8|gb|St Bees
+Abbey Farm House|mh|||Abbey Road|CA27 0DY||1i5|1la|o
+Fairladies Barn|mh|||Main Street|CA27 0AD||1ga|1me|o
+Fleatham House|mh|||High House Road|CA27 0BX||1h4|1nr|o
+Lulu's Guest House|mh|||Main Street 134|CA27 0DE||1hh|1m2|o
+Manor House|h|||Main Street 11-12|CA27 0DE||1h6|1mg|o
+Queens Hotel|h|||Main Street 130|CA27 0DE||1h9|1mc|o
+Seacote Hotel|h|||Beach Road|CA27 0ET||1gr|1ir|o
+Stonehouse Farm|mh|||Main Street 133|CA27 0DE||1hd|1m7|o

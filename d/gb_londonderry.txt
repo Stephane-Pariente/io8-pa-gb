@@ -1,0 +1,15 @@
+@gb_londonderry|54.8|-7.5|gb|Londonderry
+Abbey Bed & Breakfast|mh|||Abbey Street 4|BT48 9DN||1j0|1cb|o
+Amore|mh|||Columbcille Court 13|BT48 9DW||1j2|1cd|o
+Angel House B&B|mh|||Marlborough Street 43|BT48 9AX||1jb|1ak|o
+Beech Hill Country Hotel|h|||Ardmore Road 32|||1b1|1rr|o
+Best Western White Horse Hotel Derry|h|||Clooney Road 68|BT47 3PA||1s1|269|o
+Cathedral view|mh|||Westland Avenue 33|BT48 9JE||1j0|1az|o
+Derry City Independent Hostel|ah|||Great James Street 44|||1jl|1ce|o
+Ferryquay Gate House|mh||||||1i0|1dz|o
+Iona Inn|mh|||Spencer Road 15-19|BT47 6AA||1gl|1fg|o
+No 8 The Townhouse|h|||Artillery Street 8|BT48 6RG||1hz|1do|o
+Serendipity B&B|mh||||||1jf|1av|o
+The Belfray|h|||Glenshane Road 171|BT47 3EN||18q|1y5|o
+The Saddlers House|mh|||Great James Street 36|BT48 7DB||1jk|1ci|o
+Four Seasons Self-Catering Apartments|ap||||||1gh|1bv|mo

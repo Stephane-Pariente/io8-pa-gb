@@ -1,0 +1,3 @@
+@gb_sandhurst|51.2|-1.0|gb|Sandhurst
+Premier Inn|h|||Yorktown Road 221|GU47 0RT||14j|1nm|o
+The Ely|h||||||yi|1de|o

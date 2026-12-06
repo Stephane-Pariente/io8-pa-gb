@@ -1,0 +1,8 @@
+@gb_aberlour|57.3|-3.4|gb|Aberlour
+Aberlour Hotel|h|||High Street 87|AB38 9QB||1bf|1cp|o
+Dowans Hotel|h|||Dowans Road|AB38 9LS||1a8|1ak|o
+Norlaggan|mh|3||High Street 22|||1c7|1e2|o
+Pagoda|mh||||||1bm|1cv|o
+The Mash Tun|mh|||Broomfield Square 8|AB38 9QP||1bf|1by|o
+Woodburn|h|||Benrinnes Drive|||149|18l|o
+Maison d'hôtes (nom non renseigné)|mh||||||1b3|1by|mo

@@ -1,0 +1,6 @@
+@gb_elterwater|54.3|-3.2|gb|Elterwater
+Brimstone Hotel|h||||||123|18c|o
+Elterwater Hostel|ah||||LA22 9HX||10z|18v|o
+Langdale Hotel|h|4|||||11v|184|o
+Elterwater Barn|ch||||LA22 9HY||10h|18v|mo
+Elterwater Hall Apartment|ch||||LA22 9HY||109|18n|mo

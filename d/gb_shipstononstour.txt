@@ -1,0 +1,5 @@
+@gb_shipstononstour|51.9|-1.8|gb|Shipston-on-Stour
+Blackwell Grange|mh||||||1ge|151|o
+The Corner House|mh|||New Street 1|CV36 4EW||195|1cv|o
+The Old Mill|h|||Mill Street|CV36 4AW||18w|1da|o
+The Coach House|ch||||||1ha|1gf|mo

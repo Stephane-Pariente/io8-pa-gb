@@ -1,0 +1,3 @@
+@gb_castleford|53.6|-1.5|gb|Castleford
+Ibis Wakefield East|h|||Pioneer Way|WF10 5TG||v8|ve|o
+Premier Inn|h|||Colorado Way|WF10 4TA||u6|18m|o

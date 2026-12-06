@@ -1,0 +1,8 @@
+@gb_meriden|52.3|-1.8|gb|Meriden
+Broadwell Guest House|mh||||||10v|17z|o
+Forest of Arden Hotel & Country Club|h|||Maxstoke Lane|CV7 7HR||19g|11y|o
+Manor Hotel Solihull|h|||Main Road 127|CV7 7NH||11o|18o|o
+Old Hall House|h||||||19w|1hx|o
+Priory Farmhouse|mh||||||1ny|111|o
+Strawberry Bank Hotel & Restaurant|h|||Main Road|CV7 7NF||11t|16m|o
+Ye Olde Station Guest House|mh||||||1ol|184|o

@@ -1,0 +1,9 @@
+@gb_caerphilly|51.4|-3.4|gb|Caerphilly
+Lodge|ah||||||235|1wr|o
+Premier Inn|h||||CF83 3NL||1ga|1gn|o
+Premier Inn|h||||CF83 3HX||1hq|1c6|o
+The Aber Hotel|h||||||1i3|zg|o
+The Cottage Guest House|mh|||Heol Pwllypant|CF83 3SA||1he|1c4|o
+The New Forge|mh|||Penywaun Close|NP12 4AA||265|1s4|o
+Travelodge Caerphilly|h|||Beddau Way 1|CF83 2AX||1bp|175|o
+Ty Croeso|ah|||Victoria Terrace|NP11 4EX||21s|1z2|o

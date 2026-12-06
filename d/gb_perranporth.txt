@@ -1,0 +1,9 @@
+@gb_perranporth|50.2|-5.3|gb|Perranporth
+St George's Country House Hotel|h||8|St Georges Hill|TR6 0ED||120|10m|o
+Droskyn Lookout|ah||4||TR6 0GS||14l|12g|o
+Bolenna Court|mh|||Perrancoombe|TR6 0HT||139|13k|o
+627|ch||||||17n|16q|mo
+Chalet (nom non renseigné)|ch|||215|||17m|17a|mo
+Chalet (nom non renseigné)|ch||||||14y|14y|mo
+Gwendolyn|ch||||||13w|1al|mo
+Oakridge Farm|ch||||||11j|1l9|mo

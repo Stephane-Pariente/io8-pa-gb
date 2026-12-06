@@ -1,0 +1,7 @@
+@gb_sutton|51.2|-0.3|gb|Sutton
+ibis London Sutton Point|h|3|99|Sutton Court Road 8|SM1 4FS||18j|ug|o
+Adagio London Sutton Point|h||59|Sutton Court Road 8|SM1 4FS||18i|ud|o
+Ashling Tara Hotel|h||||||1de|tz|o
+Holiday Inn|h||||||18x|sq|o
+Premier Inn|h|||St Nicholas Way|SM1 1AT||19e|te|o
+Room Space|ap||||||18q|vd|mo

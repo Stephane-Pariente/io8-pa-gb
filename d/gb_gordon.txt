@@ -1,0 +1,4 @@
+@gb_gordon|55.5|-2.7|gb|Gordon
+Blackadder Hotel|h|||West High Street 1|TD10 6XA||1lc|1u3|o
+The Gordon Arms|h|||Main Street|TD3 6JW||1dz|11h|o
+Castletoun Cottages|ch||||||1ld|1ue|mo

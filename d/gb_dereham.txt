@@ -1,0 +1,10 @@
+@gb_dereham|52.5|0.7|gb|Dereham
+The Romany Rye|h||22|Church Street|NR19 1DL||1eb|1uh|o
+Yaxham Mill|mh||6|Norwich Road 1-6|NR19 1RH||16x|24d|o
+Forge House|mh|||Station Road|NR19 1RD||16e|1zz|o
+Greenbanks Hotel Restaurant|h|||Main Road|NR19 2NA||1e3|13f|o
+King's Head Hotel|h|||Norwich Street 42|NR19 1AD||1e5|1vu|o
+Lynn Hill|mh|||Yaxham Road|NR19 1HA||1cr|1vz|o
+Nr19|h|||Market Place 26|NR19 2AP||1er|1v1|o
+Pound Green Lodge|h||||||zh|1i9|o
+The George|h|||Swaffham Road 1|NR19 2AZ||1eq|1uk|o

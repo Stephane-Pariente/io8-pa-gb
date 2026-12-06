@@ -1,0 +1,11 @@
+@gb_selkirk|55.3|-3.0|gb|Selkirk
+The Glen Hotel|h||9|Yarrow Terrace|TD7 5AS||1wj|150|o
+Broomhill House B&B|mh|||Broomhill|TD7 4PS||1zo|1du|o
+Heatherlie House Hotel|h|||Heatherlie Park 5|TD7 5AL||1w9|15t|o
+Philipburn Hotel|h||||TD7 5LS||1xf|12m|o
+The County|h||||||1ws|183|o
+The Croft|h||||||1vk|1bq|o
+Tower Street Guest House|mh||||||1ws|18l|o
+Whitmuir Hall|mh||||||1tx|1mw|o
+Woll Golf Course & Restaurant Hotel|h||||||1ey|16d|o
+Maison d'hôtes (nom non renseigné)|mh||||||1to|1ms|mo

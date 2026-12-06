@@ -1,0 +1,5 @@
+@gb_kingslangley|51.5|-0.6|gb|Kings Langley
+Hunton Park Hotel|h|||Essex Lane|WD4 8PN||1hm|1cj|o
+Premier Inn|h|||Hempstead Road|WD4 8BR||1o3|15c|o
+The Kings Lodge|h|||Bridge Road 28|WD4 8RF||1hq|1a6|o
+The Two Brewers|h||||||1km|u6|o

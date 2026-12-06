@@ -1,0 +1,4 @@
+@gb_santonbridge|54.3|-3.5|gb|Santon Bridge
+Bridge Inn|h||||CA19 1UX||sg|zf|o
+Greendale Cottages & Apartments|mh||||||12i|1dh|o
+YHA Wasdale Hall|ah||||||zq|1e2|o

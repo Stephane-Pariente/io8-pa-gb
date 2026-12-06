@@ -1,0 +1,4 @@
+@gb_braemar|56.9|-3.6|gb|Braemar
+Fife Arms Hotel|h|||Mar Road|AB35 5YN||th|1jk|o
+Invercauld Arms Hotel|h|||Glenshee Road|||tu|1kb|o
+Ivy Cottage|mh|||Cluniebank Road|AB35 5ZP||t8|1jf|o

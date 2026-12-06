@@ -1,0 +1,6 @@
+@gb_torver|54.2|-3.3|gb|Torver
+Brocklebank Ground Holiday Cottages|mh||||LA21 8BS||11m|1fl|o
+Low Parkamoor Cottage|mh||||||ym|1sp|o
+The Church House Inn|mh||||LA21 8AZ||12j|1j1|o
+The Old Rectory Country Guest House|mh|4|||LA21 8AX||13f|1ks|o
+The Wilson Arms|mh|3|||LA21 8BB||12d|1in|o

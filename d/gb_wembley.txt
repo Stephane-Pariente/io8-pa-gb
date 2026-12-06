@@ -1,0 +1,15 @@
+@gb_wembley|51.4|-0.4|gb|Wembley
+Hilton London Wembley|h|4|361|Lakeside Way|HA9 0BU||17p|wm|o
+Wembley International Hotel|h|5|165|Empire Way|HA9 0NH||18f|we|o
+Best Western Plus London Wembley|h|||High Road Wembley 365|HA9 6AY||16n|u8|o
+Euro Hotel Wembley|h||||HA9 7JA||16r|ss|o
+Holiday Inn London Wembley|h|||Empire Way|HA9 8DS||179|vy|o
+Ibis|h||||HA9 0HB||174|vx|o
+Novotel London Wembley|h|4|||||18r|xm|o
+Premier Inn|h|||Wembley Park Drive 151|HA9 8HQ||199|x2|o
+Premier Inn London Wembley Stadium|h|||Wembley Park Boulevard 1|HA9 0GG||179|w7|o
+St George's Hotel|h|||Wembley Hill Road 43-51|HA9 8AU||175|vj|o
+Travelodge Wembley High Road|h||||||168|su|o
+Wembley Hotel|h||||||165|ta|o
+hotel air bnb|h||||||18n|11u|o
+Appartement touristique (nom non renseigné)|ap||||||173|vo|mo

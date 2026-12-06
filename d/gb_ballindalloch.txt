@@ -1,0 +1,13 @@
+@gb_ballindalloch|57.1|-3.5|gb|Ballindalloch
+Glenbuchat Lodge|h||||||178|31b|o
+The Delnashaugh Hotel|h||||AB37 9AS||2bx|136|o
+Woodville B&B|h||||AB37 9AD||2c6|v8|o
+Abhain (River)|ch||||AB37 9AP||1si|ul|mo
+Beithe (Birch)|ch||||AB37 9AP||1so|un|mo
+Chalet (nom non renseigné)|ch||||||22f|1r6|mo
+Chalet (nom non renseigné)|ch||||||221|1qx|mo
+Cnoc (Hill)|ch||||AB37 9AP||1st|uq|mo
+Gleann (Valley)|ch||||AB37 9AP||1t0|uy|mo
+Glenlivet Lodges|ch||||AB37 9DR||228|1qy|mo
+Millbank Cottage|ch||||AB37 9JR||1e8|1vf|mo
+The Croft Inn|ch||||||1wy|1h9|mo

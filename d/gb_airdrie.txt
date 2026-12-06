@@ -1,0 +1,3 @@
+@gb_airdrie|55.7|-4.1|gb|Airdrie
+Knight's Rest|h|||Clark Street 150|ML6 6DZ||1ab|10y|o
+Tudor Hotel|h|||Alexander Street 39-49|ML6 0BA||19o|v9|o

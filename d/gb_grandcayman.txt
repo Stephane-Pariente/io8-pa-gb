@@ -1,0 +1,7 @@
+@gb_grandcayman|0|0|gb|Grand Cayman
+The Sunshine Hotel and Suites|h|4|132|Esterley Tibbetts Highway 1465|KY1-1201||||o
+Holiday Inn Resort Grand Cayman|h||82|Crighton Drive 278|KY1-1206||||o
+The Grand Caymanian Resort|h|||Crighton Drive 276|KY1-1206||||o
+The Retreat at Rum Point|h|||16|||||o
+The Westin Grand Cayman Seven Mile Beach Resort & Spa|h|4||Seven Mile Beach, P.O. BOX 30620|||||o
+Grand Cayman Villas & Condos|ap|||Frank Sound Road 846|KY1-1702||||mo

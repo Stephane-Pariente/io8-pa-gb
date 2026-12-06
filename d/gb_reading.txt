@@ -1,0 +1,59 @@
+@gb_reading|51.2|-1.3|gb|Reading
+Hilton Reading|h|4|210|Drake Way|RG2 0GQ||1s0|2hl|o
+Garner Hotel Reading City Centre|h||53|Duke Street 4-8|RG1 4RY||1yr|2jx|o
+Tower House Hotel|h||33|Wokingham Road 70-78|RG6 1JL||1xp|2rm|o
+Abadair House|mh||9||||1wa|2n4|o
+Abbey House Hotel|h|||Connaught Road 118|RG30 2UF||1y6|2cn|o
+Abby Lodge|h||||||21d|2ht|o
+Bath Hotel|h|||Bath Road 54|||1x7|2dd|o
+Belle Vue House Hotel|h||||||1y2|2fp|o
+Bow Guest House|mh|||Russell Street 25|RG1 7XD||1yk|2g8|o
+Bridge Lodge|h||||||217|2hz|o
+Bursar's House|ah||||RG4 8TY||263|2lz|o
+Calcot Hotel|h|3|||||1v8|1xu|o
+Caversham Bridge Lodge|mh||||||21c|2hv|o
+Caversham House Lodge|mh||||||21a|2hw|o
+Crescent Hotel|h|||Coley Avenue 35|RG1 6LL||1xa|2g0|o
+Crown Lodge Guest House|mh|||Russell Street 27|RG1 7XD||1yj|2g8|o
+Crowne Plaza Reading East|h|||Wharfedale Road|RG41 5TS||1tz|365|o
+De Vere Wokefield Estate|h|||Goodboys Lane|RG7 3AE||1ft|22i|o
+Elmhurst Hotel|h|||Church Road 49|RG6 1EY||1vv|2ux|o
+Fairview Guest House|mh||||||1y1|2dx|o
+Forbury Hotel|h||||RG1 3EH||1z6|2kf|o
+Heron's Farm|mh||||RG8 8QA||22o|1ad|o
+Holiday Inn Reading-South M4, JCT.11|h||||RG2 0SL||1pi|2jj|o
+Hotel 1843|h|||London Street 33|RG1 4PS||1ya|2k9|o
+Ibis|h|||Friar Street 25A|RG1 1DP||1zd|2iz|o
+Malmaison|h|||Station Road 18-20|RG1 1JX||1zl|2j4|o
+Novotel|h|||Friar Street 25b|RG1 1DP||1zd|2ix|o
+Parkside International Hotel|h|||Bath Road 72|RG30 2BE||1wt|2bg|o
+Pentahotel Reading|h|||Oxford Road|RG1 7RH||1yq|2hf|o
+Premier Inn|h|||Letcombe Street|RG1 2HN||1xz|2ji|o
+Premier Inn|h||||||21n|2gn|o
+Premier Inn|h|||Imperial Way|RG2 0TA||1oe|2im|o
+Premier Inn|h||||||1tw|34k|o
+Premier Inn Reading South|h||||||1jb|267|o
+Reading Hotel|h|||Basingstoke Road 93-95|RG2 0HA||1uc|2kg|o
+Rose's Bed & Breakfast|mh||||||1uz|2ku|o
+Roselawn Hotel|h||||RG30 3RU||1lk|1zd|o
+Shinfield Grange (Conference Centre)|h||||||1ne|2t5|o
+Stonewall House Aparthotel|h||||||1z1|2i2|o
+Sure Hotel by Best Western Reading|h|||Christchurch Road 39|RG2 7AN||1vz|2lv|o
+Thameside Hotel|h||||||217|2i0|o
+The Elephant Hotel|h||||RG8 7AR||26s|1mx|o
+The George Hotel|h|||King Street 10-12|RG1 2HE||1ys|2jm|o
+The Lawn Hotel|h||||||1wu|2b9|o
+The Mill House|h||||||1eo|2km|o
+The Roebuck Hotel|h||||||242|21o|o
+The Village Hotel|h||||||21p|2he|o
+Travelodge Reading|h|||Oxford Road 60|RG1 7LT||1yy|2he|o
+Travelodge Reading Eastbound|h|||Moto Reading Services|RG30 3UQ||1qw|21f|o
+Travelodge Reading Westbound|h||||||1q7|20s|o
+Travelodge Reading Whitley|h|||Basingstoke Road 387|RG2 0JE||1rp|2k8|o
+Travelodge Winnersh Triangle|h|||Wharfedale Road|RG41 5RD||1ue|35i|o
+Tulip Styles|h|||Oxford Road 648-654|RG30 1EH||207|29f|o
+easyHotel|h|||Caversham Road 132-138|RG1 8AY||214|2i3|o
+voco Reading Hotel|h||||RG2 0FL||1ps|2fp|o
+Brambly Thatch|ch||||||2ec|1l5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2dm|1n8|mo
+Premier Suites|ap||||||1yp|2j2|mo

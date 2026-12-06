@@ -1,0 +1,10 @@
+@gb_kirkcolm|54.8|-5.3|gb|Kirkcolm
+Corsewall Lighthouse Hotel|h||11|Corsewall Point|DG9 0QG||1li|133|o
+Blue Peter Hotel|h||3|Main Street 23|DG9 0NL||1cg|1ow|o
+Corsewall Arms Guest House|mh|||Main Street 24|||1c1|1pa|o
+Corsewall Estate Garden Cottage|ap||3|Corsewall Estate|||1d4|1pl|mo
+Corsewall Estate Stables Cottage|ap||2|Corsewall Estate|||1d9|1pg|mo
+Corsewall Castle Farm Lodge One|ch||||DG9 0QG||1ji|15e|mo
+Corsewall Castle Farm Lodge Two|ch||||DG9 0QG||1jl|15e|mo
+Corsewall Estate High Clachan Farmhouse|ch|||Corsewall Estate|||1f9|1no|mo
+Corsewall Estate Home Farm Cottage|ch|||Corsewall Estate|||1d9|1om|mo

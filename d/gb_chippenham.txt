@@ -1,0 +1,13 @@
+@gb_chippenham|51.3|-2.3|gb|Chippenham
+Chippenham Bed & Breakfast|mh|||London Road 245|SN15 3AP||162|1j8|o
+Diana Lodge|mh|||Marshfield Road 72|SN15 1JR||196|1db|o
+New Road Guest House|mh|||New Road 31|SN15 1HP||19b|1el|o
+Number 35|mh|||Marshfield Road 35|SN15 1JT||196|1dk|o
+Pines Hotel|h|||Marshfield Road 81-82|SN15 1JR||193|1dh|o
+Premier Inn|h||||||1dm|1ap|o
+Springlewood|mh|||Malmesbury Road|SN15 5LR||1db|1br|o
+Stable Cottage - Battens Farm|mh||||||1en|11o|o
+The Angel|h|||Market Place|SN15 3HD||17v|1fh|o
+The Bear|h|||Market Place 12|SN15 3HJ||17q|1fn|o
+Travelodge Chippenham|h||||||19l|1fz|o
+Maison d'hôtes (nom non renseigné)|mh|||St Mary's Place 18,19,20,21|||18s|1f1|mo

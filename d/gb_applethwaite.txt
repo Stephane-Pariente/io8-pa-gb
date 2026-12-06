@@ -1,0 +1,4 @@
+@gb_applethwaite|54.5|-3.3|gb|Applethwaite
+Croft House Cottages|mh||||CA12 4PN||wr|179|o
+The Mill Race Cottage|mh||||||xl|18l|o
+Underscar|h||||CA12 4PH||xj|1ax|o

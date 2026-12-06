@@ -1,0 +1,17 @@
+@gb_bridgendisleofislay|55.6|-6.5|gb|Bridgend, Isle of Islay
+Ballygrant Inn|mh||||||1q4|2mu|o
+Bridgend Hotel|h||||||1e9|1xq|o
+Glenora B&B|mh||||||1wh|47v|o
+Islay House|h|4|||||1fe|1wd|o
+Jura Hotel|h||||||1sn|48o|o
+Kilmeny Country House|mh|||Ballygrant|||1mh|2l5|o
+Loch Gruinart House|h||||||1o4|1bo|o
+Port Askaig Hotel|h||||PA46 7RD||1ws|31n|o
+Skerrols House|mh||||PA44 7PF||1ib|23t|o
+Sornbank B&B|h||||||1ei|1xi|o
+The Bed and Breakfast Suite|mh||||||1vz|2vt|o
+Brae Cottage|ch||||||1x5|31i|mo
+Finlaggan House|ch||||||1ul|2la|mo
+Harbourside|ch||||||1wv|31j|mo
+Persabus Cottage|ch||||||1w2|2vq|mo
+Persabus Millhouse|ch||||||1w1|2vp|mo

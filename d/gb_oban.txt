@@ -1,0 +1,106 @@
+@gb_oban|56.1|-5.8|gb|Oban
+Muthu Queens Oban Hotel|h||44||||2h5|2gk|o
+The Lancaster Hotel|h|3|27|Corran Esplanade|PA34 5AD||2gt|2h4|o
+Oban Youth Hostel|ah||22||||2gx|2gw|o
+The Ranald Hotel|h||17|Stevenson Street 41|||2en|2ji|o
+Barriemore|mh|4|15||||2hg|2g2|o
+Corriemar House|mh||14||||2h8|2gf|o
+The Manor House Oban|h||11|Gallanach Road|PA34 4LS||2ef|2g4|o
+Achnacloich House|mh||10||PA37 1PR||2qa|3pl|o
+Alltavona House|mh|4|10||||2hb|2ga|o
+Glenview Guesthouse|mh||10||||2ct|2jk|o
+MacKay's|mh|4|8||||2h9|2gd|o
+Rhunacairn Cottage|mh||4||PA37 1PR||2qc|3sj|o
+Adelphi Villa|mh||||||2gc|2j5|o
+Alderlea House|mh||||||2gh|2ih|o
+Alexandra Hotel|h|3||Corran Esplanade|PA34 5AA||2go|2hi|o
+Arbour|mh||||||2gf|2in|o
+Ardblair|mh||||||2g9|2je|o
+Ardvaich House|mh||||||2gk|2j0|o
+Backpackers Plus|ah||||||2gb|2iq|o
+Balmoral Inn|h|||Craigard Road|PA34 5NP||2fo|2iy|o
+Beechgrove|mh||||||2h2|2ju|o
+Braeside|mh||||||2ba|2j3|o
+Braeside Guest House|mh||||||24q|2qs|o
+Briarbank Guest House|mh|||Glencruitten Road|PA34 4DN||2e1|2kl|o
+Ceo Mara Croft|mh||||||2lx|45x|o
+Columba Hotel|h|||North Pier|PA34 5QD||2fh|2il|o
+Corran Guest House & Hostel|h|||Victoria Crescent|PA34 5PN||2gf|2ic|o
+Dana Villa|mh||||||2gh|2im|o
+Dungallan Country House|mh|||Gallanach Road|PA34 4PD||2e3|2fb|o
+Dunheanish Guest House|mh|||Ardconnel Road|PA34 5DW||2fs|2jl|o
+Elderslie|mh||||||2b2|2j2|o
+Garragh Mhor|mh||||||1id|169|o
+Glenbervie|mh||||||2gd|2jd|o
+Glenburnie House|mh||||||2h7|2gg|o
+Glencairn Hotel|h||||||2gy|2gs|o
+Glengorm|mh||||||2gd|2ip|o
+Glenmoore|mh||||||2gc|2iq|o
+Glenroy Guest House|mh||||||2f5|2k6|o
+Great Western Hotel|h|||Corran Esplanade|||2g8|2ii|o
+Hamilton House|mh||||||2gj|2ik|o
+Hawthornbank|mh||||||2ge|2jd|o
+Heatherfield House|mh|||Albert Road|PA34 5EJ||2g1|2j4|o
+High Cliff Bed And Breakfast|mh|||Glencruitten Road|PA34 4EW||2e5|2l9|o
+Inverasdale|mh||||||2b9|2j9|o
+Invercloy Guest House|mh|||Ardconnel Terrace|PA34 5DJ||2fj|2jk|o
+Jaras|mh||||||2gg|2ii|o
+Kathmore Guest House|mh|||Soroba Road|PA34 4JF||2d2|2jq|o
+Kilchrenan House|mh|||Corran Esplanade|PA34 5AQ||2gz|2gr|o
+Kings Knoll|h||||||2h2|2ja|o
+Knipoch House Hotel|h||||PA34 4QT||1xy|2hl|o
+Lagganbeg|mh||||||2gd|2ip|o
+Lili & Orchid|mh||||||2gh|2iz|o
+Maridon Guest House|mh|||Dunuaran Road|PA34 4NE||2dz|2hc|o
+McCaig's Return Hotel|h||||||2eo|2ir|o
+Muthu Oban Regent Hotel|h|||Corran Esplanade|PA34 5PZ||2fo|2ip|o
+Newhaven|mh||||||2gg|2im|o
+No. 26|mh||||||2hb|2ga|o
+N°17 The promenade|mh||||||2h3|2gl|o
+Oban Backpackers Hostel|ah|||Breadalbane Street|PA34 5NZ||2gb|2ix|o
+Oban Bay Hotel|h|||Corran Esplanade|PA34 5AE||2gv|2h2|o
+Perle Oban Hotel|h|||Station Road|PA34 5RT||2ew|2j0|o
+Premier Inn Oban|h|||Shore Street 56|PA34 4NT||2em|2id|o
+Raniven|mh||||||2gh|2iz|o
+Rose Villa|mh||||||2gk|2j0|o
+Roseneath|mh||||||2g4|2jg|o
+Royal Hotel|h|||Argyll Square 3|PA34 4BE||2er|2j4|o
+Sandvilla|mh|||Breadalbane Street|PA34 5PE||2gj|2j0|o
+Sgeir Mhaol|mh||||||2d8|2jr|o
+Shepherds House|mh|||Dalintart Drive 18B|PA34 4EE||2d6|2lr|o
+Soroba House Hotel|h||||PA34 4SB||2b1|2je|o
+St Anne|mh||||||2ge|2io|o
+Strathfillan House|mh||||||2gi|2il|o
+Strathnaver|mh||||||2gx|2j5|o
+Sutherland House|mh||||||2gh|2ic|o
+Tanglin|mh||||||2gi|2iz|o
+The Kelvin Hotel|h||||||2ef|2i4|o
+The Old Manse|mh|||Dalriach Road|PA34 5JE||2gb|2je|o
+The Palace Hotel|h||||||2f4|2j3|o
+The Pier Rooms|h|||Railway Pier 1|PA34 4LW||2es|2ia|o
+The Scot|h||||||2g0|2iu|o
+The Taynuilt Inn|mh||||PA35 1JN||2je|4bo|o
+Thornloe|mh||||||2g8|2je|o
+Torlundy|mh||||||2gi|2ih|o
+Ulva Villa|mh||||||2cw|2jn|o
+Westlands|mh||||||2gl|2il|o
+Whisky Vaults Hotel|h|||Tweeddale Street 3|PA34 5DD||2f4|2jf|o
+Witchwood house|mh|4|||||2h1|2go|o
+Appartement touristique (nom non renseigné)|ap|||Combie Street 51b|||2e8|2ju|mo
+Ash 2|ch||||||23m|2hb|mo
+Ash 3|ch||||||23k|2hc|mo
+Ash 4|ch||||||23j|2hb|mo
+Ash 5|ch||||||23i|2h9|mo
+Ash 6|ch||||||23h|2h8|mo
+Captain's Folly|ch||||||2fb|2j2|mo
+Carronvale|ap||||||2gx|2kf|mo
+Chalet (nom non renseigné)|ch||||||23l|2hi|mo
+Chalet (nom non renseigné)|ch||||||289|273|mo
+Conifer 6|ch||||||23h|2h4|mo
+Conifer 7|ch||||||23i|2h2|mo
+Esplanade Court|ap||||||2g1|2il|mo
+Horseshoe Bay Chalet|ch||||||27y|20w|mo
+Kerrera Bunkhouse|ch|||Kerrera Lower Gylen|PA34 4SX||276|1w3|mo
+King's Arms Holiday Apartments|ap||||||2f6|2j3|mo
+Kings Arms Apartemt|ap||||||2f4|2j5|mo
+The Galley Cabin|ch|||Kerrera|||25d|1x4|mo

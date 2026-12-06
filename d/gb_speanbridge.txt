@@ -1,0 +1,26 @@
+@gb_speanbridge|56.7|-5.1|gb|Spean Bridge
+Corrieview Lodges|mh||2||||1ho|1cb|o
+Achnabobane Farm B&B|mh||||PH34 4EX||1fk|124|o
+Coire Glas Guest House|mh||||||1i6|1fw|o
+Corriegour Lodge Hotels|h||||||298|1tx|o
+Distant Hills|mh||||PH34 4EU||1hu|1g1|o
+Forest Lodge|mh||||PH34 4EA||2k3|26r|o
+Great Glen Hostel|ah||||PH34 4EA||2kt|27n|o
+Highland Bridge Hotel|h||||||1hr|1cm|o
+Inverour Guest House|mh|3|||||1hk|1e4|o
+Mahaar|mh||||||1gy|1dp|o
+Old Pines Hotel & Restaurant|h||||PH34 4EG||1jo|15t|o
+Riverside Lodge Garden|mh|||Lodge Garden 1|PH34 4EN||1hj|1d7|o
+Spean Bridge Hotel|h||||PH34 4ES||1h7|1dj|o
+Spean Lodge|mh||||||1hf|1dn|o
+Springburn Farm House B&B|mh||||PH34 4DX||1np|16z|o
+The Braes|mh||||PH34 4EU||1ih|1i1|o
+The Heathers B&B|mh||||PH34 4DY||1ym|1g1|o
+The Whispering Pine Lodge|mh||||||25c|1oa|o
+Tirindrish House|mh||||||1il|1j0|o
+Burnbank Lodges|ch||||||1hs|1gg|mo
+Camden House|ch|||Achnobobane|PH34 4EX||1fc|121|mo
+Chalet (nom non renseigné)|ch||||||1le|yg|mo
+Glengarry Lodges|ch||||||2is|22y|mo
+Invergloy Riverside Lodges|ch||||PH34 4DY||1xc|1e8|mo
+Skye Fall Self Catering|ch||||||24o|1nq|mo

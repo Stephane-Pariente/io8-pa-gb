@@ -1,0 +1,46 @@
+@gb_brecon|51.7|-3.8|gb|Brecon
+YHA Danywenallt|ah||9||||1d2|3vi|o
+Maeswalter B&B|mh||4||LD3 8SU||1jw|1w6|o
+The New Gurkha Inn|mh||4|Bronllys Road|LD3 0HH||2b1|4d3|o
+Beacons Backpackers|ah||||||1gt|4c5|o
+Belvedere|mh|||Station Road|LD3 7JE||1io|3zh|o
+Borderers|mh||||||1w5|36o|o
+Brecon Bunkhouse|ah||||||1i0|3yb|o
+Bridge Cafe B&B|mh|||Bridge Street 7|LD3 8AH||1wp|34i|o
+Camden Lodge|mh|||Camden Crescent 2|LD3 7BY||1wt|37d|o
+Carno|mh||||||1jq|2gx|o
+Castle Coaching Inn|h||||LD3 8UH||1x9|1ba|o
+Castle Hotel|h|||Castle Square|LD3 9DB||1x4|34r|o
+Castle Lodge B&B|mh||||||1vt|1qu|o
+Danyfan Bed and Breakfast|h||||||1qn|2xs|o
+Grange Guest House|h|||Watton 22|LD3 7ED||1w8|36s|o
+HF Holidays Nythfa House|h||||LD3 7NN||1y4|36p|o
+Kingfisher cottage|mh||||||1ux|468|o
+Markets Tavern Hotel|h|||Free Street 36|LD3 7BL||1wk|36o|o
+Oakfield Bed and Breakfast|mh||||||2k7|446|o
+Peterstone Court|h||||||1ry|3n5|o
+Star Inn Bunkhouse|ah||||||1gu|4cb|o
+Tara B&B|mh||||||2gl|4qq|o
+The Cock Hotel|h|||Church Street|LD3 0LE||2d5|498|o
+The Gremlin Hotel|h|||The Watton 48|LD3 7EG||1w4|36q|o
+The Hawthorns|mh||||LD3 7YQ||1ib|3xf|o
+The Stable House|ah||||||2f0|4gq|o
+The Three Cocks Coaching Inn|h||||LD3 0SL||2kh|4l9|o
+The Wellington Hotel|h|||Bulwark 10|LD3 7AD||1wj|35u|o
+Ty Newydd|mh||||LD3 7LJ||1qh|3mr|o
+YHA Llwyn-y-celyn (YHA Brecon Beacons)|ah||||LD3 8NH||1h8|2d8|o
+Yew Tree Cottage|mh||||||1ex|3ui|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1sp|4be|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1d3|3vj|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1gu|4cb|mo
+Chalet (nom non renseigné)|ch||||||24d|2oa|mo
+Cottage In The Wood|ch||||LD3 0SS||2fg|4u3|mo
+Hilltops Brecon|ch||||||1rx|326|mo
+Pen yr Heol Barn|ch||||||1lf|3b5|mo
+School Annex|ch|||Talybont On Usk|LD3 7YQ||1i6|3xb|mo
+Stargazers retreat|ap||||||1nc|197|mo
+The Held|ch||||||1rw|328|mo
+The Old Toolshed|ch||||||1m3|3d2|mo
+Tyn y Cae|ch||||LD3 7SW||1xl|3gz|mo
+Walnut Tree Barn|ch||||||2m1|4bk|mo
+Yew Tree Barn|ch||||||2lz|4bh|mo

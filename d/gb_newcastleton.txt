@@ -1,0 +1,9 @@
+@gb_newcastleton|55.0|-3.0|gb|Newcastleton
+Blackburn Lodge|mh|||North Hermitage Street|TD9 0RZ||1g0|1hs|o
+Dalkeith House|mh|||Douglas Square 13|TD9 0QD||1dw|1fr|o
+Dinmont Cottage|mh|||North Hermitage Street 16|TD9 0RG||1eh|1gk|o
+Grapes Hotel|h|||Douglas Square 16|TD9 0QD||1e0|1fs|o
+Liddesdale Hotel|h|||Douglas Square|TD9 0QD||1e1|1fv|o
+Saughtree Railway Station B&B|mh||||||24c|2ey|o
+Woodside|mh|||North Hermitage Street|TD9 0RZ||1f5|1gx|o
+Yethouse Self Catering|mh||||||1d5|1lv|o

@@ -1,0 +1,15 @@
+@gb_guildford|51.1|-0.8|gb|Guildford
+Guildford Harbour Hotel|h|4|183|Alexandra Terrace 3|GU1 3DA||12f|1so|o
+Mandolay Hotel|h||78|London Road 36-40|GU1 2AF||12n|1th|o
+3 Gates B&B|mh|||26|||15w|1ml|o
+Angel Posting House & Livery|h|||High Street 91|GU1 3DP||11o|1qu|o
+Angel View|mh|||Harvey Road 15|GU1 3SG||11k|1se|o
+Asperion Hotel|h|||Farnham Road 73|GU2 7PF||11c|1n0|o
+Bluebells B&B|mh|||21|GU1 1YH||17g|1yh|o
+Danes Court Hotel|h||||||129|1w5|o
+Holiday Inn|h|||Egerton Road|GU2 7XU||123|1ip|o
+Manor House Hotel|h|||Newlands Corner|GU4 8SE||125|2ad|o
+Patcham|mh||||||11b|1nd|o
+Premier Inn, Guildford|h|||Parkway|GU1 1UP||156|1rt|o
+Travelodge Guildford|h|||Woodbridge Meadows 1-2|GU1 1BA||14y|1o6|o
+Hôtel (nom non renseigné)|h||||||153|1sf|mo

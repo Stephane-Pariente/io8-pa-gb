@@ -1,0 +1,4 @@
+@gb_lochbroom|57.6|-5.2|gb|Lochbroom
+Clachan Garden B&B|mh||4||IV23 2RZ||1ns|zr|o
+Clachan Farmhouse|mh||||||1ni|zz|o
+Forest Way Bunkhouse|ah||||||1ep|18y|o

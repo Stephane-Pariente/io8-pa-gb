@@ -1,0 +1,20 @@
+@gb_chelmsford|51.5|0.2|gb|Chelmsford
+Best Western Atlantic Hotel|h||62|Brook Street|CM1 1PP||1un|249|o
+Aarondale|mh||||||1ut|1xa|o
+Boswell House Hotel|mh|||Springfield Road 118-120|CM2 6LF||1ta|264|o
+Channels Hotel|h|||Pratts Farm Lane|CM3 3PT||242|2am|o
+Channels Lodge|h|||Pratts Farm Lane|CM3 3PT||23x|2ar|o
+Ivy Hill Hotel|h||||||1hq|1ms|o
+Leaman|ah||||||1we|16h|o
+Premier Inn|h|||Victoria Road|CM1 1NY||1tr|238|o
+Premier Inn (Boreham)|h|||Main Road|CM3 3HJ||1zh|2hy|o
+Premier Inn (Springfield)|h|||Boreham Services|CM2 5PY||1z4|2ge|o
+Rothmans B&B|mh||||||1oc|2b7|o
+Saracens Head Hotel|h|||High Street 3|CM1 1BE||1t4|240|o
+The Chelmer Bed and Breakfast|mh|||Hamlet Road 2-4|CM2 0EU||1rb|231|o
+The County Hotel & Resturant|h|||Rainsford Road 29|CM1 2PZ||1ty|218|o
+Tinley|ah||||||1wl|16q|o
+Travelodge|h|||Parkway 128-136|CM2 7GY||1r1|25x|o
+Warren|ah||||||1wi|16e|o
+Appartement touristique (nom non renseigné)|ap||||||1o4|2bb|mo
+Kings Head|ap|||Maldon Road 49|CM2 7DN||1om|2c8|mo

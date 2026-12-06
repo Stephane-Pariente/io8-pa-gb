@@ -1,0 +1,12 @@
+@gb_dunoon|55.7|-5.1|gb|Dunoon
+St Ives Boutique Hotel, 58 Victoria Parade|h||7|Victoria Parade 58|PA23 7HU||1w3|1by|o
+Abbots Brae Hotel|h|||Bullwood Road 55|PA23 7QJ||1um|193|o
+Craigieburn Guest House|mh|||Alexandra Parade 105|PA23 8AN||1yi|1e3|o
+Esplanade Hotel|h|||Victoria Parade 66|PA23 7HU||1w4|1c5|o
+Glenmorag Hotel|h|||Kilbride Road 3|PA23 7QH||1uz|194|o
+Milton Tower Hotel|h|||Victoria Parade 62|PA23 7HU||1w3|1c0|o
+Park Hotel|h|||Glenmorag Avenue 3|PA23 7LG||1vc|19p|o
+Pucks Rest Guesthouse|mh|||Victoria Parade 54|PA23 7HU||1w4|1bu|o
+The Argyll Hotel|h|3||Argyll Street 54|PA23 7NE||1x0|1cp|o
+The Cedars|mh|||Alexandra Parade 51|PA23 8AF||1y0|1d9|o
+The Osborne|h|||Shore Road 44|PA23 7TJ||1ip|14w|o

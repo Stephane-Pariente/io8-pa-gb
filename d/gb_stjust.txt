@@ -1,0 +1,6 @@
+@gb_stjust|50.0|-5.8|gb|St Just
+Boswedden Vean|mh||2||TR19 7NG||z1|ug|o
+Bosavern House|mh||||TR19 7RD||w5|xf|o
+Boswedden House|h||||TR19 7NJ||zj|sx|o
+Land's End Youth Hostel|ah||||||w8|v2|o
+The Old Posthouse|mh|||Bosorne Street 24|TR19 7LU||y6|wd|o

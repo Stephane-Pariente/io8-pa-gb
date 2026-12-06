@@ -1,0 +1,3 @@
+@gb_eynsham|51.6|-1.5|gb|Eynsham
+Talbot Inn|mh||8|Oxford Road|OX29 4BT||1d9|11u|o
+The Ferryman Inn|mh||||||11j|zh|o

@@ -1,0 +1,17 @@
+@gb_hove|50.7|-0.4|gb|Hove
+Brunswick Square Hotel|h|||Brunswick Square 11|BN3 1EH||yh|1v4|o
+Cinderella Hotel|h||||||zg|1q7|o
+Cross Street Guest House|mh|||Cross Street 13|BN3 1AJ||yn|1vn|o
+Greenways B&B|mh|||Kingsway|BN3 4QD||zv|1if|o
+Hotel Langfords|h|||Third Avenue 8-16|BN3 2PD||z0|1rn|o
+Kingsway Hotel|h|||St Aubyns 2|BN3 2TB||yx|1po|o
+Palm Court B&B|mh|||Kingsway|BN3 4QD||zv|1ie|o
+Princes Marine Hotel|h|||Kingsway 153|BN3 4GR||z0|1ol|o
+Regency Lansdowne Guesthouse|mh|||Lansdowne Place 45|BN3 1HF||yu|1ue|o
+Seadragons Backpackers|ah|||Waterloo Street|||yr|1vo|o
+SoBo Brighton|mh|||Seafield Road 10,11|BN3 2TN||z3|1qa|o
+The Art House Hove|mh|||Wilbury Road 27|BN3 3PB||109|1sz|o
+The Claremont|mh|5||Second Avenue 13|BN3 2LL||z4|1st|o
+The Courtlands|h|3||The Drive 19 - 27|BN3 3JE||zs|1sk|o
+The Garden Bar|h|||Portland Road 324|BN3 5LF||11d|1kl|o
+The Southern Belle|h|||Waterloo Street 3|BN3 1AQ||yb|1ve|o

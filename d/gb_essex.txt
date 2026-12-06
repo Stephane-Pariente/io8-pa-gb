@@ -1,0 +1,7 @@
+@gb_essex|51.7|0.5|gb|Essex
+White Hart Hotel|h|3|20|Market End|CO6 1NH||1bf|1fm|o
+Kings Arms|mh||||||1cs|1re|o
+Prested Hall|h||||||13v|1sj|o
+The Dorington Hotel|h||||||1vt|117|o
+Travelodge|h||||||16l|1s9|o
+Hôtel (nom non renseigné)|h||||||1m4|1fl|mo

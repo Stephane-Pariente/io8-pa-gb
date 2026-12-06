@@ -1,0 +1,11 @@
+@gb_pontefract|53.4|-1.5|gb|Pontefract
+Tower House Guest House|mh|5|6|Bondgate 21|WF8 2JP||2at|1k9|o
+Glencoe Villa Guest House|mh|||Ackworth Road 51|WF7 5LY||23n|15k|o
+Good Night Inns|h||||||23v|1tu|o
+Kings Croft Hotel|h|||Wakefield Road|WF8 4HA||26y|1bc|o
+Kyte Hotel|h|||Great North Road|WF8 3HR||239|1tf|o
+Rogerthorpe Manor|h|||Thorpe Lane|WF9 1AB||1sd|1lw|o
+Rolands Croft Guest House|mh|3||Featherstone Lane|WF7 6AW||299|136|o
+The Olde Tavern Lodge|mh|||North Baileygate 53|WF8 2JG||2af|1jl|o
+Wentbridge Hotel|h|||Great North Road|WF8 3JJ||1xs|1tw|o
+Hôtel (nom non renseigné)|h||||||1hc|12y|mo

@@ -1,0 +1,3 @@
+@gb_downhill|55.0|-7.0|gb|Downhill
+Downhill Beachhouse and Hostel|ah|||Mussenden Road 12|BT51 4RP||1a6|1e6|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1a6|1e6|mo

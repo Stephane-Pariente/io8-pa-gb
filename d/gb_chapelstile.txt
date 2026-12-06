@@ -1,0 +1,5 @@
+@gb_chapelstile|54.3|-3.2|gb|Chapel Stile
+Robinson Place Farm|mh||||||14v|12a|o
+Toc H Hostel|ah||||||12a|17a|o
+Chalet (nom non renseigné)|ch||||LA22 9JJ||12s|15n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12u|15s|mo

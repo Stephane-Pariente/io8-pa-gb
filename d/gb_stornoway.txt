@@ -1,0 +1,20 @@
+@gb_stornoway|58.0|-6.5|gb|Stornoway
+Twenty Seven|mh||4|Sràid Einicleit 27|HS1 2RW||1l2|xx|o
+Arnish View|mh||2|Sràid Einicleit 26|HS1 2RE||1l2|xt|o
+Caladh Inn|h|||James Street 11|HS1 2QN||1lu|wv|o
+County Hotel|h|||Sràid Fhrangain 12-14|HS1 2XB||1lz|vg|o
+Crown Hotel|h||||HS1 2BD||1lv|ui|o
+Dunroamin Bed and Breakfast|ah|||Rathad à Phlanntail 18|HS1 2JS||1my|w4|o
+Hal o' the Wynd|mh|||Sràid Einicleit 2|HS1 2RE||1lc|wn|o
+Heb Hostel|ah|||Kenneth Street 25|||1m1|ve|o
+Hebridean Guest House|mh|||Ceann a' Bhàigh 61|HS1 2DZ||1nq|vt|o
+Park Guest House|mh|||Sràid Sheumais 30|HS1 2QN||1ly|wq|o
+Royal Hotel|h|||Cromwell Street 81|HS1 2DG||1mh|v1|o
+Stornoway Bed and Breakfast|mh|||Kenneth Street 29|HS1 2DR||1m4|vc|o
+Stornoway Bed and Breakfast;MNM Hair Design|mh|||Kenneth Street 32|||1ma|v7|o
+The Caberfeidh|h|4||Perceval Road South|HS1 2EU||1oz|v2|o
+Thorlee Guest house|mh||||||1lt|v5|o
+Appartement touristique (nom non renseigné)|ap|||Sràid na Tràghad|||1ow|z5|mo
+Jardine Apartment|ap|||Rathad MhicMhathain 18A|||1na|w7|mo
+Stoneyfield South Cottage|ch||||||1ja|15p|mo
+rbnb|ap||||||14t|tl|mo

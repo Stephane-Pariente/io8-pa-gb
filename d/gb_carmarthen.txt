@@ -1,0 +1,9 @@
+@gb_carmarthen|51.7|-4.6|gb|Carmarthen
+Boars Head Hotel|h|||Lammas Street 120|SA31 3AE||17f|28q|o
+Castle Hotel|mh|||Priory Street 138|SA31 1LR||183|2ax|o
+Hotel Spilman|h||||||17k|2a5|o
+Ivy Bush Royal Hotel|h||||||17j|2aa|o
+Old Board School|mh|||Pen-y-Ffordd|SA33 4DY||wr|s4|o
+Old Priory Guest House|mh||||||18h|2bj|o
+Rose and Crown|h|||Lammas Street 117|SA31 3AE||17f|28l|o
+Hôtel (nom non renseigné)|h||||||1cx|37d|mo

@@ -1,0 +1,6 @@
+@gb_limpleystoke|51.2|-2.5|gb|Limpley Stoke
+Combe Grove Manor Hotel|h|||Brassknocker Hill|BA2 7HS||18s|1cc|o
+Homewood Park Hotel|h|||Abbey Lane|BA2 7TB||11f|1eq|o
+Limpley Stoke Hotel|h|||Woods Hill|BA2 7FZ||14x|1fa|o
+River House|mh||||BA2 7UE||10m|1ib|o
+Rose Cottage|mh||||||121|1gs|o

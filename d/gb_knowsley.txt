@@ -1,0 +1,3 @@
+@gb_knowsley|53.3|-3.1|gb|Knowsley
+Knowsley Inn & Lounge|h|||Ribblers Lane|L34 9HA||19e|1q5|o
+Travelodge|h||||||17f|1ez|o

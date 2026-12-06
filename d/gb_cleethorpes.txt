@@ -1,0 +1,28 @@
+@gb_cleethorpes|53.4|-0.2|gb|Cleethorpes
+Premier Inn Cleethorpes|h||84|Kings Road|DN35 0PN||13u|1gb|o
+Blundell Park Hotel|h||19|Grimsby Road 140|DN35 7DL||1av|166|o
+Aavon Court Guest House|mh|||Isaac's Hill 4|DN35 8JR||18l|1a8|o
+Abbeydale Guest House|mh|||Isaac's Hill 39|DN35 8JT||18m|19u|o
+Adelaide Guest House|mh|||Isaac's Hill 41|DN35 8JT||18m|19t|o
+Affordable and Comfortable Guest House by Sea|h|||Clee Road 55|DN35 8AD||18e|191|o
+Albany Guest House|mh|||Isaac's Hill 23|DN35 8JU||18j|1a3|o
+Amber Guest House|mh|||Grant Street 21|DN35 8AT||18x|1b0|o
+Arlana Guest House|mh|||Princes Road 53|DN35 8AW||193|1an|o
+Brier Park Guest House|mh|||Clee Road 27|DN35 8AD||18i|19f|o
+Brookfield Guesthouse|mh|||Isaac's Hill 10|DN35 8JS||18m|1a3|o
+Burlington Hotel|h|3||Albert Road 2-4|DN35 8LX||189|1bt|o
+Chandeliers Guest House|mh|||Clee Road 5|DN35 8AD||18l|19m|o
+Claydens Guest House|mh|||Isaac's Hill 6|DN35 8JR||18l|1a7|o
+Clee Hotel|h|||Clee Road 31-33|DN35 8AD||18h|19c|o
+Dolphin Rooms|mh|||Dolphin Street 16|DN35 8NE||18b|1bl|o
+Dovedale Hotel|h|3||Albert Road 12-18|DN35 8LX||187|1bo|o
+Gladson Guest House|mh|||Isaac's Hill 43|DN35 8JT||18m|19s|o
+Jedburgh Guest House|mh|||Albert Road 26|DN35 8LX||185|1bk|o
+Kings Royal Hotel|h|||Kingsway 20-21|DN35 8QL||177|1dg|o
+Mallow View Hotel|h|4||Albert Road 9|DN35 8LX||186|1br|o
+Pelham View Guest House|mh|||Isaac's Hill 12|DN35 8JS||18n|1a3|o
+The Bays Guest House|mh|||Clee Road 29|DN35 8AD||18i|19e|o
+The Comat|mh|||Yarra Road 26|DN35 8LS||181|1bp|o
+The Kingsway Hotel|h|4||Kingsway|DN35 0AE||16t|1du|o
+The Priory Guest House|mh|||Isaac's Hill 2|DN35 8JR||18k|1a8|o
+Wellow Hotel|h|||Kings Road|DN35 0AQ||152|1f7|o

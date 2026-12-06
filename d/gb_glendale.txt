@@ -1,0 +1,5 @@
+@gb_glendale|57.3|-6.8|gb|Glendale
+The Garden Bothy|mh||||||143|u8|o
+Chalet (nom non renseigné)|ch|||Fasach 9|IV55 8WP||158|u5|mo
+Chalet (nom non renseigné)|ch||||||13f|sa|mo
+The West Nest|ch|||17|||14d|v5|mo

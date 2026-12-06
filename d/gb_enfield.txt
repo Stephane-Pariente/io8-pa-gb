@@ -1,0 +1,6 @@
+@gb_enfield|51.5|-0.2|gb|Enfield
+Holtwhites Hotel|h|||Chase Side 92|EN2 0QN||18c|v6|o
+Premier Inn|h|||Solar Way|EN3 7XY||1cp|1e5|o
+Travelodge|h|||Lumina Way 1|EN1 1FS||146|12y|o
+Travelodge Cheshunt|h||||||1ge|175|o
+Myddelton Lodge|ch||||||1dc|12u|mo

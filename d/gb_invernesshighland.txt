@@ -1,0 +1,4 @@
+@gb_invernesshighland|57.4|-4.2|gb|Inverness, Highland
+Courtyard Inverness Airport|h||||||12d|11b|o
+Dalcross Castle|mh||||IV2 5PS||u4|18d|o
+Ghillie Dhu|mh||||||vl|1ew|o

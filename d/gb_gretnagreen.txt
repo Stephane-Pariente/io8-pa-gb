@@ -1,0 +1,13 @@
+@gb_gretnagreen|54.9|-3.3|gb|Gretna Green
+Alexander Guest House|mh||||DG16 5DU||s6|1t8|o
+Anvil House B&B|mh|||Glasgow Road|DG16 5DU||sc|1tg|o
+Anvil View Guest House|h||||DG16 5EA||t3|1u7|o
+Bonnie Prince Charlie's B&B|mh|||Glasgow Road|DG16 5DU||se|1sw|o
+Days Inn|h||||DG16 5HQ||u3|1np|o
+Fernlea B&B|mh|||Glasgow Road|DG16 5DU||sc|1te|o
+Gretna Hall Hotel|h||||DG16 5DY||st|1t2|o
+Hazeldene Hotel|h||||DG16 5EA||t2|1uc|o
+Kirkcroft Guest House|mh|||Glasgow Road|DG16 5DU||sa|1t8|o
+Smiths at Gretna Green|h||||||t7|1tg|o
+The Mill Forge|h||||DG11 3BQ||xb|1ef|o
+Hôtel (nom non renseigné)|h||||||se|1sw|mo

@@ -1,0 +1,5 @@
+@gb_knaresborough|53.8|-1.6|gb|Knaresborough
+Goldsborough Hall|h||||||1jb|1f1|o
+Newton House Hotel|h|||York Place 5-7|HG5 0AD||1ll|11s|o
+The General Tarleton|h||||||1v0|19a|o
+The Knaresborough Inn|h|||Bond End|HG5 9AL||1mp|zd|o

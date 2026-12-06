@@ -1,0 +1,3 @@
+@gb_whittlesford|52.0|0.0|gb|Whittlesford
+B&B Hotel Cambridge South|h|||Station Road East|CB22 4NL||sr|1a4|o
+Orchard Pond B&B|mh|||Royston Road 28|CB22 4NW||sv|17e|o

@@ -1,0 +1,12 @@
+@gb_biggar|55.2|-3.9|gb|Biggar
+Blacksheep House|mh||||ML12 6QZ||3nx|34p|o
+Cormiston Farm|mh|||Cormiston Road|ML12 6NS||38h|2ir|o
+Cornhill House Hotel|h||||ML12 6QE||33g|2mg|o
+Days Inn|h||||ML12 6RG||2dj|1kq|o
+Ebenezer Hall|mh|||Main Street 54|ML12 6XP||1no|129|o
+Red Moss Hotel|h||||||2i0|vx|o
+The Elphinstone Hotel|h|||High Street 145|ML12 6DL||3a1|2x2|o
+The Hopetoun Arms|h|||Main Street 37|ML12 6XP||1nz|12o|o
+The Kirkstyle Hotel|h|||High Street 72|ML12 6BJ||39r|2wa|o
+Tinto Hotel|h|||Biggar Road 44|ML12 6FT||34c|29t|o
+Dunpannin Cottage|ch|||New Row 4|ML12 6UJ||1il|xf|mo

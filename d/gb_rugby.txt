@@ -1,0 +1,19 @@
+@gb_rugby|52.1|-1.5|gb|Rugby
+Apart Hotel Rugbh|ap||||||24i|1vr|o
+Baltic Lodge|ah||||||2b2|2gf|o
+Bourton Hall|mh|||Main Street|CV23 9QZ||1s2|12t|o
+Brownsover Hall Hotel|h|3||Brownsover Lane|CV21 1HU||29j|1vv|o
+Diamond House|h|||Hillmorton Road 30|CV22 5AA||22w|1vq|o
+Draycote Hotel|h|||London Road|CV23 9LF||1v1|1b6|o
+Grosvenor Hotel|h|||Clifton Road 81-83|CV21 3QQ||23n|1ws|o
+Hillmorton Manor Hotel|h|||High Street 78|CV21 4EE||1zo|265|o
+Hunt House Quarters B&B|mh|||Main Road 33|CV23 8XR||1tq|2gp|o
+Latvian Welfare Trust|h||||||2aw|2gs|o
+Lawford Hill Farm|mh|||Lawford Heath Lane|CV23 9HG||22g|1er|o
+Premier Inn|h|||Brownsover Road|CV21 1HL||28o|1vw|o
+Premier Inn|h|||Coton Park Drive|CV23 0WE||2bw|1ym|o
+The Carlton|h|4||Railway Terrace 130|CV21 3HE||24j|1vu|o
+The Old Bakery (B&B)|h||||||168|uw|o
+The Rugby Hotel|h|||Sheep Street|CV21 3BX||23c|1tn|o
+Travelodge|h||||||1vr|18a|o
+Travelodge Rugby Central|h|||Red Poll Road|CV21 3AL||25d|1wy|o

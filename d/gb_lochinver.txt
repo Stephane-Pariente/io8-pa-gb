@@ -1,0 +1,13 @@
+@gb_lochinver|58.0|-5.4|gb|Lochinver
+Loch Assynt Lodge|h||8||IV27 4HB||1hh|2as|o
+An Cala Cafe & Bunkhouse|mh||||IV27 4LE||14r|17u|o
+Ardmore House|mh|||Torbreck 80|IV27 4JB||1ag|12x|o
+B&b|mh||||||1vp|1hr|o
+Davar B&B|mh||||||16y|16z|o
+Drumbeg Hotel|h||||IV27 4NW||1vk|1j4|o
+Kylesku Hotel|h||||IV27 4HW||1zg|2y1|o
+The Culag Hotel|h||||IV27 4LQ||14z|17h|o
+The Old Bakery B&B|mh|||Main Street 23|IV27 4JY||16e|18b|o
+Tor Druim|h||||||1xw|1fd|o
+Lochinver Holiday Lodges|ch||||||12j|13i|mo
+Macleod|ch|||Valhalla|IV27 4LR||z1|10x|mo

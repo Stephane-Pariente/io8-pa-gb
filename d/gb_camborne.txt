@@ -1,0 +1,7 @@
+@gb_camborne|50.0|-5.5|gb|Camborne
+Bikers B & B|mh|||New Road 38|TR14 0QS||1j1|1en|o
+Little White Alice|ah||||||1bh|24c|o
+Lowenac Hotel|h|||Basset Road 34|TR14 8SL||1mg|1j9|o
+Premier Inn|h||||TR14 0TR||1o6|1ef|o
+Travelodge|h||||TR14 0BJ||1qo|1p9|o
+Tyacks Hotel|h|||Commercial Street 27|TR14 8LD||1ne|1jb|o

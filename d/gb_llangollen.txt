@@ -1,0 +1,39 @@
+@gb_llangollen|52.7|-3.5|gb|Llangollen
+Ty'n-Dwr Hall|h|3|150|Tyn Dwr Road|LL20 8AR||218|2qe|o
+The Hand Hotel|h||58|Bridge Street|LL20 8PL||22w|2k1|o
+Gales Wine Bar & Hotel|h||8|Bridge Street 18|LL20 8PF||230|2jw|o
+Without a Paddle|h||7|Bridge Street 14|LL20 8PF||230|2ju|o
+Abbey Grange Hotel|h||||||29f|2du|o
+Bensons Hotel|h|||Bridge Street 11|LL20 8PF||232|2jv|o
+Bryn Meirion Bed And Breakfast|mh|||Abbey Road|LL20 8EF||26e|2gv|o
+Brywn Howel|h||||LL20 7UW||22l|2y2|o
+Cambrian House|mh|||Berwyn Street|LL20 8NB||22s|2iw|o
+Cefn Mawr Barber|h||||||23n|3af|o
+Chain Bridge Hotel|h|||Berwyn Road|LL20 8BS||25w|2cl|o
+Cornerstones Guesthouse|mh|||Bridge Street 19|LL20 8PF||231|2jy|o
+Four Poster Guest House|mh|||Mill Street|LL20 8RY||23c|2k1|o
+Glasgwm|mh|||Abbey Road|LL20 8SN||23k|2iy|o
+Hillcrest Guest House|mh|||Hill Street|LL20 8EU||22b|2k7|o
+Llangollen Hostel|ah||||||22r|2jc|o
+Manorhaus Llangollen|h|||Hill Street|LL20 8EU||22l|2jp|o
+Mill|h||||||23j|2kl|o
+Mulberry Inn|h||||||1qf|2o0|o
+Plas Hafod Bed & Breakfast|mh|||Abbey Road|LL20 8SN||23l|2it|o
+Poplar House B&B|mh||||||22n|2ks|o
+Riverbanc|h|||Bridge Street|LL20 8PF||234|2ju|o
+Squirrels|mh|||Abbey Road|LL20 8SP||23p|2ig|o
+The Old Coach House Bed and Breakfast|mh|||Berwyn Road|LL20 8BH||26b|2g6|o
+The Royal|h|||Bridge Street 7|LL20 8PG||236|2jq|o
+The Vaults|mh||||||27m|3jo|o
+The Wild Pheasant Hotel & Spa|h|||Berwyn Street|LL20 8AD||245|2gl|o
+Three Eagles|h|||Bridge Street|LL20 8PF||22z|2jx|o
+West Arms Hotel|h|4|||LL20 7LD||1ft|1wa|o
+White Waters Country Hotel|h|||Berwyn Street|LL20 8BH||25i|2g6|o
+Wynnstay Arms|h||||||27p|3k1|o
+Chalet (nom non renseigné)|ch|3|5||||1rl|2le|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1kg|2hx|mo
+Ceiriog Valley Apartments|ap||||||1s4|2e7|mo
+Chalet (nom non renseigné)|ch||||||29m|2ez|mo
+Hafan Maengwynedd Log Cabins|ch||||||1af|1gz|mo
+Hôtel (nom non renseigné)|h||||||22s|2op|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zh|3b9|mo

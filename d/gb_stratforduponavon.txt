@@ -1,0 +1,87 @@
+@gb_stratforduponavon|52.0|-1.9|gb|Stratford-upon-Avon
+DoubleTree by Hilton|h|4|102|Arden Street|CV37 6QQ||1hw|1fw|o
+Adelphi|mh|||Grove Road 39|CV37 6PB||1h1|1fz|o
+Aidan Guest House|mh|||Evesham Place 11|CV37 6HT||1gp|1fv|o
+Ambleside Guest House|mh|||Grove Road 41|CV37 6PB||1h2|1fz|o
+Arden Park|mh|||Arden Street 6|CV37 6PA||1ht|1g7|o
+Arden Way Guest House|mh|||Shipston Road 22|CV37 7LP||1gg|1k0|o
+Ashgrove|mh|||Grove Road 37|CV37 6PB||1gz|1fz|o
+Aurora|h|||Chestnut Walk 4|||1gn|1gi|o
+Avon Lodge|mh||||CV37 0NZ||1nc|1ql|o
+Avon Park Guest House|mh|||Shipston Road 123|CV37 7LW||1fm|1jj|o
+Avonlea|mh|||Shipston Road 47|CV37 7LN||1gk|1js|o
+Barbette Guest House|mh|||Evesham Road 165|CV37 9BP||1fy|1d8|o
+Billesley Manor Hotel|h||||||1m4|vb|o
+Bradbourne House|mh|||Shipston Road 44|CV37 7LP||1g3|1k1|o
+Broadlands|mh|||Evesham Place 23|CV37 6HT||1gp|1g2|o
+Brook Lodge|mh||||||1if|1aq|o
+Caffine and Machine -The Hill|h||||CV37 7NS||15m|230|o
+Carlton|mh|||Evesham Place 22|CV37 6HT||1gp|1g2|o
+Charnwood House|mh|||Arden Street 5|||1hs|1g6|o
+Cherry Blossom House|mh|||Grove Road 51|CV37 6PB||1h7|1g1|o
+Courtland B&B|mh|||Guild Street 12|CV37 6RE||1hx|1hq|o
+Crowne Plaza|h|||Bridgefoot|CV37 6YR||1hn|1ji|o
+Curtain Call|mh|||Alcester Road 140|CV37 9DR||1ic|1br|o
+Cymbeline House|mh||||||1gp|1g1|o
+Dylan Guest House|mh|||Evesham Place 10|CV37 6HT||1gp|1fv|o
+Emsley Guest House|mh|||Arden Street 4|CV37 6PA||1hs|1g5|o
+Ettington Chase|h||||||10m|2b0|o
+Ettington Park Hotel|h||||||yf|208|o
+Faviere Guest House|mh|||Shipston Road 127|CV37 7LW||1fj|1jh|o
+First Night|mh|||Alcester Road 138|CV37 9DR||1ic|1bs|o
+Green Haven Guest House|mh|||Evesham Road 217|CV37 9AS||1gc|1f9|o
+Grosvenor Hotel|h|||Warwick Road 12-14|CV37 6YW||1i7|1iq|o
+Hamlet House|mh|||Grove Road 52|CV37 6PB||1h7|1g2|o
+Hampton Lodge Guest House|mh|||Shipston Road 38|CV37 7LP||1g7|1k2|o
+Hemmingford House Stratford Youth Hostel (YHA Stratford-upon-Avon)|ah|||Wellesbourne Road|CV37 7RG||1kl|1tp|o
+Heron Lodge|mh||||||1il|18o|o
+Holly Tree Cottage B&B|mh|||Birmingham Road|CV37 0ES||1s7|184|o
+Hotel Indigo|h|||Chapel Street|CV37 6HA||1h1|1h8|o
+Hotel du Vin|h|||Rother Street 7-8|CV37 6LU||1hd|1gh|o
+Hunters Moon|mh|||Alcester Road 150|CV37 9DR||1ic|1bl|o
+Ingon Bank Farm|mh||||||1nm|1oq|o
+Linhill|mh|||Evesham Place 18|CV37 6HT||1gr|1g4|o
+MacDonald Alveston Manor Hotel|h|||Clopton Bridge|CV37 7HP||1gx|1kf|o
+Macdonald Swan's Nest Hotel|h||||CV37 7LT||1gx|1jp|o
+Midsummer House|mh|||Shipston Road 53|CV37 7LN||1gh|1js|o
+Monks Barn Farm B&B|mh|||Shipston Road|CV37 8NA||197|1jl|o
+Moonraker House|mh|||Alcester Road 40|CV37 9DB||1i3|1dm|o
+Moss Cottage|mh|||Evesham Road 61|CV37 9BA||1fr|1cy|o
+No. 10|mh|||Chestnut Walk 10|||1gl|1gq|o
+Premier Inn|h|||Payton Street|CV37 6UQ||1hw|1ie|o
+Premier Inn|h||||||1is|1ga|o
+Quilt and Croissants Guest House|mh|||Evesham Place 33|CV37 6HT||1gk|1fx|o
+Royalan|mh||||||1gr|1g4|o
+Salamander|mh|||Grove Road 40|CV37 6PB||1h1|1fz|o
+Shakespeare's View B&B|mh||||||1s0|1m4|o
+Springfield House|mh||||CV37 8LY||1cp|1ii|o
+Stratford Limes Hotel|h|||Main Street 41|CV37 7AS||1jv|1qo|o
+Stratford Manor Hotel|h|||Warwick Road|CV37 0PY||1qy|1tm|o
+Stretton|mh|||Grove Road 38|CV37 6PB||1h0|1fz|o
+Sunnydene Guest House|mh||||||1fs|1jw|o
+The Arden Hotel|h|||Waterside 44|CV37 6BA||1gv|1i2|o
+The Charlecote Pheasant Hotel|h||||||1lc|26w|o
+The Croft Guest House|mh|||Shipston Road 49|CV37 7LN||1gj|1js|o
+The Hathaways|mh|||Evesham Place 35|CV37 6HT||1gj|1fw|o
+The Hill Cottage B&B|mh||||||1s5|1mj|o
+The Hollies|mh|||Evesham Place 16|CV37 6HT||1gs|1g5|o
+The New Inn|h||||||1b2|1f1|o
+The Penryn Guest House|mh|4||Alcester Road 126|CV37 9DP||1ib|1c0|o
+The Shakespeare|h|||Chapel Street|CV37 6ER||1h4|1hp|o
+The Townhouse|h|||Church Street 16|CV37 6HB||1gx|1h8|o
+The Welcombe|h|4||Warwick Road|CV37 0NR||1lx|1ko|o
+The Willows|mh|||Shottery Road 120|CV37 9QA||1gi|1f8|o
+Travellers Rest|mh|||Alcester Road 146|CV37 9DR||1ic|1bo|o
+Travelodge|h|||Birmingham Road 251|CV37 0BF||1k0|1ew|o
+Victoria Spa Lodge|h|4||Bishopton Lane|CV37 9QY||1ky|1av|o
+Walton Hotel|h||||||1ay|2g9|o
+White Sails|mh|||Evesham Road 85|CV37 9BE||1fk|1c2|o
+White Swan Hotel|h|||Rother Street|CV37 6NH||1ho|1gx|o
+Woodstock|mh|||Grove Road 30|||1gu|1fy|o
+Chalet (nom non renseigné)|ch||||||1ju|1mb|mo
+Chalet (nom non renseigné)|ch||||||1k2|1ms|mo
+Chalet (nom non renseigné)|ch||||||1hw|1as|mo
+Dairy Cottage|ch||||||197|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Shottery Road 121|CV37 9QA||1gi|1fa|mo
+The Coach House|ap||||||1ex|1xm|mo
+The Granary|ch||||||199|1jl|mo

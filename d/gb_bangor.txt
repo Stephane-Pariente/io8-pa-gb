@@ -1,0 +1,37 @@
+@gb_bangor|53.0|-6.0|gb|Bangor
+Jo’s|mh||5|36|LL57 2LA||1oy|ea0|o
+Adepha|mh|||Garth Road|LL57 2RT||1sm|eh2|o
+Arc|ah|||Newtownards Road 96|BT19 1GZ||cot|2h3|o
+Baytree Lodge|mh|||Garth Road|LL57 2RT||1sm|eh0|o
+Clandeboye Lodge|h||||||cmd|25t|o
+Coetmor Mill|ah|||Llwyn Bleddyn Road|LL57 3DW||1gg|et4|o
+Culloden Hotel & Spa|h|||Holywood Road|BT18 0EX||cqy|1iw|o
+Drws Y Nant|mh||||||1ef|ex9|o
+Garden Hotel|h|3||Stryd Fawr 1-3|LL57 1DQ||1pu|eej|o
+Gwesty Eryl Mor|h||||||1tm|ehe|o
+Hargreaves House|mh|||Seacliff Road 78|BT20 5EZ||cuu|2lh|o
+Idwal Cottage Youth Hostel|ah||||LL57 3LZ||y9|f9v|o
+Lakewood Secure Care Centre|ah|||Newtownards Road 96|BT19 1GZ||cos|2h8|o
+Murlough|ah|||Newtownards Road 96|BT19 1GZ||cor|2h3|o
+Nomi|h|3||Ffordd Garth Uchaf 2|LL57 2SR||1tl|ehh|o
+Parochial house|ah||||||cpu|1jy|o
+Pi|ah|||Newtownards Road 96|BT19 1GZ||cot|2h2|o
+Premier Inn|h||||LL57 4FA||1km|e21|o
+Premier Inn|h|||Castle Park Avenue 7|BT20 4BN||csk|2k5|o
+Snowdonia Mountain Lodge|h||||||177|f3p|o
+Strangford Arms|h||||||cb5|291|o
+Tafarn y Garth|h|||Ffordd Garth Isaf 83|LL57 2SW||1tl|ehm|o
+The Marine Court|h|||Quay Street 26-28|BT20 5ED||cub|2kl|o
+The Menai|h|||Ffordd Craig y Don|LL57 2BG||1ri|eeg|o
+The Nines|h|||Seacliff Road 10-12|BT20 5EY||cuo|2kl|o
+The Old Drovers|mh|||Treborth Road|LL57 2RZ||1n7|e5m|o
+The Old Inn, Crawfordsburn|h|||Main Street 15-25|BT19 1JH||css|23d|o
+The Slate|h|||Tal Y Bont|LL57 3UR||1o2|eqe|o
+Travelodge|h||||LL57 4BG||1ke|elo|o
+Traxx Hotel|h|||Ffordd Yr Orsaf|LL57 1LZ||1pz|ee5|o
+Y Caban|ah||||||1dh|f1x|o
+Y Ganolfan Rheolaeth|h|||College Road|LL57 2DG||1s1|efa|o
+Y Garth|mh|||Garth Road|LL57 2RT||1so|eh4|o
+Yr Hafod Welsh Scout Centre|ah||||LL57 3DQ||ya|f7s|o
+Appartement touristique (nom non renseigné)|ap||||||1dh|dri|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tu|ehl|mo

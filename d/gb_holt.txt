@@ -1,0 +1,19 @@
+@gb_holt|52.8|0.8|gb|Holt
+The Blakeney Watch House|mh||3||NR25 7BE||1c0|1mj|o
+Blakeney Hotel|h|||The Quay|NR25 7NE||178|1o9|o
+Blakeney Hotel - Granary Annexe|h|||The Quay 4|NR25 7NE||176|1o4|o
+Blakeney House Guest House|mh|5||High Street|NR25 7NX||16i|1ou|o
+Byfords|mh|||Shirehall Plain 1-3A|NR25 6BG||ti|284|o
+Lawn Rooms|mh|||Station Road|NR25 6BS||t8|28x|o
+Morston Hall|h||||NR25 7AA||171|1fl|o
+Old Town Hall House|mh|5|||||16h|1vg|o
+Stiffkey Bed & Breakfast|mh|||Greenway 10|||16l|yl|o
+The Harnser|mh|||High Street|NR25 7RX||16x|1vt|o
+The Maltings Hotel|h||||NR25 7SY||13u|2ls|o
+The Manor Coastal Hotel and Inn|h|4||The Quay|NR25 7ND||17d|1oz|o
+The Pheasant|h|||Weybourne Road|NR25 7EG||138|2h2|o
+The Saltings|mh|||Wells Road 68|||169|yx|o
+Chalet (nom non renseigné)|ch|||Cross Street 1 Starboard|||to|27w|mo
+Home Farm|ap||||||13c|2m8|mo
+Oast Barn|ch|||Holt Road|NR25 7AR||tt|21a|mo
+Paston Cottage|ch||||||15i|1wi|mo

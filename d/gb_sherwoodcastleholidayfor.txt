@@ -1,0 +1,9 @@
+@gb_sherwoodcastleholidayfor|53.0|-1.2|gb|Sherwood Castle Holiday Forest
+Brecks Cottage|mh||||||1hm|2f8|o
+Hop Pole|h||||||1ji|1da|o
+Lilac Farm|mh||||||1ig|24j|o
+Appartement touristique (nom non renseigné)|ap|||Pine 855|||19w|11j|mo
+Chalet (nom non renseigné)|ch|||39|||1fp|1c5|mo
+Chalet (nom non renseigné)|ch|||37|||1g9|1bx|mo
+Forester 3|ch|||38|||1fo|1c5|mo
+Sylvan|ch|||16|||1fm|1bm|mo

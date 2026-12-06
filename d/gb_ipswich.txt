@@ -1,0 +1,43 @@
+@gb_ipswich|51.8|0.7|gb|Ipswich
+Novotel|h||101|Grey Friars Road|IP1 1UP||1yf|3hv|o
+B&B Hotel Ipswich|h|||Ranelagh Road|IP2 0AD||1y2|3ec|o
+Belstead Brook Hotel|h|||Belstead Road|IP2 9HB||1te|39l|o
+Bridge Guest House|mh|||Ancaster Road 4-6|IP2 9AA||1xm|3em|o
+Chequers Hotel|ah|||Ancaster Road 7 - 9|IP2 9AG||1xg|3er|o
+Chimneys B&B|mh|||Woodlands Road|IP9 2PW||1h5|3iz|o
+Claydon Country House Hotel|h|||Ipswich Road 16-18|IP6 0AR||2cv|36a|o
+College Farm - Bed & Breakfast|mh|||Back Road|IP8 3NT||1xz|2i8|o
+Edge Hall|h|||High Street 2|IP7 5AP||1v1|1z2|o
+Grove Guest House|mh||||||1z5|3ma|o
+Hintlesham Hall Hotel|h|||George Street|IP8 3NS||1yf|2ln|o
+Holbecks House B&B|mh|||Potts Lane|IP7 5PF||1u1|1vm|o
+Holiday Inn|h|||London Road|IP2 0UA||1wd|34f|o
+Holiday Inn|h|||The Havens|IP3 9SJ||1qw|3xk|o
+Ipswich Hotel|h|4||Old London Road|IP8 3JD||1rg|2xd|o
+Kingsley House Hotel|h|||London Road 127-133|IP1 2HH||1zr|3dk|o
+Lattice Lodge Guest House|mh|||Woodbridge Road 499|IP4 4EP||20u|3py|o
+Limes Hotel|h|||High Street 99|IP6 8DQ||2qk|2pc|o
+Marstons Inns|h||||||1zx|3cz|o
+Maytrees B & B|mh|||Harkstead Lane 7|IP9 1BB||1ii|3nu|o
+Newmans Hall Bed and Breakfast|mh||||||24s|vp|o
+Premier Inn|h||||||1so|3h6|o
+Premier Inn|h|||Paper Mill Lane|IP6 0BE||2bh|35k|o
+Premier Inn|h|||Hadleigh Road|IP8 3AR||1xn|32c|o
+Premier Inn (Quayside)|h|||Key Street 33|IP4 1BZ||1yc|3jb|o
+Premier Inn Ipswich South East|h|||Augusta Close 3|IP3 9SS||1qz|3wr|o
+The Bildeston Crown|h|||High Street 104|IP7 7EB||2dd|1m4|o
+The Gatehouse Hotel|h|||Old Norwich Road 799|IP1 6LH||27h|39f|o
+The Harp|mh|||Cauldwell Hall Road 213-215|IP4 5AS||1z3|3q3|o
+The Salthouse Harbour Hotel|h|||Neptune Quay 1|IP4 1AX||1y8|3k6|o
+The Station Hotel|h|||Burrell Road 2|IP2 8AB||1xp|3fq|o
+Travelodge|h|||Duke Street 15|IP3 0AE||1xx|3l7|o
+Travelodge|h|||Bentley Service Area|IP9 2JP||1ko|2rr|o
+Travelodge|h|||Russell Road 2-6|IP1 2BE||1yj|3fi|o
+easyHotel|h||||||1zr|3iq|o
+Hôtel (nom non renseigné)|h||||||2h5|341|mo
+Laurel Farm House|ch||||||28f|3hx|mo
+Maison d'hôtes (nom non renseigné)|mh||||CO10 9NY||25y|11t|mo
+The Concrete Castle|ap||||||1kw|3l5|mo
+The Old Shop Holiday Accomodation|ap|||Church Road|IP9 2SJ||1bc|3b2|mo
+Toad Hall|ch||||||2h7|3wp|mo
+Toothbrush Apartments|ap|||Fonnereau Road 28|IP1 3JP||20t|3hj|mo

@@ -1,0 +1,44 @@
+@gb_clactononsea|51.6|0.7|gb|Clacton-on-Sea
+Adelaide|mh|||Wellesley Road 24|CO15 3PP||1h7|3hc|o
+Beam Guest House|mh|||Nelson Road 26|CO15 1LU||1fg|3fq|o
+Brunton Guest House|mh|||Carnarvon Road 15|CO15 6PH||1gt|3iv|o
+Chudleigh|h|4||Agate Road 13|CO15 1RA||1g5|3hj|o
+Dudley's Hotel|h|||22|CO15 1JN||1g8|3hb|o
+Esplanade Hotel|h|||Marine Parade East 27-29|CO15 1UU||1ge|3j0|o
+Grosvenor House Hotel|h|||Carnarvon Road 23|CO15 6PH||1gz|3iq|o
+Horseshoe House|mh|||Rosemary Road West 111|CO15 1EZ||1gv|3gl|o
+Hotel Sea Breeze|h|||Beach Road 3|CO15 1UG||1gd|3ir|o
+Kingscliff Hotel|h|||Kings Parade 55|CO15 5JB||1j5|3qk|o
+Le Vere House|mh|||Agate Road 15|CO15 1RA||1g6|3hj|o
+Lemon Tree Hotel|h|||2-4|CO15 1PR||1ga|3im|o
+Marine View Guest House|mh|||2|CO15 1JU||1fv|3he|o
+Marston's Inns|h|||Hartley Brook Road|CO16 9GA||1mg|3ev|o
+Melrose Hotel|h|||Marine Parade East 53|CO15 6AD||1gl|3ji|o
+Pacific Hotel|h|||Marine Parade East 7-9|CO15 1PS||1g9|3in|o
+Pink Palace Hotel|h|||Marine Parade East 11-13|CO15 1PS||1g9|3iq|o
+Pond Cottage|mh||||||1li|350|o
+Pond House|mh||||||1li|34y|o
+Premier Inn|h|||Marine Parade West|CO15 1FL||1fx|3hq|o
+Royal Hotel|h||||CO15 1PU||1g6|3i8|o
+Seahorses Guest House|mh|||12|CO15 1JU||1fz|3h9|o
+Shannon Guest House|mh|||Agate Road 25|CO15 1RA||1g8|3hg|o
+Stable Cottage|mh|||Lee Wick Lane|CO16 8ES||1ft|2q5|o
+Stonar Hotel|h|||Agate Road 19|CO15 1RA||1g7|3hh|o
+The Beeches|mh|3||Ellis Road 12-14|CO15 1ER||1g9|3gt|o
+The Cabana|h|||Collingwood Road 8|CO15 1UL||1f1|3fb|o
+The Langtry Hotel|h|||Colne Road 2-4|CO15 1PX||1ga|3id|o
+The Ocean Hotel|h|||Marine Parade East 5|CO15 1PS||1g9|3ig|o
+The Pier Hotel|h|||1|CO15 1PR||1gb|3ig|o
+The Sandrock Hotel|h|4||Penfold Road 1|CO15 1JN||1fx|3hh|o
+Travelodge|h|||Jackson Road 45|CO15 1JA||1gp|3h5|o
+Victoria Villa|mh|||Agate Road 8|CO15 1RA||1g5|3hr|o
+Warners Guest House|mh|||33|CO15 1JN||1g6|3h7|o
+Bradwell Caravan Site|ch||||||11e|1ga|mo
+Chalet (nom non renseigné)|ch||||||1hh|2pd|mo
+Chalet (nom non renseigné)|ch||||||1he|2pz|mo
+Chalet (nom non renseigné)|ch||||||1fw|2px|mo
+Eastland Meadows|ch||||||10e|1op|mo
+Land farm house|ap||||||1l6|2x4|mo
+Lee Wick Farm Glamping|ch||||||1hg|2po|mo
+Maison d'hôtes (nom non renseigné)|mh||||CO16 9EF||1u0|3bp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lee Wick Lane|CO16 8ES||1fl|2q4|mo

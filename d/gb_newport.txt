@@ -1,0 +1,88 @@
+@gb_newport|50.5|-5.0|gb|Newport
+The Celtic Manor Resort|h||330||NP18 1HQ||8ib|fyh|o
+Mercure Hotel|h|4|135|Upper Dock Street|NP20 1DW||8e0|fgw|o
+Tŷ Magor|h|3|129|M4 (j23a)|NP26 3RA||8dw|gnn|o
+Holiday Inn Newport|h||119|The Coldra|NP18 2YG||8he|fzr|o
+Waterloo Hotel|h||21|Alexandra Road 113|NP20 2JU||89g|fin|o
+Crescent Guest House|mh|4|10|Caerau Crescent 11|NP20 4HG||8d0|fdk|o
+Trewern Arms Hotel|h||10||SA42 0NB||br3|1kw|o
+Hewitt's House Restaurant & Rooms|mh||6|Lugley Street 33|PO30 5ET||1jm|skp|o
+Milton Hotel|h|3|6|Milton Hill|NP18 2DU||8em|g3b|o
+The Waverley|mh||6|Clatterford Road 2|PO30 1PA||1h9|sff|o
+Alvington Manor Farm B&B|mh|||Alvington Road|PO30 5SP||1i3|sbv|o
+Anderley Lodge Hotel|h|||Caerau Crescent 216|NP20 4HA||8cv|fd8|o
+Arreton Manor|mh|||Arreton Street|PO30 3AA||1dr|syo|o
+Bank Cottage B&B|mh|||Dodnor Lane|PO30 5TD||1nu|sl2|o
+Belvilla Hotel|h|||High Street 55|NP20 1GA||8en|fg9|o
+Belvilla Newport City Centre|h|||High Street 55|||8en|fga|o
+Box Guest House|mh|||Stow Hill 145|NP20 4FZ||8cr|fe5|o
+Brick Farm|mh||||||86i|gi4|o
+Brick House Country Guest House|h|||North Row|NP26 3DX||85p|gk6|o
+Brookside Cottage B&B|mh|||Ningwood Hill|PO30 4NW||1ju|rhj|o
+Caerleon House Hotel|h|||Caerau Road 61|NP20 4HJ||8dg|fdz|o
+Calverts Hotel|h|||Quay Street 27|PO30 5BA||1jp|sll|o
+Castle Lodge Guest House|mh|||Castle Road 54|PO30 1DP||1he|shu|o
+Central Guesthouse|mh||||||8f0|fiz|o
+Clock House Bed And Breakfast|mh|||Brook Village Road|PO30 4EJ||173|rf5|o
+Cnapan|mh|||East Street|SA42 0SY||bpa|1at|o
+Coldra Court Hotel|h|4||Chepstow Road|NP18 2LX||8iu|g16|o
+Fifteen|h|||Milton Hill|NP18 2DU||8en|g3b|o
+Gateway Hotel|h|||Chepstow Road 42|NP19 8EB||8ez|fja|o
+Glenroy Hotel|h|||Stow Hill 192|NP20 4HB||8cu|fe0|o
+Grange Farm Bed And Breakfast|mh|||Staplers Road|PO33 4RW||1mu|svz|o
+Hazel Court Guest House|mh|||Langstone Lane|NP18 2DS||8fu|g3i|o
+Holiday Inn|h|||Lakeside Drive|NP10 8BB||86k|f5k|o
+Ibis Budget|h|||Malpas Road 164|NP20 5PP||8i2|fec|o
+Llwyngwair Manor Hotel|h||||||bql|1ga|o
+Llys Meddyg|mh|||East Street|SA42 0SY||bpd|1b7|o
+New Inn Hotel|h|||Chepstow Road|NP18 2JN||8jp|g8l|o
+Newbarn Country Cottages|mh||||||19h|ser|o
+Newport Gate|mh||||||bp1|1eo|o
+Newport Lodge Hotel|h|||Brynglas Road|NP20 5QN||8ij|ffx|o
+Newport Quary Hotel|mh|||Quay Street 41|PO30 5BA||1jv|slv|o
+Newport Sands Hotel|h|||Golf Course Road|SA42 0NR||bsz|1aa|o
+Northcourt Manor|mh|||Main Road|PO30 3JG||14s|s4f|o
+OYO Newport Lodge|h|||Commercial Street 36|NP20 1HP||8do|fh2|o
+Old Church House|mh|||Crocker Street 46|PO30 5DB||1ju|skb|o
+One Holyrood|mh|||Holyrood Street 1,2|PO30 5AU||1k1|slj|o
+Premier Inn|h|||Chepstow Road|NP18 2NX||8i9|g1a|o
+Premier Inn|h|||Fairlee Road|PO30 2DN||1ld|smb|o
+Queens Hotel|h|||Bridge Street 19|NP20 4AN||8e5|ffw|o
+Rising Sun|h|||Cefn Road 1|NP10 9AQ||8et|f2q|o
+Stay Balanced|mh|||Nash Road|NP18 2BW||86n|fue|o
+Swainston Manor|h||||||1gc|ryg|o
+The Cwmcarn Hotel|h|||Newport Road|NP11 7ND||8rl|eff|o
+The Elms|mh|||School Lane 12|PO30 5JX||1he|sf0|o
+The Handpost Hotel|h|||Bassaleg Road|NP20 3EA||8cw|fcp|o
+The Priory Hotel|h|3||High Street|NP18 1AG||8k9|fs6|o
+The Ship Inn|mh|||New Road|NP18 1QF||8jh|ft0|o
+The Sleep Station|mh|||Stow Hill 52-54|NP20 1JG||8dn|fgd|o
+The Solar Strand|h||||||8nn|eg5|o
+The Wheatsheaf Inn|h|||St Thomas' Square 16|PO30 1SG||1je|sle|o
+Travelodge|h|||Lugley Street 41|PO30 5ET||1ji|skd|o
+Travelodge|h|||Bridge Street 66|NP20 4AN||8e8|ffs|o
+Ty Coppi Adventures|mh|||Twyn Gwyn Rd|NP11 7AY||8rl|dzt|o
+Tŷ Bert|ah|||Lower St Mary's Street|SA42 0TS||bph|1b1|o
+Westward House|mh|||Lansdowne Road|NP18 1NR||8lc|fr1|o
+Willses|mh|||Upper Lane|PO30 4BA||13s|rtz|o
+Wolvesey House Bed & Breakfast|mh|||Main Road|PO30 4AH||13l|rtd|o
+Youngwoods Farm Guest House|mh|||Whitehouse Road|PO30 4LJ||1or|s45|o
+Auberge de jeunesse (nom non renseigné)|ah||8|Caerleon Road 142|NP19 7FY||8gm|fkl|mo
+Penwaun|ch||3||SA42 0NE||br2|1m8|mo
+Penwaun Bach|ch||1||||br2|1mb|mo
+Aberfforest House|ch||||||bpl|xh|mo
+Calbourne Water Mill and Holiday Chalets|ch|||Newport Road|PO30 4JN||1dv|rod|mo
+Chalet (nom non renseigné)|ch||||||bpr|xy|mo
+Chalet (nom non renseigné)|ch||||||bqg|17b|mo
+Ger y Cwm|ch||||||bqf|15j|mo
+Harlech House|ap|||Coldra Road 41|NP20 4FF||8bk|fdu|mo
+Kids Love Yurts (Burnt House Farm)|ch||||||1gf|ssh|mo
+Lavender Cottage|ch|||Main Road|PO30 3AA||1dd|syw|mo
+Maison d'hôtes (nom non renseigné)|mh||||PO30 4EH||169|rgu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bowcombe Road|PO30 3JD||198|s6c|mo
+Mattingly Farm Holiday Cottages|ap||||||1he|rcj|mo
+Newtown Cabin (National Trust)|ap||||||1nd|rrn|mo
+Seahorse Cottage|ch||||||bpk|xe|mo
+The Blondin Cush|ch||||||86n|fuh|mo
+Ty Od|ch|||Upper Bridge Street|SA42 0PL||bp2|1a8|mo
+Ye Olde Bull Inn Accomodation|ap|||High Street|||8kc|fs8|mo

@@ -1,0 +1,8 @@
+@gb_ennerdale|54.4|-3.6|gb|Ennerdale
+Beckfoot Retreat B&B|mh||4||||110|1mv|o
+Ghyll Farm B & B|mh||3|Kirkland Road, Kirkland|CA26 3YA||146|1e3|o
+Low Cock How|mh||||||w1|13b|o
+Scouts - Ennerdale Campsite|ah||||CA23 3AR||z3|1ge|o
+Shepherd's Arms Hotel|h||||||104|18r|o
+The Stork Hotel|h||||||16w|141|o
+Far Moorend|ch||||||yz|1cb|mo

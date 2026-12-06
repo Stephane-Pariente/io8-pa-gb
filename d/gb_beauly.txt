@@ -1,0 +1,15 @@
+@gb_beauly|57.3|-4.8|gb|Beauly
+Caledonian Hotel|h|||High Street|IV4 7BY||1f4|2mj|o
+Chrialdon House Bed and Breakfast|mh|||Station Road|IV4 7EH||1em|2lm|o
+Craigrathan|mh||||||1ef|2l5|o
+Cruachan Bed & Breakfast|mh|3|||||1br|2f0|o
+Downright Gabbler|mh|||High Street|IV4 7BT||1es|2m9|o
+Erchless Castle|mh||||||100|15w|o
+Gruinard Guest House|mh||||||1ei|2ls|o
+Heathmount Guest House|mh||||IV4 7EQ||1em|2m0|o
+Hillview Park|mh|||Great North Road|IV6 7TU||1kr|2ny|o
+Lovat Arms Hotel|h|3||High Street|IV4 7BS||1eu|2m4|o
+Ornum House|mh|||Broallan 6|IV4 7AH||1c1|28r|o
+The Priory Hotel|h|3||The Square|IV4 7BX||1f2|2mr|o
+Chalet (nom non renseigné)|ch||||||1i1|2jb|mo
+Dornie Lodge|ch||||||1b4|1zp|mo

@@ -1,0 +1,112 @@
+@gb_cambridge|52.0|-0.2|gb|Cambridge
+Turing Locke|h||180|Eddington Avenue 47|CB3 1SE||1p1|27u|o
+The Fellows House Cambridge, Curio Collection by Hilton|h||163|Milton Road 33A|CB4 1UZ||1o7|2if|o
+Hyatt Centric Cambridge|h|4|150|Eddington Avenue 37|CB3 1SE||1ow|27u|o
+Graduate by Hilton Cambridge|h|4|148|Granta Place, Mill Lane|CB2 1RT||1jm|2fx|o
+The Cambridge Belfry|h|4|120|Back Lane|CB23 6BW||1pj|10j|o
+A & B Guest House|mh|||Tenison Road 124|CB1 2DP||1iq|2l4|o
+Abbeyfield Guest House|mh|||Rustat Road 2|CB1 3QT||1gm|2mf|o
+Acacia Guest House|mh|||Mowbray Road|CB1 7SP||1fp|2py|o
+Acer House B & B|mh|||Dean Drive 3|CB1 7SW||1dw|2nh|o
+Acorn Guest House|mh|||Chesterton Road 154|CB4 1DA||1ny|2ko|o
+Alder Lodge|mh|||Kings Hedges Road 116|CB4 2PA||1s4|2mp|o
+Alington House (B&B)|mh|||Cherry Hinton Road 293|CB1 7DB||1g1|2pi|o
+Allenbell B&B|mh|||Coldhams Lane 517a|CB1 3JS||1hj|2wm|o
+Alpha Milton Guest House|mh|||Milton Road 61-63|CB4 1XA||1of|2j3|o
+Ambassador Lodge|mh|||High Street 37|CB24 6DF||1vy|2sx|o
+Amber Lodge B&B|mh|||Newmarket Road 664|CB5 8RS||1mw|2ts|o
+Appletree B&B|mh|||Coldhams Lane 564|CB1 3JR||1hj|2wf|o
+Arbury Lodge Guest House|mh|||Arbury Road 82|CB4 2JE||1q3|2k2|o
+Artist House Cambridge|mh|||Girton Road 36|CB3 0LL||1rh|27x|o
+Arundel House Hotel|h|||Chesterton Road 47-61|CB4 3AN||1n7|2gq|o
+Ashley Hotel|h|||Chesterton Road 74-76|CB4 1ER||1nn|2j7|o
+Autumn House B&B|mh|||Newmarket Road 588|CB5 8LP||1mz|2rl|o
+Ayah Villa|mh|||Shelford Road 157|CB2 9ND||1a4|2h0|o
+Aylesbray Lodge Guest House|mh|||Mowbray Road|CB1 7SR||1e2|2p4|o
+B&B, Lois Farrow, Cambridge|mh|||Huntingdon Road|CB3 0LB||1p0|2be|o
+Beech Farm B&B|mh||||||12i|247|o
+Benson House|mh|||Huntingdon Road 24|CB3 0HH||1np|2dy|o
+Byron's Lodge|mh|||High Street 63|CB3 9NF||1dy|2a0|o
+Carlton Lodge|mh|||Chesterton Road 245|CB4 1AS||1o0|2k8|o
+Carolina Guest House|mh|||Perne Road 138|CB1 3NX||1hg|2ql|o
+Casey's Yard|h|||Newmarket Road 141|CB5 8HA||1m0|2m9|o
+Centennial Hotel|h|||Hills Road 63-71|CB2 1PG||1hz|2kd|o
+Claran Guest House|mh|||Cherry Hinton Road 349|CB1 8DB||1fw|2qn|o
+Clarian House B & B|mh|||Queen Edith's Way|CB1 8NJ||1e9|2sl|o
+Clayton Hotel Cambridge|h|||Station Road 27-29|CB1 2FB||1i4|2l8|o
+Cozy Stay Cambridge|mh||||||1ln|2kw|o
+Dorset House|mh||||||13e|2f7|o
+Earl of Derby|mh|||Hills Road 129|CB2 1PG||1he|2kv|o
+Fairways Guest House|mh|||Cherry Hinton Road|CB1 7BX||1gc|2nd|o
+Felix Hotel and Restaurant|h|||Whitehouse Lane|CB3 0LX||1qe|29q|o
+Finches|mh|||Thornton Road 144|CB3 0ND||1qd|28q|o
+Gonville Hotel|h|||Gonville Place|CB1 1LY||1ji|2jc|o
+Hallmark Hotel Cambridge|h|||Huntingdon Road|CB23 8EU||1ys|1r0|o
+Hamden Guest House|mh|||High Street|CB1 9LU||1gg|2w9|o
+Harry's Bed & Breakfast|mh|||Milton Road 39|CB4 1XA||1o9|2iq|o
+Hilton Cambridge City Centre|h|4||Downing Street 20|CB2 3DT||1kj|2hd|o
+Holiday Inn|h|||Bridge Road|CB24 9PH||1tt|2fg|o
+Holiday Inn Express|h|||Coldham's Business Park 15-17|CB1 3LH||1i1|2td|o
+Holiday Inn Express|h|||Back Lane|CB23 6LJ||1p5|10d|o
+Homerton House|mh|||Cherry Hinton Road 28|CB1 7AA||1gh|2lv|o
+Hotel du Vin & Bistro|h|||Trumpington Street 15-19|CB2 1QA||1jc|2he|o
+Ibis Cambridge Central Station|h|||Station Square 2|CB1 2GA||1i6|2ls|o
+Kirkwood House|mh|||Chesterton Road 172|CB4 1DA||1o0|2kz|o
+Lantern House Guest House|mh|||Chesterton Road 174|CB4 1DA||1o0|2l0|o
+Leventon House B&B|mh|||Newmarket Road 732-734|CB5 8RS||1mn|2v5|o
+Novotel|h|||Cambridge Square 2|CB4 0AE||1qc|2rh|o
+Oakley Lodge B&B|mh|||Newmarket Road 631|CB5 8PA||1n2|2sk|o
+Parkview Guest House|mh|||Vinery Road 114-116|CB1 3DT||1jk|2q0|o
+Peymans Cambridge City Rooms|mh|||Mill Road|CB1 2AB||1k3|2kh|o
+Premier Inn|h|||Lion Yard|CB2 3NA||1ky|2ha|o
+Premier Inn|h|||Ring Fort Road|CB4 2GW||1t9|2fx|o
+Premier Inn|h|||Huntingdon Road|CB3 0DL||1po|29j|o
+Premier Inn - Cambridge City Centre|h|||Guild Hall Street|CB2 3NH||1kw|2gw|o
+Premier Inn Cambridge City East|h|||Coldhams Lane|CB1 3EP||1m1|2ne|o
+Quy Mill Hotel|h||||||1nz|356|o
+Ramada Cambridge|h|||Huntingdon Road|CB23 4WU||22t|1hb|o
+Rectory Farm|h||||CB23 7PG||1n7|249|o
+Red House Farm|mh|||High Street 44|CB23 1HW||1ab|1gk|o
+Regency Guest House|mh|||Regent Terrace 7|CB2 1AA||1jl|2iz|o
+Rosa's Bed and Breakfast|mh|||Roseford Road 53|CB4 2HA||1qv|2fv|o
+Shelford Lodge|h|||Cambridge Road 144|CB22 5JU||18s|2ie|o
+Sorrento Hotel|h|||Cherry Hinton Road 190-196|CB1 7AN||1g3|2o7|o
+Student Castle Cambridge|ah|||Milton Road 1|CB4 1UY||1nl|2i2|o
+The Bridge|h||||||1zs|32t|o
+The Bridge Guest House|mh|||Hills Road 151|CB2 8RJ||1gb|2ll|o
+The Cambridge Guest House|mh|||Milton Road|CB4 1XG||1ps|2lb|o
+The Gate Lodge|mh|||Hinton Road 2|||1fh|35u|o
+The Lensfield Hotel|h|||Lensfield Road 53|CB2 1EN||1iz|2hv|o
+The Manor Bed & Breakfast|mh|||Woodside|CB24 3BU||253|1xn|o
+The Mowbray|mh|||Mowbray Road 32|CB1 7SY||1eb|2p2|o
+The Old School Guest House|mh||||||21y|309|o
+The Regent|h|||Regent Street 41|CB2 1AB||1jx|2ih|o
+The Waterman|mh|||Chesterton Road 32|CB4 3AX||1ni|2if|o
+Travelodge|h|||Fourwentways Services|CB21 6AP||z2|39q|o
+Travelodge|h|||Chieftain Way|CB4 2WR||1te|2h7|o
+Travelodge|h||||CB24 4RE||23b|1hz|o
+Travelodge Cambridge Central|h|2||Cambridge Leisure Park|CB1 7DY||1gt|2ld|o
+Travelodge Cambridge Newmarket Road|h|||Newmarket Road 180-190|CB5 8HE||1m0|2n0|o
+University Arms|h|||Regent Street|CB2 1AD||1k6|2if|o
+Varsity Hotel|h|||Thompson's Lane|CB5 8AQ||1mf|2gd|o
+Warkworth House|mh|||Warkworth Terrace|CB1 1EE||1kp|2jt|o
+Wilde|h|||Round Church Street|||1m4|2gn|o
+Woodfield House|mh|||Madingley Road|CB23 7PH||1nn|1x4|o
+Worth House|mh|||Chesterton Road 152|CB4 1DA||1ny|2kn|o
+YHA Cambridge|ah|||Tenison Road 97|CB1 2DN||1in|2l7|o
+Ymca|ah|||Gonville Place|CB1 1ND||1jr|2jm|o
+Appartement touristique (nom non renseigné)|ap|||Victoria Road 62-66|||1nq|2h7|mo
+Appartement touristique (nom non renseigné)|ap||||||1ix|2om|mo
+Devonshire Road|ap||||||1j9|2m9|mo
+Eden House|ap|||Occupation Road 30|CB1 2JQ||1ls|2m4|mo
+Gresley Cabin|ch|||Station Road|CB24 3DS||29f|1xc|mo
+Hôtel (nom non renseigné)|h|||Tenison Road 148|CB1 2DP||1ih|2l0|mo
+Hôtel (nom non renseigné)|h||||||we|3b3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138|26d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wd|3dx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Newmarket Road 627|CB5 8PA||1n2|2si|mo
+Maison d'hôtes (nom non renseigné)|mh|||Chapel Street 5|CB4 1DY||1ob|2mm|mo
+Motel (nom non renseigné)|mo||||||2do|31g|mo
+Nelson Court|ap|||Trafalgar Road 2a|||1nk|2iu|mo
+StudentCastle|ap||||||1nn|2i8|mo
+The Hamiltons|ap|||Chesterton Road 90-92|CB4 1JF||1np|2jg|mo

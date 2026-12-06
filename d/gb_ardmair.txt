@@ -1,0 +1,4 @@
+@gb_ardmair|57.8|-5.3|gb|Ardmair
+Skylark B&B|mh|4|||IV26 2TN||zu|t3|o
+Croft Cottage|ch||||IV26 2TN||114|u0|mo
+Tigh na Mara|ch||||||zu|sc|mo

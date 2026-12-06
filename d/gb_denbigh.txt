@@ -1,0 +1,7 @@
+@gb_denbigh|53.0|-3.6|gb|Denbigh
+Castle House|mh|||Bull Lane|LL16 3SN||1el|1eg|o
+Guildhall Tavern|h|||Sgwâr y Neuadd|LL16 3NU||1ey|1eg|o
+Pentre Mawr Country House|h|||Pentre Mawr|LL16 4LA||1hc|1z6|o
+The Laundry|mh||||LL16 4NL||18p|1rv|o
+The Stables At Eriviat Hall|ch|||Pentrefoelas Road|||1ep|xw|mo
+The West Wing at Eriviat Hall|ch|||Pentrefoelas Road|||1eq|y1|mo

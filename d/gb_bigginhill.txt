@@ -1,0 +1,5 @@
+@gb_bigginhill|51.1|-0.1|gb|Biggin Hill
+Days Inn|h|||Clacket Lane Motorway Service Area, M25 Westbound|TN16 2ER||1bi|12l|o
+The Bakery Restaurant & Rooms|h|||Westmore Green|TN16 2AG||1hq|yv|o
+The Kings Arms|h||||||1ae|1bl|o
+The Landing Hotel|h|||Churchill Way|TN16 3BN||1pe|103|o

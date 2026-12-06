@@ -1,0 +1,6 @@
+@gb_newchapel|51.9|-4.7|gb|Newchapel
+Red Kite Lodge|ch||2||||119|zq|mo
+Woodpecker Barn|ch||2||||118|zp|mo
+Buzzards Watch|ch||1||||11a|zo|mo
+Owl Cottage|ch||1||||11b|zp|mo
+Valley View Cottages|ch||||SA37 0HH||119|zp|mo

@@ -1,0 +1,14 @@
+@gb_tunbridgewells|51.0|0.1|gb|Tunbridge Wells
+Canterbury House|h||||||16f|13g|o
+Clarken Guest House|mh|||Frant Road 61|TN2 5LH||x6|18m|o
+Hotel du Vin|h||||||10k|19z|o
+Premier Inn|h||||||1ei|1ej|o
+Premier Inn|h|||London Road|||103|18k|o
+Premier Inn Tonbridge|h|||London Road|TN10 3AN||1l8|190|o
+Rosenaree|mh|||Upper Grosvenor Road 189|TN1 2EF||144|1bn|o
+The Rose and Crown|h||||||1iq|1cs|o
+The Royal Wells Hotel|h|||Mount Ephraim 59|TN4 8BE||11f|183|o
+The Russell Hotel|h|||London Road 80|TN1 1DZ||11a|18l|o
+Auberge de jeunesse (nom non renseigné)|ah|||Colebrook Road 83|TN4 9BD||167|1cn|mo
+Hôtel (nom non renseigné)|h|||Warwick Park|TN2 5TA||z4|18c|mo
+Hôtel (nom non renseigné)|h||||||10k|1a0|mo

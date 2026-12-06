@@ -1,0 +1,27 @@
+@gb_ayr|55.2|-4.9|gb|Ayr
+Lochinver Guest House|mh||7|Park Circus 32|KA7 2DL||1zb|22d|o
+Appin House|mh||||||1yt|23d|o
+Ayr Gatehouse|mh|||Prestwick Road 31|KA8 8LE||24m|24r|o
+Ayrshire & Galloway Hotel|h|||Killoch Place 1|KA7 2EA||1zu|237|o
+Beechwood Guest House|mh|||Prestwick Road 39|KA8 8LE||24q|24u|o
+Beth-Shan|mh||||||25w|25m|o
+Blackburn Villa B&B|mh|||Blackburn Road 2|KA7 2XG||1yh|20v|o
+Brig o' Doon Hotel|h||||KA7 4PQ||1r1|20z|o
+Cassillis Hotel|h||||||173|1p4|o
+Chalmers|mh|||Carrick Road 34|||1y6|236|o
+Crosshill Arms|h||||||yk|1zz|o
+Dunure Inn|mh||||||1ld|136|o
+Eglinton Guest B&B|mh||||||21l|20x|o
+Fairfield House Hotel|h|||Fairfield Road 12|KA7 2AS||1zv|20t|o
+Greenan Lodge|mh||||||1sf|1vb|o
+Hotel Kylestrome Bar & Grill|h|||Miller Road 11|KA7 2AX||1zm|22t|o
+McEvans|h||||||z3|1zh|o
+Mercure Ayr|h|||Dalblair Road|KA7 1UG||20e|22j|o
+Premier Inn|h|||Wheatpark Place|KA8 9RT||254|2ev|o
+Savoy Park Hotel|h|||Racecourse Road 16|KA7 2UT||1z7|214|o
+The Abbotsford|h|||Corsehill Road 14|KA7 2ST||1x3|22k|o
+The Arrandale Hotel|h||||||210|20v|o
+The Berkeley|h|||Barns Street 1|KA7 1XB||20e|21o|o
+The Chestnuts|h|||Racecourse Road 52|KA7 2UZ||1xk|20d|o
+Travelodge|h|||Highfield Drive|KA8 9SH||24k|2ei|o
+Western House Hotel|h|||Whitletts Road 2|KA8 0HA||226|26t|o

@@ -1,0 +1,4 @@
+@gb_bradfield|51.8|0.9|gb|Bradfield
+The Blacksmiths Arms|mo||||||118|1hz|o
+Maison d'hôtes (nom non renseigné)|mh|||Station Road|CO11 2UP||12e|1n9|mo
+The Old Piggery|ap|||Crepping Hall Drive|IP9 2FE||19a|1qk|mo

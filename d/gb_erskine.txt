@@ -1,0 +1,3 @@
+@gb_erskine|55.8|-4.6|gb|Erskine
+Erskine Bridge Hotel|h|3|||PA8 6AN||v3|14a|o
+Golden Jubilee Conference Hotel|h|||Beardmore Street|G81 4HX||tj|1bz|o

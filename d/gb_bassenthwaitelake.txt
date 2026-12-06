@@ -1,0 +1,4 @@
+@gb_bassenthwaitelake|54.5|-3.4|gb|Bassenthwaite Lake
+Link House|mh||||CA13 9YD||1b5|16l|o
+Linskeldfield Farm|mh||||||1j9|xf|o
+Hawthorne House|ch||||CA13 9YD||1b5|16t|mo

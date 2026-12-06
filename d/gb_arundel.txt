@@ -1,0 +1,7 @@
+@gb_arundel|50.7|-0.8|gb|Arundel
+Avisford Park Hotel|h|4|140|Yapton Lane|BN18 0LS||15n|1f2|o
+Arden Guest House|mh|||Queens Lane 4|BN18 9JN||16d|1wu|o
+Arundel Park Hotel|h|||The Causeway|BN18 9JL||15g|1y5|o
+Portreeves|mh|||The Causeway 2|BN18 9JJ||15z|1xm|o
+Sussex Heritage Centre|ah||||||17p|21v|o
+The Norfolk Arms|h|||High Street 22|BN18 9AB||16z|1wd|o

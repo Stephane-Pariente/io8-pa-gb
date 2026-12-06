@@ -1,0 +1,138 @@
+@gb_skegness|53.0|0.1|gb|Skegness
+Premier Hotel Skegness|h||31|Lincoln Road|PE25 2EA||14x|1sl|o
+The Vine Hotel|h|3|25|Vine Road|PE25 3DB||10p|1tj|o
+The Kildare|mh||9|Sandbeck Avenue 80|PE25 3JS||12r|1uo|o
+Auntie Ruth's|mh|||Drummond Road 92|PE25 3EQ||12b|1v7|o
+Beachdene Guest House|mh|||Scarbrough Avenue 46|PE25 2TA||14e|1va|o
+Beachlands|mh||||||14a|1vq|o
+Belle View Hotel|h|||South Parade 12|PE25 3HW||139|1vl|o
+Caxton House Hotel|mh|||Trafalgar Avenue 6-8|PE25 3EU||11e|1v9|o
+Cedar Gables|mh||||||1hp|1u6|o
+Chalfont Hotel|mh|||Beresford Avenue 41|PE25 3JF||12y|1uh|o
+Chantry Villa Hotel|h|||Drummond Road 57|PE25 3EQ||12h|1ve|o
+Charnwood|mh||||||1hp|1sm|o
+Clarence House|h|||South Parade 32|PE25 3HW||12v|1vl|o
+Clumber House Hotel|mh|||Castleton Boulevard 17|PE25 2TU||159|1vk|o
+Coasters Hotel & Apartments|h|||North Parade 10|PE25 2UB||14g|1w2|o
+Craigside|mh|||Scarbrough Avenue 26|PE25 2SY||14j|1ul|o
+Easterly Court|h||||||1fq|1yp|o
+Eastleigh|mh||||||14a|1vr|o
+Edwardian Guest House|mh|||Firbeck Avenue 10|PE25 3JY||12j|1ut|o
+Ellerslee Guest House|mh|||Glentworth Crescent 5|PE25 2TG||14p|1vt|o
+Englemere Guest House|mh|||Algitha Road 52|PE25 2AJ||13w|1v6|o
+Fairfax Guest house|mh|||Drummond Road 36|PE25 3EB||12w|1vb|o
+Fairfield|mh||||||14z|1vl|o
+Fountaindale Guesthouse|mh|||Sandbeck Avenue 69|PE25 3JS||12u|1uu|o
+Glentworth Hotel|mh||||||14o|1vs|o
+Grand Hotel Skegness|h|||North Parade 14|PE25 2UB||14l|1w4|o
+Greystones Hotel|h|||South Parade 10|PE25 3HW||139|1vl|o
+Grovenor House Hotel|h|||North Parade|PE25 2TE||14d|1w0|o
+Gull Court|h||||||1fp|1yg|o
+Halcyon Guesthouse|mh|||Park Avenue 29|PE25 2TF||14y|1vl|o
+Hatters Hotel|h|||Drummond Road|PE25 3AB||107|1ub|o
+Hotel No8|h|||South Parade 8|PE25 3HW||13a|1vm|o
+Hoylake Guest House|mh|||Hoylake Drive 23|PE25 1AB||15w|1v1|o
+Ivydene Guest House|mh|||Drummond Road 39-41|PE25 3EB||12o|1vg|o
+Keel Court|h||||||1fj|1ya|o
+Knighton Lodge Hotel|h|||Trafalgar Avenue 9|PE25 3EU||11h|1vb|o
+Lakeside Hotel|h|||South Parade 24|PE25 3HW||12y|1vl|o
+Lazydays Guest House|mh|||Hoylake Drive 28|PE25 1AB||15v|1v5|o
+Linroy Guest House|mh|||Lumley Avenue 26|PE25 2AT||14e|1uv|o
+Maple Lodge|mh||||||1ht|1ug|o
+Maple Lodge|h|||Drummond Road 95|PE25 3EH||122|1vc|o
+Mayfield Guest House|mh|||Drummond Road 99|PE25 3EH||121|1vb|o
+Mermaid Court|h||||||1fk|1xy|o
+Merrydale Hotel|mh||||||14t|1vu|o
+Mickleton Guest House|mh|||North Parade|PE25 1BX||15w|1wb|o
+Neptune Court|h||||||1fe|1xy|o
+North Parade Sea Front Accommodation|h|||North Parade 20|PE25 2UB||14s|1w5|o
+Northfield House|mh|||Drummond Road 83|PE25 3EH||125|1vd|o
+Ocean Court Hotel|mh|||Park Avenue 35|PE25 2TF||151|1vm|o
+Premier Inn|h|||North Parade|PE25 2UB||14e|1wb|o
+Reef Court|h||||||1fj|1xn|o
+Roosevelt Lodge|h|||Drummond Road 59|PE25 3EQ||12g|1vf|o
+Royal Hotel|h|||Drummond Road|PE25 3EH||11w|1vf|o
+Sands Court|h||||||1fd|1xn|o
+Sarena Court Hotel|h|||Drummond Road 43|PE25 3EQ||12m|1vg|o
+Savona Hotel|mh||||||150|1vm|o
+Sea Lane B&B|mh||||||1hr|1v3|o
+Seasgate Guest House|mh|||South Road|PE24 5TR||1nx|1ti|o
+Sherwood Lodge|h|||Drummond Road 100|PE25 3EH||126|1v6|o
+South Parade Hotel|h|||South Parade 22|PE25 3HW||12z|1vl|o
+Southview Park Hotel|h|||Burgh Road|PE25 2LA||17j|1ll|o
+Southwold Hotel|mh|||Sea View Road 16|PE25 1BW||15z|1vc|o
+Springfield|mh||||||14g|1v1|o
+Stepping Stones|mh|||Castleton Boulevard 4|PE25 2TY||150|1w0|o
+Sun Hotel|h||||||14r|1w5|o
+Sunnyside|mh||||||14g|1v3|o
+The Aldor Hotel|mh|||Scarbrough Avenue 19|PE25 2SZ||14o|1ul|o
+The Balmoral Hotel|h|||South Parade 28|PE25 3HW||12w|1vl|o
+The Beeston Lodge|mh|||Drummond Road 103|PE25 3EH||11s|1v7|o
+The Boulevard Apartments|h|||Lumley Avenue|PE25 2TH||156|1va|o
+The Brackenhurst|mh|||Drummond Road 68|PE25 3EQ||12l|1v8|o
+The Carlton Private Hotel|h|||Drummond Road 70|PE25 3EQ||12k|1v8|o
+The Cedars|h|||Algitha Road 7|PE25 2AG||144|1tx|o
+The Charnwood Hotel|h|||Scarbrough Avenue 29|PE25 2TQ||14k|1v4|o
+The Chatsworth Hotel|h|||North Parade 15-16|PE25 2UB||14o|1w4|o
+The Clarendon Lodge|mh|||Castleton Boulevard 20|PE25 2TX||155|1vk|o
+The County Hotel|h|||North Parade|PE25 2UB||14y|1w7|o
+The Dalyway Hotel|h|||Drummond Road 32|PE25 3EB||12y|1vb|o
+The Dovedale Hotel|h|||Drummond Road 118|PE25 3EH||11s|1v2|o
+The Elmanton|mh||||||14a|1vs|o
+The Glendale Hotel|h|||Firbeck Avenue 16|PE25 3JY||12f|1ut|o
+The Glynvale|h|||Drummond Road 101|PE25 3EH||11t|1v8|o
+The Grafton|mh|||Sea View Road 15|PE25 1BW||161|1ve|o
+The Homestar|h|||Firbeck Avenue 14|PE25 3JY||12g|1us|o
+The Inn Place|mh|||Sea View Road 24|PE25 1BN||15x|1vl|o
+The Island|mh||||||14g|1v0|o
+The Ivernia|h|||Saxby Avenue 7|PE25 3JZ||127|1uz|o
+The Laurels Hotel|h|||South Parade 50|PE25 3HW||12q|1vl|o
+The Leisure Hotel|h|||Drummond Road 28|PE25 3EB||131|1vb|o
+The Lyndsay Guest House|mh|||Scarbrough Avenue|PE25 2SZ||14p|1uh|o
+The Mayfair Hotel|h|||Saxby Avenue 10|PE25 3JZ||12b|1uy|o
+The Merlewood|mh|||Park Avenue 61|PE25 1BL||15i|1vq|o
+The Monsell Hotel|h|||Firbeck Avenue 2|PE25 3JY||12p|1uw|o
+The Newhaven Guest House|mh|||Sunningdale Drive 17|PE25 1BB||15k|1va|o
+The North Shore Hotel|h|||North Shore Road|PE25 1DN||17a|1wr|o
+The Northdale|h|||Firbeck Avenue 12|PE25 3JY||12h|1ut|o
+The Oakley|mh|||Drummond Road 66|PE25 3EQ||12l|1v8|o
+The Old Rectory|mh|||Brambleberry Lane|PE24 5DJ||191|sl|o
+The Olivia Guesthouse|mh|||Saint Leonards Drive 25-37|PE24 5RN||1r6|1re|o
+The Palm Court Hotel|h|||South Parade 74|PE25 3HP||12e|1vj|o
+The Philmar|mh|||Sunningdale Drive 28|PE25 1AZ||15q|1vi|o
+The Queens Hotel|h|||Scarbrough Avenue 49|PE25 2TD||14e|1vv|o
+The Quorn Hotel|h|||North Parade 11|PE25 2UB||14i|1w3|o
+The Rufford Hotel|h|||Saxby Avenue 5|PE25 3JZ||127|1v1|o
+The Sandgate Hotel|h|||Drummond Road 44|PE25 3EB||12u|1va|o
+The Savoy Hotel|h|||North Parade 13|PE25 2UB||14k|1w4|o
+The Saxby Hotel|h|||Saxby Avenue 12|PE25 3LG||12c|1uq|o
+The Seayr Hotel|h|||South Road 25|PE24 5TL||1pd|1to|o
+The Sherwood|mh|||Rutland Road 11|PE25 2AZ||13s|1v5|o
+The Singlecote Guesthouse|mh|||Drummond Road 34|PE25 3EB||12x|1vb|o
+The Skegness Hotel|mh|||South Parade 54|PE25 3HW||12o|1vl|o
+The Stoneleigh|h|||Sandbeck Avenue 67|PE25 3JS||12v|1uq|o
+The Sunningdale Hotel|mh|||Sea View Road 19|PE25 1BW||160|1vi|o
+The Thornwell Villa Hotel|mh|||Glentworth Crescent 8|PE25 2TG||14k|1vt|o
+The Tudor Lodge|mh|||Drummond Road 61|PE25 3EQ||12f|1ve|o
+Travelodge|h|||South Parade|PE25 3HW||12z|1vu|o
+Tudor Guest House|mh|||Roman Bank 398|PE25 1RJ||1aw|1wr|o
+Waves Court|h||||||1fo|1y7|o
+Welcome Hotel|h|||South Parade 30|PE25 3HW||12v|1vl|o
+Westdene Hotel|h|||Trafalgar Avenue 1|PE25 3EU||11i|1v5|o
+White Lodge Guesthouse|mh|||Drummond Road 129|PE25 3DW||11b|1uy|o
+Whiteways Hotel|h|||Sandbeck Avenue 70|PE25 3JS||12t|1uh|o
+Windsor Appartments|h|||South Parade 18|PE25 3HW||131|1vm|o
+Woodthorpe|h|||South Parade 64|PE25 3HP||12k|1vl|o
+Yellow Mountain Hotel|h|||South Parade 104|PE25 3HR||121|1vi|o
+Avon Holiday Apartments|ap|||South Parade 14|PE25 3HW||138|1vm|mo
+Beach Court Holiday Apartments|ap|||South Parade 82|PE25 3HR||128|1vi|mo
+Carlton Holiday Flats|ap|||Drummond Road 72|PE25 3EQ||12j|1v9|mo
+Carron House Holiday Apartments|ap|||Saxby Avenue 9|PE25 3JZ||127|1uw|mo
+Chalet (nom non renseigné)|ch||||||16x|1uq|mo
+Fairview Holiday Apartments|ap|||South Parade 84|PE25 3HR||127|1vi|mo
+Glenwood Holiday Apartments|ap|||South Parade 60|PE25 3HP||12l|1vl|mo
+Newnes Flatlets|ap|||South Parade 36|PE25 3HW||12u|1vl|mo
+Suro|ap||||||14p|1w5|mo
+The Carisbrooke|ap|||South Parade 56|PE25 3HW||12o|1vl|mo
+The Chadwick|ap|||South Parade 52|PE25 3HW||12p|1vl|mo
+Welcome Holiday Flats|ap|||Drummond Road 76|PE25 3EQ||12h|1v9|mo

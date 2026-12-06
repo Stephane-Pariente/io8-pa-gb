@@ -1,0 +1,12 @@
+@gb_bewdley|52.2|-2.6|gb|Bewdley
+Baldwin House|mh|||Lichfield Street 8|DY13 9EU||12c|2hq|o
+George Hotel|h|||Load Street 64|DY12 2AW||1cu|270|o
+Mercure Kidderminster|h|||Habberley Road|DY12 1LA||1et|2da|o
+The Black Boy Hotel|h|||Kidderminster Road|DY12 1AG||1d0|288|o
+The Clock House|ah|||High Street 3 & 4|DY12 2DH||1cl|270|o
+The Rock House Retreat|h||||||1lf|2cx|o
+Welch Gate Guest House|mh|||Welch Gate 1|DY12 2AT||1cr|26h|o
+Ye Olde New Inn|mh||||||1mk|1v1|o
+Chalet (nom non renseigné)|ch||||||18c|1z0|mo
+Crabmill Holiday Park|ch||||DY12 3AN||1l7|1jb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lower Park 14|||1c3|27t|mo

@@ -1,0 +1,7 @@
+@gb_cerrygydrudion|52.9|-3.7|gb|Cerryg-y-Drudion
+Chalet (nom non renseigné)|ch||||||sf|115|mo
+Chalet (nom non renseigné)|ch|||Glan Ceirw 6|||sd|16i|mo
+Fynnon Wen|ch||||||se|112|mo
+Glan Ceirw Chalet Park|ch||||||sc|16l|mo
+Hafod Brith|ch|||Glan Ceirw 1|||sa|16m|mo
+Y Llety|ch|||Glan Ceirw 4|||sd|16m|mo

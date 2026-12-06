@@ -1,0 +1,5 @@
+@gb_fordlochgilpheadargyll|56.0|-5.6|gb|Ford Lochgilphead Argyll
+Ash Tree Cottage|mh||||||1i7|1k4|o
+Auchinellan Farm House|ch||||PA31 8RH||1aw|17x|mo
+Maida's Cottage, Auchinellan Estate|ch||||PA31 8RH||1b1|17p|mo
+The Croft, Auchinellan Estate|ch||||PA31 8RH||1b0|184|mo

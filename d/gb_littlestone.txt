@@ -1,0 +1,4 @@
+@gb_littlestone|50.8|0.8|gb|Littlestone
+Romney Bay House|h||10|Coast Road|TN28 8QY||1hd|1bp|o
+Littlestone Hotel|h||4|Littlestone Road 3|TN28 8LN||1fe|16s|o
+Foreshore House|mh||2|Coast Road|TN28 8QZ||1ff|1b5|o

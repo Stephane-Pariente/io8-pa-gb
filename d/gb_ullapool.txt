@@ -1,0 +1,37 @@
+@gb_ullapool|57.7|-5.4|gb|Ullapool
+Riverside B&B|mh||12|Quay Street|IV26 2UE||1jb|1tv|o
+The Sheiling Guest House|mh||6|Garve Road|IV26 2SX||1i2|1yp|o
+Argyll Hotel|h|||Argyle Street 18|IV26 2UB||1ip|1vr|o
+Brae Guest House|mh||||||1in|1w1|o
+Caledonian Hotel|h|||Quay Street|IV26 2UG||1ih|1uh|o
+Creagan Guesthouse B&B|mh|||Pulteney Street 18|||1it|1vm|o
+Dromnam Guest House|mh|||Garve Road|IV26 2SX||1i4|1yl|o
+Dundonnell Hotel|h||||IV23 2QR||13c|1dp|o
+East Rhidorroch Lodge & Hotel|h||||||1ig|39d|o
+Foinaven B&B|mh||||||1ki|1tt|o
+Harbour Lights Hotel|h|||Garve Road|IV26 2SX||1i9|1xy|o
+Highland Rooms|mh|||Garve Road|IV26 2SX||1if|1y3|o
+House on the Point|mh|||West Shore Street 27|IV26 2UR||1hq|1t4|o
+Ladysmith Guest House|mh|||Pulteney Street 24|IV26 2UP||1iq|1v4|o
+Millview B&B|mh|||Riverside Terrace 1|IV26 2XG||1jm|1un|o
+Morefield Motel|h||||||1kb|1te|o
+Point Cottage B&B|mh||||||1ht|1td|o
+Riverview B&B|h|||Castle Terrace 2|IV26 2XD||1jc|1th|o
+Rosslyn cottage B&B|mh|||Quay Street|IV26 2UE||1io|1uj|o
+Royal Hotel|h|||Garve Road|IV26 2UE||1it|1wf|o
+Sail Mhor Croft Hostel|ah||||||161|11u|o
+Seaside Cottage|mh||||||1hv|1tg|o
+The Arch Inn|h|||West Shore Street 10-11|IV26 2UR||1i2|1tw|o
+The Ceilidh Place|h|||West Argyle Street 14|IV26 2TY||1ie|1tp|o
+The Old Surgery B&B|mh||||||1ip|1t2|o
+The Ullapool Rooms|mh|||Market Street 14|IV26 2XE||1j0|1v1|o
+Tigh Na Failte|mh|||West Terrace 17|IV26 2UU||1j0|1sv|o
+Torran|mh||||||1af|23w|o
+Ullapool Youth Hostel|ah|||Shore Street|IV26 2UJ||1ik|1vm|o
+Waterside House|mh|||West Shore Street 6|IV26 2UR||1i6|1u8|o
+West House|mh||||||1ic|1tx|o
+Chalet (nom non renseigné)|ch||||||1lo|1p3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ij|1v8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1iq|1vu|mo
+Motel (nom non renseigné)|mo||||||1i8|1y5|mo
+Tigh na Mara|ch||||||1hz|1tq|mo

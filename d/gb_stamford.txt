@@ -1,0 +1,8 @@
+@gb_stamford|52.5|-0.6|gb|Stamford
+Candlesticks|h|||Church Lane 1|PE9 2JU||15a|xr|o
+Crown Hotel|h|||All Saints Place 6|PE9 2AG||16d|x7|o
+Garden House Hotel|h||||||14u|yb|o
+No 1 Guest House|mh|||East Street 12|PE9 1QD||16w|yb|o
+The George|h|||St Martins 71|PE9 2LB||15k|xr|o
+The William Cecil Hotel|h|||High Street St Martin's 36-38|PE9 2LJ||14r|yj|o
+Maison d'hôtes (nom non renseigné)|mh|||66|||16g|we|mo

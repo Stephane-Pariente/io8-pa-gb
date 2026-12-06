@@ -1,0 +1,14 @@
+@gb_wellingborough|52.1|-0.9|gb|Wellingborough
+High View Hotel|h||14|Midland Road 156-158|NN8 1NG||1k1|1p6|o
+Bassets Court|ah|||West Street 33|NN8 4LZ||1k7|1jf|o
+Canberra Guest House|mh|||Midland Road 104-106|NN8 1NB||1jw|1o4|o
+Clarence House|mh|||Wellingborough Road 48|NN9 5JS||1u5|1wq|o
+Courtyard Hotel|h|||West Street 54|NN9 6QY||1s3|2ir|o
+Eagle House Bed And Breakfast|mh|||Midland Road 155|NN8 1NB||1jz|1o1|o
+Lilacs|mh|||London Road 86|NN9 6DB||1uh|2q4|o
+Middle Farm Villa|mh|||The Green|NN9 6AJ||1nt|2q4|o
+Premier Inn Wellingborough|h|||London Road|NN8 2DP||1hj|1o9|o
+Redlands Farm Bed & Breakfast|mh|||Nene Valley Way|NN9 6QZ||1pz|2g1|o
+The Columbia Hotel and Restaurant|h|||Northampton Road 19-31|NN8 3HG||1jh|1im|o
+The Imperial Euro Hotel|h|||Midland Road 90-92|NN8 1NB||1jv|1ny|o
+Travelodge|h|||Enstone Court|NN8 2DR||1fi|1g9|o

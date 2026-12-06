@@ -1,0 +1,12 @@
+@gb_dunstable|51.7|-0.7|gb|Dunstable
+Bellows Mill|mh|||Bellows Mill Lane|||1a9|y1|o
+Cherish End B & B|mh|||Barton Avenue 21|LU5 4DF||1ex|1ho|o
+Holiday Inn Express Dunstable|h|||London Road|LU6 3DX||1c8|1jd|o
+Premier Inn|h||||||17n|1p6|o
+Premier Inn Dunstable / Luton|h|||Luton Road 350|LU5 4LL||1h7|1nd|o
+Red Wings Lodge|h||||||1pl|za|o
+The Highwayman Hotel|h|||London Road|LU6 3DX||1cz|1i0|o
+The Old Palace Lodge Hotel|h|||Church Street|LU5 4RT||1g0|1eo|o
+The Pheasant Inn|mh|||West Street 208|LU6 1NX||1f1|1az|o
+Travelodge Toddington M1 Southbound|h||||LU5 6HR||1wr|1jn|o
+Lookout Lodge|ch||||||15h|15a|mo

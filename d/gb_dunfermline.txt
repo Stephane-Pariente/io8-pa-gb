@@ -1,0 +1,29 @@
+@gb_dunfermline|55.9|-3.6|gb|Dunfermline
+Clarke Cottage Guest House|h||9|Halbeath Road 139|KY11 4LA||1de|1cr|o
+Davaar House Hotel|h||6|Grieve Street 126|KY12 8DW||1ch|yv|o
+Beveridge B&B|mh||4||||1d6|10n|o
+Appin Guest House|mh|||Appin Crescent 74|KY12 7QS||1ca|15u|o
+Auld Mill Hotel|h|3||Halbeath Road|KY11 4LF||1dw|1dx|o
+Balmule House|h||||KY12 0RZ||1ld|16u|o
+Bellyeoman B&B|mh|||Bellyeoman Road 10|KY12 0AD||1ct|15v|o
+Bunree Bed And Breakfast|mh|||Craigluscar Lane 3|KY12 9JB||1fb|s7|o
+City Hotel|h|||Bridge Street 16-18|KY12 8DA||1bm|11k|o
+Clara Lodge Guesthouse|mh|||Albany Street 31|KY12 0QX||1cn|14r|o
+Garvock Guest House|mh|||Halbeath Road 82|KY12 7RS||1d6|19t|o
+Garvock House Hotel|h||||KY12 7TU||1bn|17k|o
+Glenbervie|mh|||Halbeath Road 7|KY12 7QZ||1ce|17d|o
+Grange Farmhouse Bed and Breakfast|mh|||Grange Road|KY11 3DG||17v|14u|o
+Hideaway Lodge|mh|||Kingseat Road|KY12 0UB||1fu|1hx|o
+Holiday Inn Express|h||||KY11 8JH||1dw|1gf|o
+Loch Fitty Cottage B And B|mh|||Kingseat Road|KY12 0SP||1lw|1jw|o
+Pilmuir Street Guest House|mh|||Pilmuir Street 80|KY12 0LN||1d4|12l|o
+Pitbauchlie House Hotel|h|||Aberdour Road 47|KY11 4PB||18p|197|o
+Premier Inn|h|||Whimbrel Place|KY11 8EX||1dr|1jx|o
+Rooms @ 29 Bruce Street|h||||KY12 7AG||1bt|11o|o
+The Guildhall & Linen Exchange|h|||High Street 79–83|KY12 7DR||1bk|12i|o
+The Olive Tree|mh|||St Leonards Street|KY11 3AS||199|15u|o
+The Sweet Chestnut|h|||Whimbrel Place 11|KY11 8EX||1d6|1l3|o
+Travelodge|h|||Kingseat Road|KY11 8RY||1eo|1je|o
+Barnet House|ap||||||1bm|127|mo
+Chalet (nom non renseigné)|ch||||KY4 0JJ||1r4|1i8|mo
+North Dhuloch Cottage|ch||||KY11 8HW||1ab|1p7|mo

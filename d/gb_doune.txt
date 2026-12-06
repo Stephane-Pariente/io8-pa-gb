@@ -1,0 +1,5 @@
+@gb_doune|56.0|-4.3|gb|Doune
+Creity Hall|mh||||FK16 6AD||1fa|1tf|o
+Highlander Hotel|mh|||Main Street 19|FK16 6BJ||1gn|1x1|o
+Norrieston East Wing|mh||||||1az|18c|o
+The Woodside|h||||||1go|1vw|o

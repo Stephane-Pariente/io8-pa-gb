@@ -1,0 +1,35 @@
+@gb_holsworthy|50.7|-4.4|gb|Holsworthy
+Woodford Bridge Country Club|h||||||1gm|x7|o
+Woodford Bridge Hotel|h||||||1gp|xo|o
+Curlew|ap||||||1ge|wr|mo
+Dipper|ap||||||1gl|x4|mo
+Goldfinch|ap||||||1gn|x5|mo
+Heron|ap||||||1gh|wu|mo
+Jay|ap||||||1gf|wv|mo
+Kingfisher|ap||||||1gm|wy|mo
+Nuthatch|ap||||||1gl|x1|mo
+Owl|ap||||||1gg|wq|mo
+Pipen|ap||||||1gg|ws|mo
+Puffin|ap||||||1ge|wt|mo
+Robin|ap||||||1gn|x2|mo
+Snipe|ap||||||1gf|wp|mo
+Swallow|ap||||||1gm|x6|mo
+T1/t2/t3/t4|ap||||||1gq|x2|mo
+T12/t13/t14|ap||||||1gu|x3|mo
+T15/t16/t17/t18|ap||||||1gt|ww|mo
+T19/t20/t21|ap||||||1gv|wu|mo
+T22/t24/t24/t25|ap||||||1gv|wy|mo
+T26/t27/t28|ap||||||1gw|x1|mo
+T29/t30/t31/t32|ap||||||1gu|wq|mo
+T33/t34/t35/t36|ap||||||1gt|wn|mo
+T37/t38/t39/t40/t41|ap||||||1gs|wl|mo
+T42/t43|ap||||||1gr|wq|mo
+T44/t45/t46/t47|ap||||||1gq|ws|mo
+T48/t49/t50/t51|ap||||||1go|ws|mo
+T5/t6/t7|ap||||||1gs|x5|mo
+T52/t53/t54/t55|ap||||||1gn|wu|mo
+T56/t57/t58/t59|ap||||||1gp|wx|mo
+T8/t9/t10/t11|ap||||||1gt|x0|mo
+Wagtail|ap||||||1gm|x3|mo
+Woodpecker|ap||||||1go|x4|mo
+Wren|ap||||||1gk|x2|mo

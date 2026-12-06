@@ -1,0 +1,3 @@
+@gb_redcar|54.5|-1.2|gb|Redcar
+Claxton House Hotel|h||30|High Street 194-198|TS10 3AW||wj|13g|o
+The Park Hotel|h|||Granville Terrace 3-5|TS10 3AR||wh|13r|o

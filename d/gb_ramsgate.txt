@@ -1,0 +1,14 @@
+@gb_ramsgate|51.2|1.2|gb|Ramsgate
+Royal Harbour Hotel|h||27|Nelson Crescent 10-11|CT11 9JF||105|1o3|o
+Comfort Inn|h|||Victoria Parade|CT11 8DT||11y|1rk|o
+Durlock Lodge B&B|mh|||Durlock|CT12 4HD||10d|x2|o
+Holiday Inn Express|h|||Tothill Street|CT12 4AY||13v|w4|o
+Hotel de Ville|h|||Grange Road 45|CT11 9LR||10k|1lm|o
+Premier Inn|h|||Laundry Road|CT12 4EU||13h|wh|o
+The Falstaff Hotel and Restaurant|h|||Addington Street 18|CT11 9JJ||10d|1nm|o
+The House at Ramsgate|h|||Albion Place 27|CT11 8HQ||10w|1q1|o
+The Oak Hotel|h|||Harbour Parade 66|CT11 8LN||10q|1pn|o
+The Pegwell Bay Hotel|h|||Pegwell Road 81|CT11 0NJ||zf|1h5|o
+Travelodge|h|||Harbour Parade|CT11 8LZ||10q|1oy|o
+Hôtel (nom non renseigné)|h||||||13w|w2|mo
+Smugglers Leap Caravan Park|ch||||||146|wd|mo

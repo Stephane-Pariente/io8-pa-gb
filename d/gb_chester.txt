@@ -1,0 +1,69 @@
+@gb_chester|52.9|-3.1|gb|Chester
+Moxy|h||186|Boughton|CH3 5AF||29g|1pj|o
+DoubleTree by Hilton Hotel & Spa Chester|h|4|140|Warrington Road|CH2 3PD||2d4|1wb|o
+Alton Lodge|h||21|Hoole Road 78|CH2 3NT||2cb|1s8|o
+The Bunkroom|ah||7|Brook Street 106|CH1 3DU||2ad|1o0|o
+80 Watergate Street|mh|||Watergate Street 80|CH1 2LF||28h|1kq|o
+Abode Chester|h|||Nuns Road 11|CH1 2DJ||27l|1l2|o
+Alexandra Lodge Guest House|mh|||Hamilton Street 1|CH2 3JG||2bj|1qn|o
+Ba Ba Guest House|mh|||Hoole Road 65|CH2 3NJ||2bg|1qb|o
+Bawn Lodge|h|3||Hoole Road 8-10|CH2 3NH||2bg|1pz|o
+Baytree Lodge|mh|||Hoole Road 38|CH2 3NL||2br|1qu|o
+Bowman Lodge|mh|||Hoole Road 52|CH2 3NL||2bv|1r6|o
+Bridge Street Townhouse|h|||Lower Bridge Street 49-51|CH1 1RS||27u|1mc|o
+Brookside Hotel|mh|2||Grange Road 2|CH2 2AN||2bn|1m6|o
+Capital Guest House|mh|||Hoole Road 32|CH2 3NJ||2bn|1qh|o
+Carden Park Hotel|h|||Barton Road|CH3 9DQ||1cf|299|o
+Cheltenham Lodge|mh|||Hoole Road 58|CH2 3NL||2bx|1ra|o
+Chester Abbots Well|h|||Whitchurch Road|CH3 5QL||279|1xy|o
+Chester Court Hotel|mh|4||Hoole Road 48|CH2 3NL||2bv|1r2|o
+Chester Crabwall Manor Hotel and Spa|h|||Parkgate Road|CH1 6NE||2gl|1d0|o
+Chester House Guess House|mh|||Hoole Road 46|CH2 3NL||2bt|1qy|o
+Chester House Guest House|mh|||Hoole Road 44|CH2 3NL||2bt|1qy|o
+Chester Station Hotel|h|||City Road 63|CH1 3AF||2a6|1os|o
+Coach House|h|4||Northgate Street 39|CH1 2HQ||294|1lj|o
+Cotton Farm|mh||||CH3 7PG||26h|2el|o
+Crowne Plaza|h|||Trinity Street|CH1 2BD||28u|1ky|o
+Dene Hotel|h|||Hoole Road 95|CH2 3ND||2bt|1rp|o
+Express by Holiday Inn Chester Racecourse|h|||New Crane Street|CH1 2LY||28j|1jn|o
+Fernlea Cottage Bed & Breakfast|mh|||Chester Road|CH3 9AQ||1u8|29b|o
+Glen Garth|mh|||Hoole Road 59|CH2 3NJ||2bf|1q8|o
+Grosvenor Hotel & Spa|h|||Eastgate Street 56-58|CH1 1LT||28o|1mm|o
+Grosvenor Pulford Hotel and Spa|h|||Wrexham Road|CH4 9DG||1pm|19e|o
+Hamilton Court Hotel|h|||Hamilton Street 5-7|CH2 3JG||2bh|1qo|o
+Higher Farm B&B|mh||||SY14 7HU||1et|246|o
+Holiday Inn Chester South|h|||Wrexham Road|CH4 9DL||1zo|1gj|o
+Holly House|mh|||Stone Place 1|CH2 3NR||2bc|1q9|o
+Kilmorey Lodge|mh|||Hoole Road 50|CH2 3NL||2bv|1r5|o
+Leonardo Hotel|h|||Pepper Street|CH1 1DW||289|1mh|o
+Lloyd's of Chester|h|||Brook Street 108|CH1 3DU||2af|1o3|o
+Llyndir Hall Hotel|h||||||1ny|17b|o
+Macdonald New Blossoms Hotel|h|||Saint John Street 1|CH1 1HL||28r|1mw|o
+Mill Hotel & Spa|h|3||Milton Street|CH1 3NF||29j|1nx|o
+Mollington Banastre Hotel|h|||Parkgate Road|CH1 6NN||2fy|1ef|o
+Peckforton Castle|h|||Stone House Lane|CW6 9TN||1oi|33c|o
+Pheasant Inn|h||||CH3 9PF||1kq|2zc|o
+Premier Inn|h|||Liverpool Road 76|CH2 1AU||2ds|1l8|o
+Premier Inn Chester Central South East|h|||Caldy Valley Road|CH3 5PR||275|1vo|o
+Premier Inn Chester City Centre|h|||City Road|CH1 3AE||29f|1op|o
+Quarterz|h|||City Road 39-43|CH1 3AE||29t|1op|o
+Queen Hotel|h|4||City Road|CH1 3AH||2a8|1p3|o
+Recorder House|mh|||City Walls 19|||27r|1mv|o
+Roomzzz Aparthotel|ap|||Nuns Road|CH1 2LJ||28c|1kh|o
+Rossett Hall Hotel|h||||||1md|16y|o
+Stables|ah||||||2nc|24s|o
+Super 8 by Wyndham|h|||RoadChef Chester Services|CH2 4QZ||2ub|2ap|o
+The Limes|h|3||Hoole Road 12|CH2 3NJ||2bi|1q5|o
+The Manor B&B|h||||||2gv|21s|o
+The Oaklands Hotel|h|||Hoole Road 93|CH2 3NB||2bq|1ri|o
+The Ormonde Guest House|mh|||Brook Street 126|CH1 3DU||2ah|1o8|o
+Travelodge|h|||Pepper Street|CH1 1DF||285|1m6|o
+Travelodge|h|||Warrington Road|CH2 4EX||2et|1xw|o
+Travelodge Chester|h|||Little St John Street|CH1 1DD||28h|1n2|o
+Twenty Two|h|||City Walls 22|CH1 1SB||27n|1ms|o
+Vicarage Lodge Guest House|mh|||Vicarage Road 11|CH2 3HZ||2bd|1r8|o
+Victoria Lodge|mh|||Hoole Road 64|CH2 3NL||2bz|1rf|o
+YHA Chester Trafford Hall|ah|||Ince Lane|CH2 4JP||2nh|24q|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2no|24u|mo
+Enjoy the Pause|ap|||Steele Street 7|CH1 1RH||27y|1mn|mo
+Hôtel (nom non renseigné)|h||||||2d7|13c|mo

@@ -1,0 +1,6 @@
+@gb_kirkbylonsdale|54.0|-2.7|gb|Kirkby Lonsdale
+Blue Pig|mh|||Mill Brow 4|LA6 2AT||1kg|so|o
+Lark Meadow Holiday Cottage|mh||||||1gs|ya|o
+The Copper Kettle|mh|||Market Street 3-5|LA6 2AU||1kf|sc|o
+The Royal Hotel|h|||Main Street|LA6 2AE||1k2|sl|o
+Wyck House|mh|||Main Street 4|LA6 2AE||1jr|ss|o

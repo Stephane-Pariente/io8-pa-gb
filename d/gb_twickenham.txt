@@ -1,0 +1,9 @@
+@gb_twickenham|51.3|-0.5|gb|Twickenham
+Alexander Pope Hotel|h|||Cross Deep|TW1 4RB||139|1af|o
+Cole Court|h||||||169|1bd|o
+London Road Guest House|h|||London Road|TW1 1HD||164|1b4|o
+Premier Inn|h|||Sixth Cross Road|TW2 5PE||12p|12x|o
+Premier Inn|h|||Chertsey Road|TW2 6LS||14t|13e|o
+Radisson RED|h|||Whitton Road 198|TW2 7BA||175|18i|o
+Travelodge|h|||London Road|TW1 3QS||15m|1b9|o
+Twickenham Guest House|mh|||Russell Road 10|TW2 7QT||16p|195|o

@@ -1,0 +1,3 @@
+@gb_southmolton|50.9|-3.9|gb|South Molton
+Blindwell Bunkhouse|ah||3|Blindwell Farm|EX36 3LT||1bx|1gi|o
+The Blackcock Inn|h||||||yl|1bd|o

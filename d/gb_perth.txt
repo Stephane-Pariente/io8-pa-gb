@@ -1,0 +1,48 @@
+@gb_perth|56.2|-3.7|gb|Perth
+Aaron-Lidh|mh|||Dunkeld Road 69|PH1 5RP||1kg|1zs|o
+Ackinnoull|mh|4||Pitcullen Crescent|||1ks|258|o
+Adfern Guest House|mh|||Pitcullen Crescent 15|PH2 7HT||1l1|25e|o
+Albert Villa|mh|||Dunkeld Road 63|PH1 5RP||1ke|1zv|o
+Alma Villa|mh|||Dunkeld Road 73|PH1 5RP||1ki|1zq|o
+Almond Villa|mh|||Dunkeld Road 51|PH1 5RP||1ka|202|o
+Bankfoot Inn|mh|||Main Street|PH1 4AB||2bj|1fg|o
+Blackloch Bothy|mh||||||2vo|23o|o
+Burreton Park Inn|h||||||2ga|32i|o
+Clark Kimberley|mh|||Dunkeld Road 57-59|PH1 5RP||1kd|1zx|o
+Clunie Guest House|mh|||Pitcullen Crescent 12|PH2 7HT||1ky|25b|o
+Dalvey B&B|mh|||Dunkeld Road 55|PH1 5RP||1kb|1zz|o
+Dunallan Guest House|mh|4||Pitcullen Crescent 10|PH2 7HT||1kw|25a|o
+Fernlea|mh|||Dunkeld Road 61|PH1 5RP||1ke|1zw|o
+Grampian Hotel|h|||York Place 37-39|PH2 8EH||1id|20d|o
+Hazeldene|mh|||Strathmore Street|PH2 7HP||1kn|25b|o
+Heidl Guest House|mh|||York Place 43|PH2 8EH||1ie|20a|o
+Holiday Inn Express|h|||Dunkeld Road 200|PH1 3AQ||1o3|1u3|o
+Kayrene B&B|mh||||||2bf|1fq|o
+Leonardo Boutique Hotel Huntingtower Perth|h||||PH1 3JT||1nl|1iw|o
+Lorne Villa|mh|||Dunkeld Road 65|PH1 5RP||1kf|1zt|o
+Meikleour Arms Hotel & Restaurant|h||||PH2 6EB||2mw|2j8|o
+Mercure Hotel|h|||West Mill Street|PH1 5QP||1iv|21a|o
+No. 9 The Guest House|mh|||Pitcullen Crescent|||1kw|25a|o
+Parklands|h|||St Leonard's Bank 1-2|PH2 8EB||1hb|217|o
+Perth Youth Hostel|ah||||||1l0|1uu|o
+Pitcullen Guest House|mh|||Pitcullen Crescent 17|PH2 7HT||1l3|25g|o
+Premier Inn|h|||Mill Street 1 - 21|PH1 5HZ||1iw|231|o
+Queens Hotel|h|||Leonard Street|PH2 8HB||1hk|20y|o
+Radisson Blu Hotel|h|||Leonard Street 1|PH2 8HE||1hh|20k|o
+Rhodes Villa|mh|||Dunkeld Road 75|PH1 5RP||1ki|1zp|o
+Riverstone Lodge & Restaurant|h||||PH2 6BB||1rx|1z2|o
+Rosebank Guest House|mh|||Dunkeld Road 53|PH1 5RP||1kb|200|o
+Rowanlea Guesthouse|mh|||Glasgow Road 87|PH2 0PQ||1i7|1xe|o
+Royal George Hotel|h|||Tay Street|PH1 5LD||1j0|23s|o
+Salutation Hotel|h|||South Street 34|PH2 8PH||1i6|23n|o
+SkyLodge Hotel|h||||PH2 6PL||1tc|2i5|o
+Strathcona|mh|||Dunkeld Road 45|PH1 5RP||1k7|205|o
+The Chimneys|mh|||Western Avenue 6|PH1 1NY||1iu|1wm|o
+The Lovat Hotel|h|||Glasgow Road 90|PH2 0LT||1hr|1xd|o
+Travelodge|h|||Broxden Avenue|PH2 0PX||1g6|1oa|o
+Travelodge|h||||PH1 3JJ||1lc|1ne|o
+Travelodge|h|||Dundee Road 18|PH2 7AB||1i5|25g|o
+Westview|mh|||Dunkeld Road 49|PH1 5RP||1k9|202|o
+Woodlea Hotel|h|||York Place 23|PH2 8EP||1id|20v|o
+Chalet (nom non renseigné)|ch||||||2wq|295|mo
+Rose Cottage|ap||||||2v7|2co|mo

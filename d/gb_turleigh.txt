@@ -1,0 +1,12 @@
+@gb_turleigh|51.2|-2.4|gb|Turleigh
+Bradford Old Windmill|mh||||||15g|15t|o
+Leigh Park Hotel|h||||BA15 2RA||177|175|o
+Moonraker Hotel|h|||Trowle|BA14 9BL||z7|1bl|o
+Premier Inn Trowbridge|h||||||ws|1hn|o
+Priory Steps|mh||||||154|14n|o
+The Beeches Farmhouse B&B|mh||||||15f|1bt|o
+The Lodge|mh|||Belcombe Road|||14c|xh|o
+Valley View B&B|mh||||||14z|12n|o
+Widbrook Grange Hotel|h||||||10n|18n|o
+Woolley Grange|h||||||16g|19l|o
+Hôtel (nom non renseigné)|h||||||16g|19h|mo

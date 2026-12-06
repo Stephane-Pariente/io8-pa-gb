@@ -1,0 +1,5 @@
+@gb_downhammarket|52.4|0.2|gb|Downham Market
+Chestnut Villa|mh|||Railway Road 44|PE38 9EB||1kj|1ak|o
+Crosskeys House|mh||||||196|1go|o
+Dial Cottage|mh||||||1mi|1g6|o
+Station Villa|mh||||||1ks|1ag|o

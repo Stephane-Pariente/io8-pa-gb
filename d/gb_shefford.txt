@@ -1,0 +1,5 @@
+@gb_shefford|51.9|-0.5|gb|Shefford
+Beadlow Manor|h||||||102|vu|o
+Bird in Hand|h||||||tt|1i8|o
+Old Joe's B & B|mh|||Fildyke Road 90|SG17 5LU||vr|1a5|o
+The Airman Hotel|h|||Hitchin Road 16|SG17 5JF||yq|1f1|o

@@ -1,0 +1,14 @@
+@gb_paisley|55.6|-4.6|gb|Paisley
+Ashtree House Hotel|h|||Orr Square 9|PA1 2DL||1w9|1bh|o
+Broadstone House|mh||||||1ua|1bf|o
+Courtyard by Marriott|h|||Marchburn Drive|PA3 2SJ||20j|1ap|o
+Dalmeny Park Country House Hotel|h|||Lochlibo Road 10|G78 1LG||1ig|1i5|o
+Gleniffer Hotel|h|||Glenburn Road 9|PA2 8TA||1pk|1d6|o
+Holiday Inn|h|||Caledonia Way West|PA3 2TE||217|1aa|o
+Holiday Inn Express|h||||PA3 2TJ||212|1bn|o
+My Motel|h|||Blackhall Street 2|PA1 1TF||1uk|1f9|o
+Premier Inn|h||||PA3 2TH||20u|1cf|o
+Premier Inn|h|||Pegasus Avenue|PA1 2BH||1wu|xv|o
+Travelodge|h|||Marchburn Drive|PA3 2SJ||20a|1ap|o
+Watermill|h|||Bladda Lane|PA1 1SR||1vc|1e3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1z7|1c3|mo

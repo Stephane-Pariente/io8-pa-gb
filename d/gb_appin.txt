@@ -1,0 +1,12 @@
+@gb_appin|56.4|-5.6|gb|Appin
+Fasgad Bed & Breakfast|h||||||180|1iz|o
+Holly Tree Hotel|h||||||24b|2qz|o
+Isle of Eriska Hotel|h||||||10w|1g3|o
+Pineapple House|mh||||PA38 4BP||1wx|2iw|o
+Stewart Hotel|h||||||1vf|2ig|o
+The Pierhouse|h||||PA38 4DE||16j|1fm|o
+Appartement touristique (nom non renseigné)|ap||||||1z4|2mk|mo
+Chalet (nom non renseigné)|ch||||||166|289|mo
+Chalet (nom non renseigné)|ch||||||165|28z|mo
+Chalet (nom non renseigné)|ch||||||10o|1gk|mo
+Kinlochlaich Garden Self Catering|ch||||PA38 4BD||1a4|1vs|mo

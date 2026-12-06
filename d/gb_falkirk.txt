@@ -1,0 +1,19 @@
+@gb_falkirk|55.8|-3.9|gb|Falkirk
+Bowhouse Hotel|h||||||1k7|1e0|o
+Holiday Flats|h|||Thornhill Road 160-174|||1kw|yk|o
+Hotel Cladhan|h|||Kemper Avenue|FK1 1UF||1im|xi|o
+Inchyra Grange Hotel|h|||Grange Road|FK2 0YB||1j1|1h0|o
+Kelpies Hotel|h||||||1j1|1c8|o
+Metro Inns|mo|||Bean Cross Farm|FK2 0XS||1j7|1cb|o
+Orchard Hotel|h|||Kerse Lane 2|FK1 1RG||1jm|wt|o
+Park Hotel|h|3||Arnothill 1|FK1 5RY||1jp|sq|o
+Premier Inn|h||||FK2 0YS||1ii|1d6|o
+The Wishing Well Guest House|mh|||Vicar Street 48a|||1jz|w3|o
+Travelodge|h|||Bean Cross Farm|FK2 0XS||1jc|1c7|o
+Kelpies Apartments|ap|||Newmarket Street 30|||1jr|vv|mo
+The Boathouse|ch|||Old Manse Gardens 5|FK2 0SJ||1hr|1h3|mo
+The Bothy|ch|||Old Manse Gardens 4|FK2 0SJ||1hp|1h2|mo
+The Cat Cabin|ch|||Old Manse Gardens 3|FK2 0SJ||1hp|1h1|mo
+The Kennel|ch|||Old Manse Gardens 1|FK2 0SJ||1ho|1h8|mo
+The Logstack|ch|||Old Manse Gardens 6|FK2 0SJ||1hs|1h6|mo
+The Treehouse|ch|||Old Manse Gardens 2|FK2 0SJ||1ho|1h4|mo

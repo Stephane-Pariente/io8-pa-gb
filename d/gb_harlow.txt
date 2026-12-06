@@ -1,0 +1,15 @@
+@gb_harlow|51.6|-0.1|gb|Harlow
+Briggens House Hotel|h||||||1ei|158|o
+Down Hall Hotel|h||||||1if|2d3|o
+Holiday Inn Express Harlow|h|||Crown Gate|CM20 1FL||1b1|1in|o
+Manor Of Groves|h||||||1n1|1ny|o
+Oasis Hotel|h|||Hart Road 2|CM17 0HL||1h4|1sv|o
+Old Harlow Boarding Kennels & Cattery|mh||||||1de|1uw|o
+Park Inn Hotel|h||||CM18 7BA||179|1r1|o
+Premier Inn|h|||Cambridge Road|CM20 2EP||1i3|1rt|o
+Premier Inn|h||||||1ai|1s0|o
+Roydon Mill Estate|h||||CM19 5EJ||1c7|10g|o
+The Old Kennels and Stables|mh|||Kennels Lane|CM17 9LU||1dc|1uw|o
+Travelodge Harlow|h|||Edinburgh Gate|CM20 2LQ||1e3|1im|o
+Home|ap|||The Chase 21|CM17 9JA||1bz|1th|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d9|1uw|mo

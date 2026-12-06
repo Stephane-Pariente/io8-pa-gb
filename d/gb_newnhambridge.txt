@@ -1,0 +1,4 @@
+@gb_newnhambridge|52.2|-2.7|gb|Newnham Bridge
+Talbot Inn|h||||WR15 8JF||x4|1d2|o
+Chalet (nom non renseigné)|ch||||||1g8|1uv|mo
+Hôtel (nom non renseigné)|h||||||uw|tc|mo

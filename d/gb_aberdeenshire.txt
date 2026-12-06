@@ -1,0 +1,8 @@
+@gb_aberdeenshire|57.5|-2.8|gb|Aberdeenshire
+Banff Springs Hotel|h|||Golden Knowes Road|AB45 2JE||1ai|20i|o
+Durn House|h|4|||||1c8|u0|o
+Knowes Hotel|h||||||1au|2cl|o
+Parkhotel Macduff|h||||||1ag|2c3|o
+Station Hotel|h||||||1ec|ue|o
+The Boyne Hotel|h|||North High Street 2|AB45 2PA||1ez|u9|o
+The Sail Loft|ah||||||1el|wf|o

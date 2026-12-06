@@ -1,0 +1,5 @@
+@gb_minsteronsea|51.3|0.6|gb|Minster-on-Sea
+Hogwarts Bed & Breakfast|mh|||Bell Farm Lane|||xz|1tv|o
+Sheppey Guest House|mh|||Queenborough Road 214|ME12 3DF||xb|1a3|o
+The Abbey Hotel and Conference Centre|h|||The Broadway|ME12 2DH||10s|1j0|o
+Chalet (nom non renseigné)|ch||||||12o|1fw|mo

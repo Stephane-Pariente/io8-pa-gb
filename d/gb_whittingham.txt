@@ -1,0 +1,5 @@
+@gb_whittingham|55.3|-2.1|gb|Whittingham
+Bluebell Cottage|mh||||||up|1hr|o
+Granary Cottage|mh||||||v2|1gq|o
+The Pele Tower|mh||||||s0|1lp|o
+Grooms Cottage|ch||||||up|1hk|mo

@@ -1,0 +1,17 @@
+@gb_abingdon|51.5|-1.5|gb|Abingdon
+Hilton Garden Inn Abingdon Oxford|h|4|146|Marcham Road|OX14 1TZ||1ar|1i7|o
+Abbey Guest House|mh|||Oxford Road 136|OX14 2AG||1fg|1qx|o
+Appletree Cottage|mh|||Appleford Road 5|OX14 4NG||14j|1t7|o
+Crown & Thistle|h|||Bridge Street 18|OX14 3HS||1b5|1p2|o
+Kingfisher Barn B&B|h||||OX14 3NN||1ai|1rc|o
+Old Abbey House|h||||||1be|1p5|o
+Premier Inn|h|||Marcham Road|OX14 1AD||1b3|1jt|o
+Premier Inn|h||||||1aq|1gy|o
+The Dog House|mh|||Faringdon Road|OX13 6QJ||1ff|15h|o
+The George Hotel|h||||||13z|2ks|o
+The Plough Inn|mh|||Abingdon Road|OX14 3EG||17m|28e|o
+The Railway Inn|mh||||||16n|214|o
+The White Hart Hotel|h|3|||||148|2kr|o
+Maison d'hôtes (nom non renseigné)|mh||||OX13 6NU||1ae|18x|mo
+Red Lion Apartaments|ap||||||14c|1g0|mo
+The Old Coach House|ap|||Watery Lane 2|||17t|28h|mo

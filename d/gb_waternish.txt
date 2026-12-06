@@ -1,0 +1,15 @@
+@gb_waternish|57.4|-6.7|gb|Waternish
+Auld Mission Cottage|ch|||Lochbay 22|IV55 8GD||w4|11f|mo
+Auld Orwell Cottage|ch||||||ux|13c|mo
+Blue Moon Studio|ch||||||t6|13s|mo
+Bothy by the Sea|ch||||||tu|12v|mo
+Eilean Isay|ch||||||vz|11v|mo
+La Bergerie|ch||||||v0|13f|mo
+Lusta Cottage|ch||||||vp|124|mo
+Near Byre|ch|||loch Bay 20|IV55 8GD||wk|112|mo
+Over Water House|ch||||||t8|13r|mo
+Rainbow Cottage|ch||||||th|13m|mo
+Salt Winds|ch||||||wm|10f|mo
+Taigh Glas Studio|ch||||||wi|10k|mo
+The Larch Shed|ch||||||154|104|mo
+The Lookout|ch||||||u5|13n|mo

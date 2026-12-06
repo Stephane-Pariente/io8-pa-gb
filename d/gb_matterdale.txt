@@ -1,0 +1,4 @@
+@gb_matterdale|54.4|-3.1|gb|Matterdale
+Greenah Bed and Breakfast|mh||||CA11 0SA||1o0|1h4|o
+Lowthwaite Bed and Breakfast|mh||||CA11 0LE||1l9|1hu|o
+Thornythwaite Farm Bed and Breakfast|mh||||CA11 0LD||1hc|18c|o

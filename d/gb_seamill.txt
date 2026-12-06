@@ -1,0 +1,4 @@
+@gb_seamill|55.5|-5.0|gb|Seamill
+Seamill House Hotel|h|||Ardrossan Road 31|KA23 9NA||1fq|122|o
+Seamill Hydro|h|||Ardrossan Road 39|KA23 9ND||1fc|124|o
+The Waterside|h||||||1ck|150|o

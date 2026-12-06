@@ -1,0 +1,4 @@
+@gb_cairneyhill|55.9|-3.7|gb|Cairneyhill
+Forrester Park Resort|h|||Pitdinnie Road|KY12 8RF||1a7|1a6|o
+The Crown Inn|h|||Main Street 61|KY12 8ST||18d|wz|o
+The Maltings|h|||Main Street 96|KY12 8QU||18h|19q|o

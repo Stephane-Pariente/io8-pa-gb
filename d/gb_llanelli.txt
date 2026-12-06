@@ -1,0 +1,10 @@
+@gb_llanelli|51.5|-4.3|gb|Llanelli
+Crosshands Hotel|h||||||29u|1n1|o
+Hotel Miramar|h|||Station Road 158|SA15 1YU||1cb|12v|o
+Premier Inn|h||||||1eq|yz|o
+Premier Inn|h|||Llandafen Road|SA14 9BD||1el|1ae|o
+Stradey Park Hotel|h||||||1h9|11j|o
+The Diplomat Hotel Restaurant & Spa|h||||SA15 3PJ||1ii|15c|o
+The Sessile Oak|h||||SA14 9WA||1dg|1b1|o
+Travelodge|h||||||1ew|13q|o
+Travelodge Llanelli Cross Hands|h||||||2a0|1ob|o

@@ -1,0 +1,4 @@
+@gb_langholm|55.0|-3.2|gb|Langholm
+Buck Hotel|h||||||168|1jj|o
+Eskdale hotel|h|||High Street|DG13 0JH||15w|1jv|o
+The Douglas|h||||||15r|1k1|o

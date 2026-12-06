@@ -1,0 +1,31 @@
+@gb_huntingdon|52.1|-0.5|gb|Huntingdon
+Sandford House|h||22|George Street|PE29 3BD||1s1|2ey|o
+Ramsey Rooms|h||10|High Street 65|PE26 1AB||2om|31d|o
+Agden Hill Farm Bed & Breakfast|mh||||||1g1|15u|o
+Holiday Inn Huntingdon - Racecourse|h||||||1sg|23w|o
+Lakeside Lodge|h|||Fenn Road|PE28 3DF||29p|3mn|o
+Manor House Hotel|h||||||22z|1uz|o
+Marriott|h||||PE29 6FL||1ua|28b|o
+Pointers Guest House|mh||||PE28 2QH||2fb|2zq|o
+Premier Inn|h||||||1sg|1wv|o
+Providence Place|mh||||||2ij|2pw|o
+Redwings Lodge Sawtry|h||||||2ds|1tu|o
+The Chalice Guest House|mh|||High Street 13-15|PE28 9LQ||1j1|3ay|o
+The George Hotel|h|||George Street|PE29 3AB||1s6|2fc|o
+The Hurst|h||||||1u3|2mn|o
+The Old Bridge Hotel|h|||High street 3|PE29 3TQ||1r8|2hb|o
+The Stables|mh||||||230|2ot|o
+The Willows|mh||||||1ap|177|o
+Travelodge|h|||A14 East|PE28 9HY||1hs|3e8|o
+Wennington Lodge B&B|mh||||||2bt|2a1|o
+West Perry B&B|mh||||||1gd|1ea|o
+Brick Barn Holiday Cottages|ch||||||1me|1ex|mo
+Chalet (nom non renseigné)|ch||||||2z4|37y|mo
+Chalet (nom non renseigné)|ch||||||2u3|32o|mo
+Chalet (nom non renseigné)|ch||||||2d1|3ls|mo
+Grafham Water Caravan and Motorhome Club|ch||||||1mz|1if|mo
+Grafham Water Lodges|ch||||||1mf|1hx|mo
+Hôtel (nom non renseigné)|h||||||1zo|27g|mo
+Hôtel (nom non renseigné)|h||||||2ey|271|mo
+The Maids Cottage|ch||||||2k5|1wm|mo
+The Old Farmhouse|ch||||||2k5|1wo|mo

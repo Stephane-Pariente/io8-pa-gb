@@ -1,0 +1,22 @@
+@gb_peebles|55.5|-3.4|gb|Peebles
+Peebles Hydro Hotel|h||132|Innerleithen Road|EH45 8LX||16g|1px|o
+Barony Castle Hotel|h|3|78||EH45 8QW||1n4|1et|o
+Cardrona Hotel|h||||EH45 9HX||137|25k|o
+Craiguart|mh|||Eshiels|||14g|1wa|o
+Cringletie House Hotel|h||||EH45 8PL||1ga|1ee|o
+Dilkusha House|mh|||Chambers Terrace|||158|1ln|o
+Glentress Hotel|h||||EH45 8NB||144|20p|o
+Green Tree Hotel|h|||Eastgate 41|EH45 8AD||16b|1n5|o
+Horse Shoe Inn Hotel|h||||||1mz|1hs|o
+Kingsmuir House|mh|||Springhill Road|EH45 9EP||14k|1mp|o
+Lindores Guest House|mh|||Old Town 60|EH45 8JE||16b|1kr|o
+Neidpath Inn|h|||Old Town 25-29|EH45 8JF||168|1kz|o
+Park Hotel|h|||Innerleithen Road|EH45 8BA||163|1nd|o
+Pine Lodge|mh||||||1wd|1hj|o
+Rowanbrae|mh|||Northgate 103|||175|1mf|o
+Tontine Hotel|h|||High Street|EH45 8AJ||160|1m4|o
+Whitestone House|mh|||Innerleithen Road|||15z|1od|o
+Winkston Farm|mh||||||1co|1j2|o
+Chalet (nom non renseigné)|ch||||||18z|1hn|mo
+Lower Kirkside|ch||||||167|1lb|mo
+Ludgate House|ch|||Young Street 16|||16g|1kt|mo

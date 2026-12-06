@@ -1,0 +1,3 @@
+@gb_wymondham|52.4|1.0|gb|Wymondham
+Abbey Hotel|mh||||NR18 0PH||1bh|ug|o
+The Town House Hotel|h|||Market Street 28|NR18 0BB||1bb|v5|o

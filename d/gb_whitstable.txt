@@ -1,0 +1,16 @@
+@gb_whitstable|51.2|0.8|gb|Whitstable
+Crescent Turner|h|||Wraik Hill|CT5 3BY||||o
+Driftwood Bed & Breakfast|mh|||Faversham Road 230|CT5 4BL||14l|1fj|o
+Hotel Continental|h|||Beach Walk 29|CT5 2BP||19q|1sj|o
+Premier Inn|h|||Thanet Way|CT5 3DB||136|1p1|o
+The Duke of Cumberland|h|||High Street 2|CT5 1BQ||18k|1q9|o
+The East Kent Hotel|h|||Oxford Street 72|CT5 1DA||170|1qj|o
+The Marine Hotel|h|||Marine Parade|CT5 2BE||19p|1vm|o
+Whitstable Bay B&B|mh|||Joy Lane 74|CT5 4DB||15p|1ne|o
+Alberta Holiday Park|ch|||Faversham Road|CT5 4BJ||142|1gi|mo
+Anchor Cottage|ch|||Island Wall 26|CT5 1EP||18b|1pq|mo
+Appartement touristique (nom non renseigné)|ap||||||18t|1qd|mo
+Chalet (nom non renseigné)|ch|||24|||1aq|25a|mo
+Flat 41|ap|||Harbour Street 41|CT5 1AH||18n|1qf|mo
+Hôtel (nom non renseigné)|h||||||11w|1my|mo
+Waldens|ch||||||14h|1c8|mo

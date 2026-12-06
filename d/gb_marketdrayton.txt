@@ -1,0 +1,9 @@
+@gb_marketdrayton|52.7|-2.7|gb|Market Drayton
+Castle Inn Bletchley|h|||Bletchley Road|TF9 3RZ||1jc|111|o
+Rosehill Manor Hotel|h||||||1ay|1gq|o
+Slater's Country Hotel|h||||||1x8|30v|o
+Tern Hill Hall Hotel|h|||Tern Hill|TF9 3PU||1el|179|o
+Tudor House Hotel|h|||Cheshire Street 1|TF9 1PD||1km|1nz|o
+Chalet (nom non renseigné)|ch||||||1hi|1cx|mo
+Fordhall Farm Yurts|ch||||||1h8|1cj|mo
+Spitfire Lodge Entrance|ch|||Jug Bank 126|TF9 4NJ||1ou|2lx|mo

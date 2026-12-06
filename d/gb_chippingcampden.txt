@@ -1,0 +1,16 @@
+@gb_chippingcampden|51.9|-1.9|gb|Chipping Campden
+Cotswold House Hotel & Spa|h|4|28|High Street|GL55 6AN||15v|wu|o
+Badgers Hall|mh||||||15t|x3|o
+Brymbo B&B|mh||||||1fi|ws|o
+Cornerways B & B|mh||||||15j|x3|o
+Eight Bells|h|||Church Street|GL55 6JG||16b|xy|o
+Lower Brook Hotel & Restaurant|h||||||v4|12t|o
+Lygon Arms Hotel|h||||||160|xk|o
+Noel Arms Hotel|h|||High Street|GL55 6AT||15r|wy|o
+Snugborough Mill|mh||||||vt|13p|o
+The Crown Inn|h||||||ux|11p|o
+The Kings Hotel|h|||The Square|GL55 6AW||15t|wr|o
+The Volunteer Inn|h||||||15f|vx|o
+Three Ways House Hotel|h|||Chapel Lane|GL55 6SD||1h6|10x|o
+Appartement touristique (nom non renseigné)|ap||||||15o|wl|mo
+The Old Bakehouse|ap|||Lower High Street|||15l|wd|mo

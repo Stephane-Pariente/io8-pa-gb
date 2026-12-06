@@ -1,0 +1,5 @@
+@gb_tarporley|53.0|-2.9|gb|Tarporley
+Macdonald Portal Hotel and Golf Club|h|||Cobblers Cross Lane|CW6 0DJ||190|1wa|o
+Swan Hotel|h|||High Street 50|CW6 0AG||183|1s8|o
+The Royal Oak Hotel and Restaurant|h|||Chester Road|CW6 0RR||1ll|1dp|o
+Willington Hall Hotel|h||||CW6 0NB||1gg|1je|o

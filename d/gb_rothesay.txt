@@ -1,0 +1,24 @@
+@gb_rothesay|55.6|-5.3|gb|Rothesay
+Argyle Guest House|mh|||Argyle Place 3|PA20 0AZ||1v1|1u3|o
+Battery Lodge Guest House|mh|||Battery Place 25|PA20 9DU||1ut|1ya|o
+Bayview Hotel|h|||Mountstuart Road 22|PA20 9EB||1vi|201|o
+Bute Backpackers Hotel|ah|||Argyle Street 36|PA20 0AX||1uo|1ui|o
+Cadillac Kustomz Hotel|h|||Marine Place 23|PA20 0LF||1zt|1tn|o
+Cannon House Hotel|h|||Battery Place 5|PA20 9DP||1uf|1xp|o
+Chandlers|h||||||1rs|24c|o
+Colintraive Hotel|h||||||2hy|15j|o
+Esplanade Hotel|h|||High Street 4|||1u0|1w9|o
+Harbourside Hotel|h|||West Princes Street 4|PA20 9AF||1tx|1wm|o
+Highlander House|mh|||Battery Place 28|PA20 9DU||1uv|1yd|o
+Munro's Bed And Breakfast|mh|||Ardmory Road 17|PA20 0PG||1yp|1t4|o
+St Ebba Bed And Breakfast|mh|||Mountstuart Road 37|PA20 9EB||1vq|20u|o
+Summer's Bay Hotel|h|||Battery Place 23|PA20 9DU||1ur|1y8|o
+Sunnyside Guest House|mh|||Argyle Place 12|||1vc|1ty|o
+The Ardyne Guesthouse|mh|||Mountstuart Road 38|PA20 9EB||1vr|20v|o
+The Boat House|mh|||Battery Place 15|PA20 9DP||1um|1xy|o
+The Commodore Guest House|mh|||Battery Place 12|PA20 9DP||1uk|1xw|o
+The Glendale Guest House|mh|||Battery Place 20|PA20 9DU||1uq|1y6|o
+Victoria Hotel|h|||Victoria Street 55|PA20 0AP||1u3|1vo|o
+Chalet (nom non renseigné)|ch||||||1sr|1yp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Crichton Road 57|PA20 9JT||1vk|23m|mo
+The Kennels|ch||||||1hf|253|mo

@@ -1,0 +1,5 @@
+@gb_cromarty|57.5|-4.2|gb|Cromarty
+The Factor's House|h|||Denny Road|IV11 8YT||1dh|195|o
+The Royal Hotel|h|||Marine Terrace|IV11 8WY||1en|194|o
+Castlecraig Clifftop Cabins|ch||||||1ir|1qc|mo
+Chalet (nom non renseigné)|ch||||||1ir|1qa|mo

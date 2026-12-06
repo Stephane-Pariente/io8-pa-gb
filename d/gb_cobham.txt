@@ -1,0 +1,6 @@
+@gb_cobham|51.2|-0.6|gb|Cobham
+Hilton Cobham|h|4|158|Seven Hills Road (South)|KT11 1EW||113|190|o
+Days Inn Cobham|h||||||t0|1i9|o
+Premier Inn|h|||Portsmouth Road|KT11 1BW||13c|1je|o
+Woodlands Park Hotel|h|||Woodlands Lane|KT11 3QB||wg|1ty|o
+The Semaphore Tower|ap||||||w0|18y|mo

@@ -1,0 +1,23 @@
+@gb_hawkshead|54.2|-3.2|gb|Hawkshead
+Ann Tysons House|mh|||Wordsworth Street|LA22 0PA||1cl|1jp|o
+Betty Fold|mh||||LA22 0PS||1fc|1em|o
+Borwick Lodge|mh||||||1g1|1fl|o
+Ivy Guest House|mh|||Main Street|LA22 0NS||1cp|1jr|o
+Merlin House|mh|||Main Street 2|||1cy|1jk|o
+Park House|ah|||Main Street 34|LA22 0NT||1cb|1k1|o
+School House Cottage|mh|||Main Street|LA22 0NT||1c2|1k6|o
+The Hive at Poppi Red|h|||Main Street|LA22 0NT||1ce|1jz|o
+The Old School House|mh|||Main Street|LA22 0NT||1c4|1k4|o
+Walker Ground Manor|mh||||LA22 0PD||1c9|1ie|o
+YHA Hawkshead|ah||||LA22 0QD||18x|1l0|o
+Yewfield Guest House|mh|||Hawkshead Hill|LA22 0PR||1fh|1e1|o
+Broomriggs Cottages & Apartments|ch||||LA22 0JX||19v|1ou|mo
+Chalet (nom non renseigné)|ch|||Main Street|LA22 0NT||1cc|1k0|mo
+Chalet (nom non renseigné)|ch||||||1fd|1dv|mo
+Grizedale Lodge|ch||||LA22 0QL||14h|1cw|mo
+Hawkshead Hall|ch||||LA22 0NN||1e8|1is|mo
+Jessamine Cottage|ch|||Red Lion Yard|LA22 0NU||1co|1jz|mo
+Keen Ground Cottage|ch||||LA22 0NW||1d3|1ia|mo
+Meadow View|ch|||Red Lion Yard|LA22 0NU||1cp|1k1|mo
+Smithy Cottage|ch||||LA22 0NU||1cr|1k0|mo
+Victory Cottage|ch|||Red Lion Yard|||1cq|1jz|mo

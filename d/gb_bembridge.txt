@@ -1,0 +1,11 @@
+@gb_bembridge|50.5|-1.3|gb|Bembridge
+The Crab and Lobster Inn|h||5|Forelands Field Road 32|PO35 5TR||1ek|1qt|o
+Bembridge Coast Hotel (Warners)|h|||Fishermans Walk|PO35 5TH||1fj|1rk|o
+Harbour Side View B & B|mh|||Embankment Road|PO35 5NS||1h3|1kk|o
+Heyvon|mh||||||1h2|1kj|o
+Magnolia Lodge Bed and Breakfast|mh|||Beachfield Road 27|PO35 5TN||1eu|1qz|o
+Mulberry Cottage Bed & Breakfast|mh|||High Street 41|PO35 5SE||1gu|1ml|o
+Old Mill Holiday Park|ch||||||1ie|1he|mo
+St Helens Coastal Resort|ch||||||1jl|1fq|mo
+Stanwell Barn|ap||||||1cd|1io|mo
+Whitecliff Bay Holiday Park|ch|||Hillway Road|PO35 5PL||1cm|1kc|mo

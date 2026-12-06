@@ -1,0 +1,7 @@
+@gb_uckfield|50.8|-0.1|gb|Uckfield
+Buxted Park Hotel|h|||Station Road|TN22 4AY||1fl|1nk|o
+East Sussex National Hotel|h||||||13a|1k6|o
+Horsted Place|h|||Lewes Road|TN22 5TS||14x|1gz|o
+Old Mill Farm|mh||||||1nv|1qq|o
+Premier Inn|h|||Michael Way|||1i3|1dh|o
+Brook Lodge Farm|ch|||Rose Hill|||10q|1co|mo

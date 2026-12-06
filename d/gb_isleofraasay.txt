@@ -1,0 +1,5 @@
+@gb_isleofraasay|57.2|-6.2|gb|Isle Of Raasay
+Allt Arais|mh|||Mill Park 7|IV40 8PA||157|11f|o
+Oystercatcher House|mh|||The Avenue|IV40 8PA||15b|zs|o
+Raasay House|h||||IV40 8PB||16n|xl|o
+Raasay Youth Hostel|ah||||IV40 8NT||19t|zv|o

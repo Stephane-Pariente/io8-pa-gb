@@ -1,0 +1,8 @@
+@gb_stevenage|51.7|-0.4|gb|Stevenage
+Abbington|h|||Hitchin Road 23|SG1 3BJ||1o9|1ga|o
+Holiday Inn|h|||St George's Way|SG1 1HS||1ju|1jz|o
+Holiday Inn Express|h|||Danestrete|SG1 1XB||1jl|1j0|o
+Premier Inn|h|||Six Hills Way|SG1 2DD||1ic|1g3|o
+Premier Inn|h|||Coreys Mill Lane|SG1 4AA||1q4|1f9|o
+The Cromwell|h|||High Street 25-27|SG1 3AR||1n4|1he|o
+The Gate|h|||Gates Way|SG1 3LJ||1lc|1hr|o

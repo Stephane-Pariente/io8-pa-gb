@@ -1,0 +1,8 @@
+@gb_surbiton|51.2|-0.5|gb|Surbiton
+Bosco Hotel & Lounge|h||20|St. Mark's Hill 9|KT6 4LQ||1ht|1im|o
+Angel Inn|mh||8|Howard Road 5|KT5 8SA||1hj|1ki|o
+Crowne Plaza|h|||Portsmouth Road|KT6 5QQ||1h2|1ds|o
+Premier Inn|h|||Kingston Road 12|KT5 9NU||1d1|1ph|o
+Travelodge|h|||Tolworth Broadway|KT6 7EL||1e5|1ox|o
+Warwick Lodge|mh|||Ewell Road 319,321|KT6 7BX||1f7|1lv|o
+Yew Lodge|ap|||Langley Avenue 10A|KT6 6QL||1fe|1j4|mo

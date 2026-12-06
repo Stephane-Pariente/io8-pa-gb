@@ -1,0 +1,35 @@
+@gb_newtonmore|56.9|-4.3|gb|Newtonmore
+Alvey House|mh|||Curley's Lane|PH20 1AT||19f|1dx|o
+Ard-na-Coille|mh|||Kingussie Road|PH20 1AY||1bb|1ig|o
+Badenoch|mh||||||18g|1dc|o
+Balavil Hotel|h|||Main Street|PH20 1DL||1ag|1f0|o
+Braeriach Hotel|h|||Main Street|PH20 1DA||19m|1da|o
+Clune House|mh|||Main Street|PH20 1DR||1aj|1fg|o
+Coig na Shee|mh|||Laggan Road|PH20 1DG||198|1aa|o
+Craigower Lodge|h|||Curley's Lane|PH20 1AT||19a|1dg|o
+Eagle View Guest House|mh|||Perth Road|PH20 1AP||193|1ci|o
+Glenavon House|mh|||Main Street|PH20 1DR||1am|1f9|o
+Highlander Hotel|h|||Kingussie Road|PH20 1AY||1ax|1gp|o
+Larick House B&B|mh|||Golf Course Road|PH20 1AT||1ac|1fc|o
+Newtonmore Hostel|ah|||Main Street|PH20 1DA||19k|1cy|o
+Pine Cottage|ah|||Kingussie Road|PH20 1AY||1as|1gb|o
+Spey Valley Lodge|mh|||Woodside Avenue|PH20 1AR||18j|1ct|o
+Strathspey Mountain Hostel|ah|||Main Street|PH20 1DR||1a3|1ed|o
+The Dower House|mh|||Perth Road|PH20 1BB||18u|1c0|o
+The Glen Hotel|h|||Main Street|PH20 1DD||19c|1cx|o
+Balvatin Cottages|ch|||Perth Road|PH20 1BB||18l|1bs|mo
+Beagle Cottage|ch|||Church Terrace|PH20 1DT||1ae|1ee|mo
+Chalet (nom non renseigné)|ch|||Strone Road|PH20 1BA||1ca|1g4|mo
+East Croftroy|ch|||Croftroy|PH20 1EB||19w|1ap|mo
+Einich|ch|||Golf Course Road|PH20 1AT||1a1|1f3|mo
+Erindearn|ch|||Woodside Avenue|PH20 1AR||18m|1d1|mo
+Fronthill|ch|||Laggan Road|PH20 1DG||19n|1a0|mo
+Glenthorne Cottage|ch|||Main Street|PH20 1DA||19q|1dl|mo
+Netherwood|ch||||||1a7|1c3|mo
+Ptarmigan Lodge|ch|||Ralia|PH20 1BD||14q|19a|mo
+Squirrel View|ch||||||1a7|1cm|mo
+Te Bheag|ch|||Strone Road|PH20 1BA||1b4|1hd|mo
+The Old Station|ch|||Station Road|PH20 1AR||187|1e8|mo
+The Signal Box|ch|||Station Road|PH20 1AR||18a|1ec|mo
+Thistle Dubh|ch|||Golf Course Road|PH20 1AT||19c|1eb|mo
+Woodlands|ch|||Station Road|PH20 1AR||18p|1d4|mo

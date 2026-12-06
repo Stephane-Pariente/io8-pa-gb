@@ -1,0 +1,12 @@
+@gb_bishopssstortford|51.7|0.0|gb|Bishops's Stortford
+Bonningtons|mh||||||13a|1bx|o
+DeSalis Hotel|h|3|||||1ll|1y5|o
+Latchmead Bed and Breakfast|mh|||Port Lane|CM22 7PQ||14i|1bb|o
+Stansted Guest House|mh|||Parsonage Road 10|CM22 6PT||1do|20h|o
+Stansted Inn|mh||||||13b|1b1|o
+Stansted Lodge (Aspens)|mh|||Park Road|CM22 6DF||1o5|1sl|o
+Stansted Lodge (Avalon)|mh|||Mill Close|CM22 6EG||1n3|1ro|o
+The Acorn at Oak House|mh|||Thorley Street|||161|18v|o
+Chalet (nom non renseigné)|ch||||||17f|sk|mo
+Chalet (nom non renseigné)|ch||||||17k|rz|mo
+Granary Barns|ch||||||1l9|1z0|mo

@@ -1,0 +1,5 @@
+@gb_craignure|56.3|-5.9|gb|Craignure
+Craignure Bunkhouse|ah||||PA65 6AY||1at|1iy|o
+Craignure Inn|h||||||1ar|1j3|o
+Isle of Mull Hotel|h||||||1d1|1fd|o
+Pennygate Lodge|mh||||||1ak|1k2|o

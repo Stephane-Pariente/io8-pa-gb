@@ -1,0 +1,44 @@
+@gb_woolacombe|51.0|-4.4|gb|Woolacombe
+Saunton Sands Hotel|h||89||||ww|1dr|o
+Baggy Surf Lodge|mh||||||11l|17j|o
+Barton Lea|mh||||||1bw|1j0|o
+Breakers|mh||||||z0|19b|o
+Bridge Farm|mh||||||10e|1cu|o
+Combas Farm|mh||||||11m|1ei|o
+Fairhaven B&B|mh||||||1c1|1hk|o
+Lundy House|mh||||||1e9|1g4|o
+Moorlands B&B|mh||||||117|1bc|o
+Parade House|h||||||1c5|1gy|o
+Sandbourne B&B|mh||||||z3|19o|o
+Shuna Guest House|mh||||||z3|19w|o
+The Rocks|h||||||1c0|1i9|o
+The Smugglers Rest|mh||||||1fk|1h9|o
+The Whiteleaf|mh||||||zr|1bs|o
+Town Farmhouse|mh||||||1fg|1h5|o
+Victoria House|mh||||||1el|1g8|o
+Watersmeet Hotel|h||||||1dq|1gh|o
+Woolacombe Bay Hotel|h||||||1bj|1i0|o
+The White House|ch||5|Moor Lane|||11u|16y|mo
+Appartement touristique (nom non renseigné)|ap||||||113|192|mo
+Baggy Point Studio|ch||||||126|16m|mo
+Broad-De|ch||||||10w|1bq|mo
+Byron|ap|||Beach Road|EX34 7BS||1c3|1i1|mo
+Capra Cottage|ch||||||1fq|1h9|mo
+Caroline Cottage|ch||||||1fc|1h3|mo
+Cascades Way|ch||||||11z|19t|mo
+Chalet (nom non renseigné)|ch||||||1bc|1qh|mo
+Chalet (nom non renseigné)|ch||||||1bl|1r9|mo
+Chalet (nom non renseigné)|ch||||||1c1|1rc|mo
+Chalet (nom non renseigné)|ch||||||1bg|1lr|mo
+Chichester House|ap||||||1cw|1g7|mo
+Croyde Burrows|ch||||||10w|19u|mo
+Headlands Apartments|ap||||||1bz|1jb|mo
+Hôtel (nom non renseigné)|h||||||10m|1e1|mo
+Hôtel (nom non renseigné)|h||||||x0|1ds|mo
+Lundy Light Holiday Chalet|ch||||||102|1b0|mo
+Lundy View|ch||||||11y|19e|mo
+Park Cottage|ch||||EX34 7DT||1fc|1h2|mo
+Redwood Apartment|ap||||||10a|1cq|mo
+Sun Penny Cottage|ch||||||1id|1s2|mo
+The Old Vicarage|ch||||||1g0|1hg|mo
+Woolacombe Admirals Lodge|ch|||Chapel Hill|EX34 7DZ||1ec|1g8|mo

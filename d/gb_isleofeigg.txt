@@ -1,0 +1,10 @@
+@gb_isleofeigg|56.7|-6.4|gb|Isle of Eigg
+Kildonan House|mh||3||PH42 4RL||1gd|254|o
+Glebe Barn|ah||||PH42 4RL||1gu|223|o
+Ivy Cottage|mh||||||2fe|xc|o
+Lageorna|mh||||||1ow|1yh|o
+Rum Bunkhouse|ah||||||2e7|y7|o
+Bramble Bothy|ch||||||2fg|xd|mo
+Cleadale Bothy|ch||||||1pm|1yx|mo
+Sweeney's Bothy|ch||||||1py|1zl|mo
+The Shepherd’s Hut|ch||||||1f9|20d|mo

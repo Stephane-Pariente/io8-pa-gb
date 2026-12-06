@@ -1,0 +1,20 @@
+@gb_criccieth|52.8|-4.4|gb|Criccieth
+Awel Môr|mh||8|Marine Terrace 29|LL52 0EL||w4|194|o
+Bron Eifion|h||||LL52 0SA||xm|15l|o
+Bron Rhiw|h|4|||||y1|1a1|o
+Caerwylan Hotel|h|||Min Y Traeth|LL52 0HW||x7|1be|o
+George IV Hotel|h|||Stryd Fawr 23-25|LL52 0BS||x8|19o|o
+Glanllifon|mh|||Maes Abereistedd|LL52 0EN||w5|18l|o
+Gwesty Boflondeb Hotel|h||||||xi|1by|o
+Henfaes Private Hotel|h|||Ffordd Porthmadog|LL52 0HP||xh|1bn|o
+Mynydd Ednyfed|h|||Ffordd Caernarfon|LL52 0PH||zs|1aq|o
+Plas Isa Hotel|h|||Ffordd Porthmadog|LL52 0HP||xj|1bw|o
+SeaBanks B&B|mh|||Marine Terrace 25|LL52 0EL||w3|199|o
+The Lion Hotel|h|||Y Maes|LL52 0AA||xc|1a3|o
+Bronheulog|ch|||Mona Terrace 1|||x2|1az|mo
+Caer-Dyni|ch||||||xp|1eq|mo
+Chalet (nom non renseigné)|ch|||Mona Terrace|||x4|1ap|mo
+Nant-y-felin Cottages|ch||||||xf|1b3|mo
+Paradwys|ch||||||xy|1e9|mo
+Tregennis|ch||||||xj|1ea|mo
+Tŷ Criccieth|ch||||||xe|1ax|mo

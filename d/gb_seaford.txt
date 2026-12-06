@@ -1,0 +1,5 @@
+@gb_seaford|50.6|-0.1|gb|Seaford
+Ab Fab Rooms Bed and Breakfast|mh|||Station Road 11|BN25 2RB||1e5|1ew|o
+The Avondale|h|||Avondale Road 4-5|BN25 1RJ||1ce|1kt|o
+Wellington Hotel|h|||Steyne Road 33|BN25 1HT||1bd|1k1|o
+White Lion Hotel|h|||Claremont Road|BN25 2BJ||1cx|1i3|o

@@ -1,0 +1,14 @@
+@gb_barry|51.2|-3.6|gb|Barry
+Holiday Inn Express|h|3|111|Port Road|CF62 3BT||1j0|220|o
+Premier Inn - Barry Island (Cardiff Airport)|h|3|80|Ffordd Y Mileniwm|CF62 5QN||1jf|2hm|o
+Abershaw House Hotel|h|||Porthkerry Road 28|CF62 7AX||1j5|2eu|o
+Celtic International Hotel|h|3||Port Road|CF62 3BT||1k5|241|o
+Gail's Guest House|mh|||Plymouth Road 3|CF62 5TY||1i0|2k8|o
+Lenville|mh|||St. Nicholas Road 39|CF62 6QX||1id|2eo|o
+Limpert Bay Cottage|mh|||The Leys|CF62 4HX||1g3|1gq|o
+Tadross Hotel|h|||Holton Road 271|CF63 4HT||1lv|2mw|o
+The Old Barn B&B|mh||||CF62 3BP||1mh|1vm|o
+The Ship Hotel|h|||Harbour Road|CF62 5SB||1hx|2f6|o
+Travelodge|h|||Port Road West|CF62 3BA||1lm|2a5|o
+Vale Park Hotel|h|||Port Road|CF62 3BT||1kd|24f|o
+Hôtel (nom non renseigné)|h|||Porthkerry Road|||1jc|2f0|mo

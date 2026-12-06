@@ -1,0 +1,37 @@
+@gb_dunbar|55.8|-2.8|gb|Dunbar
+Dunmuir Hotel|h||20|Newhouse Terrace 11|EH42 1LG||1j1|293|o
+The Dolphin Inn|ah||11|Queen's Road 2|EH42 1JZ||1jm|27r|o
+Broxmouth House|h||||||1gx|2eh|o
+Eden Hotel|h||||||1jw|254|o
+Hillside Hotel|h|||Queen's Road 3|EH42 1LA||1jl|27w|o
+Marston's Inn|h||||||1gj|27x|o
+Rose Dene|mh||||||1ju|252|o
+Royal Mackintosh Hotel|h|||Station Road|EH42 1JY||1jl|27j|o
+The Linton|h|||Bridgend 3|EH40 3AF||1fj|148|o
+The New Bayswell Hotel|h|||Bayswell Park 16|EH42 1AE||1ku|24r|o
+The Rocks|h|||Marine Road|EH42 1AR||1l2|243|o
+Aldersyde|ch||||||18d|1hh|mo
+Burnhead|ch||||||178|1w0|mo
+Chalet (nom non renseigné)|ch||||||181|1mc|mo
+Clint cottage|ch||||||15e|1di|mo
+Deuchrie|ch||||||11e|1i9|mo
+Elm bank|ch||||||1ir|207|mo
+Gardens lodge|ch||||||1i8|1wb|mo
+Gean cottage|ch||||||1kf|1ch|mo
+Grieves cottage|ch||||||1aw|1q7|mo
+Kate’s Cottages|ch||||||17e|2af|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qg|1i1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qd|1hc|mo
+Monreith|ch||||||183|1h2|mo
+Newmains farm house|ch||||||117|1ce|mo
+North Belton cottages|ch||||||1fo|1oq|mo
+Pilgrims way|ch||||||1is|205|mo
+Stoneypath cottages|ch||||||10x|1ef|mo
+The Gables|ap||||||183|1h4|mo
+The Smiddy|ap||||||17u|1gs|mo
+halls|ch||||||14r|1vo|mo
+meiklerig cottages|ch||||||184|1mc|mo
+meiklerig farm house|ch||||||181|1mb|mo
+muirfield court|ch||||||1fl|149|mo
+old school house|ch||||||1it|201|mo
+the old school house|ch||||||17x|1h2|mo

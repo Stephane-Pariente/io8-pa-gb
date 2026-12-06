@@ -1,0 +1,28 @@
+@gb_carlisle|54.7|-3.2|gb|Carlisle
+Ashleigh House|mh|||Victoria Place 46|CA1 1EX||1ic|22y|o
+Bluerare|h||||CA1 3DP||1aw|2d2|o
+Brooklyn House|mh|||Victoria Place 42|CA1 1EX||1ic|22v|o
+Carlisle Station Hotel|h|||Court Square|CA1 1QY||1h3|22a|o
+Carlisle Truckstop|mo||||||1ra|1x0|o
+Cartref Guest House|mh|||Victoria Place 44|CA1 1EX||1ic|22w|o
+Corner House|mh||||||1gb|24l|o
+Cornerways|mh|||Warwick Road 107|CA1 1EA||1hz|23v|o
+County Hotel|h|||Botchergate 9|CA1 1QP||1h8|22f|o
+Crown and Mitre Hotel|h|||English Street 4|CA3 8HZ||1i0|217|o
+Cumbria Park Hotel|h|||Scotland Road 32|CA3 9DG||1l1|212|o
+Howard Lodge|mh|||Warwick Road 90|CA1 1JU||1hy|249|o
+Ibis Hotel Carlisle|h|||Botchergate|CA1 1RL||1gz|22z|o
+Milton Hilltop Hotel|h|||London Road|CA1 2NS||1f2|260|o
+Premier Inn|h|||Kingstown Road|CA3 0AT||1o9|1zt|o
+Premier Inn|h|||Warwick Road|||1hx|29b|o
+Premier Inn|h|||Parkhouse Road|CA3 0JR||1rg|1y6|o
+The Halston|h|||Warwick Road 20-34|CA1 1DN||1hi|22e|o
+Townhouse Bed & Breakfast|mh|||Warwick Road 153|||1i1|252|o
+Travelodge Carlisle Central|h|||Cecil Street|CA1 1NL||1he|233|o
+Travelodge Todhills Rest Area|h||||CA6 4HA||1xx|1po|o
+Vallum House Hotel|h||||||1is|1q4|o
+Warwick Lodge|mh|||Warwick Road 112|||1hy|24s|o
+Willowbeck Lodge|mh|||Lambley Bank|CA4 8BX||1g2|2ie|o
+Ymca|ah||||||1if|20w|o
+The Old Wool House|ap||4|Crosby Street 2|CA1 1DQ||1ht|22c|mo
+Tranquil Otter|ch|||Thurstonfield|CA5 6HB||1j6|125|mo

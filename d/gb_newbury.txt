@@ -1,0 +1,16 @@
+@gb_newbury|51.2|-1.5|gb|Newbury
+DoubleTree|h|4|113|Oxford Road Roundabout|RG20 8XY||1xu|1gg|o
+The Lodge|h||36|Racecourse Road|||1iv|1h0|o
+The Hatchet Inn|h||14|Market Place 12|RG14 5BD||1js|1d9|o
+Donnington Valley Hotel|h|||Oxford Road|||1q3|1bs|o
+Good Night Inns|h||||||1j4|27a|o
+Premier Inn|h|||Park Way|||1l3|1dg|o
+Premier Inn|h||||||1ei|1ea|o
+Regency Park Hotel|h||||RG18 3RP||1n8|1rt|o
+The Chequers|h|||Oxford Street 6-8|RG14 1JB||1l9|1cg|o
+The Elephant at the Market|h|||Market Place 8|RG14 5BD||1jp|1d7|o
+The Hare & Hounds|h|||Bath Road|||1mg|16u|o
+Travelodge|h|||Oxford Road|RG18 9XX||1xk|1gy|o
+Travelodge|h||||||15b|17q|o
+Travelodge|h|||London Road|RG14 1EE||1l7|1de|o
+Two Saints|ah|||Newtown Road 210|RG14 7EB||1gc|1dr|o

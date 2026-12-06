@@ -1,0 +1,27 @@
+@gb_craobhhaven|56.0|-5.8|gb|Craobh Haven
+Kinuachdrachd|mh||||||z0|t7|o
+Loch Melfort Hotel|h|3|||||1ta|1wc|o
+Lunga House|mh||||PA31 8UU||1jh|1vx|o
+Primrose Cottage|mh||||PA31 8US||1e5|210|o
+The Gorsten|mh|||Blackmill Bay|PA34 4TZ||1ne|13f|o
+Birchwood|ch||||||1qa|1l9|mo
+Boat House|ch||||||1q2|1lc|mo
+Chalet (nom non renseigné)|ch||||||1jj|1w3|mo
+Chalet (nom non renseigné)|ch||||||1zp|1aa|mo
+Chalet (nom non renseigné)|ch||||||1zc|1a0|mo
+Craobh Marina Cottages|ap||||PA31 8UA||1m4|1vs|mo
+Crowhill|ch||||||1js|1w7|mo
+Forester|ch||||||1k0|1v4|mo
+Garden House|ch||||||1pz|1k1|mo
+Kennels Cottage|ch||||||1k4|1w1|mo
+Laithskier Lodge|ch||||||1jl|1w7|mo
+Maison d'hôtes (nom non renseigné)|mh||||PA31 8UA||1lo|1vl|mo
+Oakwood Cottage|ch||||||1pi|1kw|mo
+Pier House|ch||||||1q5|1lc|mo
+Scott|ch||||||1js|1uy|mo
+Seashell|ch||||||1k0|1u8|mo
+Shore Cottage|ch||||||1je|1ua|mo
+South End House|ch||||||1ll|1fe|mo
+The Forge|ch||||||1q0|1iu|mo
+Tramway Cottages|ch||||||29p|16g|mo
+Urchin|ch||||||1k3|1u9|mo

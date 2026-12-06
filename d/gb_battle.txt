@@ -1,0 +1,3 @@
+@gb_battle|50.8|0.3|gb|Battle
+Claverton Country House Hotel|h|||Bluemans Lane|TN33 0SE||um|1wl|o
+Crafted at Powdermills|h|||Powdermill Lane|TN33 0SP||t2|1d1|o
